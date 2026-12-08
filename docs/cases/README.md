@@ -30,6 +30,7 @@
 | AI生图 | [IG用例](../design-cases/multi-workflow/ai-image-p0-cases.md) | [卡片脚本](../../tests/staging/g3-g7-cards.spec.ts) |
 | 本地素材查找 | [LF用例及素材](../design-cases/multi-workflow/local-footage-p0-cases.md) | [素材查找脚本](../../tests/local-footage/local-footage.spec.ts) · [运行说明](../../tools/local-footage/README.md) |
 | 跨工作流链路与上下文 | [工作流矩阵](../design-cases/14-workflow-material-paths.md) | [链路脚本](../../tests/staging/g3-g7-chains.spec.ts) |
+| 视频复刻 | [用例正文](../design-cases/video-replication/cases.md) · [复刻评分规则](../design-cases/video-replication/scoring-rubric.md) | 手工执行 |
 
 ## 设计稿与界面专项
 
