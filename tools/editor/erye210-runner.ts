@@ -7,7 +7,7 @@ import { Navigation210, Prerequisite210 } from './erye210.js';
 type Json = Record<string, any>;
 const origin = process.env.CINLINK_ERYE210_ORIGIN || 'https://app.cinlink.ai';
 const root = path.resolve('reports/editor-210', process.env.CINLINK_ERYE210_BATCH || 'local');
-let workspace = '';
+let workspace = process.env.CINLINK_ERYE210_OWNED_WORKSPACE_ID || '';
 export const workspace210 = () => workspace;
 export const test210 = base.extend<{ nav210: Navigation210 }, { chrome210: { page: Page; context: BrowserContext; ready: boolean; reason: string } }>({
   chrome210: [async ({}, use) => {
@@ -16,7 +16,8 @@ export const test210 = base.extend<{ nav210: Navigation210 }, { chrome210: { pag
     const browser = endpoint ? await chromium.connectOverCDP(endpoint) : await chromium.launch({ channel: 'chrome', headless: false });
     let page: Page, context: BrowserContext;
     if (endpoint) {
-      const matches = browser.contexts().flatMap(c => c.pages().filter(p => p.url().startsWith(origin + '/')).map(p => ({ page: p, context: c })));
+      let matches = browser.contexts().flatMap(c => c.pages().filter(p => p.url().startsWith(origin + '/')).map(p => ({ page: p, context: c })));
+      if(process.env.CINLINK_ERYE210_TARGET_WINDOW_NAME){const wanted=process.env.CINLINK_ERYE210_TARGET_WINDOW_NAME;const owned=await Promise.all(matches.map(async m=>({...m,name:await m.page.evaluate(()=>window.name)})));matches=owned.filter(m=>m.name===wanted);}
       if (matches.length !== 1) throw Error('须恰有一个目标环境Chrome标签，不能任意选择用户页面');
       ({ page, context } = matches[0]);
     } else {
@@ -24,7 +25,7 @@ export const test210 = base.extend<{ nav210: Navigation210 }, { chrome210: { pag
       page = await context.newPage(); await page.goto(origin, { waitUntil: 'domcontentloaded' });
     }
     let reason = '';
-    await page.locator('#workspace-prompt').waitFor({ timeout: 30_000 }).catch(() => { reason = 'Chrome未处于已登录生产工作台，需恢复登录；未执行目标操作'; });
+    await page.locator('button.workspace-account-main').waitFor({ timeout: 90_000 }).catch(() => { reason = 'Chrome当前未显示已登录账户，需核对登录/工作台加载；未执行目标操作'; });
     try { await use({ page, context, ready: !reason, reason }); }
     finally {
       if (await page.locator('#workspace-prompt').isVisible().catch(() => false)) await context.storageState({ path: credentials.storageStatePath });
@@ -34,6 +35,7 @@ export const test210 = base.extend<{ nav210: Navigation210 }, { chrome210: { pag
   nav210: async ({ chrome210: c }, use, info) => {
     const id = info.title.match(/ERYE210-(\d+)/)![1];
     const n = new Navigation210(c.page, path.join(root, id), origin);
+    if (!c.ready) info.annotations.push({ type: 'blocked', description: c.reason });
     if (c.ready && !workspace) {
       const directFile = process.env[`CINLINK_ERYE210_DIRECT_FIXTURE_${id}`];
       const direct = directFile ? JSON.parse(await readFile(directFile, 'utf8')) : null;
@@ -53,7 +55,7 @@ export const test210 = base.extend<{ nav210: Navigation210 }, { chrome210: { pag
       const reason = info.annotations.filter(a => a.type === 'blocked').map(a => a.description).join('; ')
         || info.errors[0]?.message?.replace(/\u001b\[[0-9;]*m/g, '').slice(0, 1200) || '';
       // A prerequisite-only entry has no target page. Never archive another case's page as its screenshot.
-      const shot = Object.keys(n.prepared).length ? await n.shot(`ERYE210-${id}-${status.toLowerCase()}`).catch(() => '') : '';
+      const shot = Object.keys(n.prepared).length && n.canCaptureCurrentCase() ? await n.shot(`ERYE210-${id}-${status.toLowerCase()}`).catch(() => '') : '';
       if (shot) await info.attach('页面结果', { path: shot, contentType: 'image/png' });
       const record = { id: `ERYE210-${id}`, status, reason, automated: true, workspaceId: workspace,
         caseVersion: info.annotations.find(a => a.type === 'case-version')?.description || (info.title.includes(' v2 ') ? 'v2-current-features-20261113' : 'original'),
@@ -66,7 +68,7 @@ export const test210 = base.extend<{ nav210: Navigation210 }, { chrome210: { pag
     }
   },
 });
-test210.beforeEach(async ({ chrome210 }) => { test210.skip(!chrome210.ready, chrome210.reason); });
+test210.beforeEach(async ({ nav210: _nav, chrome210 }) => { test210.skip(!chrome210.ready, chrome210.reason); });
 export async function guarded210(action: () => Promise<void>) {
   try { await action(); } catch (e) {
     if (!(e instanceof Prerequisite210)) throw e;
@@ -88,6 +90,6 @@ export async function editCaption210(n: Navigation210, text: string) {
   const input = n.page.getByRole('textbox', { name: '字幕文本', exact: true }); await expect(input).toBeVisible(); return input;
 }
 export async function reopen210(n: Navigation210, f: Json, module: string) {
-  await n.page.reload({ waitUntil: 'domcontentloaded' }); await n.page.locator('#workspace-prompt').waitFor();
+  await n.page.reload({ waitUntil: 'domcontentloaded' }); await n.waitForWorkspaceReady();
   await n.open(f.name); await n.choose(module);
 }

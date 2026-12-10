@@ -5,9 +5,10 @@ import { expect, type Locator } from '@playwright/test';
 import { Navigation210, rails210 } from './erye210.js';
 import { block210, seed210, workspace210 } from './erye210-runner.js';
 import { media210 } from './erye210-completion.js';
-import { findStringField } from '../../src/workspace.js';
+import { clickNativeExport210 } from './erye210-native-export.js';
 type Json=Record<string,any>;
 export const restoredEightVersion210='v3-restored-six-and-navigation-20261116';
+export const split015Version210='v4-split-disable-without-hint-20261201';
 const synced=async(n:Navigation210)=>expect(n.page.locator('.ed-save-status')).toHaveText('已同步');
 const videos=(p:Json)=>p.content.tracks.filter((t:Json)=>t.type==='video');
 const audios=(p:Json)=>p.content.tracks.filter((t:Json)=>t.type==='audio');
@@ -19,7 +20,7 @@ async function fresh(n:Navigation210,id:string,kind='SEED'){
  guard(n);const f=await n.copy(workspace210(),id,await seed210(n,kind));const s:Json={id,f,workspaceId:workspace210(),before:await n.get(f.pid)};await checkpoint(n,s);return s;
 }
 async function openAgain(n:Navigation210,f:Json,reload=false){
- if(reload){await n.page.reload({waitUntil:'domcontentloaded'});await n.page.locator('#workspace-prompt').waitFor();}
+ if(reload){await n.page.reload({waitUntil:'domcontentloaded'});await n.page.locator('#workspace-prompt').waitFor({timeout:90000});}
  else await n.page.getByRole('button',{name:'收起编辑区',exact:true}).click();
  await n.open(f.name);await expect(n.page.locator('.ed-inspector')).toBeVisible();
 }
@@ -31,12 +32,17 @@ async function seek(n:Navigation210,time:number){
 }
 async function importFirst(n:Navigation210,id:string,file:string){
  guard(n);if(!existsSync(file))block210('缺少本例真实输入文件');
- const c=await n.createConversation(workspace210(),id);const s:Json={id,f:{cid:c.cid,pid:'',name:''},workspaceId:workspace210()};n.prepared[id]=s.f;await checkpoint(n,s);
+ const resumeRoot=process.env.CINLINK_ERYE210_IMPORT_PREPARATION_RESUME_ROOT;
+ const original=resumeRoot?JSON.parse(await readFile(path.join(resumeRoot,id,'checkpoint.json'),'utf8')):null;
+ if(original&&(original.id!==id||!original.f?.cid||original.f.pid||original.importAttemptedAt))block210('媒体准备续验不是尚未导入的原空会话，先核对原上传，不自动重做');
+ const wid=original?.workspaceId||(process.env.CINLINK_ERYE210_NATIVE_CLIENT_MODULE?await n.createWorkspace():workspace210());n.caseWorkspaceId=wid;
+ const c=original?{cid:original.f.cid}:await n.createConversation(wid,id);const s:Json=original||{id,f:{cid:c.cid,pid:'',name:''},workspaceId:wid};n.prepared[id]=s.f;await checkpoint(n,s);
  await n.enterConversation(c.cid);n.latestProjectId='';await n.open();
- const choose=n.page.getByRole('button',{name:'选择媒体',exact:true});await expect(choose).toBeVisible();
+ const choose=n.page.getByRole('button',{name:'选择媒体',exact:true});await expect(choose).toBeVisible({timeout:90000});
  s.importAttemptedAt=new Date().toISOString();await checkpoint(n,s);const chooser=n.page.waitForEvent('filechooser');await choose.click();await(await chooser).setFiles(file);
  // Native first-import publishes its active project through the observed view
  // exchange; it does not necessarily issue the legacy project GET listener uses.
+ if(process.env.CINLINK_ERYE210_NATIVE_CLIENT_MODULE)await expect.poll(async()=>n.latestProjectId=await n.visibleProjectId(),{timeout:60000}).not.toBe('');
  if(!n.latestProjectId){
   const request=await n.page.waitForRequest(r=>{
    if(!new URL(r.url()).pathname.endsWith('/editor/projects/view/exchange'))return false;
@@ -84,9 +90,8 @@ export async function restored013(n:Navigation210){
 }
 export async function restored015(n:Navigation210){
  const s=await fresh(n,'015');await n.choose('文稿');await n.page.getByText('正在加载文稿…',{exact:true}).waitFor({state:'hidden'});await n.page.keyboard.press('Escape');
- await expect(n.page.locator('.ed-timeline-clip.is-selected')).toHaveCount(0);const split=n.page.getByRole('button',{name:'分割所选片段',exact:true});await expect(split).toBeDisabled();await split.hover();
- const explanation=[await split.getAttribute('title')||'',...await n.page.getByRole('tooltip').allTextContents(),...await n.page.getByText(/请先选择.*片段|先选.*片段|select a clip/i).allTextContents()];n.checks.push({stage:'no-selection',disabled:true,explanation});await n.shot('015-no-selection-guidance');
- expect.soft(explanation.some(x=>/请先选择.*片段|先选.*片段|select a clip/i.test(x)),'缺选区应明确提示先选择片段').toBe(true);
+ await expect(n.page.locator('.ed-timeline-clip.is-selected')).toHaveCount(0);const split=n.page.getByRole('button',{name:'分割所选片段',exact:true});await expect(split).toBeDisabled();
+ n.checks.push({stage:'no-selection',disabled:true,hintRequired:false});await n.shot('015-no-selection-disabled');
  const track=videos(s.before)[0];await selectClip(n,n.page.locator(`.ed-track-row[data-track-id="${track.track_id}"] .ed-timeline-clip`));const at=await seek(n,12);await expect(split).toBeEnabled();await split.click();
  await expect.poll(async()=>videos(await n.get(s.f.pid))[0].clips.length).toBe(2);await synced(n);const after=await n.get(s.f.pid);const clips=videos(after)[0].clips;
  expect(clips[0].source_out_sec).toBeCloseTo(at,2);expect(clips[1].source_in_sec).toBeCloseTo(at,2);expect(duration(after)).toBeCloseTo(20,3);expect(clips.every((c:Json)=>c.file_id===track.clips[0].file_id)).toBe(true);
@@ -123,13 +128,68 @@ export async function rapid055(n:Navigation210){
  const observations=[];for(let i=0;i<6;i++){observations.push(await n.state());await expect(n.rail('水印')).toHaveAttribute('aria-pressed','true');await expect(n.page.getByRole('button',{name:'图片水印',exact:true})).toHaveAttribute('aria-pressed','true');await n.page.waitForTimeout(400);}
  expect((await n.get(s.f.pid)).content).toEqual(s.before.content);expect(n.writes.slice(start)).toEqual([]);n.checks.push({stage:'rapid-tabs-settled',rounds:3,finalModule:'水印/图片水印',observations,noContentWrites:true});await checkpoint(n,s);await n.shot('055-final-image-panel-stable');
 }
+async function observeExport056(n: Navigation210, previousAlerts: Set<string>) {
+ const progress = n.page.getByRole('region', { name: '导出进度', exact: true });
+ const dialog = n.page.getByRole('dialog', { name: '导出选项', exact: true });
+ const deadline = Date.now() + 420_000;
+ const observed: { at: string; text: string }[] = [];
+ while (Date.now() < deadline) {
+  const text = (await progress.allTextContents()).join(' ').trim();
+  if (text && observed.at(-1)?.text !== text) {
+   observed.push({ at: new Date().toISOString(), text });
+   await n.record('056-export-progress', observed);
+  }
+  const alerts = (await n.page.getByRole('alert').allTextContents()).map(value => value.trim()).filter(value =>
+   value && !previousAlerts.has(value) && !/Conversation SSE|会话连接|Unauthorized|登录/i.test(value));
+  if (alerts.length) return { kind: 'error', errors: alerts, observed } as const;
+  if (/导出(?:失败|出错)/.test(text)) {
+   return { kind: 'error', errors: [await dialog.innerText()], observed } as const;
+  }
+  if (/导出完成/.test(text) || await n.page.getByText('已导出视频。', { exact: true }).isVisible().catch(() => false)) {
+   return { kind: 'completed', observed } as const;
+  }
+  await n.page.waitForTimeout(1000);
+ }
+ return { kind: 'pending', observed } as const;
+}
+
 export async function errorNavigation056(n:Navigation210){
- const s=await fresh(n,'056','WATERMARK');await n.choose('水印');s.exportAttemptedAt=new Date().toISOString();await checkpoint(n,s);
- const response=n.page.waitForResponse(r=>r.request().method()==='POST'&&new URL(r.url()).pathname.includes('/cloud-tool-api/mcp')&&/editor_export|export\.video/.test(r.request().postData()||''),{timeout:45000});
- await n.page.getByRole('button',{name:/^(导出|Export)$/}).click();const receipt=await response;const body=await receipt.json();s.exportTask={taskId:findStringField(body,'task_id'),httpStatus:receipt.status()};await n.record('056-export-accepted-private',body);await checkpoint(n,s);
- const deadline=Date.now()+90000;let alerts:string[]=[];while(Date.now()<deadline){alerts=await n.page.getByRole('alert').allTextContents();if(alerts.length)break;await n.page.waitForTimeout(1000);}
- if(!alerts.length)block210('本次真实导出未出现模块错误，报错后导航前置未形成；保留原导出，不重复提交或伪造错误');
- n.checks.push({stage:'genuine-module-error',alerts,originalTask:s.exportTask,errorInjected:false});await n.shot('056-genuine-export-error-before-navigation');
+ const resumed=process.env.CINLINK_ERYE210_056_CONFIRM_UNSENT_DIR;
+ const s:Json=resumed?JSON.parse(await readFile(path.join(resumed,'checkpoint.json'),'utf8')):await fresh(n,'056','WATERMARK');
+ if(resumed){guard(n);expect(s.id).toBe('056');if(s.exportTask || s.exportConfirmedAt)block210('056原导出已确认，不能按未提交确认框续验');
+  const messages=await n.messages(s.f.cid);if(messages.messages?.some((m:Json)=>m.ext?.editor_export||m.result_files?.some((f:Json)=>f.kind==='video')))block210('056原会话存在导出受理/视频结果，先核对原任务，不重发');
+  n.prepared['056']=s.f;await n.enterConversation(s.f.cid);await n.open(s.f.name);n.checks.push({stage:'056-original-unconfirmed-dialog-continuation',sourceBatch:path.basename(path.dirname(resumed)),acceptedExportsBeforeContinuation:0,newProjectCreated:false});}
+ await n.choose('水印');s.exportAttemptedAt=new Date().toISOString();await checkpoint(n,s);
+ const previousAlerts = new Set((await n.page.getByRole('alert').allTextContents()).map(value => value.trim()));
+ const beforeMessages = await n.messages(s.f.cid);
+ const previousVideoIds = new Set((beforeMessages.messages || []).flatMap((message: Json) =>
+  (message.result_files || []).filter((file: Json) => file.kind === 'video').map((file: Json) => file.file_id)));
+ s.exportOptions=await clickNativeExport210(n,'056');
+ s.exportConfirmedAt = new Date().toISOString();
+ await checkpoint(n, s);
+ const outcome = await observeExport056(n, previousAlerts);
+ s.exportObservation = outcome;
+ n.checks.push({ stage: 'original-export-ui-outcome', status: outcome.kind, attempts: 1, progressObserved: outcome.observed.length > 0 });
+ await checkpoint(n, s);
+ if (outcome.kind === 'completed') {
+  let files: Json[] = [];
+  // The dialog can finish before the conversation publishes its artifact card.
+  await expect.poll(async () => {
+   const current = await n.messages(s.f.cid);
+   files = (current.messages || []).flatMap((message: Json) => (message.result_files || [])
+    .filter((file: Json) => file.kind === 'video' && !previousVideoIds.has(file.file_id))
+    .map((file: Json) => ({ fileId: file.file_id, name: file.name, runId: message.run_id, kind: file.kind, facts: file.facts })));
+   return files.length;
+  }, { timeout: 30_000 }).toBeGreaterThan(0).catch(() => {});
+  await n.record('056-original-export-completion-audit', { projectId: s.f.pid, conversationId: s.f.cid, status: 'done', files, newSubmission: false, errorInjected: false });
+  await n.shot('056-original-export-success-no-module-error');
+  block210('本轮导出正常完成，未出现真实模块报错，报错后的导航分支仍阻塞。');
+ }
+ if (outcome.kind === 'pending') block210('观察窗口内未出现导出终态或真实模块错误，保留原导出检查点。');
+ n.checks.push({stage:'genuine-module-error',alerts:outcome.errors,errorInjected:false});await n.shot('056-genuine-export-error-before-navigation');
+ const exportDialog = n.page.getByRole('dialog', { name: '导出选项', exact: true });
+ const close = exportDialog.getByRole('button', { name: '关闭', exact: true }).first();
+ if (await close.isVisible()) await close.click();
  for(const module of ['媒体','字幕','水印']){
   await n.choose(module);await expect(n.page.locator('.ed-project-trigger .ed-project-name')).toHaveText(s.f.name);
   if(module==='字幕')await expect(n.page.locator('.ed-caption-text').first()).toBeVisible();

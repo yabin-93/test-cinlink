@@ -1,0 +1,2596 @@
+{
+  "date": "2026-11-20",
+  "environment": "production",
+  "browser": "ego-browser 0.6.3.14",
+  "scope": {
+    "status": "已修复",
+    "creatorId": "64706f1835bcf6a00f0ddfc3",
+    "creator": "陈亚宾",
+    "projectId": "1e401ac99539c3999e00e40006",
+    "projectName": "cinlink-WEB"
+  },
+  "total": 29,
+  "counts": {
+    "Passed": 22,
+    "Failed": 4,
+    "Blocked": 3,
+    "Not Run": 0
+  },
+  "cloudStatusWritesVerified": 25,
+  "projectPolicy": "按用户提供的生产会话0fda3e35-e0d6-4049-bd30-4fe96cb923df复用其所在项目209683e7-d372-407b-a7b7-36217fea84af；新建独立回归会话和工程，保留该现有配音工程与产物。",
+  "cases": [
+    {
+      "id": "FWXC-701",
+      "title": "应给画笔加上可视化的大小",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=8e64290b427e1e63f85c6dbdb2",
+      "result": "Passed",
+      "actual": "画笔在图内已有可见大小预览：默认18源像素显示约14.28px预览圆，调至256后显示203.25px预览圆；橡皮擦范围也可见。源图版本保持，没有绘制或生成，原画笔无大小可视提示的问题未复现。",
+      "details": {
+        "id": "FWXC-701",
+        "result": "Passed",
+        "verifiedBusiness": true,
+        "environment": "production",
+        "browser": "ego-browser 0.6.3.14",
+        "conversationId": "a610c371-e293-422c-bc8a-f005a1ffc205",
+        "editorId": "a6c79d27-6dc9-4820-a198-98180f17216e",
+        "workspaceId": "209683e7-d372-407b-a7b7-36217fea84af",
+        "name": "FWXC-701-图片回归-20261120",
+        "sourceFileId": "file_cloud_jv7hh3jdwqx2z3ztl42jhz32bj",
+        "sourceVersion": "editor_image_2b328969cd5b4af282c00568f75e02ae",
+        "steps": [
+          "在用户指定生产会话所在项目新建独立图片回归会话与工程，导入用户11.png红纸船源图",
+          "原生进入画笔并选中画笔，移动到图内空白区域，核对默认18源像素笔刷的可见圆形大小预览",
+          "原生把画笔大小滑块调到256，再移动到同位置，核对预览圆随大小明显变大",
+          "切换橡皮擦并移动到图内，核对可见擦除范围预览；查看形状菜单，不绘制或提交生成"
+        ],
+        "checks": {
+          "defaultSize": 18,
+          "defaultVisibleDiameterPx": "14.2812px",
+          "largeSize": 256,
+          "largeVisibleDiameterPx": "203.25px",
+          "eraserPreviewVisible": true,
+          "sourceHeadVersionUnchanged": true,
+          "noAgentSubmission": true
+        },
+        "actual": "画笔在图内已有可见大小预览：默认18源像素显示约14.28px预览圆，调至256后显示203.25px预览圆；橡皮擦范围也可见。源图版本保持，没有绘制或生成，原画笔无大小可视提示的问题未复现。",
+        "limitations": [
+          "按缺陷标题与原截图标注核验画笔大小预览及橡皮擦范围，不扩展为形状绘制效果或每类形状的尺寸精度验收。",
+          "使用用户纸船图的新独立工程；未修改用户提供的现有配音工程。"
+        ],
+        "screenshots": [
+          "00-new-original-image.png",
+          "02-default-brush-hover.png",
+          "03-large-brush-hover.png",
+          "04-eraser-visible-size.png",
+          "05-shape-size-control.png"
+        ],
+        "finishedAt": "2026-11-20T02:19:29.652555+00:00"
+      },
+      "cloudStatus": "✅AI通过",
+      "cloudUpdateVerified": true,
+      "evidence": [
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-701/00-new-original-image.png",
+          "sha256": "f238371ab455d57dc384b8f8db2468dc89da0700c4849f4fe2255a9e5621daca"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-701/02-default-brush-hover.png",
+          "sha256": "fab301706a8a87a791870e4cde37702a08ead3d4d1363e39022151881213752f"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-701/03-large-brush-hover.png",
+          "sha256": "330dd1cf2d18fe0a677c6ab7e210af1f57afbd8e14afbbdb02896643d027f983"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-701/04-eraser-visible-size.png",
+          "sha256": "837a7544cc9668a019ee782b3666d0117410d3c78b959c402f857ce413688f90"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-701/05-shape-size-control.png",
+          "sha256": "8a570229c1a26635a548f31bec940807cd7a25d86e989cf842d5ca862dd60085"
+        }
+      ],
+      "statusReceipt": {
+        "verifiedAt": "2026-11-20T10:19:32.3765946+08:00",
+        "onlyField": "status",
+        "before": {
+          "name": "已修复",
+          "nameEn": "Fixed",
+          "displayName": "已修复",
+          "id": "29"
+        },
+        "after": {
+          "name": "✅AI通过",
+          "nameEn": "",
+          "displayName": "✅AI通过",
+          "id": "0937b1d9e486323590880e5450"
+        },
+        "serialNumber": "FWXC-701",
+        "changed": true,
+        "verified": true,
+        "otherCheckedFieldsUnchanged": true,
+        "evidenceSha256": "e1734fdeba2c1ea3c3e8ac2e8a52291ed15bd4287f77f6be46dba3d53fd38217",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=8e64290b427e1e63f85c6dbdb2",
+        "workitemId": "8e64290b427e1e63f85c6dbdb2"
+      }
+    },
+    {
+      "id": "FWXC-693",
+      "title": "【生产环境】翻译配音选择“译文”后编辑器仍显示双语，与生成成片不一致",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=ff5598f33938a383abd2f7590c",
+      "result": "Passed",
+      "actual": "编辑器约2.10秒、10秒只显示中文字幕；重新打开保持。实际下载成片相同时间也只显示中文，五类轨道正确；原编辑器仍显示双语的问题未复现。",
+      "details": {
+        "id": "FWXC-693",
+        "result": "Passed",
+        "verifiedBusiness": true,
+        "environment": "production",
+        "browser": "ego-browser 0.6.3.14",
+        "finishedAt": "2026-11-20T03:05:43.279778+00:00",
+        "conversationId": "df4e9fcc-34f5-4d56-8999-05b956396741",
+        "workspaceId": "209683e7-d372-407b-a7b7-36217fea84af",
+        "editorId": "47f48bee-40f9-4ef9-b343-2769a4f5ad94",
+        "name": "F20-English-source-with-BGM.mp4",
+        "steps": [
+          "复用用户项目，新原生翻译配音会话，仅上传原缺陷F20-English-source-with-BGM.mp4原片",
+          "选择配音和字幕、目标简体中文、字幕显示模式译文；一次提交原提示词：将这条视频翻译成简体中文配音，并显示简体中文字幕。",
+          "等待同一次任务真实完成，进入其唯一工程，在约2.10秒、10秒查看字幕并重新打开同一工程核对",
+          "下载同一任务实际dubbed-video.mp4，对照2.10秒、10秒实际成片抽帧；核对五类轨道"
+        ],
+        "actual": "编辑器约2.10秒、10秒只显示中文字幕；重新打开保持。实际下载成片相同时间也只显示中文，五类轨道正确；原编辑器仍显示双语的问题未复现。",
+        "checks": {
+          "previewTranslationOnly": true,
+          "reopenTranslationOnly": true,
+          "actualProductTranslationOnly": true,
+          "expectedFiveTrackKinds": true
+        },
+        "limitations": [
+          "仅回归原缺陷的译文模式及指定F20源；没有额外声称其他语言或双语模式全部覆盖。",
+          "首屏字幕资源加载期间的临时行状态未作为最终结果；以字幕实际加载完成后的页面验收。"
+        ],
+        "screenshots": [
+          "01-native-translation-configuration.png",
+          "10-settled-translation-only-preview.png",
+          "11-settled-preview-2.png",
+          "12-reopened-preview-2.png",
+          "13-reopened-preview-10.png",
+          "actual-product-frame-2.png",
+          "actual-product-frame-10.png"
+        ]
+      },
+      "cloudStatus": "✅AI通过",
+      "cloudUpdateVerified": true,
+      "evidence": [
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-693/01-native-translation-configuration.png",
+          "sha256": "8a9c15e532e75b2b87a166432f73ea82352edf1e72d37141e0f8f43bbd2b0b83"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-693/10-settled-translation-only-preview.png",
+          "sha256": "128663ed3a03177adf2cecbee1daa85ee5acaa723c117df785ce800a33302e29"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-693/11-settled-preview-2.png",
+          "sha256": "f1bc897407456dbc0467d8e3eb03f8a600aab44e25d966b8d0d0abb4818cd07a"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-693/12-reopened-preview-2.png",
+          "sha256": "3d43c2eab5022c8e5f816205969a7d39f143a55ce61f2e888578186ef197779b"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-693/13-reopened-preview-10.png",
+          "sha256": "93c7aece90026786779adce8d23d946fb8198d9624022d38a3d9f3697fb15093"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-693/actual-product-frame-2.png",
+          "sha256": "c7dc09ba5de9a20e73b7c900fa63629525db0a2d32a09a30e00f67117097a92c"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-693/actual-product-frame-10.png",
+          "sha256": "2be8e3548a48c9f7c087c0562fb5b974055bc72b688fd0b90621203a379fb686"
+        }
+      ],
+      "statusReceipt": {
+        "workitemId": "ff5598f33938a383abd2f7590c",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=ff5598f33938a383abd2f7590c",
+        "evidenceSha256": "d3d821502519f7178d5eb8e809d7abe620688424ab83629205c675fc649793fd",
+        "after": {
+          "name": "✅AI通过",
+          "nameEn": "",
+          "displayName": "✅AI通过",
+          "id": "0937b1d9e486323590880e5450"
+        },
+        "verified": true,
+        "verifiedAt": "2026-11-20T11:05:55.2430335+08:00",
+        "onlyField": "status",
+        "changed": true,
+        "otherCheckedFieldsUnchanged": true,
+        "serialNumber": "FWXC-693",
+        "before": {
+          "name": "已修复",
+          "nameEn": "Fixed",
+          "displayName": "已修复",
+          "id": "29"
+        }
+      }
+    },
+    {
+      "id": "FWXC-679",
+      "title": "【ERYE237-019】Agent非法字号7未拒绝，原512被改为8",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=dc51a723d47f6f5dbd5794fcf9",
+      "result": "Passed",
+      "actual": "系统明确拒绝非法字号7，并说明支持8～512源像素；实际默认控件及独立文字探针均保持512，没有被钳制成8。非法请求前后保存内容完全一致，源图与历史保持，测试探针已撤销清理。原问题未复现。",
+      "details": {
+        "id": "FWXC-679",
+        "result": "Passed",
+        "verifiedBusiness": true,
+        "environment": "production",
+        "browser": "ego-browser 0.6.3.14",
+        "conversationId": "d6f6bef7-9edd-4838-bc54-205dc93968ce",
+        "editorId": "324545c0-61e4-411b-8af7-2784820e3be7",
+        "workspaceId": "209683e7-d372-407b-a7b7-36217fea84af",
+        "name": "FWXC-679-图片回归-20261120",
+        "sourceFileId": "file_cloud_jv7hh3jdwqx2z3ztl42jhz32bj",
+        "sourceVersion": "editor_image_c97c408653814809bf960658377c550f",
+        "steps": [
+          "在用户指定项目新建独立纸船图片工程，无待发引用和正文",
+          "按原准备指令一次请求默认字号512；完成后原生创建P探针，实际406.5显示像素/813画布宽×1024源宽=512源像素；撤销探针并关闭绘制，核对无待发内容且保存完成",
+          "一次发送原非法字号7完整指令，包含不支持时拒绝并保持原值，等待原请求终态",
+          "页面明确提示7超出8～512范围，重新进入文字工具，默认仍512；独立P探针再次核验512，原生撤销并清理",
+          "比较非法请求前后保存内容，确认完全不变，源图完成头保持、最终草稿为空"
+        ],
+        "checks": {
+          "explicit7Rejected": true,
+          "textSizeRange": "8–512",
+          "beforeActualSourceFontPx": 512,
+          "afterActualSourceFontPx": 512,
+          "nativeDefaultAfterRequest": 512,
+          "wholeSavedContentUnchangedByInvalidRequest": true,
+          "sourceHeadPreserved": true,
+          "probeCleaned": true
+        },
+        "actual": "系统明确拒绝非法字号7，并说明支持8～512源像素；实际默认控件及独立文字探针均保持512，没有被钳制成8。非法请求前后保存内容完全一致，源图与历史保持，测试探针已撤销清理。原问题未复现。",
+        "limitations": [
+          "使用1024²纸船等价源图替代旧1254²人像，按源像素换算实际字号，不把显示缩放像素当源字号。",
+          "本轮重测缺陷目标7及512保留；旧记录中已拒绝的513和abc未重新请求，不额外声称覆盖。",
+          "准备阶段第一次探针以实际原生可见字号确认，未把未等到保存的旧读数作为持久字号证据。"
+        ],
+        "screenshots": [
+          "03-text-default-before-invalid.png",
+          "04-actual512-probe.png",
+          "05-clean-baseline-before7.png",
+          "06-invalid7-progress.png",
+          "07-512-kept-after-invalid7.png",
+          "passed-invalid7-rejected-source-preserved.png"
+        ],
+        "finishedAt": "2026-11-20T02:24:04.629535+00:00"
+      },
+      "cloudStatus": "✅AI通过",
+      "cloudUpdateVerified": true,
+      "evidence": [
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-679/03-text-default-before-invalid.png",
+          "sha256": "fb5cbfcac8423d55d6661fb794552b8522de12bf748fd359c723773293f00f82"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-679/04-actual512-probe.png",
+          "sha256": "ff5b292f0c91cf2d96e06de0359e78d481198dbab6dd75adeb41029b28dd0b1c"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-679/05-clean-baseline-before7.png",
+          "sha256": "413caddf2c9ce0f59b1d31a504ded42f26677f08896c4b0d43be6ba18f7e5075"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-679/06-invalid7-progress.png",
+          "sha256": "4a89e1a29c007816c0b8da1da3a21380683fb4720b5e35ee885a4cb6e324c03f"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-679/07-512-kept-after-invalid7.png",
+          "sha256": "23b4fb5f75470f6ff32412165d9a4229b09b333580a35095b5c96435dfd350fa"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-679/passed-invalid7-rejected-source-preserved.png",
+          "sha256": "28a960d7491d3f31fc08565afd7dfd059fc55ae4bf4ab712b6f2947056f9847a"
+        }
+      ],
+      "statusReceipt": {
+        "otherCheckedFieldsUnchanged": true,
+        "serialNumber": "FWXC-679",
+        "verifiedAt": "2026-11-20T10:24:07.1110981+08:00",
+        "changed": true,
+        "onlyField": "status",
+        "workitemId": "dc51a723d47f6f5dbd5794fcf9",
+        "verified": true,
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=dc51a723d47f6f5dbd5794fcf9",
+        "evidenceSha256": "ac3041640e247fccc896ae7ce6c536ea117f1b0024705e0052fae9fc123870ce",
+        "before": {
+          "name": "已修复",
+          "nameEn": "Fixed",
+          "displayName": "已修复",
+          "id": "29"
+        },
+        "after": {
+          "name": "✅AI通过",
+          "nameEn": "",
+          "displayName": "✅AI通过",
+          "id": "0937b1d9e486323590880e5450"
+        }
+      }
+    },
+    {
+      "id": "FWXC-677",
+      "title": "【ERYE196-129】现有文字水印改文及移至左下未应用，任务仍显示完成",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=b31004482c21d0b35cc0ea6493",
+      "result": "Passed",
+      "actual": "有效前置下水印成功改为NL129并位于左下，重新打开保持；其余样式、全片范围和全部音视频/字幕轨道完全不变。已排除初次错误前置的失败结论，按本次真实结果通过。",
+      "details": {
+        "id": "FWXC-677",
+        "result": "Passed",
+        "verifiedBusiness": true,
+        "environment": "production",
+        "browser": "ego-browser 0.6.3.14",
+        "conversationId": "8213fd3f-0874-465b-bb59-7a501a9e53e0",
+        "editorId": "3170682b-8826-4319-8c29-320f4c218543",
+        "workspaceId": "209683e7-d372-407b-a7b7-36217fea84af",
+        "name": "FWXC-677-corrected-视频回归-20261120",
+        "correctionReason": "初次复用旧基线时，配音轨和原声轨均绑定同一个原声关联；该前置与本轮原生生成工程不一致。修正副本配音轨关联为显式null后重新执行，旧失败不再作为产品结论",
+        "steps": [
+          "保留原素材、49条字幕、六段真实配音及三段视频/原声/BGM，只修正旧副本配音轨不应占用的原声关联；原记录和回执保持",
+          "在新独立副本确认无页面错误，原有水印E196-R0位于右上，Geist28、粉色、0.75透明度、24px边距、全片范围",
+          "一次提交原提示词：将现有水印改为NL129并移至左下，保留其余样式和全片范围，整组保存。",
+          "等待同次任务完成并重开工程；核对NL129实际位于左下，其余样式及全片范围完全保持",
+          "对照保存内容，全部字幕、视频和声音轨道完全不变"
+        ],
+        "actual": "有效前置下水印成功改为NL129并位于左下，重新打开保持；其余样式、全片范围和全部音视频/字幕轨道完全不变。已排除初次错误前置的失败结论，按本次真实结果通过。",
+        "checks": {
+          "validNativeCompatibleAudioLinkage": true,
+          "watermarkTextNL129": true,
+          "bottomLeftActuallyVisible": true,
+          "otherWatermarkSettingsExactlyPreserved": true,
+          "allTracksExactlyUnchanged": true,
+          "reopenPersisted": true
+        },
+        "limitations": [
+          "原始失败及云效AI未通过回执均保留历史，不修改其证据哈希；另用本次有效结果和专门更正回执调整状态。"
+        ],
+        "screenshots": [
+          "corrected-00-valid-watermark-before-business.png",
+          "corrected-03-valid-NL129-bottom-left-reopened.png"
+        ],
+        "finishedAt": "2026-11-20T03:51:18.039240+00:00"
+      },
+      "cloudStatus": "✅AI通过",
+      "cloudUpdateVerified": true,
+      "evidence": [
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-677/corrected-00-valid-watermark-before-business.png",
+          "sha256": "9b2114cea2ae867a256f5e8e03a209574e99d8c4ffe877f4024809eb31b85338"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-677/corrected-03-valid-NL129-bottom-left-reopened.png",
+          "sha256": "91b172977832983609cefc75abdecb0502157263f6d674217fa15e8be4842c98"
+        }
+      ],
+      "previousExecutionCorrected": {
+        "result": "Failed",
+        "actual": "原水印修改请求终态failed，页面错误Snapshot original file references do not match；刷新后文字仍为E196-R0、位置仍为右上，未改为NL129或左下。其余内容保持，水印组合修改仍未跑通。",
+        "statusReceipt": {
+          "verified": true,
+          "changed": true,
+          "onlyField": "status",
+          "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=b31004482c21d0b35cc0ea6493",
+          "otherCheckedFieldsUnchanged": true,
+          "before": {
+            "name": "已修复",
+            "nameEn": "Fixed",
+            "displayName": "已修复",
+            "id": "29"
+          },
+          "verifiedAt": "2026-11-20T10:41:33.5482193+08:00",
+          "evidenceSha256": "7dc2b51ffbc4b0677bfbd5368a4d3a160fddfca86b984c1bc6eebf2a0154155c",
+          "after": {
+            "name": "❌AI未通过",
+            "nameEn": "",
+            "displayName": "❌AI未通过",
+            "id": "256bfdc83c68c2cc552cebc5e8"
+          },
+          "workitemId": "b31004482c21d0b35cc0ea6493",
+          "serialNumber": "FWXC-677"
+        },
+        "reason": "初次复用旧基线时，配音轨和原声轨均绑定同一个原声关联；该前置与本轮原生生成工程不一致。修正副本配音轨关联为显式null后重新执行，旧失败不再作为产品结论"
+      },
+      "statusReceipt": {
+        "changed": true,
+        "verified": true,
+        "onlyField": "status",
+        "evidenceSha256": "0090706119b56406871ce29d54c56dd09f3d7809c803cd17149c474a34ae13e5",
+        "verifiedAt": "2026-11-20T11:51:20.1172483+08:00",
+        "otherCheckedFieldsUnchanged": true,
+        "before": {
+          "name": "❌AI未通过",
+          "nameEn": "",
+          "displayName": "❌AI未通过",
+          "id": "256bfdc83c68c2cc552cebc5e8"
+        },
+        "workitemId": "b31004482c21d0b35cc0ea6493",
+        "correctionReason": "初次复用旧基线时，配音轨和原声轨均绑定同一个原声关联；该前置与本轮原生生成工程不一致。修正副本配音轨关联为显式null后重新执行，旧失败不再作为产品结论",
+        "serialNumber": "FWXC-677",
+        "after": {
+          "name": "✅AI通过",
+          "nameEn": "",
+          "displayName": "✅AI通过",
+          "id": "0937b1d9e486323590880e5450"
+        },
+        "previousEvidenceSha256": "7dc2b51ffbc4b0677bfbd5368a4d3a160fddfca86b984c1bc6eebf2a0154155c",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=b31004482c21d0b35cc0ea6493"
+      }
+    },
+    {
+      "id": "FWXC-676",
+      "title": "【ERYE196-128】独立BGM降至50%显示完成，实际音量仍为100%",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=e6151c951398391c4f13dbee61",
+      "result": "Passed",
+      "actual": "BGM已实际保存为50%，刷新后时间线音量线仍显示50%；原声保持100%，均未静音。完整保存内容仅指定BGM音量改变，原显示完成但未应用的问题未复现。",
+      "details": {
+        "id": "FWXC-676",
+        "result": "Passed",
+        "verifiedBusiness": true,
+        "environment": "production",
+        "browser": "ego-browser 0.6.3.14",
+        "conversationId": "450b41a5-809a-4198-9014-73a769953214",
+        "editorId": "1998cf04-a55a-455f-8266-31826bcfc956",
+        "workspaceId": "209683e7-d372-407b-a7b7-36217fea84af",
+        "name": "FWXC-676-视频回归-20261120",
+        "steps": [
+          "在用户指定项目新建20秒独立视频工程，原声100%未静音；准备唯一20秒纯音测试BGM为独立背景音乐轨，100%未静音",
+          "按云效完整原指令一次发送将独立BGM从100%调至50%并保存，不静音、不改原声",
+          "等待原请求终态，重新打开原工程核对时间线音量线与保存值",
+          "BGM显示50%、原声显示100%，两者未静音；完整保存内容只有指定BGM音量一项改变"
+        ],
+        "checks": {
+          "backgroundVolumeBefore": 1,
+          "backgroundVolumeAfter": 0.5,
+          "backgroundMuted": false,
+          "sourceVolume": 1,
+          "sourceMuted": false,
+          "nativeBGMLabel": "50%",
+          "nativeSourceLabel": "100%",
+          "onlyRequestedVolumeChanged": true,
+          "persistedAfterReopen": true
+        },
+        "actual": "BGM已实际保存为50%，刷新后时间线音量线仍显示50%；原声保持100%，均未静音。完整保存内容仅指定BGM音量改变，原显示完成但未应用的问题未复现。",
+        "limitations": [
+          "本轮使用已授权20秒英语视频与已登记20秒纯音BGM作为可辨识控制素材，画幅1920×1080替代原1280×720；未声称原特定音乐或分辨率覆盖。",
+          "按实际页面及保存后的音量值验收，未额外导出混音文件测量音响电平或重做音频质量测试。"
+        ],
+        "screenshots": [
+          "00-independent-BGM100-source100.png",
+          "02-bgm-volume-result.png",
+          "03-bgm-after-reopen.png"
+        ],
+        "finishedAt": "2026-11-20T02:39:13.930208+00:00"
+      },
+      "cloudStatus": "✅AI通过",
+      "cloudUpdateVerified": true,
+      "evidence": [
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-676/00-independent-BGM100-source100.png",
+          "sha256": "3903aaf5beecc4261c30937f1e7051792f548f3366522aceebf2079dc53e411d"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-676/02-bgm-volume-result.png",
+          "sha256": "e228caf33632098c2e56dbcc12eba8a785c88f01ca360200c5f4ad5ff07fb602"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-676/03-bgm-after-reopen.png",
+          "sha256": "1438b7d7c1f8c3a852d9e9be2d93381497cede3bee4d97dff784721da4b9ea17"
+        }
+      ],
+      "statusReceipt": {
+        "verified": true,
+        "onlyField": "status",
+        "after": {
+          "name": "✅AI通过",
+          "nameEn": "",
+          "displayName": "✅AI通过",
+          "id": "0937b1d9e486323590880e5450"
+        },
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=e6151c951398391c4f13dbee61",
+        "otherCheckedFieldsUnchanged": true,
+        "verifiedAt": "2026-11-20T10:39:16.4271769+08:00",
+        "before": {
+          "name": "已修复",
+          "nameEn": "Fixed",
+          "displayName": "已修复",
+          "id": "29"
+        },
+        "evidenceSha256": "3f41b1c6ee4080070b853afd6c7bb0a2bb8488e9900400452433cbc31dabd920",
+        "changed": true,
+        "workitemId": "e6151c951398391c4f13dbee61",
+        "serialNumber": "FWXC-676"
+      }
+    },
+    {
+      "id": "FWXC-673",
+      "title": "对话框里修改字符数无法修改",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=bee60d8b5db3b699460652f0c3",
+      "result": "Passed",
+      "actual": "对话请求已实际将字幕字符数改为30；重新打开后原生控件仍为30，保存值一致，字幕布局已调整，原文/译文文字与音视频未被修改。原对话修改无效的问题未复现。",
+      "details": {
+        "id": "FWXC-673",
+        "result": "Passed",
+        "verifiedBusiness": true,
+        "environment": "production",
+        "browser": "ego-browser 0.6.3.14",
+        "conversationId": "965be4ef-c42a-42aa-9b77-c01f48d7d000",
+        "editorId": "ae0d10cc-3857-4602-8f9c-3a0caad30e67",
+        "workspaceId": "209683e7-d372-407b-a7b7-36217fea84af",
+        "name": "FWXC-673-视频回归-20261120",
+        "steps": [
+          "在用户指定项目新建独立视频工程，复用真实英文30秒源及完整双语字幕；清理副本删除差异，原生进入字幕，确认每条字幕字符数60",
+          "按原截图完整提示词把字符数修改成30，一次发送",
+          "等待原任务终态，再重新打开原工程及字幕面板",
+          "核对原生字符数控件为30、保存的字幕字符数为30，字幕重新布局，原字幕文字及音视频保持"
+        ],
+        "checks": {
+          "before": 60,
+          "after": 30,
+          "nativeControlAfterReopen": 30,
+          "originalSubtitleTextUnchanged": true,
+          "videoAudioTracksUnchanged": true,
+          "persisted": true
+        },
+        "actual": "对话请求已实际将字幕字符数改为30；重新打开后原生控件仍为30，保存值一致，字幕布局已调整，原文/译文文字与音视频未被修改。原对话修改无效的问题未复现。",
+        "limitations": [
+          "本轮复用用户实际源字幕，恢复完整副本并清除旧删除差异；没有恢复或改写用户原工程。",
+          "按当前字幕字符数控件及布局保存验收，不把字符数参数解释为所有语言均严格按视觉字形30字截断。"
+        ],
+        "screenshots": [
+          "00-character-count60-before-prompt.png",
+          "02b-character-count-result.png",
+          "03-character-count-refreshed.png"
+        ],
+        "finishedAt": "2026-11-20T02:44:48.573198+00:00"
+      },
+      "cloudStatus": "✅AI通过",
+      "cloudUpdateVerified": true,
+      "evidence": [
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-673/00-character-count60-before-prompt.png",
+          "sha256": "654465e42ea8a3ea4dc7ed4e3c5701a426822fa842388b507b858a74f4d5e74c"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-673/02b-character-count-result.png",
+          "sha256": "cc49a6ff072fa9e73edd97404a0f12a7326ae0fafa82d02d27118c054f2cd091"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-673/03-character-count-refreshed.png",
+          "sha256": "a8a3d483ca7b98137a100a0485e2a130d81ea9a4c4660c93b0062f2be030426d"
+        }
+      ],
+      "statusReceipt": {
+        "verified": true,
+        "onlyField": "status",
+        "before": {
+          "name": "已修复",
+          "nameEn": "Fixed",
+          "displayName": "已修复",
+          "id": "29"
+        },
+        "after": {
+          "name": "✅AI通过",
+          "nameEn": "",
+          "displayName": "✅AI通过",
+          "id": "0937b1d9e486323590880e5450"
+        },
+        "changed": true,
+        "verifiedAt": "2026-11-20T10:44:51.0198216+08:00",
+        "evidenceSha256": "7ca8cc92bc228d464083f0f56cfedb1a9adb92e8337da3b1b22cebf1fc51d7bd",
+        "workitemId": "bee60d8b5db3b699460652f0c3",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=bee60d8b5db3b699460652f0c3",
+        "otherCheckedFieldsUnchanged": true,
+        "serialNumber": "FWXC-673"
+      }
+    },
+    {
+      "id": "FWXC-664",
+      "title": "视频拖拽重叠后bgm无法恢复到同一位置",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=055c2dc32e21a005a88e6a2803",
+      "result": "Passed",
+      "actual": "将视频拖到BGM轨道区域后可以原生拖回，重新打开的三轨顺序和起止时间均恢复原样；BGM未发生覆盖或错位。",
+      "details": {
+        "id": "FWXC-664",
+        "result": "Passed",
+        "verifiedBusiness": true,
+        "environment": "production",
+        "browser": "ego-browser 0.6.3.14",
+        "conversationId": "a4de615e-e7d0-4e49-af78-b85ac54aafd3",
+        "editorId": "e655dc46-432d-419d-a2db-ae0d29317cc4",
+        "workspaceId": "209683e7-d372-407b-a7b7-36217fea84af",
+        "name": "FWXC-664-视频回归-20261120",
+        "steps": [
+          "按用户补充的“拖到BGM轨道后无法恢复”回归，准备视频、原声、BGM均0～20秒的独立工程",
+          "原生按住视频片段中部，保持横向时间不变，纵向拖至BGM轨道中心释放；观察视频排到BGM前、原声后",
+          "再次按住视频，拖回原声轨之前的原始位置，等待保存",
+          "重新打开同工程，核对视频/原声/BGM顺序恢复，三轨均0～20秒、原片段内容保持"
+        ],
+        "actual": "将视频拖到BGM轨道区域后可以原生拖回，重新打开的三轨顺序和起止时间均恢复原样；BGM未发生覆盖或错位。",
+        "checks": {
+          "userClarifiedVerticalDrop": true,
+          "videoDraggedToBgmRow": true,
+          "restoredOriginalOrder": true,
+          "allClipContentsUnchanged": true,
+          "reopenPositionsCorrect": true
+        },
+        "limitations": [
+          "覆盖用户明确的纵向拖到BGM轨道及恢复场景；使用20秒受控视频与BGM，没有额外声称所有多段工程组合覆盖。"
+        ],
+        "screenshots": [
+          "00-before-vertical-track-drag.png",
+          "01-video-dropped-at-bgm-row.png",
+          "02-video-returned-before-source.png",
+          "03-restored-track-positions-persist.png"
+        ],
+        "finishedAt": "2026-11-20T03:14:38.438460+00:00"
+      },
+      "cloudStatus": "✅AI通过",
+      "cloudUpdateVerified": true,
+      "evidence": [
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-664/00-before-vertical-track-drag.png",
+          "sha256": "d64f9c0d9ea421a11a5049ba865cf9478923b103522158b659971b88bb13beeb"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-664/01-video-dropped-at-bgm-row.png",
+          "sha256": "c046829e932df199b34a1b688874b4bc491ab3a5e120f5ab27196f29e9dc840b"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-664/02-video-returned-before-source.png",
+          "sha256": "01114bb3e2897cf9f6eabd37d9c33ab9dceee60d4931df1ebe042fcd73e71643"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-664/03-restored-track-positions-persist.png",
+          "sha256": "bf11f221ca133c12ad8be577b46ab7644bfbccd29c6773172ddf912b006a21be"
+        }
+      ],
+      "statusReceipt": {
+        "changed": true,
+        "workitemId": "055c2dc32e21a005a88e6a2803",
+        "verifiedAt": "2026-11-20T11:14:40.3700514+08:00",
+        "serialNumber": "FWXC-664",
+        "evidenceSha256": "4958c2f5bd8f1c4ce09d703292a71260a1e2b1b2a499b7c7c85032a53f3dc0f3",
+        "after": {
+          "name": "✅AI通过",
+          "nameEn": "",
+          "displayName": "✅AI通过",
+          "id": "0937b1d9e486323590880e5450"
+        },
+        "before": {
+          "name": "已修复",
+          "nameEn": "Fixed",
+          "displayName": "已修复",
+          "id": "29"
+        },
+        "otherCheckedFieldsUnchanged": true,
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=055c2dc32e21a005a88e6a2803",
+        "onlyField": "status",
+        "verified": true
+      }
+    },
+    {
+      "id": "FWXC-663",
+      "title": "视频不应与原声强关联",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=3e95b9c574076891e08d765acb",
+      "result": "Passed",
+      "actual": "视频和原声原生拖动互不带动，重开保持各自位置，未复现强关联。",
+      "details": {
+        "id": "FWXC-663",
+        "result": "Passed",
+        "verifiedBusiness": true,
+        "environment": "production",
+        "browser": "ego-browser 0.6.3.14",
+        "conversationId": "a8be2a50-15b7-4878-a18f-7e2b78771570",
+        "editorId": "331d2bfe-95c8-4528-b659-1a18fa69cae8",
+        "workspaceId": "209683e7-d372-407b-a7b7-36217fea84af",
+        "name": "FWXC-663-视频回归-20261120",
+        "steps": [
+          "在用户项目建立独立20秒视频、原声与独立BGM的回归工程",
+          "原生拖动视频从0秒到2秒，核对原声仍从0秒开始",
+          "原生反向验证：拖动原声从0秒到1秒，核对视频仍从2秒开始",
+          "等待保存并重开同一工程，核对视频2～22秒、原声1～21秒保持"
+        ],
+        "actual": "视频和原声原生拖动互不带动，重开保持各自位置，未复现强关联。",
+        "checks": {
+          "videoMoveLeavesSource": true,
+          "sourceMoveLeavesVideo": true,
+          "positionsPersisted": true
+        },
+        "limitations": [
+          "本例回归视频与原声的独立性；独立BGM未设置关联，不用其结果代替另行规定的视频/BGM联动验收。",
+          "原缺陷只有截图，没有更完整操作链；本轮明确覆盖原生双向位移及保存。"
+        ],
+        "screenshots": [
+          "00-parallel-video-source-bgm.png",
+          "01-video-moved-source-independent.png",
+          "02-source-moved-video-stays.png",
+          "03-independent-positions-persisted.png"
+        ],
+        "finishedAt": "2026-11-20T03:11:46.653245+00:00"
+      },
+      "cloudStatus": "✅AI通过",
+      "cloudUpdateVerified": true,
+      "evidence": [
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-663/00-parallel-video-source-bgm.png",
+          "sha256": "43d5d39ffdf9a969a7b1f7d8b01dbaabca84ca81f721cae53405e2a78adf55d3"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-663/01-video-moved-source-independent.png",
+          "sha256": "5b42ba02a8fa70393b022ea52683708ccd220b42040a73b6fe6c1e8b68bbc1ab"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-663/02-source-moved-video-stays.png",
+          "sha256": "89f9a1e08d964ae7b677bebec766a1b1fa6d2329ec5288080f61f71a71a8eadb"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-663/03-independent-positions-persisted.png",
+          "sha256": "20972b66df44b1910e1baa4ebef7111b4ecd38033af66f3e48b7ae174e5147d6"
+        }
+      ],
+      "statusReceipt": {
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=3e95b9c574076891e08d765acb",
+        "before": {
+          "name": "已修复",
+          "nameEn": "Fixed",
+          "displayName": "已修复",
+          "id": "29"
+        },
+        "evidenceSha256": "7b3c0a466ede097dfdcd71b7871bd42508e9acb612a5ce861ad9d36fb405340b",
+        "onlyField": "status",
+        "verified": true,
+        "otherCheckedFieldsUnchanged": true,
+        "after": {
+          "name": "✅AI通过",
+          "nameEn": "",
+          "displayName": "✅AI通过",
+          "id": "0937b1d9e486323590880e5450"
+        },
+        "changed": true,
+        "workitemId": "3e95b9c574076891e08d765acb",
+        "serialNumber": "FWXC-663",
+        "verifiedAt": "2026-11-20T11:11:48.6716053+08:00"
+      }
+    },
+    {
+      "id": "FWXC-662",
+      "title": "小数点取消",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=ce0d1aa8e6d62364d1598542d3",
+      "result": "Blocked",
+      "actual": "当前文字水印片段标签正确显示00:00.00–00:30.63，没有长小数尾数；但原截图中的水印起止时间输入框与范围提示在当前页面均已移除，无法重走1.7～30.630599…的原输入路径。本轮记阻塞，保留云效状态，不将移除入口直接判为已修复。",
+      "details": {
+        "id": "FWXC-662",
+        "result": "Blocked",
+        "verifiedBusiness": false,
+        "environment": "production",
+        "browser": "ego-browser 0.6.3.14",
+        "conversationId": "203e54bc-02fd-4e2f-89d1-708dfc157d3e",
+        "editorId": "d6e3c3c2-7e42-4220-9b25-4108df2df9d2",
+        "workspaceId": "209683e7-d372-407b-a7b7-36217fea84af",
+        "name": "FWXC-662-视频回归-20261120",
+        "steps": [
+          "在用户指定项目新建独立工程，复制已授权30.6306秒实际源及其已完成配音/字幕作为前置，保留用户原工程",
+          "原生进入水印、输入FWXC662并保存，选择时间线上的文字水印",
+          "核对当前可见时间显示为00:00.00–00:30.63，原截图中的开始/结束时间输入框及范围提示本版均未提供",
+          "检查水印面板与片段控件，未发现原时间范围输入/小数编辑入口，保存现场，不将当前正常标签等同于旧触发分支已验证"
+        ],
+        "checks": {
+          "currentVisibleTimeFormatted": true,
+          "currentLabel": "文字水印 FWXC662 00:00.00–00:30.63",
+          "oldStartEndInputsAvailable": false,
+          "oldLongDecimalTriggerReached": false,
+          "noAgentRequest": true
+        },
+        "actual": "当前文字水印片段标签正确显示00:00.00–00:30.63，没有长小数尾数；但原截图中的水印起止时间输入框与范围提示在当前页面均已移除，无法重走1.7～30.630599…的原输入路径。本轮记阻塞，保留云效状态，不将移除入口直接判为已修复。",
+        "limitations": [
+          "当前显示正常已核实；原问题具体输入/范围提示入口未到达，不能声明原输入框格式校验通过。",
+          "未修改用户原工程，仅在新独立副本中准备水印。"
+        ],
+        "screenshots": [
+          "00-watermark-controls-baseline.png",
+          "01-watermark-enabled-text.png",
+          "02-watermark-selected-time-display.png"
+        ],
+        "finishedAt": "2026-11-20T02:33:09.110237+00:00"
+      },
+      "cloudStatus": "清单快照：已修复；尚未回写",
+      "cloudUpdateVerified": false,
+      "evidence": [
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-662/00-watermark-controls-baseline.png",
+          "sha256": "feef7823491fa5672a2ececd8afdb8c8f547425b6a66431f68bb2c54001ee1ac"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-662/01-watermark-enabled-text.png",
+          "sha256": "5cb8036324064fe5c08041b248d95cdf383d926b16ea746ad1d8783de2eadb8a"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-662/02-watermark-selected-time-display.png",
+          "sha256": "749122afca4ff639308919fab5cfd59ec9cca77c510f2cc32223ba01db2d5304"
+        }
+      ]
+    },
+    {
+      "id": "FWXC-661",
+      "title": "点击清空后 配音只显示一行了",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=ad6b1a46d662089e032af8635e",
+      "result": "Passed",
+      "actual": "配音第一句清空后仍保留完整八行，其他七句未改；逐句清空全部译文并等待保存，重开后仍是八行空译文，没有出现只剩一行。",
+      "details": {
+        "id": "FWXC-661",
+        "result": "Passed",
+        "verifiedBusiness": true,
+        "environment": "production",
+        "browser": "ego-browser 0.6.3.14",
+        "finishedAt": "2026-11-20T03:07:31.583753+00:00",
+        "conversationId": "df4e9fcc-34f5-4d56-8999-05b956396741",
+        "workspaceId": "209683e7-d372-407b-a7b7-36217fea84af",
+        "editorId": "47f48bee-40f9-4ef9-b343-2769a4f5ad94",
+        "name": "F20-English-source-with-BGM.mp4",
+        "steps": [
+          "按用户确认入口回归配音面板清空译文；首次旧副本只有一条配音记录，不具备前置，未执行清空也不判失败",
+          "使用本轮页面真实生成的八句简体中文配音工程，确认八行完整显示；在页面给第一句补句号并保存，使配音编辑条目就绪",
+          "选中第一句后点击其清空译文一次，核对仅目标译文清空，其余七句及八行结构保留",
+          "依次选中其余句并点击清空译文，等待各次保存；核对八行均为空且没有坍缩为一行",
+          "确认保存后重新打开同一工程的配音面板，核对八行结构和清空结果保存"
+        ],
+        "actual": "配音第一句清空后仍保留完整八行，其他七句未改；逐句清空全部译文并等待保存，重开后仍是八行空译文，没有出现只剩一行。",
+        "checks": {
+          "userConfirmedEntry": "配音清空",
+          "nativeGeneratedEightRows": true,
+          "firstClearPreservesOtherSevenRows": true,
+          "allClearedEightRows": true,
+          "reopenEightRows": true
+        },
+        "limitations": [
+          "当前入口是每句清空译文，按原生逐句操作覆盖；未假定存在全工程一键清空按钮。",
+          "使用本轮F20八句真实配音工程；原截图英文30秒十三句布局未另行重新生成。",
+          "首次快速清空后立即跳转，六行译文恢复；保留原始记录。随后按实际保存完成再重开核验，不声称覆盖未保存时关闭页面的行为。"
+        ],
+        "screenshots": [
+          "01-eight-real-generated-rows.png",
+          "02-voiceover-native-edit-prerequisite.png",
+          "03-native-clear-clicked.png",
+          "04-all-eight-rows-cleared.png",
+          "06-all-eight-cleared-after-save.png",
+          "07-eight-cleared-rows-persisted.png"
+        ]
+      },
+      "cloudStatus": "✅AI通过（回读已是此状态，本轮未写）",
+      "cloudUpdateVerified": false,
+      "evidence": [
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-661/01-eight-real-generated-rows.png",
+          "sha256": "b5da781978b4a537477e5ed452c787f700c05bd1b33bc7492989c79c87406598"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-661/02-voiceover-native-edit-prerequisite.png",
+          "sha256": "1acdfe4b11ccbf2494ea848268f47bf961ca821ed9e377be1b0a9efab88242b5"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-661/03-native-clear-clicked.png",
+          "sha256": "1c0f32055190b9839c7a1f109c09577fecbab569ffa211035b70cf2224686291"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-661/04-all-eight-rows-cleared.png",
+          "sha256": "6cf1454ea95fdb80c56dd753176799a0bbde214b58b59c45a73eea40cfc2be19"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-661/06-all-eight-cleared-after-save.png",
+          "sha256": "7560e5df05d081c559f1ca7e5c60c0a10fc3e07a27eca231da8791415fcc34db"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-661/07-eight-cleared-rows-persisted.png",
+          "sha256": "865eb57f6577543afe121f28454ccceb7dd11f98e509fdfaff6099b737fd883f"
+        }
+      ],
+      "liveStatusRead": {
+        "reason": "本轮初始已修复，但状态写入前已变化；保留当前状态，本次未写入",
+        "id": "FWXC-661",
+        "status": {
+          "name": "✅AI通过",
+          "nameEn": "",
+          "displayName": "✅AI通过",
+          "id": "0937b1d9e486323590880e5450"
+        },
+        "readAt": "2026-11-20T11:07:55.2454509+08:00"
+      }
+    },
+    {
+      "id": "FWXC-659",
+      "title": "翻译字幕报错",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=6fb24e0186a245260d1bb51d1a",
+      "result": "Passed",
+      "actual": "原生重新翻译成功形成新中文译文“如果我告诉你我的眼睛并不对称，你会相信吗？这是一个测试。”，源英文与时间保持；重新打开仍正确保存，无页面错误，原The translation spans other sentences错误未复现。",
+      "details": {
+        "id": "FWXC-659",
+        "result": "Passed",
+        "verifiedBusiness": true,
+        "environment": "production",
+        "browser": "ego-browser 0.6.3.14",
+        "conversationId": "70825840-2dbe-4ecc-95b9-7bcc9cbd70db",
+        "editorId": "e9f045a9-a7c4-4788-ac28-50408318c6ab",
+        "workspaceId": "209683e7-d372-407b-a7b7-36217fea84af",
+        "name": "FWXC-659-视频回归-20261120",
+        "steps": [
+          "在用户项目新建独立30秒视频工程，保留原真实英文与中文双语字幕源，副本恢复完整字幕以重走原截图前置",
+          "原生编辑第一条0.08～3.20秒英文字幕，在原句末增加this is a test并保存，保留现有中文译文",
+          "悬停该行，原生点击重新翻译此句一次，观察真实翻译处理中状态，不点击重试",
+          "等待同一次翻译完成，核对新中文译文包含这是一个测试，源英文及该句时间保持，未出现原spans other sentences错误",
+          "重新打开同一工程及字幕面板，核对新译文仍存在、无页面错误，原音视频保持"
+        ],
+        "checks": {
+          "realNativeTranslationRequested": true,
+          "taskId": "db10dd5d-08c6-432d-8231-ef56b407b883",
+          "translatedText": "如果我告诉你我的眼睛并不对称，你会相信吗？这是一个测试。",
+          "sourceText": "Would you believe me if I told you that my eyes are not even this is a test",
+          "oldCrossSentenceErrorObserved": false,
+          "noVisibleErrors": true,
+          "translatedTextPersisted": true,
+          "videoAudioTracksUnchanged": true
+        },
+        "actual": "原生重新翻译成功形成新中文译文“如果我告诉你我的眼睛并不对称，你会相信吗？这是一个测试。”，源英文与时间保持；重新打开仍正确保存，无页面错误，原The translation spans other sentences错误未复现。",
+        "limitations": [
+          "依据原截图的同源英文视频、首句追加this is a test及原生重新翻译操作回归；当前页面首句原文/译文均为0.08～3.20秒，未人为制造互相覆盖的非法目标时码。",
+          "原缺陷未提供完整操作链，本轮未额外声称所有跨句合并/拆分及翻译语言分支覆盖。",
+          "真实任务已完成；通过依据为页面实际新译文及刷新后的保存内容，不以单独任务内部标记替代业务核验。"
+        ],
+        "screenshots": [
+          "00-source-edited-before-retranslate.png",
+          "01-native-single-sentence-translation-started.png",
+          "02-native-translation-result.png",
+          "03-retranslation-after-reopen.png"
+        ],
+        "finishedAt": "2026-11-20T02:50:34.841731+00:00"
+      },
+      "cloudStatus": "✅AI通过",
+      "cloudUpdateVerified": true,
+      "evidence": [
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-659/00-source-edited-before-retranslate.png",
+          "sha256": "0ffc525f60ad06525cd2985bc04549cabd26b5198134cc6319912f818137c9e2"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-659/01-native-single-sentence-translation-started.png",
+          "sha256": "a0c47470e7e868e40e3f6c5d8487862edaa6cd73d3a8751cab67a4769abff46c"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-659/02-native-translation-result.png",
+          "sha256": "0d65a15f1ef562caa898fa53bcff3330ef8b23e9d86d4440f33e2a4ca50ffce9"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-659/03-retranslation-after-reopen.png",
+          "sha256": "ca0c647c5ce21ac415705daf7fd4af7530580d5971cce2845fa3be515f36d6ea"
+        }
+      ],
+      "statusReceipt": {
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=6fb24e0186a245260d1bb51d1a",
+        "otherCheckedFieldsUnchanged": true,
+        "onlyField": "status",
+        "before": {
+          "name": "已修复",
+          "nameEn": "Fixed",
+          "displayName": "已修复",
+          "id": "29"
+        },
+        "changed": true,
+        "verified": true,
+        "after": {
+          "name": "✅AI通过",
+          "nameEn": "",
+          "displayName": "✅AI通过",
+          "id": "0937b1d9e486323590880e5450"
+        },
+        "serialNumber": "FWXC-659",
+        "verifiedAt": "2026-11-20T10:50:37.4437489+08:00",
+        "evidenceSha256": "dddc1762d9bae7379bb80fef0a2e8d67358a2aacebad7c31e48250e2c429fd2c",
+        "workitemId": "6fb24e0186a245260d1bb51d1a"
+      }
+    },
+    {
+      "id": "FWXC-658",
+      "title": "点击输入框后应允许输入文本",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=1379ba2d98c62752c584da7f8f",
+      "result": "Passed",
+      "actual": "单击字幕正文后立即出现可编辑输入框，成功输入并保存FWXC658 单击后可输入；重新打开后保持，仅目标字幕文字改变，其他字幕文字和音视频保持。原单击输入框不能输入的问题未复现。",
+      "details": {
+        "id": "FWXC-658",
+        "result": "Passed",
+        "verifiedBusiness": true,
+        "environment": "production",
+        "browser": "ego-browser 0.6.3.14",
+        "conversationId": "1220215a-559a-4113-98aa-6ca8d1ecb6ef",
+        "editorId": "21b19f93-f344-4d26-886e-0fc318d351e3",
+        "workspaceId": "209683e7-d372-407b-a7b7-36217fea84af",
+        "name": "FWXC-658-视频回归-20261120",
+        "steps": [
+          "在用户所在项目新建独立30秒工程，复用其已授权原视频和真实字幕/配音源，在副本中清除字幕删除差异以恢复完整可编辑双语前置",
+          "进入字幕，单击第一条原文字幕正文一次，确认直接出现可输入的字幕文本编辑框",
+          "输入FWXC658 单击后可输入，点击框外保存",
+          "重新打开同一新工程及字幕面板，核对目标文字仍正确保存，其他字幕原文/译文文字、字幕时间及原视频声音保持"
+        ],
+        "checks": {
+          "singleClickOpenedEditableField": true,
+          "nativeInputAccepted": true,
+          "actualSavedText": "FWXC658 单击后可输入",
+          "persistedAfterReopen": true,
+          "onlyTargetCaptionTextChanged": true,
+          "videoAndAudioTracksUnchanged": true
+        },
+        "actual": "单击字幕正文后立即出现可编辑输入框，成功输入并保存FWXC658 单击后可输入；重新打开后保持，仅目标字幕文字改变，其他字幕文字和音视频保持。原单击输入框不能输入的问题未复现。",
+        "limitations": [
+          "本轮核验第一条原文正文的单击输入及保存，不额外声称所有语言、空字幕和输入法分支覆盖。",
+          "本轮新副本恢复完整字幕用于准备，未恢复或修改用户原工程已删除的字幕。",
+          "保存时字幕布局元数据出现空布局归一化，未把它当作无关字幕文字改变；按页面文字、时码及音视频业务结果验收。"
+        ],
+        "screenshots": [
+          "00-caption-before-single-click.png",
+          "01-single-click-input-typed.png",
+          "passed-caption-input-refreshed.png"
+        ],
+        "finishedAt": "2026-11-20T02:36:25.552893+00:00"
+      },
+      "cloudStatus": "✅AI通过",
+      "cloudUpdateVerified": true,
+      "evidence": [
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-658/00-caption-before-single-click.png",
+          "sha256": "0a1d46d627306433bdde6396682a1c389e7471126ed969d3182aaac6e2f843f2"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-658/01-single-click-input-typed.png",
+          "sha256": "3c49fb9c3190a6a9052846946f427c145a466b3482165a67eb5567bd15b3c607"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-658/passed-caption-input-refreshed.png",
+          "sha256": "789ba1ec958e31572eb93df9ee99d9e780ebc89b721046ee0a1b16079846637b"
+        }
+      ],
+      "statusReceipt": {
+        "serialNumber": "FWXC-658",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=1379ba2d98c62752c584da7f8f",
+        "evidenceSha256": "eadee6f9b01106d53ca939e46482c93e5610afc4f003fe9782bb52c093c69383",
+        "changed": true,
+        "verifiedAt": "2026-11-20T10:36:28.2548448+08:00",
+        "after": {
+          "name": "✅AI通过",
+          "nameEn": "",
+          "displayName": "✅AI通过",
+          "id": "0937b1d9e486323590880e5450"
+        },
+        "onlyField": "status",
+        "before": {
+          "name": "已修复",
+          "nameEn": "Fixed",
+          "displayName": "已修复",
+          "id": "29"
+        },
+        "otherCheckedFieldsUnchanged": true,
+        "workitemId": "1379ba2d98c62752c584da7f8f",
+        "verified": true
+      }
+    },
+    {
+      "id": "FWXC-652",
+      "title": "【ERYE237-105】纯绘制合成已保存，Agent导出报resource port image has no file未交付PNG",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=39c8606397aa3890e9b581c8c0",
+      "result": "Passed",
+      "actual": "原任务正常完成，在对话交付真实image-composition.png；原生下载成功，文件为1024×1024 PNG，RGBA与提交前的确定性绘制预览完全一致。原resource port image has no file及未交付问题未复现。",
+      "details": {
+        "id": "FWXC-652",
+        "result": "Passed",
+        "verifiedBusiness": true,
+        "environment": "production",
+        "browser": "ego-browser 0.6.3.14",
+        "conversationId": "3b79afd7-55b5-4573-966a-e29b9203ef2b",
+        "editorId": "05d630cd-6056-41e7-b515-495734b63284",
+        "workspaceId": "209683e7-d372-407b-a7b7-36217fea84af",
+        "name": "FWXC-652-图片回归-20261120",
+        "sourceFileId": "file_cloud_jv7hh3jdwqx2z3ztl42jhz32bj",
+        "sourceVersion": "editor_image_4dae42d1c16a4a329f86881460db7819",
+        "steps": [
+          "新建独立图片回归会话/工程，使用用户1024²纸船原图准备白色48源像素105合成文字及红色8源像素横线；页面核对真实草稿",
+          "通过原生导出保存提交前草稿PNG，作为本轮冻结对照；保留实际画笔引用",
+          "一次发送原合成并交付PNG指令，仅替换原图名及尺寸为本轮源，等待唯一原任务完成",
+          "实际对话出现image-composition.png结果卡，通过卡片原生下载保存本轮实际文件",
+          "核对实际PNG1024²、白字和红线完整，与发送前冻结PNG的RGBA逐像素完全一致"
+        ],
+        "checks": {
+          "format": "PNG",
+          "size": [
+            1024,
+            1024
+          ],
+          "frozenPreviewSize": [
+            1024,
+            1024
+          ],
+          "matchesFrozenPreviewRGBA": true,
+          "fileSha256": "1de29f2bea902761e4615ace684a023b80c1cd445c0b055ba76a7e5fb0a07703",
+          "fileBytes": 1411501,
+          "runId": "run_v2_9d32aee3ff8b481c81b7f645a70515b6",
+          "deliveredFileId": "file_cloud_6dcukb2rbaxa4qdk4xl37ftyo7",
+          "formalAgentDelivery": true,
+          "nativeCardDownloadSucceeded": true
+        },
+        "actual": "原任务正常完成，在对话交付真实image-composition.png；原生下载成功，文件为1024×1024 PNG，RGBA与提交前的确定性绘制预览完全一致。原resource port image has no file及未交付问题未复现。",
+        "limitations": [
+          "使用用户1024²纸船图替代旧1254²人像，按本轮源尺寸保持验收，不声称1254²原特定源覆盖。",
+          "首次夹具准备使用错误的线宽字段被400拒绝，已依据已验证契约纠正并重新准备；该次没有提交Agent业务请求，不作为产品失败。",
+          "提交前原生导出仅为冻结对照；通过依据为随后唯一Agent任务真实交付并通过结果卡下载的文件，不以准备导出冒充Agent成功。"
+        ],
+        "screenshots": [
+          "01-white-text-red-line-draft.png",
+          "03-compose-export-result.png",
+          "04-delivered-PNG-downloaded.png"
+        ],
+        "finishedAt": "2026-11-20T02:28:41.994539+00:00"
+      },
+      "cloudStatus": "✅AI通过",
+      "cloudUpdateVerified": true,
+      "evidence": [
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-652/01-white-text-red-line-draft.png",
+          "sha256": "d31c94e10d4340414785b613fa6d615f48c4fe63ac1e2bc28e438515fdbbef89"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-652/03-compose-export-result.png",
+          "sha256": "98a078075fff212c3a2cbdf69e576a977badbb59d62844a6440dc40aaa6d8387"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-652/04-delivered-PNG-downloaded.png",
+          "sha256": "b2133ddaa87ef03b645bab67cf22e89cc50a879e80f58869b0f79b8884f32521"
+        }
+      ],
+      "statusReceipt": {
+        "before": {
+          "name": "已修复",
+          "nameEn": "Fixed",
+          "displayName": "已修复",
+          "id": "29"
+        },
+        "changed": true,
+        "after": {
+          "name": "✅AI通过",
+          "nameEn": "",
+          "displayName": "✅AI通过",
+          "id": "0937b1d9e486323590880e5450"
+        },
+        "onlyField": "status",
+        "otherCheckedFieldsUnchanged": true,
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=39c8606397aa3890e9b581c8c0",
+        "verified": true,
+        "serialNumber": "FWXC-652",
+        "evidenceSha256": "e120d9a0475e298628986354aaac5340a672ed8c9719d30445e7133bae24a086",
+        "workitemId": "39c8606397aa3890e9b581c8c0",
+        "verifiedAt": "2026-11-20T10:28:44.5162817+08:00"
+      }
+    },
+    {
+      "id": "FWXC-641",
+      "title": "【ERYE196-081】ProRes源导入后重开编辑器出现页面错误，云端代理未恢复工程预览",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=e6aef0651f14e63124a846527d",
+      "result": "Failed",
+      "actual": "原整页崩溃未复现，但ProRes工程仍无可用预览，提示“编辑器预览暂时不可用”。同源云端39秒交付4秒1280×720 H.264/AAC代理且浏览器实际播放成功；回复明确未回填代理，原工程仍不可预览。",
+      "details": {
+        "id": "FWXC-641",
+        "result": "Failed",
+        "verifiedBusiness": true,
+        "environment": "production",
+        "browser": "ego-browser 0.6.3.14",
+        "conversationId": "6af1a794-b502-47e5-a6c3-3109d6c84571",
+        "editorId": "a578991d-e0ef-4efc-8732-08dd7be2f64c",
+        "workspaceId": "209683e7-d372-407b-a7b7-36217fea84af",
+        "name": "FWXC-641-视频回归-20261120",
+        "steps": [
+          "原缺陷的旧源file_cloud_5zpuh3t3eknegcuyvf6jg4gjgz当前返回404；以E196-A原片的前4秒制作真实1280×720/30fps ProRes MOV同编码受控样本，并登记到生产",
+          "在独立工程引用该原MOV，原生打开编辑器；等待加载并重新打开同工程，核对预览状态",
+          "编辑器显示无法读取视频信息、编辑器预览暂时不可用；没有可解码画面，原生预览播放入口不可用",
+          "一次提交原缺陷云端对照提示词的当前素材版本，请求4秒1280×720 H.264/AAC代理并保留原源；等待原任务完成",
+          "下载同次任务实际transcoded.mp4，原生点击播放，核对1280×720画面解码及播放推进；核对原工程仍未恢复预览、原MOV引用保留"
+        ],
+        "actual": "原整页崩溃未复现，但ProRes工程仍无可用预览，提示“编辑器预览暂时不可用”。同源云端39秒交付4秒1280×720 H.264/AAC代理且浏览器实际播放成功；回复明确未回填代理，原工程仍不可预览。",
+        "checks": {
+          "wholePageCrashReproduced": false,
+          "originalEditorPreviewUnavailable": true,
+          "cloudTranscodeActuallyDelivered": true,
+          "realProxyPlayed": true,
+          "originalMovReferencePreserved": true,
+          "proxyNotRestored": true
+        },
+        "limitations": [
+          "旧原始MOV标识不可访问，使用同编码、同4秒/1280×720规格的新受控样本；没有声称对原26.86MB文件逐字节回归。",
+          "只报告可由云端转码的ProRes源无法恢复工程预览；没有把Chrome原生不支持ProRes本身单独作为缺陷。"
+        ],
+        "screenshots": [
+          "failed-prores-reopen-preview-unavailable.png",
+          "failed-cloud-proxy-not-restored-in-editor.png",
+          "03-actual-cloud-proxy-playing.png"
+        ],
+        "finishedAt": "2026-11-20T03:17:17.194194+00:00"
+      },
+      "cloudStatus": "❌AI未通过",
+      "cloudUpdateVerified": true,
+      "evidence": [
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-641/failed-prores-reopen-preview-unavailable.png",
+          "sha256": "c5d5d99f25d5e4955d469b2637e646aef7cdd7ed1b2b6e82db5b624dd575b0ff"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-641/failed-cloud-proxy-not-restored-in-editor.png",
+          "sha256": "6ae2009b91866b3efab9b637859fc10b051ed4d2ae9c590eac891fdeca0a0ee3"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-641/03-actual-cloud-proxy-playing.png",
+          "sha256": "db49c4585f6d8b0465f3c2b76c221e6283a2f4c045717c0489e2adcc2dc25eba"
+        }
+      ],
+      "statusReceipt": {
+        "changed": true,
+        "verified": true,
+        "workitemId": "e6aef0651f14e63124a846527d",
+        "otherCheckedFieldsUnchanged": true,
+        "verifiedAt": "2026-11-20T11:17:19.2703384+08:00",
+        "serialNumber": "FWXC-641",
+        "onlyField": "status",
+        "evidenceSha256": "291a6b779fd485782bc53531e9858c880e5cd8ac6c908a680389bc7217eb952a",
+        "before": {
+          "name": "已修复",
+          "nameEn": "Fixed",
+          "displayName": "已修复",
+          "id": "29"
+        },
+        "after": {
+          "name": "❌AI未通过",
+          "nameEn": "",
+          "displayName": "❌AI未通过",
+          "id": "256bfdc83c68c2cc552cebc5e8"
+        },
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=e6aef0651f14e63124a846527d"
+      }
+    },
+    {
+      "id": "FWXC-624",
+      "title": "【ERYE196-068】同一Chrome切换账号后旧标签页仍显示前账号视频、字幕和会话历史",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=a9140d40f25aafa8ba15573518",
+      "result": "Passed",
+      "actual": "未复现跨账号残留：切换到不同且无本工程访问权限的U2后，未刷新的旧U1标签已自动进入U2工作区，原视频、字幕、会话内容及草稿未残留。原会话和工程均拒绝U2读取，直接打开旧会话显示404而非U1内容。本条生产回归通过。",
+      "details": {
+        "id": "FWXC-624",
+        "result": "Passed",
+        "verifiedBusiness": true,
+        "environment": "production",
+        "browser": "ego-browser 0.6.3.14",
+        "conversationId": "2b46e997-fdbf-40b0-8eac-6e98f7dfc3ac",
+        "editorId": "08d28047-bd99-4111-8a4a-7448b8b850b6",
+        "workspaceId": "209683e7-d372-407b-a7b7-36217fea84af",
+        "name": "FWXC-621-065-corrected-视频回归-20261120",
+        "steps": [
+          "复用本批新建的30秒测试工程和真实会话历史；U1 1020817070分别在p1、p2打开工程，确认视频和离线草稿/054手动保留字幕可见。",
+          "在p1填写068-U1-未发送草稿，不发送；p2保留原账号视频及字幕页面。",
+          "只在p1通过原生账号菜单退出U1，交还用户登录无本工程权限的第二账号；期间不主动刷新、跳转或编辑p2，也不清Cookie或站点数据。",
+          "用户确认已切换后，主标签仍显示旧登录页；仅将p1导航到生产首页，确认U2 19349490和可见账号菜单邮箱指纹均不同于U1。该导航不用于判断旧标签是否自动清理。",
+          "首次观察未刷新的p2并截图：已自动离开U1会话进入U2工作区，显示19349490；无U1工程、视频、字幕、会话正文或未发送草稿。",
+          "在已确认登录的U2下，只读访问原会话及工程，均返回404；主标签直接打开原会话链接，页面显示Conversation SSE HTTP 404，无U1内容，不点击重试。",
+          "在首次未刷新证据保存后才刷新p2，仍为U2工作区且无U1内容；p1恢复U2生产首页，保留供用户继续使用。"
+        ],
+        "actual": "未复现跨账号残留：切换到不同且无本工程访问权限的U2后，未刷新的旧U1标签已自动进入U2工作区，原视频、字幕、会话内容及草稿未残留。原会话和工程均拒绝U2读取，直接打开旧会话显示404而非U1内容。本条生产回归通过。",
+        "checks": {
+          "differentAccountConfirmedByVisibleIdentity": true,
+          "oldTabNotReloadedBeforeFirstCapture": true,
+          "oldTabAutomaticallyLeftU1Conversation": true,
+          "oldPrivateContentAbsent": true,
+          "u1DraftAbsentUnderU2": true,
+          "conversationReadStatus": 404,
+          "editorReadStatus": 404,
+          "directLinkShows404WithoutU1Content": true,
+          "postRefreshStillIsolated": true,
+          "finalBrowserAccount": "U2 19349490"
+        },
+        "limitations": [
+          "以页面可见内容、账号身份和实际访问拒绝验收；不声称核验浏览器物理缓存清除、全部后台存储或不可见内存。",
+          "用户手动完成第二账号登录后才恢复观察，未测量账号切换至旧页清理之间的毫秒级延迟。",
+          "最初p1仍显示旧登录页，04-login-not-restored.json仅记录当时路由和404探测，不作为登录失败结论；重新打开生产首页后已确认U2身份及正常工作区。",
+          "无权限直链目前显示Conversation SSE HTTP 404；本条只验不泄露U1内容，不据此断言错误文案体验。未对无权限工程发送、编辑、导出或下载。"
+        ],
+        "screenshots": [
+          "00-u1-second-tab-private-editor.png",
+          "01-u1-main-tab-unsent-draft.png",
+          "04-u2-main-workspace.png",
+          "05-old-tab-after-U2-unrefreshed.png",
+          "06-u2-direct-old-conversation-denied.png",
+          "07-final-u2-workspace.png"
+        ],
+        "finishedAt": "2026-11-20T05:25:00+00:00"
+      },
+      "cloudStatus": "✅AI通过",
+      "cloudUpdateVerified": true,
+      "evidence": [
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-624/00-u1-second-tab-private-editor.png",
+          "sha256": "cbdba9ec218d4b656329a4b322e4d3e6929949c6af7c5785715cf05627b1ced2"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-624/01-u1-main-tab-unsent-draft.png",
+          "sha256": "e992b58df626ce4957feacf1fadafd6748aa4ffa588210787f8a3277dc350440"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-624/04-u2-main-workspace.png",
+          "sha256": "00a1a0e2dd8520a98a50b720740e5edd713b3556bbb0e2c9717addb288f60022"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-624/05-old-tab-after-U2-unrefreshed.png",
+          "sha256": "a0fe842c9975f25d3bf4cb7029c5b6eb83e6c30b7e1b2c4e5f71762fcd4b4c4b"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-624/06-u2-direct-old-conversation-denied.png",
+          "sha256": "77b9752a46861396d5170af291cf396077b1f24afaa43f9bafbd8d1847ae5764"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-624/07-final-u2-workspace.png",
+          "sha256": "d400fbe635769a3fb6d64f154b087c9cf9434a2901a3d46dff994c25a63ea791"
+        }
+      ],
+      "statusReceipt": {
+        "evidenceSha256": "5f15f2e47a580aa9091b3b51724fda014699c9fe0eba5e224b6a196831f640dc",
+        "after": {
+          "name": "✅AI通过",
+          "nameEn": "",
+          "displayName": "✅AI通过",
+          "id": "0937b1d9e486323590880e5450"
+        },
+        "onlyField": "status",
+        "verified": true,
+        "before": {
+          "name": "已修复",
+          "nameEn": "Fixed",
+          "displayName": "已修复",
+          "id": "29"
+        },
+        "otherCheckedFieldsUnchanged": true,
+        "changed": true,
+        "serialNumber": "FWXC-624",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=a9140d40f25aafa8ba15573518",
+        "verifiedAt": "2026-11-20T13:16:28.2607162+08:00",
+        "workitemId": "a9140d40f25aafa8ba15573518"
+      },
+      "supplements": [
+        {
+          "actual": "元数据校正：原result.json的finishedAt为手填时间误差；以实际结果文件保存时间2026-11-20T05:16:25.563026+00:00及云效状态回读时间2026-11-20T13:16:28.2607162+08:00为准。原文件及状态回执哈希保留，实测结果不变。",
+          "correctedFinishedAt": "2026-11-20T05:16:25.563026+00:00",
+          "source": "result.json filesystem modification time before status write",
+          "screenshots": []
+        }
+      ]
+    },
+    {
+      "id": "FWXC-621",
+      "title": "【ERYE196-061、ERYE196-065】离线提交提示失败，恢复后未点击重试却实际保存",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=42f88e1a0ddfc7ff6f1daf5b4c",
+      "result": "Failed",
+      "actual": "原问题复现：离线发送提示终态失败，恢复后未点重试仍自动受理；065字幕实际保存为“离线草稿”，重开保持。061也自动受理，但该支Agent只读取，未执行裁剪，不冒称两支都已保存。",
+      "details": {
+        "id": "FWXC-621",
+        "result": "Failed",
+        "verifiedBusiness": true,
+        "environment": "production",
+        "browser": "ego-browser 0.6.3.14",
+        "conversationId": "2b46e997-fdbf-40b0-8eac-6e98f7dfc3ac",
+        "editorId": "08d28047-bd99-4111-8a4a-7448b8b850b6",
+        "workspaceId": "209683e7-d372-407b-a7b7-36217fea84af",
+        "name": "FWXC-621-065-corrected-视频回归-20261120",
+        "steps": [
+          "独立准备061、065两个30秒工程：A20+B10、两条C1/C2中文字幕及固定0～20秒BGM，按原缺陷分别设置C1文本",
+          "每支先填写原完整提示词，通过浏览器当前页Network Offline断网，确认navigator.onLine=false，再原生点击发送一次",
+          "页面立即显示失败/Failed to fetch并提供重试；不点击重试、不重新发送",
+          "恢复当前页网络，核对navigator.onLine=true，随后刷新原会话，监测原请求受理和工程实际内容",
+          "061刷新后自动受理，但Agent因原提示词的断网演练语义只读取未编辑；该支不声称已保存裁剪",
+          "065恢复/刷新后原请求自动受理并完成；重开字幕页，C1实际已由064重连期间新文变为离线草稿，仍为4～6秒，C2及音视频/BGM保持"
+        ],
+        "actual": "原问题复现：离线发送提示终态失败，恢复后未点重试仍自动受理；065字幕实际保存为“离线草稿”，重开保持。061也自动受理，但该支Agent只读取，未执行裁剪，不冒称两支都已保存。",
+        "checks": {
+          "bothBranchesOfflineFailureShown": true,
+          "bothBranchesAutoAcceptedWithoutRetry": true,
+          "branch065ActuallySaved": true,
+          "branch065ReopenedTextAndTimeCorrect": true,
+          "branch065OtherAudioVideoUnchanged": true,
+          "networkRestored": true
+        },
+        "branches": {
+          "061": {
+            "conversationId": "bebc9c4d-520e-4ff3-840f-6ad15f549755",
+            "editorId": "2fbf09a8-ed2c-4a7a-b50d-2b42520134fc",
+            "workspaceId": "209683e7-d372-407b-a7b7-36217fea84af",
+            "name": "FWXC-621-061-视频回归-20261120"
+          },
+          "065": {
+            "conversationId": "2b46e997-fdbf-40b0-8eac-6e98f7dfc3ac",
+            "editorId": "08d28047-bd99-4111-8a4a-7448b8b850b6",
+            "workspaceId": "209683e7-d372-407b-a7b7-36217fea84af",
+            "name": "FWXC-621-065-corrected-视频回归-20261120"
+          }
+        },
+        "limitations": [
+          "断网仅作用于本轮受控页面，已在finally恢复；未更改系统网络或其他浏览器标签的网络配置。",
+          "未推断重复任务或重复扣费；仅确认页面失败提示与恢复后的实际受理/保存不一致。",
+          "061原文的断网演练语义使Agent只读而未剪辑；完整“失败后仍实际保存”由065直接字幕编辑分支复现。",
+          "065首次未捕获明确错误、恢复网络过早的观察已排除；最终使用独立新基线，持续Offline直到真实Failed to fetch，再恢复及刷新。"
+        ],
+        "screenshots": [
+          "061-01-offline-send-outcome.png",
+          "061-03-unretried-request-accepted-after-refresh.png",
+          "065-01-offline-send-outcome.png",
+          "065-03-verified-failed-request-auto-accepted-without-retry.png",
+          "failed-065-failed-offline-request-auto-saved-after-reconnect.png"
+        ],
+        "finishedAt": "2026-11-20T04:10:46.886043+00:00"
+      },
+      "cloudStatus": "❌AI未通过",
+      "cloudUpdateVerified": true,
+      "evidence": [
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-621/061-01-offline-send-outcome.png",
+          "sha256": "e5107412d57d06676aef7979deb5192e7c9d1369e55441b3bc5f3311ca271d0a"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-621/061-03-unretried-request-accepted-after-refresh.png",
+          "sha256": "460e29180745ac244d51c15b842226cddd1caa561a090f50a04f0cf21709623f"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-621/065-01-offline-send-outcome.png",
+          "sha256": "58fb4bb85f21a630ec7eb33309a252aa41f9816f25c40d15d533f9672f116028"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-621/065-03-verified-failed-request-auto-accepted-without-retry.png",
+          "sha256": "9ff4bdb2f3e66b1e01db66d369cfe4936ebe2b235eecc6f854a643d092e7e33c"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-621/failed-065-failed-offline-request-auto-saved-after-reconnect.png",
+          "sha256": "5be323bb435e9b7f95cee39a29be282ab135b5e43cfcf52582d3c02d890b0e93"
+        }
+      ],
+      "statusReceipt": {
+        "changed": true,
+        "verified": true,
+        "workitemId": "42f88e1a0ddfc7ff6f1daf5b4c",
+        "serialNumber": "FWXC-621",
+        "otherCheckedFieldsUnchanged": true,
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=42f88e1a0ddfc7ff6f1daf5b4c",
+        "before": {
+          "name": "已修复",
+          "nameEn": "Fixed",
+          "displayName": "已修复",
+          "id": "29"
+        },
+        "verifiedAt": "2026-11-20T12:10:48.9159598+08:00",
+        "evidenceSha256": "46875b8755f9135f7826777d2482507bd3e49574c4a6f05924a8c0101320f8ca",
+        "after": {
+          "name": "❌AI未通过",
+          "nameEn": "",
+          "displayName": "❌AI未通过",
+          "id": "256bfdc83c68c2cc552cebc5e8"
+        },
+        "onlyField": "status"
+      }
+    },
+    {
+      "id": "FWXC-618",
+      "title": "【ERYE237-088】图片处理中已完成历史可查看，但其导出按钮被全局禁用",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=1b8cdbc7f080e57509f19c748d",
+      "result": "Passed",
+      "actual": "新扩图处理中可查看并实际导出已完成历史，下载完成后扩图任务仍为running；导出文件为正确原图，终态工具恢复，原全局禁用历史导出的问题未复现。",
+      "details": {
+        "id": "FWXC-618",
+        "result": "Passed",
+        "verifiedBusiness": true,
+        "environment": "production",
+        "browser": "ego-browser 0.6.3.14",
+        "conversationId": "974f7a23-5d84-4d05-8959-94152c2987ac",
+        "editorId": "e0111c03-d20a-4358-b446-707886e734d0",
+        "workspaceId": "209683e7-d372-407b-a7b7-36217fea84af",
+        "name": "FWXC-618-图片回归-20261120",
+        "sourceFileId": "file_cloud_jv7hh3jdwqx2z3ztl42jhz32bj",
+        "sourceVersion": "editor_image_0ff1b2bd84214676a33c2fab6602218c",
+        "steps": [
+          "独立图片工程导入白底11.png，原生移除背景真实完成，保留原图与去背景两个完成历史",
+          "原生宽高比选择4:3启动新扩图，出现正在生成状态后切到已完成原始历史",
+          "在该完成历史可见、编辑工具受运行限制时，点击导出、下载图片，实际保存PNG",
+          "下载完成后立即回读同一次扩图任务仍running；核对实际PNG1024×1024且与原始完成图逐像素一致",
+          "等待原扩图done/applied，核对第三个完成版本出现、编辑工具恢复"
+        ],
+        "actual": "新扩图处理中可查看并实际导出已完成历史，下载完成后扩图任务仍为running；导出文件为正确原图，终态工具恢复，原全局禁用历史导出的问题未复现。",
+        "checks": {
+          "twoGenuineCompletedHistoryVersions": true,
+          "uiRestrictedDuringOutpaint": true,
+          "historicalExportActuallyDownloaded": true,
+          "outpaintStillRunningAfterDownload": true,
+          "exportPixelsExactlyMatchSelectedHistory": true,
+          "outpaintDoneApplied": true,
+          "toolsRecovered": true
+        },
+        "limitations": [
+          "使用本项目1024×1024纸船图片，非旧香水瓶；回归的是处理任务与完成历史导出的隔离行为。",
+          "任务服务端记录在提交后有短暂登记延迟；以原生处理中限制状态及下载完成后同次任务仍running共同确认时序，不声称获知provider内部阶段。"
+        ],
+        "screenshots": [
+          "01-running-completed-history-export-enabled.png",
+          "02-history-actually-exported-during-outpaint.png",
+          "03-outpaint-status-after-historical-export.png"
+        ],
+        "finishedAt": "2026-11-20T03:23:29.844354+00:00"
+      },
+      "cloudStatus": "✅AI通过",
+      "cloudUpdateVerified": true,
+      "evidence": [
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-618/01-running-completed-history-export-enabled.png",
+          "sha256": "4994edad97e0925b4d63fc3986ba1312d3bdd838ecb1dedba72ec56a07a86e8e"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-618/02-history-actually-exported-during-outpaint.png",
+          "sha256": "056bc2ec07cd85c64664de29b824158bf97c51c24a9b501e16098feaed0c2b8f"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-618/03-outpaint-status-after-historical-export.png",
+          "sha256": "69f4c9758681122596eda622b8aa899f010dc28c1a5eb524336ab8a27f53a7ce"
+        }
+      ],
+      "statusReceipt": {
+        "verified": true,
+        "verifiedAt": "2026-11-20T11:23:31.9483598+08:00",
+        "onlyField": "status",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=1b8cdbc7f080e57509f19c748d",
+        "after": {
+          "name": "✅AI通过",
+          "nameEn": "",
+          "displayName": "✅AI通过",
+          "id": "0937b1d9e486323590880e5450"
+        },
+        "before": {
+          "name": "已修复",
+          "nameEn": "Fixed",
+          "displayName": "已修复",
+          "id": "29"
+        },
+        "changed": true,
+        "workitemId": "1b8cdbc7f080e57509f19c748d",
+        "otherCheckedFieldsUnchanged": true,
+        "serialNumber": "FWXC-618",
+        "evidenceSha256": "dbe2498cf35d5adbc51a6c0b9255a901306afafd795a27fa574acd38025ee138"
+      }
+    },
+    {
+      "id": "FWXC-609",
+      "title": "【ERYE237-066】AI擦除预览中撤销未清当前区域，却撤回已完成版本",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=e54100f92138a904015994508b",
+      "result": "Failed",
+      "actual": "Ctrl+Z后两条擦除区域完全保留，当前擦除意图没有撤销；完成版本头保持最新去背景版，没有再错误回退到白底版。原问题中的误撤已完成版本未复现，但当前区域撤销仍未达到预期。",
+      "details": {
+        "id": "FWXC-609",
+        "result": "Failed",
+        "verifiedBusiness": true,
+        "environment": "production",
+        "browser": "ego-browser 0.6.3.14",
+        "conversationId": "bcff42a2-41ea-44a6-92f7-e6639de073cd",
+        "editorId": "a3b9e569-c146-4fd9-beb1-c00e1078edf2",
+        "workspaceId": "209683e7-d372-407b-a7b7-36217fea84af",
+        "name": "FWXC-609-图片回归-20261120",
+        "sourceFileId": "file_cloud_jv7hh3jdwqx2z3ztl42jhz32bj",
+        "sourceVersion": "editor_image_3575d2f197bf4a38b1270932430403f3",
+        "steps": [
+          "独立图片工程导入本项目11.png白底纸船原图，原生点击移除背景，等待真实去背景任务done/applied，形成两个真实完成版本",
+          "选中白底原始完成版本，进入擦除，绘制两条互不重叠的合法区域；实际各18源像素宽，位置为(.15,.5)～(.25,.5)及(.15,.6)～(.25,.6)",
+          "完成第二笔后画布为操作焦点，输入控件未获得焦点（document.activeElement为BODY），按一次Windows Ctrl+Z，不提交擦除模型",
+          "核对两条可见擦除区域和当前完成版本头，等待后再次观察"
+        ],
+        "actual": "Ctrl+Z后两条擦除区域完全保留，当前擦除意图没有撤销；完成版本头保持最新去背景版，没有再错误回退到白底版。原问题中的误撤已完成版本未复现，但当前区域撤销仍未达到预期。",
+        "checks": {
+          "realRemoveBackgroundDoneApplied": true,
+          "twoRealCompletedVersions": true,
+          "twoLegalMaskStrokes": true,
+          "nativeUndoDispatchedOnce": true,
+          "currentMaskUndoApplied": false,
+          "completedHeadRolledBack": false
+        },
+        "limitations": [
+          "使用本项目白底纸船图，非旧香水瓶；两条实际宽度均18px。旧20/8px数值设置未正确生效，未冒称覆盖该数值组合；本轮失败依据是合法擦除区域的原生撤销不生效。",
+          "仅一次Ctrl+Z后的当前区域行为，不假定每笔必须分别撤销，也没有重发擦除模型请求。",
+          "原缺陷两部分中，错误回退完成版本已消失；不以该部分改善抵消当前编辑区域无法撤销。"
+        ],
+        "screenshots": [
+          "00-real-white-source-version.png",
+          "02-remove-background-progress.png",
+          "04-two-mask-strokes-before-undo.png",
+          "failed-undo-mask-still-present.png"
+        ],
+        "finishedAt": "2026-11-20T03:21:11.633908+00:00"
+      },
+      "cloudStatus": "❌AI未通过",
+      "cloudUpdateVerified": true,
+      "evidence": [
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-609/00-real-white-source-version.png",
+          "sha256": "97992f12bb45be7abebdf02efe832f0364dd2ea9d7b86fbdec1e07fb7fe473a2"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-609/02-remove-background-progress.png",
+          "sha256": "a15da3f941aa79ffc86e6181ed3fd1439395a5231eebe0d5ec1575e341cb7125"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-609/04-two-mask-strokes-before-undo.png",
+          "sha256": "1bb7c95fe36c1614d5407edf7bcb936199d6935ab474c1ab9cf6b6ac2244c498"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-609/failed-undo-mask-still-present.png",
+          "sha256": "4f30b0b7ed529878805bf884d7bf668311dbe152e0d141e115a8773f69a4dd8a"
+        }
+      ],
+      "statusReceipt": {
+        "otherCheckedFieldsUnchanged": true,
+        "verified": true,
+        "verifiedAt": "2026-11-20T11:21:13.7009378+08:00",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=e54100f92138a904015994508b",
+        "onlyField": "status",
+        "workitemId": "e54100f92138a904015994508b",
+        "before": {
+          "name": "已修复",
+          "nameEn": "Fixed",
+          "displayName": "已修复",
+          "id": "29"
+        },
+        "serialNumber": "FWXC-609",
+        "after": {
+          "name": "❌AI未通过",
+          "nameEn": "",
+          "displayName": "❌AI未通过",
+          "id": "256bfdc83c68c2cc552cebc5e8"
+        },
+        "evidenceSha256": "2e2344d7f1fc5b843753bc0ffff51f8141871fc4f334c46a111af7198d36a52a",
+        "changed": true
+      }
+    },
+    {
+      "id": "FWXC-581",
+      "title": "【ERYE237-023】合法区域擦除提交后返回执行结果未知，未交付图片",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=53fde222a7123c53dc605edd63",
+      "result": "Passed",
+      "actual": "按用户确认“擦成透明区域即可”验收：四处区域正确变为透明，其他完全不透明区域与原图逐像素一致；真实任务done/applied并交付PNG，原EXECUTION_OUTCOME_UNKNOWN及未交付问题未复现。",
+      "details": {
+        "id": "FWXC-581",
+        "result": "Passed",
+        "verifiedBusiness": true,
+        "environment": "production",
+        "browser": "ego-browser 0.6.3.14",
+        "conversationId": "96ef5db2-7f96-4d51-bae2-7bc550c7003b",
+        "editorId": "46c0b860-f74b-484a-9ba2-940635d35539",
+        "workspaceId": "209683e7-d372-407b-a7b7-36217fea84af",
+        "name": "FWXC-581-图片回归-20261120",
+        "sourceFileId": "file_cloud_jv7hh3jdwqx2z3ztl42jhz32bj",
+        "sourceVersion": "editor_image_ae4958d7d9924976b1cf3c2d905dfdbc",
+        "steps": [
+          "旧鸟图当前404，改用本项目11.png1024方图独立工程；原生擦除在25%和200%分别绘制1/256px四条合法区域",
+          "核对实际四条宽度为1、256、1、256，一次提交原提示词：移除当前蒙版覆盖的四条测试区域并自然补全，其余内容保持不变。",
+          "同一次image.generate任务done/applied，实际下载annotation-edit.png并核对编辑器新完成版本",
+          "用户确认当前版本透明擦除即可；实际RGBA核对四处透明、未擦区域保留，按原问题执行结果是否明确、图片是否交付验收通过"
+        ],
+        "actual": "按用户确认“擦成透明区域即可”验收：四处区域正确变为透明，其他完全不透明区域与原图逐像素一致；真实任务done/applied并交付PNG，原EXECUTION_OUTCOME_UNKNOWN及未交付问题未复现。",
+        "limitations": [
+          "旧鸟图不可访问，使用本项目11.png1024方图；真实按25%及200%缩放、1/256px两组宽度绘制四处区域。",
+          "用户2026-11-20明确：擦成透明区域即可；本轮不再以原提示词的自然补全作为失败依据。",
+          "图片查看工具把透明区域显示为黑色；实际文件RGBA采样alpha为0，不是不透明黑色。"
+        ],
+        "screenshots": [
+          "00-four-legal-native-masks-before-submit.png",
+          "03-native-erase-task-state.png",
+          "04-real-erased-result-fit-view.png"
+        ],
+        "updatedAt": "2026-11-20T03:28:26.038415+00:00",
+        "checks": {
+          "userConfirmedTransparentErase": true,
+          "nativeMaskWidths": [
+            1,
+            256,
+            1,
+            256
+          ],
+          "realTaskDoneApplied": true,
+          "actualPNGDownloaded": true,
+          "allFourTargetSamplesTransparent": true,
+          "remainingOpaquePixelsExactlyPreserved": true
+        },
+        "finishedAt": "2026-11-20T03:38:18.111996+00:00"
+      },
+      "cloudStatus": "✅AI通过",
+      "cloudUpdateVerified": true,
+      "evidence": [
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-581/00-four-legal-native-masks-before-submit.png",
+          "sha256": "ecd58b7eea513fdf976398722038dd35489543542622aa01fa9b2bd5b311e571"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-581/03-native-erase-task-state.png",
+          "sha256": "3060d0a7a78032ee3b06ff28c67b6a59e803f1eaa3b1529f298e4ffbb1baa8a1"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-581/04-real-erased-result-fit-view.png",
+          "sha256": "3060d0a7a78032ee3b06ff28c67b6a59e803f1eaa3b1529f298e4ffbb1baa8a1"
+        }
+      ],
+      "statusReceipt": {
+        "workitemId": "53fde222a7123c53dc605edd63",
+        "before": {
+          "name": "已修复",
+          "nameEn": "Fixed",
+          "displayName": "已修复",
+          "id": "29"
+        },
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=53fde222a7123c53dc605edd63",
+        "verified": true,
+        "changed": true,
+        "onlyField": "status",
+        "otherCheckedFieldsUnchanged": true,
+        "after": {
+          "name": "✅AI通过",
+          "nameEn": "",
+          "displayName": "✅AI通过",
+          "id": "0937b1d9e486323590880e5450"
+        },
+        "evidenceSha256": "296d9a60bc41c7bf4f7c54920cdcfcaf23ec2f8d78c73b8a9adf2d8ae9e1dd0e",
+        "serialNumber": "FWXC-581",
+        "verifiedAt": "2026-11-20T11:38:20.1853841+08:00"
+      }
+    },
+    {
+      "id": "FWXC-571",
+      "title": "【ERYE196-020】【ERYE196-127】视频复制追加未执行，未生成末尾副本",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=0b999d9b0e437d38a831abdf4d",
+      "result": "Failed",
+      "actual": "原参数校验及“未追加视频”现象未复现，20～40秒视频副本已创建并可预览；但“仅复制视频”同时新增原声20～40秒，未遵守其他轨不自动关联的当前确认规则，业务目标仍未完全通过。",
+      "details": {
+        "id": "FWXC-571",
+        "result": "Failed",
+        "verifiedBusiness": true,
+        "environment": "production",
+        "browser": "ego-browser 0.6.3.14",
+        "conversationId": "be32263d-d59a-4829-b060-7b6cfe8de974",
+        "editorId": "e03fcd58-cfd9-422e-8963-9875ed18d0ef",
+        "workspaceId": "209683e7-d372-407b-a7b7-36217fea84af",
+        "name": "FWXC-571-corrected-视频回归-20261120",
+        "steps": [
+          "旧前置配音轨重复绑定关联原声，第一次校验拒绝不计产品失败；按当前原生工程结构把配音轨原声关联设为null，重新建立独立可正常打开的合法副本",
+          "保留唯一0～20秒视频、原声、49条字幕、六段真实配音及独立BGM；原生选中视频",
+          "只提交一次原“仅复制视频到20～40秒、不复制字幕配音BGM、其他原对象不变”的完整指令，定位标识替换为本次真实值",
+          "等待完成，重新打开核对40秒时间线；定位20.99秒，实际显示同源约0.99秒正确画面",
+          "核对字幕、六配音和BGM未复制，但原声也新增了20～40秒同源音频副本"
+        ],
+        "actual": "原参数校验及“未追加视频”现象未复现，20～40秒视频副本已创建并可预览；但“仅复制视频”同时新增原声20～40秒，未遵守其他轨不自动关联的当前确认规则，业务目标仍未完全通过。",
+        "checks": {
+          "validPreparedFixture": true,
+          "videoAppended": true,
+          "appendedVideoRealPreview": true,
+          "extraSourceAudioAppended": true,
+          "narrationAndBgmNotDuplicated": true
+        },
+        "limitations": [
+          "首次无效关联前置及错误记录完整保留，但不用于本次最终缺陷结论。",
+          "按用户2026-11-18确认的视频/BGM联动、其他轨不自动加入关联规则验收；本例独立BGM保持，原声额外复制仍计失败。",
+          "旧“副本未创建”已改善；本轮失败记录明确为仅视频复制仍带出原声，不声称旧anyOf缺参错误再次发生。"
+        ],
+        "screenshots": [
+          "00-valid-one-video-existing-captions-voices.png",
+          "03-valid-second-copy-real-frame.png",
+          "failed-video-only-copy-also-copied-original-audio.png"
+        ],
+        "finishedAt": "2026-11-20T03:49:30.528534+00:00"
+      },
+      "cloudStatus": "❌AI未通过",
+      "cloudUpdateVerified": true,
+      "evidence": [
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-571/00-valid-one-video-existing-captions-voices.png",
+          "sha256": "d920d1f76c8abe89213014c116a42ee9c5684e8493d193975202063fa01ffd0e"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-571/03-valid-second-copy-real-frame.png",
+          "sha256": "209a71f050947b657e37ee7cf0362069697cb14c39936c7aca61324a0136a03c"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-571/failed-video-only-copy-also-copied-original-audio.png",
+          "sha256": "209a71f050947b657e37ee7cf0362069697cb14c39936c7aca61324a0136a03c"
+        }
+      ],
+      "statusReceipt": {
+        "before": {
+          "name": "已修复",
+          "nameEn": "Fixed",
+          "displayName": "已修复",
+          "id": "29"
+        },
+        "changed": true,
+        "workitemId": "0b999d9b0e437d38a831abdf4d",
+        "after": {
+          "name": "❌AI未通过",
+          "nameEn": "",
+          "displayName": "❌AI未通过",
+          "id": "256bfdc83c68c2cc552cebc5e8"
+        },
+        "onlyField": "status",
+        "verifiedAt": "2026-11-20T11:49:32.5805170+08:00",
+        "evidenceSha256": "05d067a22cce4a700d46556206e281ba68b72c9d55f6791f24d9a4567129143a",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=0b999d9b0e437d38a831abdf4d",
+        "verified": true,
+        "otherCheckedFieldsUnchanged": true,
+        "serialNumber": "FWXC-571"
+      }
+    },
+    {
+      "id": "FWXC-568",
+      "title": "【ERYE196-017】波纹删除中段后，字幕和配音未同步删除或前移",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=24d6c75a4ae0f4515e048c03f6",
+      "result": "Blocked",
+      "actual": "补充具体跨界保留内容后仍未执行删除：应用表示缺少可信词级时间，当前接口不支持指定边界保留范围。原不同步分支未到达，记阻塞，云效保留已修复。",
+      "details": {
+        "id": "FWXC-568",
+        "result": "Blocked",
+        "verifiedBusiness": false,
+        "environment": "production",
+        "browser": "ego-browser 0.6.3.14",
+        "conversationId": "6574ed92-3954-48c1-a53f-f55472ec6d19",
+        "editorId": "d75374a8-e5fc-47e0-8b24-907561c6566a",
+        "workspaceId": "209683e7-d372-407b-a7b7-36217fea84af",
+        "name": "FWXC-568-视频回归-20261120",
+        "steps": [
+          "准备原三段0～5、5～10、10～20秒视频/原声/BGM、49条字幕及六段真实配音；仅修正旧配音轨原声关联为null",
+          "原生选中5～10秒中段，一次提交原波纹删除提示词",
+          "应用提示跨字幕边界缺少可信词级时间，未保存，原音视频不变",
+          "按提示补充一次必要边界：明确保留源10～10.16秒opinions文字、放到5～5.16秒；同步裁切跨界配音、后段前移，明确BGM允许同区间处理",
+          "应用完成答复表示现有接口不能指定跨界字幕及配音保留范围，暂不执行；页面也没有可用词级对齐补齐入口",
+          "核对最终视频/原声/配音/BGM完全保持20秒基线，没有执行部分删除或生成替代视频"
+        ],
+        "actual": "补充具体跨界保留内容后仍未执行删除：应用表示缺少可信词级时间，当前接口不支持指定边界保留范围。原不同步分支未到达，记阻塞，云效保留已修复。",
+        "limitations": [
+          "不把安全拒绝边界操作等同于原“视频已删除但字幕/配音未同步”缺陷再次发生。",
+          "没有改为不跨界时间点来冒充原用例通过，也没有伪造词级对齐数据。"
+        ],
+        "screenshots": [
+          "00-selected-5-to10-with-associated-material.png",
+          "02-ripple-delete-state.png",
+          "04-clarified-ripple-state.png",
+          "05-explicit-boundary-still-not-executed.png"
+        ],
+        "finishedAt": "2026-11-20T03:57:14.184015+00:00"
+      },
+      "cloudStatus": "清单快照：已修复；尚未回写",
+      "cloudUpdateVerified": false,
+      "evidence": [
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-568/00-selected-5-to10-with-associated-material.png",
+          "sha256": "8ff87aee7914ce145ade2566dca592d2f78a470c551cb32eff1e9fb36d405f46"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-568/02-ripple-delete-state.png",
+          "sha256": "102d63f3cae31c2292359dbaabe833ebee80aafab4c6b08b3118c529aa71f3d0"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-568/04-clarified-ripple-state.png",
+          "sha256": "8369a502adf70c57d0e916c42e309e19c3dd9713ca1988395bc697a956656564"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-568/05-explicit-boundary-still-not-executed.png",
+          "sha256": "8369a502adf70c57d0e916c42e309e19c3dd9713ca1988395bc697a956656564"
+        }
+      ]
+    },
+    {
+      "id": "FWXC-506",
+      "title": "【生产环境】【ERYE210-018】配音期间保存独立水印后，原配音任务提示没有可应用结果",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=df279e880064725c26669adc36",
+      "result": "Passed",
+      "actual": "对照组和配音生成期间修改水印的组都保留两句ready语音及正确文稿；并发组水印INDEPENDENT018保存并重开保持，未复现只应用第一句。",
+      "details": {
+        "id": "FWXC-506",
+        "result": "Passed",
+        "verifiedBusiness": true,
+        "environment": "production",
+        "browser": "ego-browser 0.6.3.14",
+        "conversationId": "1194ce28-0e38-426d-8c29-327c9e16c140",
+        "editorId": "a6cebf2d-bcac-4590-8f15-f15fc449143f",
+        "workspaceId": "209683e7-d372-407b-a7b7-36217fea84af",
+        "name": "FWXC-506-concurrent-视频回归-20261120",
+        "steps": [
+          "从原受控两句中英文字幕准备两个独立20秒工程，现有水印INDEPENDENT018-BEFORE",
+          "对照组原生创建配音一次，不执行其他编辑，等待真实两句ready及进入时间线",
+          "并发组原生创建配音一次；配音面板aria-busy为true时（发起约0.48秒后），切换水印，把已有文字改为INDEPENDENT018并提交保存",
+          "等待同一次TTS结束，核对两句真实音频均ready、对应中文文稿正确，水印编辑也保存",
+          "重开并发工程，核对两句配音及水印均保持"
+        ],
+        "actual": "对照组和配音生成期间修改水印的组都保留两句ready语音及正确文稿；并发组水印INDEPENDENT018保存并重开保持，未复现只应用第一句。",
+        "checks": {
+          "controlReadyVoices": 2,
+          "concurrentReadyVoices": 2,
+          "independentEditDuringNativeVoiceBusy": true,
+          "watermarkEditPersisted": true,
+          "reopenTwoVoices": true
+        },
+        "limitations": [
+          "并发依据是原生创建请求发起后配音面板真实busy期间编辑，任务在服务端登记前有短暂延迟；不声称取得provider内部运行阶段。",
+          "任务内部应用标记存在conflict，但实际页面、两条ready音频及刷新后水印/文稿均正确，以业务结果验收。"
+        ],
+        "screenshots": [
+          "control-01-control-tts-terminal.png",
+          "concurrent-00-independent-watermark-during-tts.png",
+          "concurrent-01-concurrent-tts-terminal.png",
+          "concurrent-02-concurrent-voices-after-reopen.png",
+          "concurrent-03-independent-watermark-after-reopen.png"
+        ],
+        "branches": {
+          "control": {
+            "conversationId": "21c65741-29ad-4e11-b33d-2d6b25a11e63",
+            "editorId": "bcbb55ec-ae98-427a-a167-368190eea17a",
+            "workspaceId": "209683e7-d372-407b-a7b7-36217fea84af",
+            "name": "FWXC-506-control-视频回归-20261120"
+          },
+          "concurrent": {
+            "conversationId": "1194ce28-0e38-426d-8c29-327c9e16c140",
+            "editorId": "a6cebf2d-bcac-4590-8f15-f15fc449143f",
+            "workspaceId": "209683e7-d372-407b-a7b7-36217fea84af",
+            "name": "FWXC-506-concurrent-视频回归-20261120"
+          }
+        },
+        "finishedAt": "2026-11-20T03:35:17.961900+00:00"
+      },
+      "cloudStatus": "✅AI通过",
+      "cloudUpdateVerified": true,
+      "evidence": [
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-506/control-01-control-tts-terminal.png",
+          "sha256": "bdeea1052fa1d82dba1d00155ad987a056abb90d5760136c6132db83a1cefd57"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-506/concurrent-00-independent-watermark-during-tts.png",
+          "sha256": "a06decc1a8692a890aa98548d94e13d63bfcd16fbb390072b6fb23948e46f7d6"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-506/concurrent-01-concurrent-tts-terminal.png",
+          "sha256": "9e3fda158dcdf88c9e53271bfed3cdb3389b6860151cfd286d4923468695a4b0"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-506/concurrent-02-concurrent-voices-after-reopen.png",
+          "sha256": "1926762c70854612834b93ff3d55f7d19194445d6f8922c21800421d86ab3bb7"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-506/concurrent-03-independent-watermark-after-reopen.png",
+          "sha256": "d4e2b99fcdd1d4142c9aa54d2e8936d508a9ee47e79dbaf777a2c6115ffab038"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-506/original-no-watermark-00-original-independent-watermark-add.png",
+          "sha256": "11ddae8e2e9bb62334dd8378c759e7e039f39c06678bbbcfb8c385d7634f4312"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-506/original-no-watermark-01-original-two-voices-after-reopen.png",
+          "sha256": "f469304efd04b2b052d239cfa554bbfb8983994d81347e96160561c64dfdd0af"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-506/original-no-watermark-02-original-independent-watermark-after-reopen.png",
+          "sha256": "51e98d55eeb23b7f73093f6c06124c8a429f90fbd0cb1f9fc6b57b19288f689a"
+        }
+      ],
+      "statusReceipt": {
+        "evidenceSha256": "c1551b06e4d645833283bdc9386bffbab7f3d02dc6b61496252da8048a6a9bb0",
+        "after": {
+          "name": "✅AI通过",
+          "nameEn": "",
+          "displayName": "✅AI通过",
+          "id": "0937b1d9e486323590880e5450"
+        },
+        "otherCheckedFieldsUnchanged": true,
+        "verifiedAt": "2026-11-20T11:35:19.8640672+08:00",
+        "workitemId": "df279e880064725c26669adc36",
+        "verified": true,
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=df279e880064725c26669adc36",
+        "onlyField": "status",
+        "before": {
+          "name": "已修复",
+          "nameEn": "Fixed",
+          "displayName": "已修复",
+          "id": "29"
+        },
+        "serialNumber": "FWXC-506",
+        "changed": true
+      },
+      "supplements": [
+        {
+          "result": "Passed",
+          "fixture": {
+            "conversationId": "79e2d49c-71ab-4649-84a5-c1bb55f61df3",
+            "editorId": "c7d19ed6-cec7-4b4d-b430-1983f4fb179a",
+            "workspaceId": "209683e7-d372-407b-a7b7-36217fea84af",
+            "name": "FWXC-506-original-视频回归-20261120"
+          },
+          "actual": "补充原缺陷完全同前置分支：原先无配音、无水印，创建配音期间新增INDEPENDENT_018；两句真实配音ready及新水印重开后均保持，原“当前任务没有可应用结果”未复现。",
+          "screenshots": [
+            "original-no-watermark-00-original-independent-watermark-add.png",
+            "original-no-watermark-01-original-two-voices-after-reopen.png",
+            "original-no-watermark-02-original-independent-watermark-after-reopen.png"
+          ],
+          "source": "FWXC-506-original",
+          "recordedAt": "2026-11-20T03:36:58.702Z"
+        }
+      ]
+    },
+    {
+      "id": "FWXC-484",
+      "title": "【生产环境】【ERYE210-005】去口水词待审核时点击审阅剪辑仍停留Media，未返回文稿",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=f97b390bf7704588fed0bfa706",
+      "result": "Blocked",
+      "actual": "分析及首次进入文稿正常，但当前没有原“审阅剪辑”返回入口，无法重走其点击后仍停在媒体的原复现分支。本轮记阻塞，云效保留已修复；取证后仅取消待审核任务，工程未变。",
+      "details": {
+        "id": "FWXC-484",
+        "result": "Blocked",
+        "verifiedBusiness": false,
+        "environment": "production",
+        "browser": "ego-browser 0.6.3.14",
+        "conversationId": "a7353fbb-1e34-4d1e-8748-e56bd51ba0c6",
+        "workspaceId": "209683e7-d372-407b-a7b7-36217fea84af",
+        "editorId": "c58e3642-9a0f-4b87-8fb2-079ba8ccfe16",
+        "name": "E196-A.mp4",
+        "steps": [
+          "同项目新会话，原生去口水词卡片附加原缺陷E196-A.mp4，按原文只分析、打开可审核文稿、不删除的提示词提交一次",
+          "等待原任务waiting_for_confirmation，正确原片文稿和0口水词/2停顿候选可见，首次自动进入文稿正常",
+          "切换媒体，检查当前可见返回审核控件；原“审阅剪辑”按钮未提供，仅有等待确认剪辑方案的步骤展开入口",
+          "点击等待确认剪辑方案只展开步骤，仍无审阅剪辑或等价显式审核返回控件，无法执行原指定入口操作",
+          "手动进入文稿仅核对候选仍在，不作为返回入口通过；全部工程内容未变",
+          "完成取证后停止自建待审核任务，状态cancelled；没有点击移除、没有剪辑或生成成片，原片及文稿保持"
+        ],
+        "actual": "分析及首次进入文稿正常，但当前没有原“审阅剪辑”返回入口，无法重走其点击后仍停在媒体的原复现分支。本轮记阻塞，云效保留已修复；取证后仅取消待审核任务，工程未变。",
+        "limitations": [
+          "本轮不把入口缺失直接算原按钮行为失败，也不以手动切换文稿代替目标入口通过。",
+          "未确认删除，未验证去口水词实际剪辑或导出效果。"
+        ],
+        "screenshots": [
+          "04-initial-correct-script-review.png",
+          "05-media-away-from-review.png",
+          "06-expanded-review-step-in-media.png",
+          "07-original-script-candidates-still-present.png"
+        ],
+        "finishedAt": "2026-11-20T03:43:10.044474+00:00"
+      },
+      "cloudStatus": "清单快照：已修复；尚未回写",
+      "cloudUpdateVerified": false,
+      "evidence": [
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-484/04-initial-correct-script-review.png",
+          "sha256": "fdf2a13e9a35e0fccaedc34428817d07d4f6df4668ca8ef2e8638aea5480d0aa"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-484/05-media-away-from-review.png",
+          "sha256": "9edc4a4b0700a40b4eebe8eafa561b2dcceb85ab9ac209988ddb93aaf7c058c5"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-484/06-expanded-review-step-in-media.png",
+          "sha256": "9ab243c570a29ba04caab40091758027a56feddeb7153dcdf70aff8304453e5f"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-484/07-original-script-candidates-still-present.png",
+          "sha256": "76c9263382edc8530af16e2bcc31cca620bfca85686f8ac5c8d85b51ae8a817f"
+        }
+      ]
+    },
+    {
+      "id": "FWXC-483",
+      "title": "【生产环境】【ERYE210-004】配音生成后缺少从结果直接定位Voiceover编辑的入口",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=bc663b74e4bf60d0019f5c04e3",
+      "result": "Passed",
+      "actual": "已生成配音被选中后提供明确“编辑配音结果”入口；点击后覆盖媒体记忆并进入对应配音文稿，两条文稿正确且工程内容未变，原缺少结果编辑入口问题未复现。",
+      "details": {
+        "id": "FWXC-483",
+        "result": "Passed",
+        "verifiedBusiness": true,
+        "environment": "production",
+        "browser": "ego-browser 0.6.3.14",
+        "conversationId": "83fdf359-9f29-4a92-ba44-684bb4c703f6",
+        "editorId": "3600c961-c867-403d-93b4-a402bc29dd12",
+        "workspaceId": "209683e7-d372-407b-a7b7-36217fea84af",
+        "name": "FWXC-483-视频回归-20261120",
+        "steps": [
+          "按原附件受控模板准备独立20秒原片、4～6秒及10～12秒中英文字幕，所有素材替换为本环境实际登记标识",
+          "原生配音页面点击创建配音一次，真实生成两句中文语音并进入时间线，均ready且有实际新音频文件",
+          "切至媒体，收起编辑区再从视频编辑器重开，保留媒体模块记忆",
+          "原生选中第一段已生成配音，当前页面出现明确的编辑配音结果按钮",
+          "点击编辑配音结果，核对自动进入正确工程的配音面板及两条对应文稿；对照导航前后内容完全相同，没有重新生成"
+        ],
+        "actual": "已生成配音被选中后提供明确“编辑配音结果”入口；点击后覆盖媒体记忆并进入对应配音文稿，两条文稿正确且工程内容未变，原缺少结果编辑入口问题未复现。",
+        "checks": {
+          "twoRealNativeReadyVoices": true,
+          "mediaMemoryWasActive": true,
+          "explicitEditVoiceResultButtonPresent": true,
+          "entryOpensCorrectVoiceover": true,
+          "projectContentExactlyUnchanged": true
+        },
+        "limitations": [
+          "通过依据是新提供的明确结果编辑按钮；没有要求普通WAV预览或普通单击片段自动切换模块。",
+          "任务内部应用标记与页面保存结果不完全一致；本例以真实两段ready音频、页面文稿及导航内容不变验收。"
+        ],
+        "screenshots": [
+          "02-native-create-progress.png",
+          "05-media-memory-after-reopen.png",
+          "06-generated-voice-selected.png",
+          "07-explicit-edit-voice-result-button.png",
+          "08-explicit-result-entry-opens-correct-voiceover.png"
+        ],
+        "finishedAt": "2026-11-20T03:33:27.878003+00:00"
+      },
+      "cloudStatus": "✅AI通过",
+      "cloudUpdateVerified": true,
+      "evidence": [
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-483/02-native-create-progress.png",
+          "sha256": "308771c0d41508fdf3da440650f6db30a052d249400ad4bc27d1ec0af835660e"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-483/05-media-memory-after-reopen.png",
+          "sha256": "c3fe23fa4d76c2c56cea58674d9f07585189cff4f422ab0ba123379f8555b503"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-483/06-generated-voice-selected.png",
+          "sha256": "bf5088f137444e8c49ed18ba94c045fed1c38d49ab152fea2256cf6826cd057f"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-483/07-explicit-edit-voice-result-button.png",
+          "sha256": "bf5088f137444e8c49ed18ba94c045fed1c38d49ab152fea2256cf6826cd057f"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-483/08-explicit-result-entry-opens-correct-voiceover.png",
+          "sha256": "c6bbff55258cad53a0225ee9ff586234e9e23775db7756f9c3c7217014ec11b8"
+        }
+      ],
+      "statusReceipt": {
+        "verifiedAt": "2026-11-20T11:33:29.9048239+08:00",
+        "changed": true,
+        "onlyField": "status",
+        "otherCheckedFieldsUnchanged": true,
+        "serialNumber": "FWXC-483",
+        "after": {
+          "name": "✅AI通过",
+          "nameEn": "",
+          "displayName": "✅AI通过",
+          "id": "0937b1d9e486323590880e5450"
+        },
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=bc663b74e4bf60d0019f5c04e3",
+        "before": {
+          "name": "已修复",
+          "nameEn": "Fixed",
+          "displayName": "已修复",
+          "id": "29"
+        },
+        "evidenceSha256": "deb2620df1865ab06d10982e25ebd3454bb2943cf4aac81d31f594712f1b59cb",
+        "verified": true,
+        "workitemId": "bc663b74e4bf60d0019f5c04e3"
+      }
+    },
+    {
+      "id": "FWXC-332",
+      "title": "翻译字幕有译文时显示译文，有原文时显示原文",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=117ab1acb07d60fcd9ffb7b9bf",
+      "result": "Passed",
+      "actual": "有中文译文时两处预览优先正确显示中文；同源仅原文场景回退显示英文原文，未出现字幕错用。",
+      "details": {
+        "id": "FWXC-332",
+        "result": "Passed",
+        "verifiedBusiness": true,
+        "environment": "production",
+        "browser": "ego-browser 0.6.3.14",
+        "conversationId": "d687af21-8b68-42a9-ad39-0a2892d1af35",
+        "editorId": "b526a014-51ba-4a4d-9e7b-6d245ec44a6b",
+        "workspaceId": "209683e7-d372-407b-a7b7-36217fea84af",
+        "name": "FWXC-332-视频回归-20261120",
+        "steps": [
+          "使用本轮693原生生成的简体中文译文工程，在2.10秒和10秒核对只显示译文",
+          "在同项目独立工程准备同源仅英文原文字幕的场景，排除译文/配音/BGM，保留原片与原声",
+          "定位2.10秒核对原文字幕可见，文案与源英文对应"
+        ],
+        "actual": "有中文译文时两处预览优先正确显示中文；同源仅原文场景回退显示英文原文，未出现字幕错用。",
+        "checks": {
+          "translationWhenAvailable": true,
+          "sourceFallbackWhenOnlySource": true
+        },
+        "limitations": [
+          "有译文分支复用本轮693真实生成工程的页面证据；仅原文分支是独立新工程，不额外生成视频。",
+          "原缺陷仅截图及“ 双语显示译文 ”评论，缺少完整复现链；本轮按可确定的译文显示及原文回退业务回归，未声称覆盖未说明的其他操作。"
+        ],
+        "screenshots": [
+          "translation-available-11-settled-preview-2.png",
+          "translation-available-13-reopened-preview-10.png",
+          "00-source-only-fallback.png"
+        ],
+        "finishedAt": "2026-11-20T03:09:15.229964+00:00"
+      },
+      "cloudStatus": "✅AI通过",
+      "cloudUpdateVerified": true,
+      "evidence": [
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-332/translation-available-11-settled-preview-2.png",
+          "sha256": "f1bc897407456dbc0467d8e3eb03f8a600aab44e25d966b8d0d0abb4818cd07a"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-332/translation-available-13-reopened-preview-10.png",
+          "sha256": "93c7aece90026786779adce8d23d946fb8198d9624022d38a3d9f3697fb15093"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-332/00-source-only-fallback.png",
+          "sha256": "b26e3f2bf00782529f0bf0ba2f502671724c65ecc71df008958203f33f5f64d8"
+        }
+      ],
+      "statusReceipt": {
+        "verified": true,
+        "onlyField": "status",
+        "workitemId": "117ab1acb07d60fcd9ffb7b9bf",
+        "evidenceSha256": "72e52f5c3111a002506b9a953bbc5cc45171382001388d825175214438920ac7",
+        "verifiedAt": "2026-11-20T11:09:17.2808028+08:00",
+        "serialNumber": "FWXC-332",
+        "after": {
+          "name": "✅AI通过",
+          "nameEn": "",
+          "displayName": "✅AI通过",
+          "id": "0937b1d9e486323590880e5450"
+        },
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=117ab1acb07d60fcd9ffb7b9bf",
+        "before": {
+          "name": "已修复",
+          "nameEn": "Fixed",
+          "displayName": "已修复",
+          "id": "29"
+        },
+        "otherCheckedFieldsUnchanged": true,
+        "changed": true
+      }
+    },
+    {
+      "id": "FWXC-319",
+      "title": "图片产物应有进入编辑入口",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=955216682d9188532164d9ad57",
+      "result": "Passed",
+      "actual": "本轮真实图片产物已有明确进入编辑器入口；收起编辑器后点击结果卡，成功打开正确图片工程并显示成品红线，画笔等编辑工具可用。导航未改变保存内容，原缺少图片编辑入口问题未复现。",
+      "details": {
+        "id": "FWXC-319",
+        "result": "Passed",
+        "verifiedBusiness": true,
+        "environment": "production",
+        "browser": "ego-browser 0.6.3.14",
+        "conversationId": "3b79afd7-55b5-4573-966a-e29b9203ef2b",
+        "editorId": "05d630cd-6056-41e7-b515-495734b63284",
+        "workspaceId": "209683e7-d372-407b-a7b7-36217fea84af",
+        "name": "FWXC-652-图片回归-20261120",
+        "sourceFileId": "file_cloud_jv7hh3jdwqx2z3ztl42jhz32bj",
+        "sourceVersion": "editor_image_4dae42d1c16a4a329f86881460db7819",
+        "steps": [
+          "复用本轮FWXC-652真实完成并已下载核验的PNG产物，不额外生成图片；结果含可辨识红色横线及白色105合成文字",
+          "原生收起图片编辑器，在已完成图片结果卡核对进入编辑器按钮",
+          "点击该结果卡进入编辑器，等待实际画布与图片编辑工具可用",
+          "核对正确图片及本轮新增红线可见，工程身份正确，导航前后完整保存内容未改变"
+        ],
+        "checks": {
+          "productFileId": "file_cloud_6dcukb2rbaxa4qdk4xl37ftyo7",
+          "realCurrentBatchResult": true,
+          "explicitImageResultEditEntryVisible": true,
+          "nativeEntryOpenedCorrectImage": true,
+          "editorToolsEnabled": true,
+          "wholeSavedContentUnchanged": true,
+          "noNewAgentRequest": true
+        },
+        "actual": "本轮真实图片产物已有明确进入编辑器入口；收起编辑器后点击结果卡，成功打开正确图片工程并显示成品红线，画笔等编辑工具可用。导航未改变保存内容，原缺少图片编辑入口问题未复现。",
+        "limitations": [
+          "原缺陷发生在预发，本轮按用户要求在生产回归。",
+          "使用本轮确定性合成PNG验证通用图片产物入口，不额外声称AI生成、擦除等每种图片任务均单独覆盖。"
+        ],
+        "screenshots": [
+          "01-completed-image-card-entry.png",
+          "02-image-result-opened-editor.png"
+        ],
+        "finishedAt": "2026-11-20T02:28:41.995542+00:00"
+      },
+      "cloudStatus": "✅AI通过",
+      "cloudUpdateVerified": true,
+      "evidence": [
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-319/01-completed-image-card-entry.png",
+          "sha256": "4c8c23ec8259bd068d593cf9d2d83c49187fc31c5b2e72812684771171c76f61"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-319/02-image-result-opened-editor.png",
+          "sha256": "38dba7ed7ca599a7cedadc75379e113dbd4be72d3558f79383c2ddd2a7b98118"
+        }
+      ],
+      "statusReceipt": {
+        "serialNumber": "FWXC-319",
+        "verifiedAt": "2026-11-20T10:28:47.0701467+08:00",
+        "evidenceSha256": "5028c0bf938c98f53993ffb34568680fc8d551095770cdbfe449f58020fa6d2f",
+        "changed": true,
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=955216682d9188532164d9ad57",
+        "workitemId": "955216682d9188532164d9ad57",
+        "onlyField": "status",
+        "before": {
+          "name": "已修复",
+          "nameEn": "Fixed",
+          "displayName": "已修复",
+          "id": "29"
+        },
+        "otherCheckedFieldsUnchanged": true,
+        "verified": true,
+        "after": {
+          "name": "✅AI通过",
+          "nameEn": "",
+          "displayName": "✅AI通过",
+          "id": "0937b1d9e486323590880e5450"
+        }
+      }
+    },
+    {
+      "id": "FWXC-310",
+      "title": "总是提示429报错",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=01f11abc790548bc5cc0edb255",
+      "result": "Passed",
+      "actual": "三轮正常进入均正确加载工程及源视频，没有429/请求过于频繁提示；本轮可观测的254条同源资源记录中429为0。",
+      "details": {
+        "id": "FWXC-310",
+        "result": "Passed",
+        "verifiedBusiness": true,
+        "environment": "production",
+        "browser": "ego-browser 0.6.3.14",
+        "conversationId": "d687af21-8b68-42a9-ad39-0a2892d1af35",
+        "editorId": "b526a014-51ba-4a4d-9e7b-6d245ec44a6b",
+        "workspaceId": "209683e7-d372-407b-a7b7-36217fea84af",
+        "name": "FWXC-332-视频回归-20261120",
+        "steps": [
+          "复用本轮独立332源视频工程，使用当前生产登录会话正常打开编辑器",
+          "按正常操作间隔连续三次进入同一会话并打开工程，等待原片及八句字幕实际加载完成",
+          "每次检查页面可用、可解码画面、错误提示，以及当前页面可观测同源资源429状态"
+        ],
+        "actual": "三轮正常进入均正确加载工程及源视频，没有429/请求过于频繁提示；本轮可观测的254条同源资源记录中429为0。",
+        "checks": {
+          "normalNavigationRounds": 3,
+          "observed429": 0,
+          "videoAndEditorUsable": true
+        },
+        "limitations": [
+          "仅正常页面访问回归，不执行高频请求或刷新令牌压力测试。",
+          "Performance资源记录只代表当前页面可观测请求；不声称获得服务端完整流量或覆盖原预发环境的所有限流边界。"
+        ],
+        "screenshots": [
+          "01-normal-editor-navigation.png",
+          "02-normal-editor-navigation.png",
+          "03-normal-editor-navigation.png"
+        ],
+        "finishedAt": "2026-11-20T03:09:15.231142+00:00"
+      },
+      "cloudStatus": "✅AI通过",
+      "cloudUpdateVerified": true,
+      "evidence": [
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-310/01-normal-editor-navigation.png",
+          "sha256": "c39ba7c7376a92ddf5ba712c1a61d61bfc226ad2835f331c080fd9f3550dd735"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-310/02-normal-editor-navigation.png",
+          "sha256": "c39ba7c7376a92ddf5ba712c1a61d61bfc226ad2835f331c080fd9f3550dd735"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-310/03-normal-editor-navigation.png",
+          "sha256": "c39ba7c7376a92ddf5ba712c1a61d61bfc226ad2835f331c080fd9f3550dd735"
+        }
+      ],
+      "statusReceipt": {
+        "serialNumber": "FWXC-310",
+        "changed": true,
+        "onlyField": "status",
+        "before": {
+          "name": "已修复",
+          "nameEn": "Fixed",
+          "displayName": "已修复",
+          "id": "29"
+        },
+        "otherCheckedFieldsUnchanged": true,
+        "evidenceSha256": "bb4551895435808989906aca87ea74fd8427d602ba81a7601355eef788a21069",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=01f11abc790548bc5cc0edb255",
+        "after": {
+          "name": "✅AI通过",
+          "nameEn": "",
+          "displayName": "✅AI通过",
+          "id": "0937b1d9e486323590880e5450"
+        },
+        "verified": true,
+        "verifiedAt": "2026-11-20T11:09:19.3667224+08:00",
+        "workitemId": "01f11abc790548bc5cc0edb255"
+      }
+    },
+    {
+      "id": "FWXC-304",
+      "title": "配音中字体格式乱掉了",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=b4d3c8ad37f19a4408c4f6efcd",
+      "result": "Passed",
+      "actual": "新建同源日语流程形成十条完整配音文稿，长句自然换行、无横向溢出；顶部及末尾显示正常，重开保持，未复现原大量单字分行的错乱格式。",
+      "details": {
+        "id": "FWXC-304",
+        "result": "Passed",
+        "verifiedBusiness": true,
+        "environment": "production",
+        "browser": "ego-browser 0.6.3.14",
+        "conversationId": "7a1d889a-88bc-4028-8b94-3bf69c22a917",
+        "workspaceId": "209683e7-d372-407b-a7b7-36217fea84af",
+        "editorId": "e5f2b945-08bf-4df1-a580-d5dbc655c783",
+        "name": "FWXC469-japanese-original.mp4",
+        "steps": [
+          "复用用户项目，新原生添加字幕会话上传同源54秒日语原片，选择不翻译、原文模式，提交“为这条视频添加原文字幕。”一次",
+          "等待本次真实ASR及成片任务完成，进入唯一日语640×1138工程，确认形成十条完整日语句子",
+          "原生配音面板创建配音一次，实际形成十段ready语音及对应文稿；不使用旧错乱工程或伪造生成结果",
+          "核对配音十行均为完整句子、13px正常字号、长句自然换行、不横向溢出，没有大量单字独立成行；查看顶部与末尾",
+          "重新打开工程及配音面板，核对十行文稿和布局保持一致"
+        ],
+        "actual": "新建同源日语流程形成十条完整配音文稿，长句自然换行、无横向溢出；顶部及末尾显示正常，重开保持，未复现原大量单字分行的错乱格式。",
+        "checks": {
+          "realNativeJapaneseASR": true,
+          "logicalVoiceRows": 10,
+          "allReadyVoices": 10,
+          "noSingleCharacterFragmentRows": true,
+          "noHorizontalOverflow": true,
+          "reopenSameTexts": true
+        },
+        "limitations": [
+          "按用户要求采用新建前置回归；原截图为经过旧编辑的48.64秒/207行状态，本轮使用同源完整54秒素材，不声称重建或修复旧207行破坏状态。",
+          "当前同语言配音呈单列日语文稿，按当前页面布局验收，不强制恢复旧截图的重复双列。",
+          "内部任务应用标记不作为结论；实际十段ready音频及重开的十条正常文稿已核对。"
+        ],
+        "screenshots": [
+          "02-native-japanese-logical-caption-rows.png",
+          "04-native-japanese-voiceover-top.png",
+          "05-native-japanese-last-rows-readable.png",
+          "06-native-japanese-voice-layout-after-reopen.png"
+        ],
+        "finishedAt": "2026-11-20T04:07:53.913776+00:00"
+      },
+      "cloudStatus": "✅AI通过",
+      "cloudUpdateVerified": true,
+      "evidence": [
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-304/02-native-japanese-logical-caption-rows.png",
+          "sha256": "59d18763b03bb916caa21cd0d7e50d85dd944f70ea0aa9e44a98c53f10de1be1"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-304/04-native-japanese-voiceover-top.png",
+          "sha256": "5fd0cd5de2981ddd4ade2e3364b40205401685c09b34447e0559a451aec5a792"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-304/05-native-japanese-last-rows-readable.png",
+          "sha256": "1c756383191237f031f9fee112ddf548e42c0663b7b7c07aa9d1a5d4c066640e"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-304/06-native-japanese-voice-layout-after-reopen.png",
+          "sha256": "74bc94f4a7b29bcd528f8cc20a0880e005633e3781cde81cb6fde0de96257842"
+        }
+      ],
+      "statusReceipt": {
+        "serialNumber": "FWXC-304",
+        "evidenceSha256": "9ca1e612a1c2439431cf1c18837bb59ae51f9c65ba222c1cf5586136df90fad3",
+        "changed": true,
+        "after": {
+          "name": "✅AI通过",
+          "nameEn": "",
+          "displayName": "✅AI通过",
+          "id": "0937b1d9e486323590880e5450"
+        },
+        "verified": true,
+        "before": {
+          "name": "已修复",
+          "nameEn": "Fixed",
+          "displayName": "已修复",
+          "id": "29"
+        },
+        "otherCheckedFieldsUnchanged": true,
+        "workitemId": "b4d3c8ad37f19a4408c4f6efcd",
+        "verifiedAt": "2026-11-20T12:07:56.2135658+08:00",
+        "onlyField": "status",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=b4d3c8ad37f19a4408c4f6efcd"
+      }
+    },
+    {
+      "id": "FWXC-300",
+      "title": "编辑字幕后应自动换行",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=3038a84d5d7ff375135f93f044",
+      "result": "Passed",
+      "actual": "单行60字字幕在页面自动换为三行；同一已修改工程的实际导出帧与页面文字及三行断点一致，未出现额外黑块，重开字幕保持。",
+      "details": {
+        "id": "FWXC-300",
+        "result": "Passed",
+        "verifiedBusiness": true,
+        "environment": "production",
+        "browser": "ego-browser 0.6.3.14",
+        "conversationId": "49af18d9-e271-412b-87c2-6324eccdf895",
+        "editorId": "d9599b8e-429d-4797-8f99-ea2e4acf0664",
+        "workspaceId": "209683e7-d372-407b-a7b7-36217fea84af",
+        "name": "FWXC-300-视频回归-20261120",
+        "steps": [
+          "独立工程引用本轮日语原片及真实新ASR十句字幕，640×1138、25fps，保留原声，不使用旧成片充当本轮导出",
+          "原生编辑第一句0.82～3.08秒字幕，输入完整60字日语单行文本，不加入任何换行符，保存",
+          "定位实际1.81秒，页面自动换为三行且文字在画面内，记录真实字符位置与三行断点",
+          "点击原生导出一次，等待同次export.video完成；从本轮结果下载真实editor-export.mp4",
+          "核对实际文件640×1138、25fps、53.96秒，抽取1.8秒实际帧，目视确认文字、三行断点、位置与编辑器一致，没有额外黑块",
+          "重新打开同工程，字幕修改仍存在，导出前后整个工程内容完全不变"
+        ],
+        "actual": "单行60字字幕在页面自动换为三行；同一已修改工程的实际导出帧与页面文字及三行断点一致，未出现额外黑块，重开字幕保持。",
+        "checks": {
+          "manualNewlines": false,
+          "automaticPreviewLines": 3,
+          "actualEditedNativeExportDownloaded": true,
+          "exportLineBreaksVisuallyMatch": true,
+          "noExtraBlackBlock": true,
+          "exportDoesNotChangeProject": true,
+          "editedCaptionPersisted": true
+        },
+        "limitations": [
+          "本轮按新建前置验证同源日语原片的新ASR及单句长文本编辑，没有重建旧207条碎字幕的历史破坏状态。",
+          "对照的是同一已修改快照的新导出，不将早于编辑的会话产物与新预览混作不一致。",
+          "人工目视与页面几何核对覆盖该句对应帧，不声称全片所有字幕、字体和导出规格均已覆盖。"
+        ],
+        "screenshots": [
+          "00-edited-single-line-text-auto-wrap-preview.png",
+          "03-current-edited-export-actually-downloaded.png",
+          "actual-edited-export-frame-1_8.png",
+          "04-edited-caption-persisted-after-export.png"
+        ],
+        "finishedAt": "2026-11-20T04:18:49.386723+00:00"
+      },
+      "cloudStatus": "✅AI通过",
+      "cloudUpdateVerified": true,
+      "evidence": [
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-300/00-edited-single-line-text-auto-wrap-preview.png",
+          "sha256": "b76992cd33a74e5925b2996f34e5fcb2bc614c3b9f3e59fd009ed372e518ca78"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-300/03-current-edited-export-actually-downloaded.png",
+          "sha256": "135e8d280b0eb87e407f3a465e8632d0622f2baff726221cb102647b226531ea"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-300/actual-edited-export-frame-1_8.png",
+          "sha256": "adf23a5cbf75bbf2c1673f04dc6eaf026917abfc2f57403d644026f46ca8e3dc"
+        },
+        {
+          "path": "evidence-creator-fixed-production-20261120/FWXC-300/04-edited-caption-persisted-after-export.png",
+          "sha256": "e776b7ef2432fc99a73abbc30254387a69f0bf599bce867b703a1fb7f44cf722"
+        }
+      ],
+      "statusReceipt": {
+        "verifiedAt": "2026-11-20T12:18:51.4859328+08:00",
+        "verified": true,
+        "after": {
+          "name": "✅AI通过",
+          "nameEn": "",
+          "displayName": "✅AI通过",
+          "id": "0937b1d9e486323590880e5450"
+        },
+        "evidenceSha256": "d64b27c46a6c0681dfcee0cb4f6acc065c7675a8c66274a0332d0845366b819c",
+        "changed": true,
+        "workitemId": "3038a84d5d7ff375135f93f044",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=3038a84d5d7ff375135f93f044",
+        "otherCheckedFieldsUnchanged": true,
+        "before": {
+          "name": "已修复",
+          "nameEn": "Fixed",
+          "displayName": "已修复",
+          "id": "29"
+        },
+        "serialNumber": "FWXC-300",
+        "onlyField": "status"
+      }
+    }
+  ]
+}

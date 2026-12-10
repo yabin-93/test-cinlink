@@ -1,3 +1,412 @@
+<a id="erye199-085-new-conversation-production-20261210-145747"></a>
+
+2026-12-10，在生产环境为 ERYE199-085 的 8 个场景分别新建会话。共 16 项裁剪验证，10 通过、6 未通过、0 阻塞。整条用例本轮未通过。 本地 141 条用例为 119 通过、22 失败、0 阻塞。 [报告与证据](results-085-new-conversation-production-20261210-145747.md)
+
+<a id="erye199-084-new-conversation-production-20261210-140752"></a>
+
+2026-12-10，在生产环境新建会话复测 ERYE199-084，5 通过、3 未通过、0 阻塞。整条用例本轮未通过。 本地 141 条用例为 119 通过、22 失败、0 阻塞。 [报告与证据](results-084-new-conversation-production-20261210-140752.md)
+
+<a id="erye199-082-new-conversation-production-20261210-134427"></a>
+
+2026-12-10，在生产环境新建会话复测 ERYE199-082，首轮未通过，第二轮按人工验收通过，整条用例未通过。 本地 141 条用例为 119 通过、22 失败、0 阻塞。 [复测报告与截图](results-082-new-conversation-production-20261210-134427.md)
+
+<a id="plan-failures-rerun-20261210-110133"></a>
+
+2026-12-10，生产复测 ERYE-199 云效计划的 28 条未通过用例，6 通过、22 失败。现行 141 条用例为 119 通过、22 失败、0 阻塞、0 不适用、0 待执行。 [复测报告与证据](results-plan-failures-production-20261210-110133.md)
+
+<a id="erye199-093-new-conversation-20261209-180531"></a>
+
+2026-12-09，在生产环境新建会话复测 ERYE199-093，8 个变体为 8 通过、0 失败、0 阻塞。本地 141 条为 119 通过、22 失败、0 阻塞。 [复测报告与截图](results-093-new-conversation-production-20261209-180531.md)
+
+<a id="erye199-091-cloud-sync-20261209"></a>
+
+2026-12-09，ERYE199-091 已在前置条件和步骤中明确译文配音、双语配音分别新建会话。本轮四个变体全部通过，[重构-2:112-1](https://devops.aliyun.com/testhub/plan/6ff4a9994fb67dedd3477f4f2c/case#selectedTreeIdentifier=6a6948d8fb948d5e2815239c59) 中的 [WLAX-1057](https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case/f1af7590ebc21af1f6645534d6) 已从未通过改为已通过。 [同步回执](../../../../reports/yunxiao/ERYE199-091-TESTHUB-20261209/verified.json)
+
+<a id="erye199-091-production-20261209-174237"></a>
+
+2026-12-09，在生产环境执行 ERYE199-091，4 个变体为 4 通过、0 失败、0 阻塞。本地 141 条为 119 通过、22 失败、0 阻塞。 [报告与截图](results-091-production-20261209-174237.md)
+
+<a id="erye199-085-new-conversation-20261209-173115"></a>
+
+2026-12-09，生产环境新建会话复测 ERYE199-085 原文字幕场景，结果为失败。裁头 0.5 秒失败，视频裁剪到 0.500～20.000 秒，源入点 0.500 秒并成功保存；重开时原文字幕由 7 段变为 5 段；裁尾 0.5 秒失败，视频裁剪到 0.000～19.500 秒，源出点 19.500 秒并成功保存；重开时原文字幕由 7 段变为 5 段。 本地 141 条为 118 通过、23 失败、0 阻塞。 [复测报告与截图](results-085-new-conversation-production-20261209-173115.md)
+
+<a id="erye199-084-new-conversation-20261209-172400"></a>
+
+2026-12-09，生产环境新建会话复测 ERYE199-084 原文字幕场景，结果为失败。视频右移 1 秒后，视频和原声的编辑结果已保存。重开同一工程后，原文字幕由 7 段合并为 5 段；撤销平移回到 0 秒后再次重开，仍出现相同的字幕合并。 本地 141 条为 118 通过、23 失败、0 阻塞。 [复测报告与截图](results-084-new-conversation-production-20261209-172400.md)
+
+<a id="erye199-086-cloud-sync-20261209"></a>
+
+2026-12-09，ERYE199-086 的 8 个视频跨轨场景全部通过，[重构-2:112-1](https://devops.aliyun.com/testhub/plan/6ff4a9994fb67dedd3477f4f2c/case#selectedTreeIdentifier=6a6948d8fb948d5e2815239c59) 中的 WLAX-1052 已从未通过改为已通过，对应缺陷 [FWXC-702](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=8a33feece92eb1599144ce85b9) 已从已关闭改为 ✅AI通过。 [同步回执](../../../../reports/yunxiao/ERYE199-086-TESTHUB-DEFECT-20261209/verified.json)
+
+<a id="erye199-083-cloud-sync-20261209"></a>
+
+2026-12-09，ERYE199-083 已要求各工作流场景从新建会话开始。云效用例 [WLAX-1050](https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case/67bfeda43477b87d76895cbffa) 的前置和第一步已更新，[重构-2:112-1](https://devops.aliyun.com/testhub/plan/6ff4a9994fb67dedd3477f4f2c/case#selectedTreeIdentifier=6a6948d8fb948d5e2815239c59) 计划状态为已通过。缺陷 [FWXC-699](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=5358262d15393bcd3c20790044) 由已关闭改为 ✅AI通过。 [已核对的同步回执](../../../../reports/yunxiao/ERYE199-083-TESTHUB-DEFECT-20261209/verified.json)
+
+<a id="erye199-083-new-conversation-20261209-165321"></a>
+
+2026-12-09，在生产环境新建会话复测 ERYE199-083 译文配音分割，结果为通过。视频与关联 BGM 在 10.000 秒分割，独立原声、配音及字幕保持，预览、撤销重做和重开通过。 本地 141 条为 118 通过、23 失败、0 阻塞。 [复测报告与截图](results-083-new-conversation-production-20261209-165321.md)
+
+<a id="erye199-082-086-production-20261209-151056"></a>
+
+2026-12-09，在生产环境复测 ERYE199-082～086，1 通过、4 失败、0 阻塞。本地 141 条最新已确认状态为 117 通过、24 失败、0 阻塞、0 待执行。 [复测报告与截图](results-082-086-production-20261209-151056.md)
+
+<a id="failed31-rerun-20261208-165917"></a>
+
+2026-12-08，生产复测 ERYE-199 当前 31 条未通过用例，6 通过、23 失败、2 阻塞。本轮暂未完成的用例保留最近已确认的执行状态。现行 141 条用例为 116 通过、25 失败、0 阻塞、0 不适用、0 待执行。 [复测报告与证据](results-failed31-production-20261208-165917.md)
+
+<a id="erye199-latest-testhub-sync-20261208-165507"></a>
+
+2026-12-08，已将 ERYE199-057、131 的最新标题、前置条件、操作步骤和预期同步到云效。按本地执行报告将 057、103、146 更新为已通过，将 131 更新为未通过。已回读「重构-2:112-1」计划，141 条状态均与本地一致，共 110 已通过、31 未通过、0 暂缓、0 待测试。 [目标计划](https://devops.aliyun.com/testhub/plan/6ff4a9994fb67dedd3477f4f2c/case#selectedTreeIdentifier=6a6948d8fb948d5e2815239c59) · [回读记录](../../../../reports/yunxiao/ERYE199-TESTHUB-CURRENT-20261208-165507/verified.json)
+
+<a id="erye199-146-new-session-production-20261208-163556"></a>
+
+2026-12-08，在生产环境新建会话复测 ERYE199-146 双语配音场景，结果为通过。在双语配音工程中确认原片视频与原生 BGM 已关联。上层橙色视频在 8～12 秒覆盖原片，隐藏后预览和实际下载的 1280×720、30 fps MP4 均显示原片且保留混音。重开后隐藏状态保持，恢复显示后橙色视频仍在原位置。 本地 141 条为110 通过、31 失败、0 阻塞、0 不适用、0 待执行。 [报告与证据](results-146-new-session-production-20261208-163556.md)
+
+<a id="erye199-131-yunxiao-sync-20261208"></a>
+
+2026-12-08，ERYE199-131 音频吸附异常已提交云效 FWXC-963，正文、4 张失败截图和 3 份补充附件均已回读核验。 [FWXC-963](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=5256408f61e3ff81947404d029) · [本地缺陷记录](../../../defects/ERYE199-131-audio-snap-production-20261208.md)
+
+<a id="erye199-057-131-optimized-production-20261208-161905"></a>
+
+2026-12-08，在生产环境执行优化后的 ERYE199-057、131，结果为 1 通过、1 失败。 本地 141 条为 109 通过、31 失败、1 阻塞、0 不适用、0 待执行。 [报告和截图](results-057-131-optimized-production-20261208-161905.md)
+
+<a id="erye199-057-131-current-functions-20261208"></a>
+
+2026-12-08，按当前页面功能优化 ERYE199-057 和 131，两条新版均为手工待执行。本地 141 条为 108 通过、30 失败、1 阻塞、0 不适用、2 待执行。
+
+| 用例 | 新版验收 | 上轮证据 |
+| --- | --- | --- |
+| [ERYE199-057](cases.md#erye199-057) | 从新标签页恢复同一已保存工程，核对分割只生效一次，并验证重开后仍能编辑和保存。 | [原阻塞记录和截图](results-plan-postponed-production-20261208-115924.md#erye199-057) |
+| [ERYE199-131](cases.md#erye199-131) | 默认、放大和缩小分别记录辅助线和落点，单独核验 Alt 临时取消及恢复。各档位独立执行，保留 6.000 秒验收。 | [原阻塞记录和截图](results-plan-postponed-production-20261208-115924.md#erye199-131) |
+
+057 的历史保存中断、崩溃和提交状态核查留作专项验证。131 保留吸附精度判定，129 的原失败结果仍用于基础吸附追踪。
+
+<a id="erye199-latest-testhub-sync-20261208-160951"></a>
+
+2026-12-08，按编号同步上次云效同步后有新结果的 ERYE199-059、095、098、102、105、109、112、116。云效「重构-2:112-1」计划的用例标题、前置条件、操作步骤和预期均与本地新版一致，8 条执行状态均回读为已通过。该计划 141 条为 107 已通过、32 未通过、2 暂缓、0 待测试。 [目标计划](https://devops.aliyun.com/testhub/plan/6ff4a9994fb67dedd3477f4f2c/case#selectedTreeIdentifier=6a6948d8fb948d5e2815239c59) · [云效用例库](https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case#selectedTreeIdentifier=6a6948d8fb948d5e2815239c59) · [回读记录](../../../../reports/yunxiao/ERYE199-TESTHUB-CURRENT-20261208-160951/verified.json)
+
+<a id="erye199-095-098-pending-20261208-155414"></a>
+
+2026-12-08，完成 ERYE199-095、098 的生产复测，2 通过。 本地 141 条为 108 通过、30 失败、3 阻塞、0 不适用、0 待执行。 [本轮报告、录音与截图](results-095-098-pending-production-20261208-155414.md)
+
+<a id="erye199-105-112-new-sessions-20261208-153004"></a>
+
+2026-12-08，ERYE199-105、112 分别在新生产会话复测，结果为 2 通过。 本地 141 条为 106 通过、30 失败、3 阻塞、0 不适用、2 待执行。 [本轮报告与截图](results-105-112-new-sessions-production-20261208-153004.md)
+
+<a id="retest-059-102-105-109-112-116-production-20261208-145835"></a>
+
+2026-12-08，生产环境复测优化后的 ERYE199-059、102、105、109、112、116，结果为 4 通过、2 失败。本地 141 条用例为 104 通过、32 失败、3 阻塞、0 不适用、2 待执行。 [本轮报告与截图](results-059-116-optimized-production-20261208-145835.md)
+
+<a id="erye199-059-102-105-109-112-116-current-functions-20261208"></a>
+
+2026-12-08，按当前编辑器功能优化 ERYE199-059、102、105、109、112、116，六条新版均为手工待执行。本地 141 条为 100 通过、30 失败、3 阻塞、0 不适用、8 待执行。
+
+| 用例 | 本轮优化范围 | 上轮实测 |
+| --- | --- | --- |
+| [ERYE199-059](cases.md#erye199-059) | 覆盖短时断网及重连后的修改保持。实际触发保存失败时，另核对失败提示和重试。 | [阻塞及证据](results-plan-postponed-production-20261208-115924.md#erye199-059) |
+| [ERYE199-102](cases.md#erye199-102) | 按可见同类型落点执行，译文先测，双语具备落点时单独补测。 | [阻塞及证据](results-plan-postponed-production-20261208-115924.md#erye199-102) |
+| [ERYE199-105](cases.md#erye199-105) | 先以双语工程分方向核对联动和重开，同样条件的译文工程单独补测。 | [阻塞及证据](results-plan-postponed-production-20261208-115924.md#erye199-105) |
+| [ERYE199-109](cases.md#erye199-109) | 使用已有异类型轨道的空白时段，先验证普通视频与独立音频双向误放，再按角色补测。 | [阻塞及证据](results-plan-postponed-production-20261208-115924.md#erye199-109) |
+| [ERYE199-112](cases.md#erye199-112) | 基础三项编辑可独立验收，译声换轨纳入扩展场景并单独取证。 | [阻塞及证据](results-plan-postponed-production-20261208-115924.md#erye199-112) |
+| [ERYE199-116](cases.md#erye199-116) | 保留双语 18 个边界与取消组合，译文六轨条件具备后补测。 | [阻塞及证据](results-plan-postponed-production-20261208-115924.md#erye199-116) |
+
+057 仍待建立保存中断与重启恢复条件。131 仍待基础吸附通过。059 既有断网失败重试的实测和脚本留作历史记录。
+
+<a id="erye199-128-144-testhub-current-20261208"></a>
+
+2026-12-08，按编号同步 ERYE199-128、144 的新版标题、前置条件、操作步骤和预期结果。云效「重构-2:112-1」中两条均由暂缓改为已通过，正文与状态已逐条回读核验。 [目标计划](https://devops.aliyun.com/testhub/plan/6ff4a9994fb67dedd3477f4f2c/case#selectedTreeIdentifier=6a6948d8fb948d5e2815239c59) · [用例库](https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case#selectedTreeIdentifier=6a6948d8fb948d5e2815239c59) · [回读记录](../../../../reports/yunxiao/ERYE199-128-144-TESTHUB-CURRENT-20261208-144126/verified.json)
+
+<a id="retest-128-144-current-production-20261208-142929"></a>
+
+2026-12-08，生产环境执行优化后的 ERYE199-128、144，结果为 2 通过。当前 141 条为 100 通过、30 失败、9 阻塞、0 不适用、2 待执行。 [报告和截图](results-128-144-current-production-20261208-142929.md)
+
+<a id="erye199-128-144-current-functions-20261208"></a>
+
+2026-12-08，优化 ERYE199-128、144，两条新版均为手工待执行。当前 141 条为 98 通过、30 失败、9 阻塞、0 不适用、4 待执行。
+
+- 128 以可编辑译文、双语字幕工程执行，保留 30 fps 逐帧和焦点切换验收。进入字幕框后先记录字幕定位时刻，再核对方向键。 [新版用例](cases.md#erye199-128) · [原阻塞与证据](results-plan-postponed-production-20261208-115924.md#erye199-128)
+- 144 用页面可设置的图片缩放建立前置，比较移动前后大小。保留中心坐标、显示时间、字幕和声音隔离、撤销重做及刷新。 [新版用例](cases.md#erye199-144) · [原阻塞与证据](results-plan-postponed-production-20261208-115924.md#erye199-144)
+
+<a id="erye199-035-044-046-056-testhub-current-20261208"></a>
+
+2026-12-08，按编号同步 ERYE199-035、044、046、056 的新版标题、前置条件、操作步骤和预期结果。云效「重构-2:112-1」中四条由暂缓改为已通过。四条正文与状态均已逐条回读核验。 [目标计划](https://devops.aliyun.com/testhub/plan/6ff4a9994fb67dedd3477f4f2c/case#selectedTreeIdentifier=6a6948d8fb948d5e2815239c59) · [用例库](https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case#selectedTreeIdentifier=6a6948d8fb948d5e2815239c59) · [回读记录](../../../../reports/yunxiao/ERYE199-035-044-046-056-TESTHUB-CURRENT-20261208-140720/verified.json)
+
+<a id="retest-035-044-046-056-current-production-20261208-134306"></a>
+
+2026-12-08，生产环境执行优化后的 ERYE199-035、044、046、056，结果为 4 通过。当前 141 条用例为 98 通过、30 失败、11 阻塞、0 不适用、2 待执行。 [本轮报告与截图](results-035-044-046-056-current-production-20261208-134306.md)
+
+<a id="erye199-035-044-046-056-current-functions-20261208"></a>
+
+## ERYE-199 四条用例范围修订
+
+2026-12-08，按当前编辑器功能优化 ERYE199-035、044、046、056。四条均为手工待执行。当前 141 条用例为 94 通过、30 失败、11 阻塞、0 不适用、6 待执行。
+
+| 用例 | 原设计 | 当前验收 | 历史证据 |
+| --- | --- | --- | --- |
+| ERYE199-035 | 工程 LUT 导入与可编辑 SDR 调色 | [两段 SDR 视频拼接后导出颜色保持](cases.md#erye199-035) | [原生产核验](results-plan-postponed-production-20261208-115924.md#erye199-035) |
+| ERYE199-044 | 独立音轨可编辑效果链、排序和延迟 | [立体声片段音量修改与 WAV 导出](cases.md#erye199-044) | [原生产核验](results-plan-postponed-production-20261208-115924.md#erye199-044) |
+| ERYE199-046 | 自动结构分析、保护区映射和候选替换 | [手工删减配乐并保留源 4～6 秒](cases.md#erye199-046) | [原生产核验](results-plan-postponed-production-20261208-115924.md#erye199-046) |
+| ERYE199-056 | 在线效果能力注册表和缺后端项的反馈 | [上层视频不透明度边界和刷新恢复](cases.md#erye199-056) | [原生产核验](results-plan-postponed-production-20261208-115924.md#erye199-056) |
+
+056 的历史注册表探测实现及 FWXC-596 继续关联原设计。现行四条通过页面手工执行，执行器接收这些编号时登记待执行。
+
+<a id="retest-plan-postponed-production-20261208-115924"></a>
+
+2026-12-08，生产复测云效「重构-2:112-1」中标为暂缓的 14 条 ERYE-199 用例，10 阻塞、4 不适用。当前 141 条用例为 94 通过、30 失败、11 阻塞、4 不适用、2 待执行。 [本轮报告与截图](results-plan-postponed-production-20261208-115924.md)
+
+| 用例 | 本轮结果 | 实际表现 |
+| --- | --- | --- |
+| ERYE199-035 | 不适用 | 目前仍没有工程级 .cube LUT 导入和选中片段调色入口。 |
+| ERYE199-044 | 不适用 | 仍没有独立音轨可编辑降噪、去混响、参数 EQ、变调及限幅效果链。 |
+| ERYE199-046 | 不适用 | 仍没有结构分析、至少两个音乐重组候选及可撤销原曲替换的入口。 |
+| ERYE199-056 | 不适用 | 仍没有可在线读取的可编辑效果能力注册表。 |
+| ERYE199-057 | 阻塞 | 普通保存后刷新可恢复原工程和变更。没有可用于暂停保存、重启后回查的 commandId，崩溃恢复仍阻塞。 |
+| ERYE199-059 | 阻塞 | 标签页离线时静音草稿保留，页面仍显示「已同步」。恢复网络刷新后静音也保留；未诱发可证实的保存失败或重试入口。 |
+| ERYE199-102 | 阻塞 | 译文六轨工程中可把目标译声句移到新音频轨，音量和时间保持，撤销重做可恢复。重开对照、双语空轨落点和逐句试听证据仍不齐。 |
+| ERYE199-105 | 阻塞 | 在双语工程中已分割关联的 V/B，分别操作 V、B 右段都能从10秒移到11秒，左段保持0秒。译文工程的完整复验仍缺。 双语 V 方向刷新对照通过，重开后的六类内容和字幕时码保持。 |
+| ERYE199-109 | 阻塞 | 译文和双语六轨工程均未找到同时可用的空视频轨、空音频轨，跨类型落点前置仍不具备。 |
+| ERYE199-112 | 阻塞 | 双语工程已建立 V/B 同移1秒和独立音频裁尾0.5秒。译声换轨前置未完全成立，四项累计编辑后的刷新验收暂未完成。 |
+| ERYE199-116 | 阻塞 | 双语工程已完成 18/18 个边界或 Esc 组合的操作与刷新校验。译文工程未找回完整六轨基线。 |
+| ERYE199-128 | 阻塞 | 译文和双语工程的空格播放暂停、右箭头到10.03秒、左箭头回10秒、Home回零均通过。 实际点击双语的译文输入框后复测两次，播放头停在字幕起点0.26秒，方向键只移动光标。 译文工程只有视频、字幕和配音，完整六轨覆盖仍阻塞。 |
+| ERYE199-131 | 阻塞 | 本轮重新实拖默认档的 K 吸附，实测起点 5.966666666666667 秒，未建立 6 秒基础吸附，三档及 Alt 变体暂未进入验收。 |
+| ERYE199-144 | 阻塞 | 图片坐标、尺寸、显示区间、字幕及刷新保持已核验，预览完成播放。 预览原始尺寸约为 166.4×93.6，160×90 尺寸前置仍未满足。 |
+
+<a id="erye199-037-041-testhub-current-20261208"></a>
+
+2026-12-08，按编号更新云效 ERYE199-037、038、039、041（WLAX-1011～1014）的标题、前置条件、操作步骤及预期。037 采用全片文字水印与刷新保存版本。「重构-2:112-1」中四条均由暂缓改为已通过，正文与状态逐条回读一致。 [云效用例库](https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case#selectedTreeIdentifier=6a6948d8fb948d5e2815239c59) · [目标计划](https://devops.aliyun.com/testhub/plan/6ff4a9994fb67dedd3477f4f2c/case#selectedTreeIdentifier=6a6948d8fb948d5e2815239c59) · [回读记录](../../../../reports/yunxiao/ERYE199-037-041-TESTHUB-CURRENT-20261208-115701/verified.json)
+
+<a id="retest-037-full-watermark-production-20261208-115300"></a>
+
+2026-12-08，新版 ERYE199-037 全片文字水印生产复测通过。WM037 覆盖 0～10 秒，0.5、5、9.5 秒均可见同一位置的水印，刷新后保持。原片和原声核验通过。当前 141 条为 94 通过、30 失败、11 阻塞、4 不适用、2 待执行。 [本轮报告与截图](results-037-full-watermark-production-20261208-115300.md)
+
+<a id="erye199-037-full-watermark-scope-20261208"></a>
+
+2026-12-08，ERYE199-037 改为验证全片文字水印在首、中、尾的显示和刷新保存，移除时段设置的验收。新版待执行，旧版阻塞保留于历史。 [新版用例](cases.md#erye199-037) · [旧版报告](results-037-041-current-production-20261208-114023.md#erye199-037)
+
+<a id="retest-037-041-current-production-20261208-114023"></a>
+
+2026-12-08，新版 ERYE199-037、038、039、041 生产复测 3 通过、1 阻塞。037 水印时段控件缺失，补槽确认后保留全片设置。038 素材预览隔离、039 双层点选拖动及 041 裁尾前后导出均通过。当前 141 条为 93 通过、30 失败、12 阻塞、4 不适用、2 待执行。 [本轮报告与证据](results-037-041-current-production-20261208-114023.md)
+
+<a id="erye199-037-041-current-editor-functions-20261208"></a>
+
+2026-12-08，ERYE199-037、038、039、041 已按当前编辑器功能修订，覆盖文字水印时段、媒体库预览隔离、绿幕视频叠放点选和抖动源裁尾后的两次导出。四条新版均为手工待执行。原调整层、视频示波器、可编辑抠像、稳定分析暂缓。当前 141 条为 90 通过、30 失败、11 阻塞、4 不适用、6 待执行。 [新版用例](cases.md#erye199-037) · [原范围前置核验](results-037-041-production-20261208-110449.md)
+
+<a id="retest-037-041-production-20261208-110449"></a>
+
+2026-12-08，在生产环境核验 ERYE199-037、038、039、041 的功能前置。当前编辑器缺少四条用例所需入口，均记为不适用。040 为已删除条目。已保存页面和应用回复截图。 [本轮报告](results-037-041-production-20261208-110449.md)
+
+<a id="erye199-030-033-testhub-current-20261208"></a>
+
+2026-12-08，按用例编号同步 ERYE199-030～033（WLAX-1004～1007）的新版标题、前置条件、操作步骤和预期。「重构-2:112-1」中 030、032、033 由暂缓更新为已通过，031 由暂缓更新为未通过。四条用例正文和目标计划状态均已回读。 [云效用例库](https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case#selectedTreeIdentifier=6a6948d8fb948d5e2815239c59) · [目标计划](https://devops.aliyun.com/testhub/plan/6ff4a9994fb67dedd3477f4f2c/case#selectedTreeIdentifier=6a6948d8fb948d5e2815239c59) · [回读记录](../../../../reports/yunxiao/ERYE199-030-033-TESTHUB-CURRENT-20261208-104917/verified.json)
+
+<a id="erye199-031-yunxiao-sync-20261208"></a>
+
+2026-12-08，ERYE199-031 从视频切点点「上一帧」跳过末帧，查重后在云效新建 FWXC-948。已回读复现步骤、两张嵌入截图及两份原片。030、032、033 的最新结果均为通过。 [FWXC-948](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=7552bfff24b8439efc7a061de3) · [本地缺陷记录](../../../defects/ERYE199-031-previous-frame-at-cut-production-20261208.md)
+
+<a id="retest-031-033-current-production-20261208-102616"></a>
+
+2026-12-08，新版 ERYE199-031～033 生产实测 2 条通过、1 条失败。031 从 5 秒点「上一帧」显示 A 148，源片末帧为 A 149，刷新后复现。032 同轨换序和 033 独立音频静音、刷新与恢复通过。当前 141 条为 90 通过、30 失败、11 阻塞、8 不适用、2 待执行。 [本轮报告及证据](results-031-033-current-production-20261208-102616.md)
+
+<a id="erye199-031-033-current-editor-functions-20261208"></a>
+
+2026-12-08，ERYE199-031～033 改为手工验证同轨双视频切点、视频顺序交换和独立音频交界及静音。三条新版待执行。PE08 原转场设计和生产核验归档保留。当前 141 条用例为 88 通过、29 失败、11 阻塞、8 不适用、5 待执行。 [新版用例](cases.md#erye199-031) · [原转场核验](results-030-033-production-20261204-183618.md)
+
+<a id="retest-030-033-current-production-20261208-101514"></a>
+
+2026-12-08，新版 ERYE199-030 生产复测通过。烧录 MP4 的字幕和原声核验通过，独立 SRT 的原文和时码与源字幕一致。031～033 本版本暂缓。当前 141 条为 88 通过、29 失败、11 阻塞、11 不适用、2 待执行。 [本轮报告与证据](results-030-033-current-production-20261208-101514.md)
+
+<a id="erye199-030-033-current-scope-20261208"></a>
+
+2026-12-08，ERYE199-030 调整为手工核验烧录 MP4 和独立 SRT，带样式字幕文件导出暂缓。新版 030 待执行。031～033 因可编辑转场入口缺失，本版本回归暂缓，状态为不适用。本次为用例修订。当前 141 条为 87 通过、29 失败、11 阻塞、11 不适用、3 待执行。 [现行用例](cases.md#erye199-030) · [12 月 4 日复测](results-030-033-production-20261204-183618.md)
+
+<a id="retest-030-033-production-20261204-183618"></a>
+
+2026-12-04，ERYE199-030～033 已在生产环境复测。030 烧录 MP4、独立 SRT 均通过，VTT 为纯文本，带样式字幕导出阻塞。031～033 缺少对应的可编辑转场入口，记为不适用。当前 141 条用例为 87 通过、29 失败、12 阻塞、11 不适用、2 待执行。 [复测报告与截图](results-030-033-production-20261204-183618.md)
+
+<a id="erye199-022-027-testhub-current-20261204"></a>
+
+2026-12-04，云效用例库中 ERYE199-022～027（WLAX-996～1001）已同步新版标题、前置、操作步骤和预期。根据新版生产复测结果，目标「重构-2:112-1」计划中 6 条均由暂缓更新为已通过。用例库正文及目标计划状态均已逐条回读。 [云效用例库](https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case#selectedTreeIdentifier=6a6948d8fb948d5e2815239c59) · [目标计划](https://devops.aliyun.com/testhub/plan/6ff4a9994fb67dedd3477f4f2c/case#selectedTreeIdentifier=6a6948d8fb948d5e2815239c59) · [回读记录](../../../../reports/yunxiao/ERYE199-022-027-TESTHUB-CURRENT-20261204-182829/verified.json)
+
+<a id="retest-022-027-current-production-20261204-181113"></a>
+
+2026-12-04，优化后的 ERYE199-022～027 生产复测 6 条通过。位置动画、透明叠层、视频分割、水印恢复及同源图片隔离均已核验。026 下载两份原生 MP4 并对照预览和原声。 当前 141 条用例为 87 通过、29 失败、12 阻塞、11 不适用、2 待执行。 [复测报告与截图](results-022-027-current-production-20261204-181113.md)
+
+<a id="erye199-022-027-current-editor-functions-20261204"></a>
+
+2026-12-04，ERYE199-022～027 按现有编辑器功能修订。022 核验位置动画预览与刷新保持；023 核验 PNG 透明区域；024 核验分割视频对独立图片叠层的影响；025 核验图片水印 0% 与恢复；026 核验双视频叠加前后的预览与导出；027 核验同源图片片段和水印独立编辑。旧版前置缺口及证据留在原报告。新版 6 条均为手工待执行。当前 141 条用例为 81 通过、29 失败、12 阻塞、11 不适用、8 待执行。 [新版用例](cases.md#erye199-022) · [旧版复测与截图](results-022-027-production-20261204-174919.md)
+
+<a id="retest-022-027-production-20261204-174919"></a>
+
+2026-12-04，ERYE199-022～027 已在生产环境完成前置核验，6 条不适用。022 刷新后可看到位置动画效果，关键帧拖拽入口仍缺。023～027 未建立目标蒙版、效果或可编辑图形组。 当前 141 条用例为 81 通过、29 失败、12 阻塞、17 不适用、2 待执行。 [复测报告与截图](results-022-027-production-20261204-174919.md)
+
+<a id="erye199-021-testhub-preview-20261204"></a>
+
+2026-12-04，云效 ERYE199-021（WLAX-995）已更新为「预览拖动画面、撤销与重做」。新版标题、前置条件、4 个步骤和预期均已回读。根据新版生产复测结果，「用例批量回归」和「重构-2:112-1」中的 021 均从暂缓更新为已通过。 [云效用例](https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case/712d4be92a15ea7925a5dc0b14) · [用例批量回归](https://devops.aliyun.com/testhub/plan/da591274a8987f63baa23a9100/case#selectedTreeIdentifier=6a6948d8fb948d5e2815239c59) · [重构-2:112-1](https://devops.aliyun.com/testhub/plan/6ff4a9994fb67dedd3477f4f2c/case#selectedTreeIdentifier=6a6948d8fb948d5e2815239c59) · [回读记录](../../../../reports/yunxiao/ERYE199-021-TESTHUB-PREVIEW-20261204-174503/verified.json)
+
+<a id="erye199-testhub-plan-to-plan-20261204"></a>
+
+2026-12-04，按云效源计划「用例批量回归」的 ERYE-199 执行状态同步至目标计划「重构-2:112-1」。141 条逐条回读一致。021 从待测试改为暂缓，103 从已通过改为未通过，146 从暂缓改为未通过，另有 138 条原状态已一致。目标计划为 79 已通过、31 未通过、29 暂缓、2 待测试。 [源计划](https://devops.aliyun.com/testhub/plan/da591274a8987f63baa23a9100/case#selectedTreeIdentifier=6a6948d8fb948d5e2815239c59) · [目标计划](https://devops.aliyun.com/testhub/plan/6ff4a9994fb67dedd3477f4f2c/case#selectedTreeIdentifier=6a6948d8fb948d5e2815239c59) · [回读记录](../../../../reports/yunxiao/ERYE199-TESTHUB-PLAN-TO-PLAN-20261204-173047/verified.json)
+
+<a id="erye199-testhub-rebuild-2-20261204"></a>
+
+2026-12-04，已通过云效 OpenAPI 同步「重构-2:112-1」测试计划的 ERYE-199 目录。按编号匹配 141 条，已更新并回读 138 条，2 条待测试原本一致。云效为 80 已通过、29 未通过、29 暂缓、3 待测试。其中 ERYE199-021（WLAX-995）的计划正文仍为位置动画旧版，暂留待测试。本地新版生产结果为通过。 [云效 ERYE-199 目录](https://devops.aliyun.com/testhub/plan/6ff4a9994fb67dedd3477f4f2c/case#selectedTreeIdentifier=6a6948d8fb948d5e2815239c59) · [回读记录](../../../../reports/yunxiao/TESTHUB-PLAN-STATUS-20261204-172154/verified.json)
+
+<a id="retest-021-preview-position-production-20261204-171013"></a>
+
+2026-12-04，ERYE199-021 新版生产复测通过。预览画面在 2、5、8 秒均右移画布宽度的 25%。一次撤销恢复居中，一次重做恢复右移。刷新重开同一工程后仍右移 25%，原视频保持单片段 0～10 秒、1 倍速，预览播放检测到素材原声。 当前 141 条用例为 81 通过、29 失败、12 阻塞、17 不适用、2 待执行。 [复测报告与截图](results-021-preview-position-production-20261204-171013.md)
+
+<a id="erye199-021-preview-position-history-20261204"></a>
+
+2026-12-04，ERYE199-021 改为在编辑器预览区水平拖动视频画面，核对静态位置、撤销重做及刷新保持，同时复核时间范围和内嵌原声。新版手工待执行。 现行 141 条用例为 80 通过、29 失败、12 阻塞、17 不适用、3 待执行。 [新版用例](cases.md#erye199-021) · [旧版复测与截图](results-021-rerun-production-20261204-170120.md) · [旧版设计](remote-design-history-before-merge-20261125.md#erye199-021-current-v2)
+
+<a id="retest-021-production-20261204-170120"></a>
+
+2026-12-04，ERYE199-021 生产复测为不适用。生产环境选中视频片段后，未发现位置动画或可编辑关键帧入口。应用明确提示当前版本没有独立的位置动画开关。确认保留原工程后，视频位置、0～10 秒范围和内嵌原声均保持。启用位置动画、添加或修改关键帧、关闭通道及撤销恢复均未执行。 [复测报告与截图](results-021-rerun-production-20261204-170120.md)
+
+<a id="retest-018-trim-boundary-production-20261204-163514"></a>
+
+2026-12-04，ERYE199-018 新版生产复测通过。视频及内嵌原声先裁到 6 秒，再恢复至 10 秒；尝试拖至 11 秒后仍止于原片的 10 秒。独立音频始终为 0～12 秒。刷新重开后，9 秒有视频、原声和独立音频，11 秒只检测到独立音频。 当前 141 条用例为 80 通过、29 失败、12 阻塞、18 不适用、2 待执行。 [复测报告与截图](results-018-trim-boundary-production-20261204-163514.md)
+
+<a id="erye199-018-source-duration-boundary-20261204"></a>
+
+2026-12-04，ERYE199-018 改为手工验证视频裁尾恢复及源时长上限。核对视频与原声可恢复至 10 秒，尝试拖至 11 秒后仍止于 10 秒，独立音频保持 12 秒并在刷新后可播放。新版待执行。 现行 141 条用例为 79 通过、29 失败、12 阻塞、18 不适用、3 待执行。 [新版用例](cases.md#erye199-018) · [原子序列复测记录](results-018-rerun-production-20261204-161923.md)
+
+<a id="retest-018-production-20261204-161923"></a>
+
+2026-12-04，ERYE199-018 生产复测为不适用。应用明确提示当前生产版本暂不支持创建真实子序列、父级引用和嵌套编辑入口。结束请求后核对原工程，视频和原声均保持。因固定源范围的父实例无法建立，未执行父时长、越界、循环引用及深度大于 8 的验证。 [复测报告与截图](results-018-rerun-production-20261204-161923.md)
+
+<a id="retest-017-production-20261204-151833"></a>
+
+2026-12-04，ERYE199-017 生产复测通过。A 及内嵌原声裁尾至 3 秒。B 及内嵌原声均保留 5～10 秒，源范围仍为 0～5 秒，3～5 秒保留空隙。刷新重开后，在 2 秒和 7 秒均看到源 2 秒画面并检测到原声，4 秒无画面和原声。 当前 141 条用例为 79 通过、29 失败、12 阻塞、19 不适用、2 待执行。 [复测报告与截图](results-017-rerun-production-20261204-151833.md)
+
+<a id="retest-016-cut-paste-production-20261204-150439"></a>
+
+2026-12-04，ERYE199-016 新版生产复测失败。剪切通过。粘贴后 V2 画面位于 5～15 秒，字幕 A 位于 6～8 秒，字幕 B 位于 11～13 秒，V1 和图片保持 0～5 秒。V2 内嵌原声丢失，刷新重开后 7 秒和 12 秒仍未检测到 V2 原声，V1 对照音正常。 当前 141 条用例为 78 通过、30 失败、12 阻塞、19 不适用、2 待执行。 [复测报告与失败截图](results-016-cut-paste-production-20261204-150439.md)
+
+<a id="erye199-016-cross-track-cut-paste-20261204"></a>
+
+2026-12-04，ERYE199-016 改为手工验证跨轨剪切并粘贴视频和字幕。核对原声和字幕随选区移到目标时码，未选视频和图片保持原位，刷新复核。新版待执行。 现行 141 条用例为 78 通过、29 失败、12 阻塞、19 不适用、3 待执行。 [新版用例](cases.md#erye199-016) · [原子序列复测记录](results-016-rerun-production-20261204-145451.md)
+
+<a id="retest-016-production-20261204-145451"></a>
+
+2026-12-04，ERYE199-016 生产复测为不适用。生产环境仍未提供创建可编辑子序列及父序列引用的入口，应用明确提示当前版本不支持。确认保留原工程后，视频、内嵌原声、两条字幕和未选中的图片均保持，父实例回放、进入子序列和返回步骤未执行。 [复测报告与截图](results-016-rerun-production-20261204-145451.md)
+
+<a id="retest-014-cross-track-production-20261204-144108"></a>
+
+2026-12-04，ERYE199-014 新版生产复测通过。一次 Delete 只删除视频首段和音频首段。未选中的视频 4～10 秒、音频 2～5 秒保留原轨、原时码和源范围。一次撤销恢复四段，刷新重开后保持，1 秒和 4.5 秒均有对应画面和独立音频输出。 当前 141 条用例为 78 通过、29 失败、12 阻塞、20 不适用、2 待执行。 [复测报告与截图](results-014-cross-track-production-20261204-144108.md)
+
+<a id="erye199-014-cross-track-delete-20261204"></a>
+
+2026-12-04，ERYE199-014 改为手工验证跨轨多选删除与撤销。删除后核对同轨未选片段保留，一次撤销恢复两段，刷新后复核。新版待执行。 现行 141 条用例为 77 通过、29 失败、12 阻塞、20 不适用、3 待执行。 [新版用例](cases.md#erye199-014) · [原轨道编辑锁复测记录](results-014-rerun-production-20261204-142915.md)
+
+<a id="retest-014-production-20261204-142915"></a>
+
+2026-12-04，ERYE199-014 生产复测为不适用。生产环境的轨头和视频片段右键均未提供编辑锁入口。应用明确提示当前版本不支持视频轨道编辑锁。选择保持工程原样后，视频和音频片段均保持。由于无法建立锁定前置，批量移动、删除及解锁步骤未执行。 [复测报告与截图](results-014-rerun-production-20261204-142915.md)
+
+<a id="retest-010-production-20261204-142249"></a>
+
+2026-12-04，ERYE199-010 按当前占用轨规则复测通过。把 B 拖入原视频轨 5 秒处后，应用新建视频轨，B 位于 5～15 秒，A 原轨和 0～10 秒源范围完整保留。刷新重开后结果一致。 [复测报告与截图](results-010-rerun-production-20261204-142249.md)
+
+<a id="retest-008-production-20261204-140702"></a>
+
+2026-12-04，ERYE199-008 生产复测通过。三种素材共 3 通过、0 失败、0 阻塞。 [复测报告与证据](results-008-rerun-production-20261204-140702.md)
+
+<a id="retest-146-production-20261204-111048"></a>
+
+2026-12-04，ERYE199-146 生产复测阻塞。译文和双语共 0 通过、0 失败、2 阻塞。 [复测报告与证据](results-146-rerun-production-20261204-111048.md)
+
+<a id="retest-084-production-20261204-102337"></a>
+
+2026-12-04，ERYE199-084（WLAX-973）生产复测失败。生产环境复测 8 个卡片变体，6 通过、2 失败、0 阻塞、0 不适用。 [复测报告与截图](results-084-rerun-production-20261204-102337.md)
+
+<a id="retest-053-production-20261204"></a>
+
+2026-12-04，ERYE199-053 生产复测通过。空 SRT 页面提示「字幕文件没有可导入的内容。」，刷新后保持本分支操作前的轨道状态。非法时码 SRT 页面提示「Subtitle block has no timing」，刷新后保持本分支操作前的轨道状态。原 A/B 字幕、时码、预览样式、视频及原声保持。后续将 A 改为 RECOVER053，刷新后保存成功，B 保持。 [本轮报告与截图](results-053-rerun-production-20261204-101439.md)
+
+<a id="blocked-rerun-20261203-201929"></a>
+
+2026-12-03，生产复测 21 条阻塞用例，5 通过、3 失败、13 阻塞、0 不适用、0 待执行。现行 141 条用例为 74 通过、30 失败、13 阻塞、21 不适用、3 待执行。 [复测报告及证据](results-blocked-rerun-production-20261203-201929.md)
+
+<a id="failed-rerun-20261203-193628"></a>
+
+2026-12-03，生产复测 ERYE-199 当前失败的 28 条用例，27 失败。本轮阻塞保留此前确认为失败的结论。现行 141 条用例为 69 通过、27 失败、21 阻塞、21 不适用、3 待执行。 [复测报告与证据](results-failed-rerun-production-20261203-193628.md)
+
+<a id="failed-rerun-20261203-185809"></a>
+
+2026-12-03，生产复测 ERYE-199 当前失败的 28 条用例，1 通过、27 失败。本轮阻塞保留此前确认为失败的结论。现行 141 条用例为 69 通过、27 失败、21 阻塞、21 不适用、3 待执行。 [复测报告与证据](results-failed-rerun-production-20261203-185809.md)
+
+<a id="retest-137-fwxc-783-production-20261203"></a>
+
+2026-12-03，ERYE199-137（FWXC-783）生产复测通过。一次全选删除后时间轴清空，刷新后仍为空。Ctrl+A 实际选中 25 个对象，其中 7 个是灰显原文字幕片段。撤销恢复原对象，重做还原删除结果。素材库保留，独立 D 可以重新加入。 [本轮报告与截图](results-137-rerun-production-20261203.md)
+
+<a id="retest-083-production-20261202"></a>
+
+2026-12-02，ERYE199-083 生产复测失败。8 个变体，6 通过、2 失败、0 阻塞。T1、T2 切点 10 秒位于 0～20 秒片段内，点击分割后视频和 BGM 仍各一段。页面提示「片段超出原素材时长」。 [本轮报告与截图](results-083-rerun-production-20261202.md)
+
+<a id="retest-053-production-20261202"></a>
+
+2026-12-02，ERYE199-053 生产复测失败。空 SRT 页面没有显示明确的拒绝或无有效字幕提示，刷新后仍显示额外的空字幕轨。非法时码 SRT 页面提示「Subtitle block has no timing」，刷新后原轨道保持。原 A/B 字幕、时码、预览样式、视频及原声保持。后续将 A 改为 RECOVER053，刷新后保存成功，B 保持。 [本轮报告与截图](results-053-rerun-production-20261202.md)
+
+<a id="rerun-29-production-20261201-214354"></a>
+
+2026-12-01，指定 29 条生产复测记录 10 通过、19 失败、0 阻塞。现行 141 条用例为 68 通过、28 失败、21 阻塞、21 不适用、3 待复核或补跑。 [本轮明细与证据](results-29-rerun-production-20261201-214354.md)
+
+<!-- ERYE199-045-SINGLE-RERUN-20261201 -->
+2026-12-01，ERYE199-045 生产复测通过。中段配乐通过鼠标拖动从 50% 降到 15%，刷新后保留 50%／15%／50%；恢复中段 50% 后再次刷新，三段均为 50%。对白保持 100%，视频及音频的来源和时码一致。对照 WAV 证实只有中段音乐减弱，恢复后回到原水平。现行 141 条用例为 63 通过、33 失败、21 阻塞、21 不适用、3 待复核或补跑。 [本轮报告与证据](results-045-rerun-production-20261201.md)
+<!-- /ERYE199-045-SINGLE-RERUN-20261201 -->
+
+<!-- ERYE199-042-SINGLE-RERUN-20261201 -->
+2026-12-01，ERYE199-042 生产复测通过。实际拖动对白为 58% → 0% → 58%，音乐为 30% → 15% → 30%。刷新分别保留对白／音乐 58%／15% 和 58%／30%，视频与音频片段源、起止及时间位置保持。对照 WAV 证实对白 0% 时仅剩音乐，音乐 15% 的信号幅度约为 30% 时的一半。现行 141 条用例为 62 通过、34 失败、21 阻塞、21 不适用、3 待复核或补跑。 [本轮报告与证据](results-042-rerun-production-20261201.md)
+<!-- /ERYE199-042-SINGLE-RERUN-20261201 -->
+
+<!-- ERYE199-075-SINGLE-RERUN-20261201 -->
+2026-12-01，ERYE199-075 生产结果复核为通过。高光成片 30.144 秒，比目标长 0.144 秒，符合 29.8～30.2 秒的验收范围。两段画面和原声均对应原片，接缝可播放，返回后仍能进入同一工程。现行 141 条用例为 61 通过、35 失败、21 阻塞、21 不适用、3 待复核或补跑。 [本轮报告与截图](results-075-rerun-production-20261201.md)
+<!-- /ERYE199-075-SINGLE-RERUN-20261201 -->
+
+<!-- ERYE199-043-SINGLE-RERUN-20261201 -->
+2026-12-01，ERYE199-043 经用户确认复核为通过。单声道导出 48 kHz，立体声保留 44.1 kHz 且左右声道正确，六声道明确提示混音能力限制。已更新 043 的前置、步骤及采样率验收。现行 141 条用例为 60 通过、36 失败、21 阻塞、21 不适用、3 待复核或补跑。 [本轮报告与截图](results-043-rerun-production-20261201.md)
+<!-- /ERYE199-043-SINGLE-RERUN-20261201 -->
+
+<a id="retest-29-production-20261201"></a>
+
+2026-12-01，指定 29 条生产复测记录 1 通过、25 失败、3 阻塞。本轮阻塞的用例单独记录复测尝试，保留已有确定结论。现行 141 条用例为 59 通过、37 失败、21 阻塞、21 不适用、3 待复核或补跑。 [本轮明细与证据](results-29-retest-production-20261201.md)
+
+<a id="retest-078-082-20261201"></a>
+
+2026-12-01，按用户确认，SRT 结果提供字幕下载。ERYE199-078 从会话工程列表切换两轮字幕工程，并从配音成片打开第三轮。刷新前后 6 次核验均通过，078 更正为通过。082 的配音编辑器四轨偏差仍记失败。 当前 141 条用例为 58 通过、38 失败、21 阻塞、21 不适用、3 待复核或补跑。[报告与证据](results-078-082-history-production-20261201.md)
+
+<a id="retest-064-20261201"></a>
+
+2026-12-01，ERYE199-064 生产复测通过。媒体→项目显示本轮上传原片，面板切换期间播放头和预览保持在 2 秒，返回后字幕 A/B 的文字、时码与轨道保持。 064 复测后的 141 条用例为 57 通过、39 失败、21 阻塞、21 不适用、3 待复核或补跑。[本轮复测与证据](results-064-media-project-production-20261201.md)
+
+<a id="retest-051-20261201"></a>
+
+2026-12-01，ERYE199-051 生产复测通过。新项目及同项目内第二个无视频工程的会话均显示并可点击「选择媒体」。选入 MP4 后入口隐藏，刷新仍打开各自的工程。上轮观察到的空会话误载同项目其他会话视频，本轮未复现。 051 复测后的 141 条用例为 56 通过、40 失败、21 阻塞、21 不适用、3 待复核或补跑。[本轮复测及证据](results-051-entry-production-20261201.md)
+
+<a id="retest-069-070-20261201"></a>
+
+2026-12-01，069、070 生产复测均通过。069 为原文字幕轨＋视频轨，070 为译文字幕轨＋视频轨，两条均保留内嵌英文原声，返回重开及刷新后保持。 069、070 复测后的台账共 141 条，55 通过、41 失败、21 阻塞、21 不适用、3 待复核或补跑。[本轮复测与证据](results-069-070-embedded-production-20261201.md)
+
+<a id="embedded-source-audio-20261201"></a>
+
+2026-12-01，按确认后的轨道口径复核生产证据。仅翻译配音自动分离视频和 BGM，其他卡片的有声视频保留内嵌音频。069、070 的双轨结构在复测前已符合预期。084、095、098 的独立音轨前置阻塞解除，仍有新版步骤待补。078 的独立结果入口和历史路由、082 的配音缺轨仍失败。 本次只复核既有证据。本次生产复测前的台账为 53 通过、41 失败、21 阻塞、21 不适用、5 待复核或补跑。010 沿用上次已有结论的失败记录，在 11 月 30 日批次中暂缓。
+
+- 084 待补非配音卡片的视频平移及内嵌原声跟随。
+- 095 的四种配音组合已核对独立原声分割、撤销重做及重开，待核对切点试听及启用状态恢复。098 的四种配音组合已核对换轨及保存重开，待试听对应英文原声。
+- FWXC-830 已于 15:24 在云效更新为「不是问题」，并回读核验。[FWXC-830](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=e24fd9d8b390abc3265d862ea1)
+
+同日已修订 011、015、017 的普通视频基线及脚本。011 和 017 去掉独立原声前置，待按新版执行。015 改用 11 月 30 日现场已观察到的视频原声控件，新脚本待实跑。原生产结论和证据沿用该批记录。
+
+[现行用例](cases.md#erye199-card-multitrack) · [11 月 30 日证据](results-full-production-20261130-11-27-10.md)
+
+<!-- ERYE199-FULL-PROD-20261130-11-27-10 -->
+2026-11-30，ERYE-199 生产全量测试当日记录 53 通过、42 失败、24 阻塞、21 不适用、1 待执行。待执行含 0 条已提交或准备中的用例。 [本轮报告与截图](results-full-production-20261130-11-27-10.md)
+<!-- /ERYE199-FULL-PROD-20261130-11-27-10 -->
+
+<!-- ERYE199-FAILURES30-RETEST-20261126-120154 -->
+2026-11-26，生产失败30条复测 5 通过、25 失败、0 阻塞、0 待完成。010 暂缓。台账仍为 141 条，94 通过、26 失败、0 阻塞、21 不适用。 [复测报告与截图](results-failed30-retest-production-20261126-120154.md)
+<!-- /ERYE199-FAILURES30-RETEST-20261126-120154 -->
+
 2026-12-08 14 点，FWXC-847 在生产 Chrome 新会话通过 TXT 字幕导出，TXT 和 SRT 下载后均核对到 8 组双语字幕，云效已回读「✅AI通过」。当前格式为单选，历史同批提交未覆盖。 [本轮证据](../../../defects/fixed-monitor-20261208-140040.md#fwxc-847--erye199-030)
 
 <!-- FWXC-780-PROD-20261203 -->
@@ -91,6 +500,14 @@
 <!-- ERYE199-012-116-PROD-20261126 -->
 2026-11-26，按当前页面能力修订并生产复测 ERYE199-012、116。012 通过，116 通过（36/36 个有效组合通过），126 保留阻塞。合并本次结果后，120 条生产批次为 89 通过、30 失败、1 阻塞，另有 22 条版本暂缓。 [复测报告与核验数据](results-012-116-current-production-20261126.md)
 <!-- /ERYE199-012-116-PROD-20261126 -->
+
+<!-- ERYE199-NATIVE-PROD-YUNXIAO-20261126 -->
+2026-11-26，ERYE-199 生产本轮 30 条失败归并为 20 个问题。云效新建 15 条，5 条已有工单补充复现评论及截图。41 张截图上传、嵌入及回读通过。实测仍为 87 通过、30 失败、3 阻塞，另 22 条版本暂缓。 [云效缺陷、用例与截图对应表](defects-native-production-20261126.md)
+<!-- /ERYE199-NATIVE-PROD-YUNXIAO-20261126 -->
+
+<!-- ERYE199-NATIVE-PROD-20261125 -->
+11-25 启动的 ERYE-199 生产测试，于 2026-11-26 04:20 更新。本轮范围 120 条，已记录 120 条（87 通过、30 失败、3 阻塞），待执行 0 条。另有 22 条按版本范围暂缓。 [本轮逐条结果与证据](results-native-production-20261125.md)
+<!-- /ERYE199-NATIVE-PROD-20261125 -->
 
 <!-- ERYE199-051-V4-CORRECTION-20261123 -->
 2026-11-23：ERYE199-051 v4 创建前的入口预期修正为「选择媒体」。原生产证据覆盖空态显示、选取媒体建成工程及刷新后入口不再显示，按新版预期复核为 Passed。当前 142 条有效用例为 47 Passed、20 Failed、1 Blocked、21 Not Applicable、53 Not Run。 [复核记录](revision-051-select-media-20261123.md)
@@ -216,42 +633,42 @@ ERYE199-017 → [FWXC-590](https://devops.aliyun.com/projex/project/1e401ac99539
 | ERYE199-007 | AUTO | Passed | 同一新工程选中第二视频片段并打开媒体，重开后第二片段选择和媒体面板均恢复；原状态丢失未复现。；[最新截图](results-failed-ten-rerun-production-20261116.md#erye199-007)；云效FWXC-485关联保持 |
 | ERYE199-008 | AUTO | Passed | 按2026-11-18 v2口径，三类素材登记与放入分离、对应轨道放入及撤销放入通过；基于2026-11-16既有证据校正，未重跑。素材登记阶段撤销可用性不作判定；FWXC-486已撤回为不是问题。；[校正依据](revision-008-registration-scope-20261118.md) |
 | ERYE199-009 | AUTO | Passed | 同源两实例效果隔离且刷新保持 |
-| ERYE199-010 | AUTO | Failed | B拖到原视频轨5秒仍新增第二视频轨，A保留0～10秒、B位于新轨5～15秒，未同轨覆盖。；[最新截图](results-failed-ten-rerun-production-20261116.md#erye199-010)；云效FWXC-487关联保持 |
+| ERYE199-010 | AUTO | Passed | 按当前占用规则，B 拖入原轨 5 秒处后新建视频轨，A 原轨 0～10 秒、B 新轨 5～15 秒，刷新后保持。[最新复测与截图](results-010-rerun-production-20261204-142249.md) · [旧覆盖规则复测](results-failed-ten-rerun-production-20261116.md#erye199-010) · 历史关联 FWXC-487 |
 | ERYE199-011 | AUTO | Passed | A及已有关联原声从0～10移至2～12秒；M源0～2秒/时间线8～10秒/30%不变，空档与原片映射、实际播放和刷新正确。；[步骤/原图](results-nine-v2-production-20261116.md#erye199-011) |
 | ERYE199-012 | AUTO | Passed | B移到7～12秒，6秒预览为空。删除A并刷新后，B仍为7～12秒，来源和源范围保持。 [复测报告](results-012-116-current-production-20261126.md#erye199-012)；云效FWXC-491关联保持 |
 | ERYE199-013 | AUTO | Passed | 视频/关联原声0.5倍速20秒，Fixed A1～3秒和Fixed B6～8秒未拉伸；2/7秒字幕及源画面正确、4/14秒空字幕，刷新保持。；[步骤/原图](results-nine-v2-production-20261116.md#erye199-013) |
-| ERYE199-014 | PLAN | Not Applicable | 没有真实轨道编辑锁，隐藏/静音不构成编辑锁。[最新定义](revision-na31-current-capabilities-20261116.md)；[云效FWXC-595](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=da802459f8a291e0c713adde60) |
+| ERYE199-014 | PLAN | Passed | 一次 Delete 只删除视频首段和音频首段。未选中的视频 4～10 秒、音频 2～5 秒保留原轨、原时码和源范围。一次撤销恢复四段，刷新重开后保持，1 秒和 4.5 秒均有对应画面和独立音频输出。 [本轮报告与截图](results-014-cross-track-production-20261204-144108.md) · [新版用例](cases.md#erye199-014) |
 | ERYE199-015 | AUTO | Passed | 015 v2 Passed：点击时间轨前方图标，隐藏/显示画面、原声静音/启用均正确；隐藏静音及恢复后刷新保持；片段、原片引用和源范围未删除或串改。不包含solo、导出隔离。 |
-| ERYE199-016 | PLAN | Not Applicable | 没有真实可编辑子序列及父实例入口，不能用普通新工程或成片替代。[最新定义](revision-na31-current-capabilities-20261116.md) |
-| ERYE199-017 | AUTO | Failed | 仅裁短A后，B和关联原声B被自动从5秒移到3秒，3～5秒空隙被闭合；4秒已播放B源1秒，7秒为B源4秒，刷新后仍错误。A/B源引用未串换，失败点是B被连带移动。；[步骤/原图](results-nine-v2-production-20261116.md#erye199-017)；[云效FWXC-590](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=df4df4dc44a01c0fa27b75c627) |
-| ERYE199-018 | PLAN | Not Applicable | 真实子序列及嵌套引用前置缺失，参数校验错误不能替代真实引用验证。[最新定义](revision-na31-current-capabilities-20261116.md) |
-| ERYE199-019 | AUTO | Passed | 019 v2 Passed：中心(400,200)、等比缩放60%、旋转15度、不透明度50%生效并刷新保持；A原片引用/源范围/速度、背景B及两条原声均未串改。未实现属性已移出当前步骤。 2026-11-30，FWXC-770 复测前景四项生效并刷新保持，背景和两个视频轨原声开关保持。 [复测报告](../../../defects/FWXC-770-ego-production-retest-20261130.md) |
+| ERYE199-016 | PLAN | Failed | 剪切通过。粘贴后 V2 画面位于 5～15 秒，字幕 A 位于 6～8 秒，字幕 B 位于 11～13 秒，V1 和图片保持 0～5 秒。V2 内嵌原声丢失，刷新重开后 7 秒和 12 秒仍未检测到 V2 原声，V1 对照音正常。 [最新复测与失败截图](results-016-cut-paste-production-20261204-150439.md) · [新版用例](cases.md#erye199-016) · [云效缺陷 FWXC-940](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=214c448f6c7ea6abe1f148d1b8) |
+| ERYE199-017 | AUTO | Passed | A 及内嵌原声裁尾至 3 秒。B 及内嵌原声均保留 5～10 秒，源范围仍为 0～5 秒，3～5 秒保留空隙。刷新重开后，在 2 秒和 7 秒均看到源 2 秒画面并检测到原声，4 秒无画面和原声。 [本轮复测与截图](results-017-rerun-production-20261204-151833.md) · [差异历史](results-nine-v2-production-20261116.md#erye199-017) |
+| ERYE199-018 | PLAN | Passed | 视频及内嵌原声先裁到 6 秒，再恢复至 10 秒；尝试拖至 11 秒后仍止于原片的 10 秒。独立音频始终为 0～12 秒。刷新重开后，9 秒有视频、原声和独立音频，11 秒只检测到独立音频。 [本轮报告与截图](results-018-trim-boundary-production-20261204-163514.md) · [新版用例](cases.md#erye199-018) · [WLAX-992 已通过](https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case/3b998be3f0aaa419f2d979ef4c) |
+| ERYE199-019 | AUTO | Passed | 019 v2 Passed：中心(400,200)、等比缩放60%、旋转15度、不透明度50%生效并刷新保持；A原片引用/源范围/速度、背景B及两条原声均未串改。未实现属性已移出当前步骤。 |
 | ERYE199-020 | AUTO | Passed | 播放头5秒提交静态50%后，1/5/9秒均同一作用范围，跨4～6秒无额外动画；源/背景/原声未改、刷新保持。；[步骤/原图](results-nine-v2-production-20261116.md#erye199-020) |
-| ERYE199-021 | PLAN | Not Applicable | 没有位置动画开关及真实关键帧，不能把静态设置当通道。[最新定义](revision-na31-current-capabilities-20261116.md) |
-| ERYE199-022 | PLAN | Not Applicable | 依赖真实关键帧和源绑定时间轴，当前不能建立目标对象。[最新定义](revision-na31-current-capabilities-20261116.md) |
-| ERYE199-023 | PLAN | Not Applicable | 没有工程内可编辑视频蒙版，视频批注/图片/裁剪不等同蒙版。[最新定义](revision-na31-current-capabilities-20261116.md) |
-| ERYE199-024 | PLAN | Not Applicable | 依赖023的真实路径蒙版与路径关键帧。[最新定义](revision-na31-current-capabilities-20261116.md) |
-| ERYE199-025 | PLAN | Not Applicable | 没有可编辑效果栈及效果实例，不以字幕样式或水印代替。[最新定义](revision-na31-current-capabilities-20261116.md) |
-| ERYE199-026 | PLAN | Not Applicable | 依赖025中两个真实可排序效果，普通轨道顺序不是效果栈顺序。[最新定义](revision-na31-current-capabilities-20261116.md) |
-| ERYE199-027 | PLAN | Not Applicable | 没有独立Graphic组、组内元素及模板保存；水印不是Graphic组。[最新定义](revision-na31-current-capabilities-20261116.md) |
+| ERYE199-021 | PLAN | Passed | 预览画面在 2、5、8 秒均右移画布宽度的 25%。一次撤销恢复居中，一次重做恢复右移。刷新重开同一工程后仍右移 25%，原视频保持单片段 0～10 秒、1 倍速，预览播放检测到素材原声。 [本轮报告与截图](results-021-preview-position-production-20261204-171013.md) · [新版用例](cases.md#erye199-021) · [WLAX-995 已通过](https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case/712d4be92a15ea7925a5dc0b14) |
+| ERYE199-022 | PLAN | Passed | 1、5、8 秒的左侧背景约为画布宽度的 0%、9%、16%。刷新后结果一致，播放抽样检出原声，片段保持 0～10 秒和 1 倍速。 [本轮报告与截图](results-022-027-current-production-20261204-181113.md) · [用例](cases.md#erye199-022) |
+| ERYE199-023 | PLAN | Passed | 叠加时左侧保留底片，中间为半透明蓝色且底片标记可见，右侧实色蓝遮住底片。刷新后仍只在 2～7 秒显示，原声保持。 [本轮报告与截图](results-022-027-current-production-20261204-181113.md) · [用例](cases.md#erye199-023) |
+| ERYE199-024 | PLAN | Passed | 视频在 5 秒分成 0～5 秒与 5～10 秒，右段从源 5 秒开始。切点前后均检出原声，独立 PNG 始终为一段 3～8 秒，刷新后范围和画面位置保持。 [本轮报告与截图](results-022-027-current-production-20261204-181113.md) · [用例](cases.md#erye199-024) |
+| ERYE199-025 | PLAN | Passed | 图片水印 75%→0% 后，画面中消失，素材与原宽度仍保留。刷新后仍为 0%，恢复 75% 后原图在原位置显示，文字水印 WM025 和原声保持。 [本轮报告与截图](results-022-027-current-production-20261204-181113.md) · [用例](cases.md#erye199-025) |
+| ERYE199-026 | PLAN | Passed | 两份 MP4 均为 854×480、10 秒，完整解码并检出 A 原声。A100 只显示 A，A50 同时可见 A/B 标记和混合背景，各与对应预览一致，刷新后保留 A50 和两条视频轨。 [本轮报告与截图](results-022-027-current-production-20261204-181113.md) · [用例](cases.md#erye199-026) |
+| ERYE199-027 | PLAN | Passed | 普通图片左移 25% 画布宽度，右上水印保持。水印宽度 80→120 像素后，普通图片的位置和大小保持。刷新后 1、8 秒只显示水印，5 秒两者可见，媒体库原图和原声保持。 [本轮报告与截图](results-022-027-current-production-20261204-181113.md) · [用例](cases.md#erye199-027) |
 | ERYE199-028 | PLAN | Passed | 双语Source A/译文甲、Source B/译文乙全局字号20→24→20生效并刷新保持；2/7秒匹配、4秒空档；原文/时间/原声引用及其他工程内容保持。；[本轮截图](results-current-six-v2-production-20261116.md#erye199-028) |
 | ERYE199-029 | PLAN | Failed | 混合文字/Emoji/换行及刷新可见；原生导出报错：编辑器执行数据不符合正式 v2 协议，请保留当前工程并核对服务返回。；未从结果区取得可下载MP4，文件结果未完成核验。；[最新截图](results-failed-ten-rerun-production-20261116.md#erye199-029)；云效FWXC-578关联保持 |
-| ERYE199-030 | PLAN | Failed | 原生MP4导出仍报“编辑器执行数据不符合正式 v2 协议”；组合SRT+ASS/SSA请求本轮done，真实SRT已下载，两条原文/时间与源SRT一致且无样式；未交付ASS/SSA，应用未明确说明支持情况。旧Unknown or missing editor fields本轮未复现，整例因MP4及样式字幕分支未通过。；[最新截图](results-failed-ten-rerun-production-20261116.md#erye199-030)；云效FWXC-517关联保持 |
-| ERYE199-031 | PLAN | Not Applicable | 没有工程内可编辑转场对象，普通切点或渐入渐出不替代转场。[最新定义](revision-na31-current-capabilities-20261116.md) |
-| ERYE199-032 | PLAN | Not Applicable | 依赖031真实转场，当前无法建立余量不足的有效提交。[最新定义](revision-na31-current-capabilities-20261116.md) |
-| ERYE199-033 | PLAN | Not Applicable | 没有恒定增益/恒定功率/指数的工程音频转场对象。[最新定义](revision-na31-current-capabilities-20261116.md) |
+| ERYE199-030 | PLAN | Passed | 下载的烧录 MP4 可完整解码，854×480，10 秒。2 秒为 Export Caption A，7 秒为 Export Caption B，两处白字黑描边及位置与预览一致，4 秒无字幕，并保留原片 733 Hz 测试音。独立导出交付一个 SRT，两条纯文本及各自时码与源字幕一致。 [本轮报告与证据](results-030-033-current-production-20261208-101514.md#erye199-030) · FWXC-517 |
+| ERYE199-031 | PLAN | Failed | 暂停在 5 秒点击「上一帧」，两次都显示 A 148。素材共 150 帧且从 0 编号，末帧为 A 149。直接将播放进度定位到 4.97 秒可显示 A 149。5 秒显示 B 000，下一帧显示 B 001。播放抽样中的画面和原声按 A→B 切换。 [本轮报告及证据](results-031-033-current-production-20261208-102616.md#erye199-031) · [云效缺陷 FWXC-948](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=7552bfff24b8439efc7a061de3) |
+| ERYE199-032 | PLAN | Passed | 三次同轨拖动后，B 为 0～5 秒、A 为 5～10 秒，两段均使用完整源文件、1 倍速。4.5 秒和 5.5 秒分别为 B、A 的画面及原声，刷新后换序保持，总时长为 10 秒。 [本轮报告及证据](results-031-033-current-production-20261208-102616.md#erye199-032) |
+| ERYE199-033 | PLAN | Passed | 两段独立音频基线均为 50%。B 调至 0% 后，A 仍为 50%，B 区间的抽样播放为静音，视频画面可见。刷新后音量保持 50%／0%，将 B 恢复至 50% 后，两段声音在 5 秒切点前后依次播放。 [本轮报告及证据](results-031-033-current-production-20261208-102616.md#erye199-033) |
 | ERYE199-034 | PLAN | Passed | 三个独立新工程分别以0.25/0.3178/4倍执行，时长40/31.466331/2.5秒；5/5/1秒对应源约1.25/1.589/4秒，相邻源帧范围内；实际播放与刷新保持，视频及关联原声同倍率、同源范围，无字幕或替代片段。；[本轮截图](results-current-six-v2-production-20261116.md#erye199-034) |
-| ERYE199-035 | PLAN | Not Applicable | 没有工程LUT及可编辑调色入口，文件级滤镜不算工程LUT。[最新定义](revision-na31-current-capabilities-20261116.md) |
+| ERYE199-035 | PLAN | Passed | 预览及刷新后 2 秒显示 A、7 秒显示 B。实际 MP4 为 10.00 秒，独立解码核对色块与灰阶，两个采样点最大通道差 0/255，5 秒切点由 A 连续切到 B，无异色帧。 [本轮报告](results-035-044-046-056-current-production-20261208-134306.md#erye199-035) |
 | ERYE199-036 | PLAN | Passed | 按需求允许的“明确拒绝HDR处理”分支通过：真实PQ/BT2020/10bit样本已登记并打开，应用明确拒绝调色/导出且解释无法保证正确转换；无输出、原工程未改。仅拒绝分支通过，不代表已支持或验证HDR→SDR转换质量。 |
-| ERYE199-037 | PLAN | Not Applicable | 没有真实调整层及可编辑曝光/模糊和效果蒙版。[最新定义](revision-na31-current-capabilities-20261116.md) |
-| ERYE199-038 | PLAN | Not Applicable | 没有视频波形/矢量示波器入口，音频波形不替代视频示波器。[最新定义](revision-na31-current-capabilities-20261116.md) |
-| ERYE199-039 | PLAN | Not Applicable | 没有工程色度抠像、alpha/三视图及边缘蒙版控制。[最新定义](revision-na31-current-capabilities-20261116.md) |
-| ERYE199-041 | PLAN | Not Applicable | 没有工程稳定器及后台分析/取消/失败保留流程。[最新定义](revision-na31-current-capabilities-20261116.md) |
+| ERYE199-037 | PLAN | Passed | 添加 WM037 后，0.5、5、9.5 秒均显示同一位置的一份文字水印，水印轨覆盖 0～10 秒。刷新重开同一工程后，启用状态、文字、位置和覆盖范围保持，原视频仍为 10 秒、1 倍速，预览可听到原声。 [本轮报告与截图](results-037-full-watermark-production-20261208-115300.md#erye199-037) |
+| ERYE199-038 | PLAN | Passed | 媒体库 B 在约 2.03 秒显示暗色 B1，约 7.97 秒显示亮色 B2，播放暂停正常。返回工程后仍暂停在 A 的 3 秒，时间线仅有 A。刷新后 B 仍可从素材库打开。 [本轮报告与证据](results-037-041-current-production-20261208-114023.md#erye199-038) |
+| ERYE199-039 | PLAN | Passed | 正确基线中，G 居中且宽高为画布的 50%。点击中央 G 和左侧露出的 B 分别选中对应轨道。G 右移约 15%，背景位置和原声保持。刷新后两轨仍为 0～8 秒，前景音量为 0%，背景音量为 100%。 [本轮报告与证据](results-037-041-current-production-20261208-114023.md#erye199-039) |
+| ERYE199-041 | PLAN | Passed | 两份同设置 MP4 均下载并完整解码，时长为 6.000 秒和 4.011 秒。两份在 3 秒的画面一致且保留原声，尾段标记仅在首份出现。刷新后工程仍裁至 4 秒。 [本轮报告与证据](results-037-041-current-production-20261208-114023.md#erye199-041) |
 | ERYE199-042 | PLAN | Passed | 对白D100→58→0→58%、音乐M30→15→30%原生拖动及刷新保存通过，双片段互不串改。实际混合预览录音核验：D/M约0.581/0.300→对白约0→0.579/0.149，额外V原声静音；源/范围/时长保持。；[本轮截图](results-current-six-v2-production-20261116.md#erye199-042) |
 | ERYE199-043 | PLAN | Passed | 按原前置单/立体声主场景通过：48kHz单声道与44.1kHz立体声在同一新工程导出为48kHz双声道AAC；实测前段L/R相关0.9999999，后段L440/R880分别保留，源引用/原采样信息保持。附加5.1仅查询、未放入时间线，端到端支持未验证，不计多声道通过。 |
-| ERYE199-044 | PLAN | Not Applicable | 没有工程音频效果链、参数EQ、半音/音分及限幅控制。[最新定义](revision-na31-current-capabilities-20261116.md) |
+| ERYE199-044 | PLAN | Passed | 两份实际 WAV 均为 5 秒双声道，左 440 Hz、右 880 Hz。音量由 100% 调到 50% 后，左右声道电平分别为原来的 50.0%、50.0%。刷新后 50%、时间范围及视频静音均保持。 [本轮报告](results-035-044-046-056-current-production-20261208-134306.md#erye199-044) |
 | ERYE199-045 | PLAN | Passed | 页面仅将M2（3～7秒）从50%调至15%，M1/M3仍50%、独立对白100%，源范围与片段边界未改；实际混音采样、刷新保持及恢复50%通过。；[步骤/原图](results-nine-v2-production-20261116.md#erye199-045) |
-| ERYE199-046 | PLAN | Not Applicable | 没有结构分析候选、保护映射与原子可撤销替换，普通拼接不算音乐重组。[最新定义](revision-na31-current-capabilities-20261116.md) |
+| ERYE199-046 | PLAN | Passed | 手工分割后删除源6～9秒并拼接，配乐为0～4、4～6、6～10秒。播放跨过两处接缝，刷新后2、5、8秒仍分别为313、509、1201 Hz，原13秒 WAV 仍在媒体库，视频及静音保持。 [本轮报告](results-035-044-046-056-current-production-20261208-134306.md#erye199-046) |
 | ERYE199-047 | PLAN | Failed | 2秒图片+A、4秒图片、7秒B、9秒仅原片及刷新预览已核对；原生导出报错：编辑器执行数据不符合正式 v2 协议，请保留当前工程并核对服务返回。；未从结果区取得可下载MP4，文件结果未完成核验。；[最新截图](results-failed-ten-rerun-production-20261116.md#erye199-047)；云效FWXC-578关联保持 |
 | ERYE199-048 | PLAN | Failed | 全屏进出及9.17秒→9.17秒位置保持，刷新后原片/10秒时间线正常；原生导出报错：编辑器执行数据不符合正式 v2 协议，请保留当前工程并核对服务返回。；未从结果区取得可下载MP4，文件结果未完成核验。；[最新截图](results-failed-ten-rerun-production-20261116.md#erye199-048)；云效FWXC-578关联保持 |
 | ERYE199-049 | PLAN | Passed | 049 v2 Passed：会话发送位置出现停止任务，已受理排队请求queued→cancelled且无产物；停止后新任务A及完成后独立提交B均完成并可下载，B后重下A内容未变；20秒/640×360/30fps/48kHz，工程未改。仅覆盖排队停止，不含渲染开始后停止或失败重试。 |
@@ -260,9 +677,9 @@ ERYE199-017 → [FWXC-590](https://devops.aliyun.com/projex/project/1e401ac99539
 | ERYE199-053 | AUTO | Failed | 空SRT登记后放入字幕轨，未给出无有效字幕提示并持久化一条bindings为空的字幕轨；非法时码SRT被“Subtitle block has no timing”正确拒绝。原A/B字幕保留，后续RECOVER053编辑和刷新通过；整例因空SRT分支Failed。；[步骤/原图](results-nine-v2-production-20261116.md#erye199-053)；[云效FWXC-591](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=cf695e0a8ad4e178279e339726)；[FWXC-772 生产拖放复测通过](../../../defects/FWXC-772-ego-production-retest-20261130.md)。 |
 | ERYE199-054 | AUTO | Passed | 补齐页面选择与真实目标后，Agent一次改位置/透明度；一次撤销恢复二者并保留手动静音，一次重做恢复；非法组合拒绝无部分写入，刷新保持。 2026-11-30，FWXC-770 复测组合保存、一次撤销/重做及150%非法组合保护通过。 [复测报告](../../../defects/FWXC-770-ego-production-retest-20261130.md) |
 | ERYE199-055 | AUTO | Passed | 一次相对降6dB后约50.12%，切面板/两次刷新/离开重开仍约50%而非重复降为25%；原片/原声/位置与源范围保持。；[步骤/原图](results-nine-v2-production-20261116.md#erye199-055) |
-| ERYE199-056 | AUTO | Not Applicable | 没有实际效果注册表读取入口，不能把源码/静态工具定义当在线能力注册表。[最新定义](revision-na31-current-capabilities-20261116.md)；[云效FWXC-596](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=5345dc4d3fcf3d04cf27456949) |
-| ERYE199-057 | AUTO | Passed | 独立测试页在真实保存请求发送前暂停，已捕获Inspector.targetCrashed及Target crashed；用户接管后授权继续，重开原工程内容/版本保持且可播放，未落库修改未重放。仅覆盖页面崩溃、未发送保存分支，未覆盖落库后回执丢失或整机崩溃。 |
-| ERYE199-059 | AUTO | Passed | 真实断网后提示执行请求结果未知并保留原始提交和静音草稿；恢复网络点击“重试原始提交”成功，刷新保持。首次脚本未识别同义提示/按钮已修正，不是产品失败；未覆盖磁盘满。 |
+| ERYE199-056 | PLAN | Passed | 上层 A 为0%时只显示下层 B，A 的 733 Hz 原声仍可听。刷新仍为0%；恢复100%并再次刷新，2秒和8秒均显示 A，两段都保持0～10秒。 [本轮报告](results-035-044-046-056-current-production-20261208-134306.md#erye199-056) · [云效FWXC-596](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=5345dc4d3fcf3d04cf27456949) | |
+| ERYE199-057 | PLAN | Passed | [关闭测试标签页后重开并继续编辑](results-057-131-optimized-production-20261208-161905.md#erye199-057) |
+| ERYE199-059 | PLAN | Passed | [短时断网后的编辑草稿与恢复](results-059-116-optimized-production-20261208-145835.md#erye199-059) |
 | ERYE199-062 | AUTO | Passed | 带烧录字幕的测试视频从收起状态重新展开，现行五入口、预览、时间轴和导出均显示，工程内容保持；按用户确认最新页面验收，不要求旧Speech布局。 |
 | ERYE199-064 | AUTO | Passed | 字幕A/B加载后正常显示；媒体→工程素材列表成功加载且无504；返回字幕仍为2秒，工程内容保持，原504未复现。；[最新截图](results-failed-ten-rerun-production-20261116.md#erye199-064)；云效FWXC-577关联保持 |
 | ERYE199-065 | AUTO | Passed | 真实播放、暂停及时间轴播放头拖动到约7秒，画面媒体时间和页面进度一致且停住；工程内容未改。 |

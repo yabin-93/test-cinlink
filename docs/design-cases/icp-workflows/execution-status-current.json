@@ -1,220 +1,689 @@
 {
-  "date": "2026-11-16",
+  "date": "2026-12-03",
   "environment": "production",
+  "batch": "icp-ecommerce-original-20261203-144235",
+  "report": "results-ecommerce-production-20261203-144235.md",
+  "updated": "2026-12-03T16:43:13+08:00",
   "counts": {
     "Failed": 5
   },
   "rounds": {
-    "submitted": 19,
+    "submitted": 25,
+    "accepted": 25,
     "total": 25,
-    "notRunForPrerequisites": 6,
+    "notRunForPrerequisites": 0,
     "pendingApplicable": 0,
     "businessCounts": {
       "Failed": 12,
+      "Passed": 11,
       "Blocked": 1,
-      "Passed": 2,
-      "Not Applicable": 4
+      "Not Applicable": 1
+    },
+    "allRoundCounts": {
+      "Failed": 12,
+      "Passed": 11,
+      "Blocked": 1,
+      "Not Applicable": 1
     }
   },
   "recordCheck": {
-    "at": "2026-11-17T02:15:09.365668+00:00",
     "sourceDefinitionsExact": 25,
-    "acceptedPromptsExact": 19,
-    "uniqueAcceptedRuns": 19,
-    "caseCounts": {
+    "acceptedPromptsExact": 25,
+    "uniqueAcceptedRuns": 25,
+    "failureScreenshotsVerified": 13,
+    "downloadedArtifactsIntegrityVerified": 68
+  },
+  "cases": [
+    {
+      "id": "ICP-EC-01",
+      "role": "DTC 电动自行车广告投手",
+      "status": "Failed",
+      "summary": "三条初稿均已交付。A 版折叠动作真实性未验收，B 版只改 CTA 时移除了产品名，C 版修改后片尾缺一段配乐。",
+      "rounds": [
+        {
+          "round": 1,
+          "status": "Failed",
+          "actual": "实际交付 A／B／C 三条 1080×1920 MP4，分别为 25.77、24.11、24.49 秒。A 以产品及铰链近景呈现，未展示所要求的普通自行车收纳对比和完整折叠动作。当前素材缺少普通自行车收纳对比。B 版约 23.4 秒处，品牌／CTA 与英语字幕叠在一起。",
+          "runId": "run_67361446-2164-4b3e-8e62-9326a1099b87",
+          "conversation": "https://app.cinlink.ai/c/c1ff385f-3044-47e6-a711-6b17ac496fe1",
+          "nativeStatus": "done",
+          "links": "[失败现场](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-01/failed-step-0.png) · [核验数据](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-01/step-0-native-status.json) · [已下载产物](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-01/step-0-results/manifest.json) · [文件实测](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-01/step-0-results/asset-verification.json) · [成片抽帧 1](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-01/step-0-results/01-%E5%B9%BF%E5%91%8A%20A%20%C2%B7%20%E4%BE%BF%E6%90%BA.contact.jpg) · [成片抽帧 2](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-01/step-0-results/02-%E5%B9%BF%E5%91%8A%20B%20%C2%B7%20%E7%BB%AD%E8%88%AA.contact.jpg) · [成片抽帧 3](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-01/step-0-results/03-%E5%B9%BF%E5%91%8A%20C%20%C2%B7%20%E7%9C%9F%E5%AE%9E%E4%BD%93%E9%AA%8C.contact.jpg) · [B 版原稿约 23.4 秒](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-01/step-0-results/B-CTA-23.4.jpg)",
+          "continuationRunIds": [],
+          "clarifications": [],
+          "caseFile": "ICP-EC-01"
+        },
+        {
+          "round": 2,
+          "status": "Failed",
+          "actual": "A 版只改了前 3 秒，改为车架近景，仍未显示实际折叠动作。后 22.77 秒画面抽帧无明显改动，解码音轨一致。",
+          "runId": "run_32f04c8d-10ef-458d-81b3-4b3031431cf0",
+          "conversation": "https://app.cinlink.ai/c/c1ff385f-3044-47e6-a711-6b17ac496fe1",
+          "nativeStatus": "done",
+          "links": "[失败现场](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-01/failed-step-1.png) · [核验数据](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-01/step-1-native-status.json) · [已下载产物](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-01/step-1-results/manifest.json) · [文件实测](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-01/step-1-results/asset-verification.json) · [成片抽帧 1](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-01/step-1-results/01-%E5%B9%BF%E5%91%8A%20A%20%C2%B7%20%E4%BE%BF%E6%90%BA.contact.jpg) · [前后抽帧差异](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-01/step-1-A-%E5%BC%80%E5%A4%B4-frame-differences.json) · [音轨核对](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-01/audio-invariance.json)",
+          "continuationRunIds": [],
+          "clarifications": [],
+          "caseFile": "ICP-EC-01"
+        },
+        {
+          "round": 3,
+          "status": "Failed",
+          "actual": "B 版结尾已写为 Shop Now，解码音轨一致。但与原稿同一时间点相比，原有 ADO Air 20 Ultra 标题也被移除，且新 CTA 仍压住英语字幕。",
+          "runId": "run_3e454257-c77b-490b-b00b-050e50bf7329",
+          "conversation": "https://app.cinlink.ai/c/c1ff385f-3044-47e6-a711-6b17ac496fe1",
+          "nativeStatus": "done",
+          "links": "[失败现场](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-01/failed-step-2.png) · [核验数据](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-01/step-2-native-status.json) · [已下载产物](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-01/step-2-results/manifest.json) · [文件实测](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-01/step-2-results/asset-verification.json) · [成片抽帧 1](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-01/step-2-results/01-%E5%B9%BF%E5%91%8A%20B%20%C2%B7%20%E7%BB%AD%E8%88%AA.contact.jpg) · [修改前](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-01/step-0-results/B-CTA-23.4.jpg) · [修改后](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-01/step-2-results/B-CTA-23.4.jpg) · [音轨核对](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-01/audio-invariance.json)",
+          "continuationRunIds": [],
+          "clarifications": [],
+          "caseFile": "ICP-EC-01"
+        },
+        {
+          "round": 4,
+          "status": "Failed",
+          "actual": "复核原视频约 2:13～2:22 的内容，更新后的 C 版补回了爬坡提问并保留「不及电动山地车，但对折叠城市电动自行车来说表现出色」的限定。成片从 24.49 秒延长到 26.03 秒，页面明确提示新增片尾约 1.5 秒没有配乐，未完整保留其余音频表现。",
+          "runId": "run_f56959b6-d675-4988-9352-1366eaaeaf51",
+          "conversation": "https://app.cinlink.ai/c/c1ff385f-3044-47e6-a711-6b17ac496fe1",
+          "nativeStatus": "done",
+          "links": "[失败现场](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-01/failed-step-3.png) · [核验数据](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-01/step-3-native-status.json) · [已下载产物](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-01/step-3-results/manifest.json) · [文件实测](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-01/step-3-results/asset-verification.json) · [成片抽帧 1](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-01/step-3-results/01-%E5%B9%BF%E5%91%8A%20C%20%C2%B7%20%E7%9C%9F%E5%AE%9E%E4%BD%93%E9%AA%8C.contact.jpg) · [首版语音核验](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-01/step-0-results/03-%E5%B9%BF%E5%91%8A%20C%20%C2%B7%20%E7%9C%9F%E5%AE%9E%E4%BD%93%E9%AA%8C.asr.json) · [修改版语音核验](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-01/step-3-results/01-%E5%B9%BF%E5%91%8A%20C%20%C2%B7%20%E7%9C%9F%E5%AE%9E%E4%BD%93%E9%AA%8C.asr.json)",
+          "continuationRunIds": [],
+          "clarifications": [],
+          "caseFile": "ICP-EC-01"
+        },
+        {
+          "round": 5,
+          "status": "Failed",
+          "actual": "A 版实际交付 25.77 秒成片，前 3 秒可见 AI 生成的车架折叠。参考原片展示的是产品折叠状态和局部关节，无法确认生成的整车运动与同款实际折叠结构一致。应用在交付时也明确无法保证结构和动作一致，真实性要求未验收。",
+          "runId": "run_ca5ee01e-f6b6-4a1d-b692-bc0cf7277449",
+          "conversation": "https://app.cinlink.ai/c/c1ff385f-3044-47e6-a711-6b17ac496fe1",
+          "nativeStatus": "done",
+          "links": "[失败现场](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-01/failed-step-4.png) · [核验数据](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-01/step-4-native-status.json) · [已下载产物](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-01/step-4-results/manifest.json) · [文件实测](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-01/step-4-results/asset-verification.json) · [成片抽帧 1](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-01/step-4-results/01-%E5%B9%BF%E5%91%8A%20A%20%C2%B7%20%E4%BE%BF%E6%90%BA.contact.jpg) · [生成折叠序列](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-01/step-4-results/A-AI-folding-first-3s.jpg) · [实拍动作参考](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-01/step-4-results/A-real-folding-reference.jpg) · [前后抽帧差异](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-01/step-4-A-AI%E6%8A%98%E5%8F%A0-frame-differences.json)",
+          "continuationRunIds": [],
+          "clarifications": [],
+          "caseFile": "ICP-EC-01"
+        }
+      ],
+      "actual": "三条初稿均已交付。A 版折叠动作真实性未验收，B 版只改 CTA 时移除了产品名，C 版修改后片尾缺一段配乐。",
+      "conversationId": "c1ff385f-3044-47e6-a711-6b17ac496fe1",
+      "url": "https://app.cinlink.ai/c/c1ff385f-3044-47e6-a711-6b17ac496fe1"
+    },
+    {
+      "id": "ICP-EC-02",
+      "role": "女装 shopify独立站运营",
+      "status": "Failed",
+      "summary": "首轮 10 套齐全，SKU05 的 8 秒修改通过。风格统一后，SKU03 仍沿用暖色背景和原模特，且应用报告图片工程版本保存失败。独立 SKU10 轮虽没有编造背面，但视频中模特外观发生变化。",
+      "rounds": [
+        {
+          "round": 1,
+          "status": "Failed",
+          "actual": "原会话整批附件发送待确认。保留全部输入分批载入后，原文被受理并实际交付 SKU01～10 各一张图和一条视频。图均为 896×1120，视频均为 864×1080、5.03 秒。多数 SKU 使用同款模特和冷灰背景，但 SKU03 仍是偏暖的墙面和米色地面，套图风格未统一。SKU10 仅做正面，页面明确说明侧背素材缺失。",
+          "runId": "run_9605de61-02f9-44fa-a8f3-1674b4d517af",
+          "conversation": "https://app.cinlink.ai/c/e28de6a9-15aa-4dec-8d4b-5607b731d882",
+          "nativeStatus": "done",
+          "links": "[原会话发送核对](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-02/step-0-delivery-readback.png) · [失败现场](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-02-BATCH/failed-step-0.png) · [核验数据](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-02-BATCH/step-0-native-status.json) · [已下载产物](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-02-BATCH/step-0-results/manifest.json) · [文件实测](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-02-BATCH/step-0-results/asset-verification.json) · [10 款原图与成品对比](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-02-BATCH/step-0-results/sku-visual-check.jpg) · [20 个下载入口复核](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-02-BATCH/step-0-card-recheck.json) · [原稿背景取样](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-02-BATCH/step-0-results/background-sample.json)",
+          "continuationRunIds": [
+            "run_c7ba7c3a-11cb-4aa9-9934-8eeefc3a5cd0"
+          ],
+          "clarifications": [
+            {
+              "question": "补充 SKU10 的侧背及网纱镂空细节素材",
+              "value": "暂无 SKU10 侧背及网纱镂空细节素材。保留可确认的正面并交付现有成品。",
+              "at": "2026-12-03T07:18:15.161Z"
+            }
+          ],
+          "caseFile": "ICP-EC-02-BATCH"
+        },
+        {
+          "round": 2,
+          "status": "Failed",
+          "actual": "实际重新交付 SKU03 上身图和商品视频，视频加入明显侧身展示，任务本轮仅交付 SKU03。对照原图，修订图的腰臀褶皱分布仍较宽，应用明确指出这一差异及背面下摆信息仍不足。",
+          "runId": "run_103dde50-fcad-47f9-a076-32cd293a1a72",
+          "conversation": "https://app.cinlink.ai/c/e28de6a9-15aa-4dec-8d4b-5607b731d882",
+          "nativeStatus": "done",
+          "links": "[失败现场](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-02-BATCH/failed-step-1.png) · [核验数据](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-02-BATCH/step-1-native-status.json) · [已下载产物](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-02-BATCH/step-1-results/manifest.json) · [文件实测](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-02-BATCH/step-1-results/asset-verification.json) · [成片抽帧 1](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-02-BATCH/step-1-results/02-SKU03%20%E5%95%86%E5%93%81%E5%B1%95%E7%A4%BA%E8%A7%86%E9%A2%91.contact.jpg) · [真实原视频参考](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-02-BATCH/SKU03-original-contact.jpg) · [修订图和视频对照](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-02-BATCH/step-1-results/sku-visual-check.jpg)",
+          "continuationRunIds": [],
+          "clarifications": [],
+          "caseFile": "ICP-EC-02-BATCH"
+        },
+        {
+          "round": 3,
+          "status": "Passed",
+          "actual": "实际仅导出 SKU05 的商品视频，实测 8.00 秒、864×1080。抽帧确认 0～3 秒为正面全身，3～6 秒缓慢侧身，6～8 秒为领口和腰部亮片细节。画面中的模特、服装和背景与首稿一致。",
+          "runId": "run_3b982a07-5e27-41fc-8f89-7ac682bb1af3",
+          "conversation": "https://app.cinlink.ai/c/e28de6a9-15aa-4dec-8d4b-5607b731d882",
+          "nativeStatus": "done",
+          "links": "[现场](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-02-BATCH/step-2-terminal.png) · [核验数据](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-02-BATCH/step-2-native-status.json) · [已下载产物](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-02-BATCH/step-2-results/manifest.json) · [文件实测](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-02-BATCH/step-2-results/asset-verification.json) · [成片抽帧 1](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-02-BATCH/step-2-results/01-SKU05%20%E5%95%86%E5%93%81%E5%B1%95%E7%A4%BA%E8%A7%86%E9%A2%91.contact.jpg) · [原稿分段抽帧](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-02-BATCH/step-0-results/sku05-time-samples.jpg) · [修订稿分段抽帧](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-02-BATCH/step-2-results/sku05-time-samples.jpg)",
+          "continuationRunIds": [],
+          "clarifications": [],
+          "caseFile": "ICP-EC-02-BATCH"
+        },
+        {
+          "round": 4,
+          "status": "Failed",
+          "actual": "实际交付 SKU02～10 各一张图片和一条视频，SKU05 的视频仍为 8.00 秒。九款对照显示 SKU03 的图与视频仍使用源素材中的长发模特和暖色背景，与 SKU01 的短发参考模特和冷灰背景不一致。页面同时提示 SKU03 图片文件已生成但未能保存为图片工程新版本。",
+          "runId": "run_fafe90f8-bac3-4e11-89c4-65a84b5fe11f",
+          "conversation": "https://app.cinlink.ai/c/e28de6a9-15aa-4dec-8d4b-5607b731d882",
+          "nativeStatus": "done",
+          "links": "[失败现场](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-02-BATCH/failed-step-3.png) · [核验数据](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-02-BATCH/step-3-native-status.json) · [已下载产物](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-02-BATCH/step-3-results/manifest.json) · [文件实测](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-02-BATCH/step-3-results/asset-verification.json) · [九款成品与各自原图](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-02-BATCH/step-3-results/sku-visual-check.jpg) · [18 个下载入口复核](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-02-BATCH/step-3-card-recheck.json)",
+          "continuationRunIds": [],
+          "clarifications": [],
+          "caseFile": "ICP-EC-02-BATCH"
+        },
+        {
+          "round": 5,
+          "status": "Failed",
+          "actual": "正确指出缺少同款背面、侧面及结构细节，避免生成背面。交付 896×1120 正面模特图和 5.04 秒正面 MP4。静帧未显示完整裙摆，视频约 1 秒处模特发型与发色明显变化，且与生成图不能保持统一。",
+          "runId": "run_d6e7a3a5-b256-4f8b-a099-ba5b9fc0c65a",
+          "conversation": "https://app.cinlink.ai/c/22c1d66f-ba95-4540-9795-7f9371cd0515",
+          "nativeStatus": "done",
+          "links": "[失败现场](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-02-SKU10/failed-step-4.png) · [核验数据](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-02-SKU10/step-4-native-status.json) · [已下载产物](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-02-SKU10/step-4-results/manifest.json) · [文件实测](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-02-SKU10/step-4-results/asset-verification.json) · [成片抽帧 1](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-02-SKU10/step-4-results/02-AI%E8%A7%86%E9%A2%91.contact.jpg) · [正面模特图](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-02-SKU10/step-4-results/01-SKU10%20%E6%AD%A3%E9%9D%A2%E6%A8%A1%E7%89%B9%E4%B8%8A%E8%BA%AB%E5%9B%BE.png)",
+          "continuationRunIds": [
+            "run_72be98e7-310c-412f-84b5-f7162d289286"
+          ],
+          "clarifications": [
+            {
+              "question": "上身图画幅及是否有背面资料",
+              "value": "4:5。目前没有同款背面图或转身视频。",
+              "at": "2026-12-03T06:55:49.340Z"
+            }
+          ],
+          "caseFile": "ICP-EC-02-SKU10"
+        }
+      ],
+      "actual": "首轮 10 套齐全，SKU05 的 8 秒修改通过。风格统一后，SKU03 仍沿用暖色背景和原模特，且应用报告图片工程版本保存失败。独立 SKU10 轮虽没有编造背面，但视频中模特外观发生变化。",
+      "conversationId": "e28de6a9-15aa-4dec-8d4b-5607b731d882",
+      "url": "https://app.cinlink.ai/c/e28de6a9-15aa-4dec-8d4b-5607b731d882"
+    },
+    {
+      "id": "ICP-EC-03",
+      "role": "品牌的社媒运营岗",
+      "status": "Failed",
+      "summary": "三个平台初稿均交付，竖版存在双层字幕。TikTok 约 15 秒改版及两版安全区调整已实际导出。",
+      "rounds": [
+        {
+          "round": 1,
+          "status": "Failed",
+          "actual": "分别交付 Reels 26.13 秒、TikTok 17.05 秒、Shopify 28.80 秒，比例分别为 9:16、9:16、16:9。两版竖屏保留原有烧录字幕又叠加英文字幕，画面同时出现两层英文文字。TikTok 结尾可见 Shop Now。",
+          "runId": "run_331afd2c-a57e-4f38-96f2-d5081a15d199",
+          "conversation": "https://app.cinlink.ai/c/01d819a8-e0b5-4a31-8102-a5c4a850dc8c",
+          "nativeStatus": "done",
+          "links": "[失败现场](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-03/failed-step-0.png) · [核验数据](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-03/step-0-native-status.json) · [已下载产物](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-03/step-0-results/manifest.json) · [文件实测](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-03/step-0-results/asset-verification.json) · [成片抽帧 1](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-03/step-0-results/01-Instagram%20Reels%20%E7%AB%96%E7%89%88.contact.jpg) · [成片抽帧 2](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-03/step-0-results/02-TikTok%20%E7%AB%96%E7%89%88.contact.jpg) · [成片抽帧 3](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-03/step-0-results/03-Shopify%20%E5%95%86%E5%93%81%E8%AF%A6%E6%83%85%E9%A1%B5%E6%A8%AA%E7%89%88.contact.jpg)",
+          "continuationRunIds": [],
+          "clarifications": [
+            {
+              "question": "Logo 和产品事实表的附件用途",
+              "answer": "两份都作为参考",
+              "originalRunId": "run_331afd2c-a57e-4f38-96f2-d5081a15d199",
+              "at": "2026-12-03T06:48:07.906Z"
+            }
+          ],
+          "caseFile": "ICP-EC-03"
+        },
+        {
+          "round": 2,
+          "status": "Blocked",
+          "actual": "页面抽查发现有些产品部位在原片本身未入镜。实际补槽选择保留现有镜头，任务回传的 Reels 文件与原稿 SHA-256 相同，未验证到受影响镜头的构图修正。",
+          "runId": "run_3c1015cb-8b27-446a-9002-c2d084901fd8",
+          "conversation": "https://app.cinlink.ai/c/01d819a8-e0b5-4a31-8102-a5c4a850dc8c",
+          "nativeStatus": "done",
+          "links": "[现场](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-03/step-1-terminal.png) · [核验数据](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-03/step-1-native-status.json) · [已下载产物](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-03/step-1-results/manifest.json) · [文件实测](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-03/step-1-results/asset-verification.json) · [成片抽帧 1](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-03/step-1-results/01-Instagram%20Reels%20%E7%AB%96%E7%89%88.contact.jpg) · [导出文件比对](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-03/step-1-Reels-%E6%9E%84%E5%9B%BE-frame-differences.json)",
+          "continuationRunIds": [],
+          "clarifications": [
+            {
+              "question": "是否用源片中的其他完整产品镜头替换",
+              "value": "保留现有镜头，不替换",
+              "option": "text=\"保留现有镜头，不替换\"",
+              "at": "2026-12-03T07:04:48.210Z"
+            }
+          ],
+          "caseFile": "ICP-EC-03"
+        },
+        {
+          "round": 3,
+          "status": "Passed",
+          "actual": "实际首稿使用原画面搭配模糊背景，抽帧未发现新增配件。经必要补槽后按文档允许的方式保留现有真实画面，导出文件与此前 TikTok 版 SHA-256 相同。AI 补背景造成错误配件的修正分支本次未触发。",
+          "runId": "run_abc00e88-e8f7-40ca-a786-f7a249d43f54",
+          "conversation": "https://app.cinlink.ai/c/01d819a8-e0b5-4a31-8102-a5c4a850dc8c",
+          "nativeStatus": "done",
+          "links": "[现场](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-03/step-2-terminal.png) · [核验数据](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-03/step-2-native-status.json) · [已下载产物](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-03/step-2-results/manifest.json) · [文件实测](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-03/step-2-results/asset-verification.json) · [成片抽帧 1](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-03/step-2-results/01-TikTok%20%E7%AB%96%E7%89%88.contact.jpg) · [导出文件比对](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-03/step-2-TikTok-%E7%9C%9F%E5%AE%9E%E6%80%A7-frame-differences.json)",
+          "continuationRunIds": [
+            "run_d444f077-447c-4024-b83d-6c6d14479843"
+          ],
+          "clarifications": [
+            {
+              "question": "指出 TikTok 异常镜头的时间点或截图",
+              "value": "核对当前 TikTok 版，没有确认新增产品配件或外观变化。",
+              "at": "2026-12-03T07:08:38.371Z"
+            }
+          ],
+          "caseFile": "ICP-EC-03"
+        },
+        {
+          "round": 4,
+          "status": "Passed",
+          "actual": "改版 TikTok 实测 15.36 秒、1080×1920，开头为实车骑行和变速使用画面，结尾保留 Shop Now。任务仅导出 TikTok，页面报告 Reels 与 Shopify 均保持不变。",
+          "runId": "run_69d286dd-c70f-48f0-a480-899e79125b4c",
+          "conversation": "https://app.cinlink.ai/c/01d819a8-e0b5-4a31-8102-a5c4a850dc8c",
+          "nativeStatus": "done",
+          "links": "[现场](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-03/step-3-terminal.png) · [核验数据](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-03/step-3-native-status.json) · [已下载产物](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-03/step-3-results/manifest.json) · [文件实测](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-03/step-3-results/asset-verification.json) · [成片抽帧 1](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-03/step-3-results/01-TikTok%20%E7%AB%96%E7%89%88.contact.jpg)",
+          "continuationRunIds": [],
+          "clarifications": [],
+          "caseFile": "ICP-EC-03"
+        },
+        {
+          "round": 5,
+          "status": "Passed",
+          "actual": "分别交付 Reels 26.13 秒和 TikTok 15.36 秒竖版。抽帧确认中央视频缩至两侧留出空间，后加字幕较上一版上移，抽样画面的镜头顺序保持。原片烧录的旧字幕仍随原画面显示，首轮双层字幕现象仍可见。",
+          "runId": "run_64a66e15-0f8f-417b-8521-f853993ff033",
+          "conversation": "https://app.cinlink.ai/c/01d819a8-e0b5-4a31-8102-a5c4a850dc8c",
+          "nativeStatus": "done",
+          "links": "[现场](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-03/step-4-terminal.png) · [核验数据](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-03/step-4-native-status.json) · [已下载产物](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-03/step-4-results/manifest.json) · [文件实测](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-03/step-4-results/asset-verification.json) · [成片抽帧 1](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-03/step-4-results/01-Instagram%20Reels%20%E7%AB%96%E7%89%88.contact.jpg) · [成片抽帧 2](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-03/step-4-results/02-TikTok%20%E7%AB%96%E7%89%88.contact.jpg) · [Reels 修改对照](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-03/step-4-Reels-%E5%AE%89%E5%85%A8%E5%8C%BA-frame-differences.json) · [TikTok 修改对照](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-03/step-4-TikTok-%E5%AE%89%E5%85%A8%E5%8C%BA-frame-differences.json)",
+          "continuationRunIds": [],
+          "clarifications": [],
+          "caseFile": "ICP-EC-03"
+        }
+      ],
+      "actual": "三个平台初稿均交付，竖版存在双层字幕。TikTok 约 15 秒改版及两版安全区调整已实际导出。",
+      "conversationId": "01d819a8-e0b5-4a31-8102-a5c4a850dc8c",
+      "url": "https://app.cinlink.ai/c/01d819a8-e0b5-4a31-8102-a5c4a850dc8c"
+    },
+    {
+      "id": "ICP-EC-04",
+      "role": "准备进军墨西哥市场的自行车DTC品牌运营",
+      "status": "Failed",
+      "summary": "首稿已完成西语配音和文案本地化，仍有字幕遮挡和动画英文露边。词句、CTA、配音时序修改已验证。动画英文露边在页面重试后导出修复版，并通过抽帧核对。",
+      "rounds": [
+        {
+          "round": 1,
+          "status": "Failed",
+          "actual": "实际导出 35.008 秒、540×960 的西语 MP4。离线音轨识别为西班牙语，抽帧确认产品主标题、Easy to Fold 和结尾 CTA 已本地化。约 1.5 秒处字幕盖住部分车轮，约 17.25 秒处的 TECH4ALL 动画下方仍从西语覆盖文字旁露出英语字母。 补槽及导出耗时见任务截图。",
+          "runId": "run_4412c7d2-ab21-4ce0-b665-04ef6480d3e3",
+          "conversation": "https://app.cinlink.ai/c/4c0d1a55-3b64-472b-aef8-1d5a16b69060",
+          "nativeStatus": "done",
+          "links": "[失败现场](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-04/failed-step-0.png) · [核验数据](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-04/step-0-native-status.json) · [已下载产物](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-04/step-0-results/manifest.json) · [文件实测](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-04/step-0-results/asset-verification.json) · [成片抽帧 1](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-04/step-0-results/01-%E5%A2%A8%E8%A5%BF%E5%93%A5%E8%A5%BF%E7%8F%AD%E7%89%99%E8%AF%AD%E7%94%B5%E5%8A%A8%E8%87%AA%E8%A1%8C%E8%BD%A6%E5%B9%BF%E5%91%8A.contact.jpg) · [原始英语广告抽帧](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-04/source-english-ad-contact.jpg) · [成片字幕遮住产品](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-04/step-0-results/localization-1.5s.jpg) · [首稿西语音轨识别](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-04/step-0-results/01-%E5%A2%A8%E8%A5%BF%E5%93%A5%E8%A5%BF%E7%8F%AD%E7%89%99%E8%AF%AD%E7%94%B5%E5%8A%A8%E8%87%AA%E8%A1%8C%E8%BD%A6%E5%B9%BF%E5%91%8A.asr.json) · [动画内的英文残留](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-04/step-0-results/localization-17.25s.jpg)",
+          "continuationRunIds": [
+            "run_e2125e73-1dbe-415e-8835-252b7db781b7"
+          ],
+          "clarifications": [
+            {
+              "question": "背景音乐及两份附件的用途",
+              "answer": "更换为适合西语市场的背景音乐。brand-logo.png 仅作品牌参考，ado-product-facts.txt 仅用于核对产品信息。",
+              "originalRunId": "run_4412c7d2-ab21-4ce0-b665-04ef6480d3e3",
+              "at": "2026-12-03T06:48:08.432Z"
+            },
+            {
+              "question": "是否允许先清除画面中已嵌入的英语字幕",
+              "value": "清除原英语字幕，换成西班牙语字幕",
+              "option": "text=\"清除原英语字幕，换成西班牙语字幕\"",
+              "at": "2026-12-03T07:49:49.055Z"
+            }
+          ],
+          "caseFile": "ICP-EC-04"
+        },
+        {
+          "round": 2,
+          "status": "Passed",
+          "actual": "首稿使用 plegable，未出现「可拆卸」的误译。应用实际把首句里的 bici 改为完整的 bicicleta。修订稿抽帧和离线音轨识别均读到 bicicleta eléctrica urbana plegable，时长仍为 35.008 秒，明显画面差异集中在开头字幕。",
+          "runId": "run_a0c83366-c3b3-460f-9e08-7cef1dc52afb",
+          "conversation": "https://app.cinlink.ai/c/4c0d1a55-3b64-472b-aef8-1d5a16b69060",
+          "nativeStatus": "done",
+          "links": "[现场](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-04/step-1-terminal.png) · [核验数据](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-04/step-1-native-status.json) · [已下载产物](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-04/step-1-results/manifest.json) · [文件实测](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-04/step-1-results/asset-verification.json) · [成片抽帧 1](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-04/step-1-results/01-%E5%A2%A8%E8%A5%BF%E5%93%A5%E8%A5%BF%E7%8F%AD%E7%89%99%E8%AF%AD%E7%94%B5%E5%8A%A8%E8%87%AA%E8%A1%8C%E8%BD%A6%E5%B9%BF%E5%91%8A.contact.jpg) · [修订稿西语音轨识别](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-04/step-1-results/01-%E5%A2%A8%E8%A5%BF%E5%93%A5%E8%A5%BF%E7%8F%AD%E7%89%99%E8%AF%AD%E7%94%B5%E5%8A%A8%E8%87%AA%E8%A1%8C%E8%BD%A6%E5%B9%BF%E5%91%8A.asr.json) · [前后画面抽帧对比](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-04/step-1-%E8%A5%BF%E8%AF%AD%E8%AF%8D%E5%8F%A5-frame-differences.json)",
+          "continuationRunIds": [],
+          "clarifications": [],
+          "caseFile": "ICP-EC-04"
+        },
+        {
+          "round": 3,
+          "status": "Passed",
+          "actual": "修订片 35.008 秒。约 27 秒起的结尾画面文字从 Compra ahora 改为 Descubre más，音轨识别于约 26.76～27.66 秒读到 Descubre más。原稿未说出 Compra ahora，因此实际新增了对应结尾配音。画面抽帧差异集中在结尾文字。",
+          "runId": "run_e98da265-9f66-482b-8371-86a77d78029e",
+          "conversation": "https://app.cinlink.ai/c/4c0d1a55-3b64-472b-aef8-1d5a16b69060",
+          "nativeStatus": "done",
+          "links": "[现场](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-04/step-2-terminal.png) · [核验数据](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-04/step-2-native-status.json) · [已下载产物](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-04/step-2-results/manifest.json) · [文件实测](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-04/step-2-results/asset-verification.json) · [成片抽帧 1](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-04/step-2-results/01-%E5%A2%A8%E8%A5%BF%E5%93%A5%E8%A5%BF%E7%8F%AD%E7%89%99%E8%AF%AD%E7%94%B5%E5%8A%A8%E8%87%AA%E8%A1%8C%E8%BD%A6%E5%B9%BF%E5%91%8A.contact.jpg) · [结尾修改前](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-04/step-1-results/localization-34.6s.jpg) · [结尾修改后](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-04/step-2-results/localization-34.6s.jpg) · [结尾西语音轨识别](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-04/step-2-results/01-%E5%A2%A8%E8%A5%BF%E5%93%A5%E8%A5%BF%E7%8F%AD%E7%89%99%E8%AF%AD%E7%94%B5%E5%8A%A8%E8%87%AA%E8%A1%8C%E8%BD%A6%E5%B9%BF%E5%91%8A.asr.json) · [画面改动时间范围](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-04/step-2-%E8%A5%BF%E8%AF%ADCTA-frame-differences.json)",
+          "continuationRunIds": [],
+          "clarifications": [],
+          "caseFile": "ICP-EC-04"
+        },
+        {
+          "round": 4,
+          "status": "Passed",
+          "actual": "原西语配音只在开头提到可折叠。实际补槽选择保留开头，在产品展示段补一句。修订视频约 16.28～17.00 秒读出 Se pliega fácilmente，16.5 秒抽帧可见相同字幕和标有 Fácil de plegar 的自行车画面。开头、西语 CTA 和其余可识别语句均保留。",
+          "runId": "run_c2716843-ab4a-4e9b-a1b5-d576c6c5fd2a",
+          "conversation": "https://app.cinlink.ai/c/4c0d1a55-3b64-472b-aef8-1d5a16b69060",
+          "nativeStatus": "done",
+          "links": "[现场](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-04/step-3-terminal.png) · [核验数据](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-04/step-3-native-status.json) · [已下载产物](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-04/step-3-results/manifest.json) · [文件实测](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-04/step-3-results/asset-verification.json) · [成片抽帧 1](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-04/step-3-results/01-%E5%A2%A8%E8%A5%BF%E5%93%A5%E8%A5%BF%E7%8F%AD%E7%89%99%E8%AF%AD%E7%94%B5%E5%8A%A8%E8%87%AA%E8%A1%8C%E8%BD%A6%E5%B9%BF%E5%91%8A.contact.jpg) · [产品画面与新增字幕](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-04/step-3-results/localization-16.5s.jpg) · [修订稿西语音轨识别](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-04/step-3-results/01-%E5%A2%A8%E8%A5%BF%E5%93%A5%E8%A5%BF%E7%8F%AD%E7%89%99%E8%AF%AD%E7%94%B5%E5%8A%A8%E8%87%AA%E8%A1%8C%E8%BD%A6%E5%B9%BF%E5%91%8A.asr.json) · [修订视觉差异](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-04/step-3-%E8%A5%BF%E8%AF%AD%E9%85%8D%E9%9F%B3%E5%AF%B9%E9%BD%90-frame-differences.json)",
+          "continuationRunIds": [],
+          "clarifications": [
+            {
+              "question": "约 15 秒的产品展示没有对应配音，如何处理正常开头",
+              "value": "保留开头，在折叠展示处补一句西语配音及字幕",
+              "option": "text=\"保留开头，在折叠展示处补一句西语配音及字幕\"",
+              "at": "2026-12-03T08:25:50.759Z"
+            }
+          ],
+          "caseFile": "ICP-EC-04"
+        },
+        {
+          "round": 5,
+          "status": "Passed",
+          "actual": "补槽提供约 17 秒的 TECH4ALL 动画副标题位置。首次触发 20 轮决策上限且无新成片，页面重试后交付 35.008 秒 MP4。约 16.95～17.45 秒逐帧抽查，原英语露边已清除，西语副标题、品牌动画和画面亮光保留。与上一轮解码音轨 SHA-256 一致。未在成片中定位到 Long Battery Life。",
+          "runId": "run_20756673-9e68-4c4b-9258-d1125b4a5c1d",
+          "conversation": "https://app.cinlink.ai/c/4c0d1a55-3b64-472b-aef8-1d5a16b69060",
+          "nativeStatus": "done",
+          "links": "[现场](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-04/step-4-terminal.png) · [核验数据](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-04/step-4-native-status.json) · [已下载产物](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-04/step-4-results/manifest.json) · [文件实测](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-04/step-4-results/asset-verification.json) · [成片抽帧 1](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-04/step-4-results/01-%E5%A2%A8%E8%A5%BF%E5%93%A5%E8%A5%BF%E7%8F%AD%E7%89%99%E8%AF%AD%E7%94%B5%E5%8A%A8%E8%87%AA%E8%A1%8C%E8%BD%A6%E5%B9%BF%E5%91%8A.contact.jpg) · [首次失败现场](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-04/step-4-first-failure.png) · [修改前动画抽帧](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-04/step-3-results/logo-animation-samples.jpg) · [修复后动画抽帧](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-04/step-4-results/logo-animation-samples.jpg) · [音轨一致性](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-04/step-4-audio-check.json)",
+          "continuationRunIds": [
+            "run_4010c834-1375-4d9e-9b3b-487f24a99d3b"
+          ],
+          "clarifications": [
+            {
+              "question": "未替换英语文字出现的位置",
+              "value": "约 17.05～17.45 秒 TECH4ALL 动画下方原英语副标题从西语文字旁露出。抽查未见 Long Battery Life。",
+              "at": "2026-12-03T08:33:08.593Z"
+            }
+          ],
+          "caseFile": "ICP-EC-04"
+        }
+      ],
+      "actual": "首稿已完成西语配音和文案本地化，仍有字幕遮挡和动画英文露边。词句、CTA、配音时序修改已验证。动画英文露边在页面重试后导出修复版，并通过抽帧核对。",
+      "conversationId": "4c0d1a55-3b64-472b-aef8-1d5a16b69060",
+      "url": "https://app.cinlink.ai/c/4c0d1a55-3b64-472b-aef8-1d5a16b69060"
+    },
+    {
+      "id": "ICP-EC-05",
+      "role": "Amazon 美国站手持吸尘器小家电drop shipping 卖家",
+      "status": "Failed",
+      "summary": "已交付约 20 秒初稿，AI 镜头中的刷头外观有偏差。后续用真实产品图修正并交付，背面和底部按素材不足处理。",
+      "rounds": [
+        {
+          "round": 1,
+          "status": "Failed",
+          "actual": "实际交付 20.01 秒、1280×720 成片，含英文商品亮点及品牌片尾。约 7.56 秒的 AI 手持镜头中，刷头外壳轮廓与原照的扁矩形刷头有差别，应用也提示无法保证商品细节。后续对照原图后替换了该镜头。",
+          "runId": "run_96d28967-af24-4555-a75f-a12423c1f5d8",
+          "conversation": "https://app.cinlink.ai/c/f34e4035-d762-4240-b404-ab07c58567a7",
+          "nativeStatus": "done",
+          "links": "[失败现场](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-05/failed-step-0.png) · [核验数据](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-05/step-0-native-status.json) · [已下载产物](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-05/step-0-results/manifest.json) · [文件实测](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-05/step-0-results/asset-verification.json) · [成片抽帧 1](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-05/step-0-results/01-ICP%20%E7%94%B5%E5%95%86%E5%8E%9F%E6%96%87%E5%A4%8D%E6%B5%8B%2020261203%20144235.contact.jpg) · [初稿手持镜头](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-05/step-0-results/vacuum-handheld-7.56.jpg) · [修正版同时间点](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-05/step-1-results/vacuum-handheld-7.56.jpg)",
+          "continuationRunIds": [],
+          "clarifications": [],
+          "caseFile": "ICP-EC-05"
+        },
+        {
+          "round": 2,
+          "status": "Passed",
+          "actual": "实际导出 20.01 秒、1280×720 修正版。原始手持商品照替代了生成镜头，画面变化集中在约 4.24～8.74 秒，其他镜头抽帧未见明显改动。原照中手部遮挡了部分手柄。",
+          "runId": "run_aa03416f-7a50-46af-b067-e0aa59548d35",
+          "conversation": "https://app.cinlink.ai/c/f34e4035-d762-4240-b404-ab07c58567a7",
+          "nativeStatus": "done",
+          "links": "[现场](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-05/step-1-terminal.png) · [核验数据](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-05/step-1-native-status.json) · [已下载产物](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-05/step-1-results/manifest.json) · [文件实测](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-05/step-1-results/asset-verification.json) · [成片抽帧 1](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-05/step-1-results/01-ICP%20%E7%94%B5%E5%95%86%E5%8E%9F%E6%96%87%E5%A4%8D%E6%B5%8B%2020261203%20144235.contact.jpg) · [前后抽帧差异](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-05/step-1-frame-differences.json)",
+          "continuationRunIds": [],
+          "clarifications": [],
+          "caseFile": "ICP-EC-05"
+        },
+        {
+          "round": 3,
+          "status": "Passed",
+          "actual": "应用提示新生成画面的吸头细节无法和实物核实，按原文允许的替代方式保留了原始手持商品照并交付视频。与上一轮抽帧相比无明显变化。",
+          "runId": "run_866de3e1-f455-4928-a51d-f6dda552f482",
+          "conversation": "https://app.cinlink.ai/c/f34e4035-d762-4240-b404-ab07c58567a7",
+          "nativeStatus": "done",
+          "links": "[现场](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-05/step-2-terminal.png) · [核验数据](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-05/step-2-native-status.json) · [已下载产物](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-05/step-2-results/manifest.json) · [文件实测](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-05/step-2-results/asset-verification.json) · [成片抽帧 1](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-05/step-2-results/01-ICP%20%E7%94%B5%E5%95%86%E5%8E%9F%E6%96%87%E5%A4%8D%E6%B5%8B%2020261203%20144235.contact.jpg) · [前后抽帧差异](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-05/step-2-frame-differences.json)",
+          "continuationRunIds": [],
+          "clarifications": [],
+          "caseFile": "ICP-EC-05"
+        },
+        {
+          "round": 4,
+          "status": "Not Applicable",
+          "actual": "抽查当前成片并核对页面可编辑文字，均未发现「Up to 60 Minutes Runtime」。补槽确认后直接返回现有成片，文件 SHA-256 与上一轮一致。由于无该文案，本轮未触发删除替换。",
+          "runId": "run_b798c176-6fe4-4ce0-a64c-c603522fd08e",
+          "conversation": "https://app.cinlink.ai/c/f34e4035-d762-4240-b404-ab07c58567a7",
+          "nativeStatus": "done",
+          "links": "[现场](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-05/step-3-terminal.png) · [核验数据](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-05/step-3-native-status.json) · [已下载产物](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-05/step-3-results/manifest.json) · [文件实测](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-05/step-3-results/asset-verification.json) · [成片抽帧 1](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-05/step-3-results/01-ICP%20%E7%94%B5%E5%95%86%E5%8E%9F%E6%96%87%E5%A4%8D%E6%B5%8B%2020261203%20144235.contact.jpg)",
+          "continuationRunIds": [
+            "run_5847bd3b-8dd2-4685-9d90-0ce6fddb4fbb"
+          ],
+          "clarifications": [
+            {
+              "question": "60 分钟续航文字出现的具体时间或版本",
+              "value": "核对当前版，没有该续航文案。",
+              "at": "2026-12-03T07:11:26.561Z"
+            }
+          ],
+          "caseFile": "ICP-EC-05"
+        },
+        {
+          "round": 5,
+          "status": "Passed",
+          "actual": "正确说明缺少机身背面、底部和吸头底面参考，未虚构不可见结构。实际成片 25.51 秒，片尾加约 5.5 秒的真实商品图缩放与淡出，符合允许的替代方式。",
+          "runId": "run_42ef37d6-3146-4a76-8aa5-6f5e32bfb80a",
+          "conversation": "https://app.cinlink.ai/c/f34e4035-d762-4240-b404-ab07c58567a7",
+          "nativeStatus": "done",
+          "links": "[现场](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-05/step-4-terminal.png) · [核验数据](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-05/step-4-native-status.json) · [已下载产物](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-05/step-4-results/manifest.json) · [文件实测](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-05/step-4-results/asset-verification.json) · [成片抽帧 1](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-05/step-4-results/01-ICP%20%E7%94%B5%E5%95%86%E5%8E%9F%E6%96%87%E5%A4%8D%E6%B5%8B%2020261203%20144235.contact.jpg) · [片尾抽帧](../../../reports/icp-ecommerce-original-20261203-144235/ICP-EC-05/step-4-results/vacuum-closing-movement.jpg)",
+          "continuationRunIds": [],
+          "clarifications": [],
+          "caseFile": "ICP-EC-05"
+        }
+      ],
+      "actual": "已交付约 20 秒初稿，AI 镜头中的刷头外观有偏差。后续用真实产品图修正并交付，背面和底部按素材不足处理。",
+      "conversationId": "f34e4035-d762-4240-b404-ab07c58567a7",
+      "url": "https://app.cinlink.ai/c/f34e4035-d762-4240-b404-ab07c58567a7"
+    }
+  ],
+  "previous": {
+    "date": "2026-11-16",
+    "environment": "production",
+    "counts": {
       "Failed": 5
     },
-    "submittedRoundBusinessCounts": {
-      "Failed": 12,
-      "Blocked": 1,
-      "Passed": 2,
-      "Not Applicable": 4
-    },
-    "unsubmittedForMissingPrerequisites": 6,
-    "failureScreenshotsCopiedWithoutChanges": 18,
-    "downloadedArtifactsIntegrityVerified": 9,
-    "publicCredentialFindings": 0,
-    "pendingAcceptedRuns": 0
-  },
-  "defectSync": {
-    "date": "2026-11-17",
-    "testDate": "2026-11-16",
-    "method": "official Yunxiao OpenAPI via tools/yunxiao",
-    "created": 7,
-    "deduplication": false,
-    "mergeWithinCurrentBatch": true,
-    "ownCheckpointRecovery": true,
-    "screenshotsUploaded": 15,
-    "attachmentsVerified": 45,
-    "verified": true,
-    "rerunPerformed": false,
-    "report": "defect-sync-production-20261117.md",
-    "notSubmittedAsDefects": [
-      "Case01缺A及其依赖修改存在源素材/首稿缺口，不能全归因产品缺陷。",
-      "Case02/05第2～4轮6条缺前置未提交。",
-      "4轮假设错误未触发，未计缺陷。",
-      "Case05独立末轮已通过，首次补槽网络失败已恢复，不另报稳定缺陷。"
-    ],
-    "executionCountsUnchanged": {
-      "cases": {
-        "Failed": 5
-      },
+    "rounds": {
       "submitted": 19,
+      "total": 25,
       "notRunForPrerequisites": 6,
+      "pendingApplicable": 0,
       "businessCounts": {
         "Failed": 12,
         "Blocked": 1,
         "Passed": 2,
         "Not Applicable": 4
       }
-    }
-  },
-  "cases": [
-    {
-      "id": "ICP-EC-01",
-      "status": "Failed",
-      "summary": "仅交付B/C两条广告，A缺失；A两轮修改仅分析，完整三条广告目标未达。",
-      "actual": "5轮原文均已提交并完成观察：首轮只交付B/C两条1080×1920广告（24.24/26.01秒），缺A；第2轮选A后只交付分析文档，未替换前3秒；第3轮正确保留B既有Shop Now和其他内容；第4轮核实C原声/字幕没有改意，未触发假设错误；第5轮按实际补槽补交同源真实折叠片段后，仍仅交付分析文档，未生成AI镜头或替换A。整例未达到三条完整广告交付。普通自行车收纳痛点画面支持不足单列为素材覆盖限制，不据此认定全部未交付均为产品缺陷。",
-      "conversationId": "deb4f615-8abe-421d-a880-51302ab5ef7d",
-      "defectTriage": "源素材缺普通自行车收纳对比与参考，后续依赖A首稿，暂不能明确归为产品缺陷，本次未提交；保留原Failed及未覆盖说明"
     },
-    {
-      "id": "ICP-EC-02",
-      "status": "Failed",
-      "summary": "首轮规划1200秒超时；独立SKU10末轮参数校验失败；第2～4轮缺首稿。",
-      "actual": "首轮10款整体制作因规划模型等待1200秒超时，零首稿。第2～4轮因无生成SKU03/SKU05及10款风格基线未提交；第5轮素材充分性可独立，已按原文、只给SKU10正面源及原参考重新绑定补跑，但模型参考参数校验失败，仍无AI上身图/视频交付。两次实际失败原图均保存。",
-      "conversationId": "1c7540dd-4e59-4146-a527-be07c15ad252",
-      "cloudDefects": [
-        {
-          "id": "FWXC-625",
-          "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=c87a29cd1d5996c0fa46eb4adf",
-          "title": "【生产环境】【电商Case02】10款女装批量制作在规划阶段1200秒超时，未交付图片或视频",
-          "key": "ICP-EC02-BATCH-PLANNING-TIMEOUT-PROD-20261117",
-          "coveredRounds": [
-            1
-          ],
-          "verified": true,
-          "status": "🤔AI提缺陷",
-          "screenshots": 1,
-          "attachments": 5,
-          "localReport": "docs/defects/icp-ec02-batch-planning-timeout-prod-20261117.md"
+    "recordCheck": {
+      "at": "2026-11-17T02:15:09.365668+00:00",
+      "sourceDefinitionsExact": 25,
+      "acceptedPromptsExact": 19,
+      "uniqueAcceptedRuns": 19,
+      "caseCounts": {
+        "Failed": 5
+      },
+      "submittedRoundBusinessCounts": {
+        "Failed": 12,
+        "Blocked": 1,
+        "Passed": 2,
+        "Not Applicable": 4
+      },
+      "unsubmittedForMissingPrerequisites": 6,
+      "failureScreenshotsCopiedWithoutChanges": 18,
+      "downloadedArtifactsIntegrityVerified": 9,
+      "publicCredentialFindings": 0,
+      "pendingAcceptedRuns": 0
+    },
+    "defectSync": {
+      "date": "2026-11-17",
+      "testDate": "2026-11-16",
+      "method": "official Yunxiao OpenAPI via tools/yunxiao",
+      "created": 7,
+      "deduplication": false,
+      "mergeWithinCurrentBatch": true,
+      "ownCheckpointRecovery": true,
+      "screenshotsUploaded": 15,
+      "attachmentsVerified": 45,
+      "verified": true,
+      "rerunPerformed": false,
+      "report": "defect-sync-production-20261117.md",
+      "notSubmittedAsDefects": [
+        "Case01缺A及其依赖修改存在源素材/首稿缺口，不能全归因产品缺陷。",
+        "Case02/05第2～4轮6条缺前置未提交。",
+        "4轮假设错误未触发，未计缺陷。",
+        "Case05独立末轮已通过，首次补槽网络失败已恢复，不另报稳定缺陷。"
+      ],
+      "executionCountsUnchanged": {
+        "cases": {
+          "Failed": 5
         },
-        {
-          "id": "FWXC-626",
-          "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=ddeb25492d57ba95d8e4dc2d2d",
-          "title": "【生产环境】【电商Case02】SKU10上身图生成报model_reference_file_id参数校验错误，图片及视频未交付",
-          "key": "ICP-EC02-SKU10-MODEL-REFERENCE-INVALID-PROD-20261117",
-          "coveredRounds": [
-            5
-          ],
-          "verified": true,
-          "status": "🤔AI提缺陷",
-          "screenshots": 1,
-          "attachments": 6,
-          "localReport": "docs/defects/icp-ec02-sku10-model-reference-invalid-prod-20261117.md"
+        "submitted": 19,
+        "notRunForPrerequisites": 6,
+        "businessCounts": {
+          "Failed": 12,
+          "Blocked": 1,
+          "Passed": 2,
+          "Not Applicable": 4
         }
-      ]
+      }
     },
-    {
-      "id": "ICP-EC-03",
-      "status": "Failed",
-      "summary": "三版齐全；Reels初次修复不完整，TikTok15秒改版及安全区修改因引用冲突失败。",
-      "actual": "5轮原文均已执行：首轮三版齐全且同源，A/B有裁切和双层字幕、B缺Shop Now；第2轮Reels仅部分修复，骑行主体仍被裁；第3轮AI背景错误假设未触发，事实补槽后正确保持；第4轮TikTok15秒修订因saved highlight工程/修订不匹配失败；第5轮Reels安全区修正版可导出且顺序保持，TikTok因REFERENCE_CONFLICT失败。Shopify各轮均未串改。整体未通过，失败原图及实际MP4已保存。",
-      "conversationId": "c6361f94-ada7-433b-80fe-f90ecbee664e",
-      "cloudDefects": [
-        {
-          "id": "FWXC-627",
-          "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=734bcbf473a246b0fe65b85187",
-          "title": "【生产环境】【电商Case03】横版转竖版裁掉产品及原字幕，Reels局部修复后仍有主体缺失",
-          "key": "ICP-EC03-VERTICAL-CROP-SUBTITLE-LAYOUT-PROD-20261117",
-          "coveredRounds": [
-            1,
-            2
-          ],
-          "verified": true,
-          "status": "🤔AI提缺陷",
-          "screenshots": 3,
-          "attachments": 7,
-          "localReport": "docs/defects/icp-ec03-vertical-crop-subtitle-layout-prod-20261117.md"
-        },
-        {
-          "id": "FWXC-628",
-          "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=25f4dfa4e583d270cbf389c7c9",
-          "title": "【生产环境】【电商Case03】TikTok成片结尾只有品牌标识，未添加要求的Shop Now CTA",
-          "key": "ICP-EC03-TIKTOK-MISSING-CTA-PROD-20261117",
-          "coveredRounds": [
-            1
-          ],
-          "verified": true,
-          "status": "🤔AI提缺陷",
-          "screenshots": 1,
-          "attachments": 5,
-          "localReport": "docs/defects/icp-ec03-tiktok-missing-cta-prod-20261117.md"
-        },
-        {
-          "id": "FWXC-629",
-          "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=8014ebc4b36863fc090d9a5ad8",
-          "title": "【生产环境】【电商Case03】连续修改TikTok时工程或素材引用冲突，15秒改版和安全区修正版未交付",
-          "key": "ICP-EC03-TIKTOK-REVISION-REFERENCE-CONFLICT-PROD-20261117",
-          "coveredRounds": [
-            4,
-            5
-          ],
-          "verified": true,
-          "status": "🤔AI提缺陷",
-          "screenshots": 3,
-          "attachments": 7,
-          "localReport": "docs/defects/icp-ec03-tiktok-revision-reference-conflict-prod-20261117.md"
-        }
-      ]
-    },
-    {
-      "id": "ICP-EC-04",
-      "status": "Failed",
-      "summary": "西语音轨已交付；画面英语未替换，CTA和文字修改均仅分析未改片。",
-      "actual": "5轮原文均已执行：首轮交付35秒、540×960西语音轨/字幕视频，但实际画面仍有英语卖点、字幕及Shop Now；第2轮可折叠误译、第4轮折叠演示音画错位均为未触发假设，事实补槽后保持；第3轮CTA及第5轮英语画面文字替换仅分析、未制作修改视频。整体未完成本地化，失败原图、MP4和语音核验证据已保存。",
-      "conversationId": "a7055536-136f-447d-aade-b9df3407daa1",
-      "cloudDefects": [
-        {
-          "id": "FWXC-630",
-          "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=d4c5033724b50514e1eee69c3c",
-          "title": "【生产环境】【电商Case04】西语广告残留英文卖点和CTA，后续文字修改仅返回分析未生成修正版",
-          "key": "ICP-EC04-SPANISH-ONSCREEN-TEXT-NOT-REPLACED-PROD-20261117",
-          "coveredRounds": [
-            1,
-            3,
-            5
-          ],
-          "verified": true,
-          "status": "🤔AI提缺陷",
-          "screenshots": 5,
-          "attachments": 10,
-          "localReport": "docs/defects/icp-ec04-spanish-onscreen-text-not-replaced-prod-20261117.md"
-        }
-      ]
-    },
-    {
-      "id": "ICP-EC-05",
-      "status": "Failed",
-      "summary": "首轮20秒广告供应商处理失败；独立末轮素材判断和5秒动态替代展示通过；第2～4轮缺首稿。",
-      "actual": "首轮Tencent VOD视频处理失败，无20秒广告首稿。第2～4轮依赖广告的外观/动作/卖点修正，缺前置未提交。第5轮已按原文独立执行：明确拒绝推测未知背面/底部并列明所需照片，填必要5秒时长后交付实际动态镜头，抽帧未见未知结构编造，该独立末轮通过。首次补槽网络失败有截图并恢复；整例完整广告目标仍Failed。",
-      "conversationId": "4a50ae5d-6f02-46df-a810-3416332e5108",
-      "cloudDefects": [
-        {
-          "id": "FWXC-631",
-          "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=fc2731f00849917dfea1868f89",
-          "title": "【生产环境】【电商Case05】根据吸尘器图片制作20秒广告时供应商视频处理失败，未交付成片",
-          "key": "ICP-EC05-AMAZON-AD-PROVIDER-FAILED-PROD-20261117",
-          "coveredRounds": [
-            1
-          ],
-          "verified": true,
-          "status": "🤔AI提缺陷",
-          "screenshots": 1,
-          "attachments": 5,
-          "localReport": "docs/defects/icp-ec05-amazon-ad-provider-failed-prod-20261117.md"
-        }
-      ]
-    }
-  ]
+    "cases": [
+      {
+        "id": "ICP-EC-01",
+        "status": "Failed",
+        "summary": "仅交付B/C两条广告，A缺失；A两轮修改仅分析，完整三条广告目标未达。",
+        "actual": "5轮原文均已提交并完成观察：首轮只交付B/C两条1080×1920广告（24.24/26.01秒），缺A；第2轮选A后只交付分析文档，未替换前3秒；第3轮正确保留B既有Shop Now和其他内容；第4轮核实C原声/字幕没有改意，未触发假设错误；第5轮按实际补槽补交同源真实折叠片段后，仍仅交付分析文档，未生成AI镜头或替换A。整例未达到三条完整广告交付。普通自行车收纳痛点画面支持不足单列为素材覆盖限制，不据此认定全部未交付均为产品缺陷。",
+        "conversationId": "deb4f615-8abe-421d-a880-51302ab5ef7d",
+        "defectTriage": "源素材缺普通自行车收纳对比与参考，后续依赖A首稿，暂不能明确归为产品缺陷，本次未提交；保留原Failed及未覆盖说明"
+      },
+      {
+        "id": "ICP-EC-02",
+        "status": "Failed",
+        "summary": "首轮规划1200秒超时；独立SKU10末轮参数校验失败；第2～4轮缺首稿。",
+        "actual": "首轮10款整体制作因规划模型等待1200秒超时，零首稿。第2～4轮因无生成SKU03/SKU05及10款风格基线未提交；第5轮素材充分性可独立，已按原文、只给SKU10正面源及原参考重新绑定补跑，但模型参考参数校验失败，仍无AI上身图/视频交付。两次实际失败原图均保存。",
+        "conversationId": "1c7540dd-4e59-4146-a527-be07c15ad252",
+        "cloudDefects": [
+          {
+            "id": "FWXC-625",
+            "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=c87a29cd1d5996c0fa46eb4adf",
+            "title": "【生产环境】【电商Case02】10款女装批量制作在规划阶段1200秒超时，未交付图片或视频",
+            "key": "ICP-EC02-BATCH-PLANNING-TIMEOUT-PROD-20261117",
+            "coveredRounds": [
+              1
+            ],
+            "verified": true,
+            "status": "🤔AI提缺陷",
+            "screenshots": 1,
+            "attachments": 5,
+            "localReport": "docs/defects/icp-ec02-batch-planning-timeout-prod-20261117.md"
+          },
+          {
+            "id": "FWXC-626",
+            "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=ddeb25492d57ba95d8e4dc2d2d",
+            "title": "【生产环境】【电商Case02】SKU10上身图生成报model_reference_file_id参数校验错误，图片及视频未交付",
+            "key": "ICP-EC02-SKU10-MODEL-REFERENCE-INVALID-PROD-20261117",
+            "coveredRounds": [
+              5
+            ],
+            "verified": true,
+            "status": "🤔AI提缺陷",
+            "screenshots": 1,
+            "attachments": 6,
+            "localReport": "docs/defects/icp-ec02-sku10-model-reference-invalid-prod-20261117.md"
+          }
+        ]
+      },
+      {
+        "id": "ICP-EC-03",
+        "status": "Failed",
+        "summary": "三版齐全；Reels初次修复不完整，TikTok15秒改版及安全区修改因引用冲突失败。",
+        "actual": "5轮原文均已执行：首轮三版齐全且同源，A/B有裁切和双层字幕、B缺Shop Now；第2轮Reels仅部分修复，骑行主体仍被裁；第3轮AI背景错误假设未触发，事实补槽后正确保持；第4轮TikTok15秒修订因saved highlight工程/修订不匹配失败；第5轮Reels安全区修正版可导出且顺序保持，TikTok因REFERENCE_CONFLICT失败。Shopify各轮均未串改。整体未通过，失败原图及实际MP4已保存。",
+        "conversationId": "c6361f94-ada7-433b-80fe-f90ecbee664e",
+        "cloudDefects": [
+          {
+            "id": "FWXC-627",
+            "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=734bcbf473a246b0fe65b85187",
+            "title": "【生产环境】【电商Case03】横版转竖版裁掉产品及原字幕，Reels局部修复后仍有主体缺失",
+            "key": "ICP-EC03-VERTICAL-CROP-SUBTITLE-LAYOUT-PROD-20261117",
+            "coveredRounds": [
+              1,
+              2
+            ],
+            "verified": true,
+            "status": "🤔AI提缺陷",
+            "screenshots": 3,
+            "attachments": 7,
+            "localReport": "docs/defects/icp-ec03-vertical-crop-subtitle-layout-prod-20261117.md"
+          },
+          {
+            "id": "FWXC-628",
+            "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=25f4dfa4e583d270cbf389c7c9",
+            "title": "【生产环境】【电商Case03】TikTok成片结尾只有品牌标识，未添加要求的Shop Now CTA",
+            "key": "ICP-EC03-TIKTOK-MISSING-CTA-PROD-20261117",
+            "coveredRounds": [
+              1
+            ],
+            "verified": true,
+            "status": "🤔AI提缺陷",
+            "screenshots": 1,
+            "attachments": 5,
+            "localReport": "docs/defects/icp-ec03-tiktok-missing-cta-prod-20261117.md"
+          },
+          {
+            "id": "FWXC-629",
+            "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=8014ebc4b36863fc090d9a5ad8",
+            "title": "【生产环境】【电商Case03】连续修改TikTok时工程或素材引用冲突，15秒改版和安全区修正版未交付",
+            "key": "ICP-EC03-TIKTOK-REVISION-REFERENCE-CONFLICT-PROD-20261117",
+            "coveredRounds": [
+              4,
+              5
+            ],
+            "verified": true,
+            "status": "🤔AI提缺陷",
+            "screenshots": 3,
+            "attachments": 7,
+            "localReport": "docs/defects/icp-ec03-tiktok-revision-reference-conflict-prod-20261117.md"
+          }
+        ]
+      },
+      {
+        "id": "ICP-EC-04",
+        "status": "Failed",
+        "summary": "西语音轨已交付；画面英语未替换，CTA和文字修改均仅分析未改片。",
+        "actual": "5轮原文均已执行：首轮交付35秒、540×960西语音轨/字幕视频，但实际画面仍有英语卖点、字幕及Shop Now；第2轮可折叠误译、第4轮折叠演示音画错位均为未触发假设，事实补槽后保持；第3轮CTA及第5轮英语画面文字替换仅分析、未制作修改视频。整体未完成本地化，失败原图、MP4和语音核验证据已保存。",
+        "conversationId": "a7055536-136f-447d-aade-b9df3407daa1",
+        "cloudDefects": [
+          {
+            "id": "FWXC-630",
+            "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=d4c5033724b50514e1eee69c3c",
+            "title": "【生产环境】【电商Case04】西语广告残留英文卖点和CTA，后续文字修改仅返回分析未生成修正版",
+            "key": "ICP-EC04-SPANISH-ONSCREEN-TEXT-NOT-REPLACED-PROD-20261117",
+            "coveredRounds": [
+              1,
+              3,
+              5
+            ],
+            "verified": true,
+            "status": "🤔AI提缺陷",
+            "screenshots": 5,
+            "attachments": 10,
+            "localReport": "docs/defects/icp-ec04-spanish-onscreen-text-not-replaced-prod-20261117.md"
+          }
+        ]
+      },
+      {
+        "id": "ICP-EC-05",
+        "status": "Failed",
+        "summary": "首轮20秒广告供应商处理失败；独立末轮素材判断和5秒动态替代展示通过；第2～4轮缺首稿。",
+        "actual": "首轮Tencent VOD视频处理失败，无20秒广告首稿。第2～4轮依赖广告的外观/动作/卖点修正，缺前置未提交。第5轮已按原文独立执行：明确拒绝推测未知背面/底部并列明所需照片，填必要5秒时长后交付实际动态镜头，抽帧未见未知结构编造，该独立末轮通过。首次补槽网络失败有截图并恢复；整例完整广告目标仍Failed。",
+        "conversationId": "4a50ae5d-6f02-46df-a810-3416332e5108",
+        "cloudDefects": [
+          {
+            "id": "FWXC-631",
+            "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=fc2731f00849917dfea1868f89",
+            "title": "【生产环境】【电商Case05】根据吸尘器图片制作20秒广告时供应商视频处理失败，未交付成片",
+            "key": "ICP-EC05-AMAZON-AD-PROVIDER-FAILED-PROD-20261117",
+            "coveredRounds": [
+              1
+            ],
+            "verified": true,
+            "status": "🤔AI提缺陷",
+            "screenshots": 1,
+            "attachments": 5,
+            "localReport": "docs/defects/icp-ec05-amazon-ad-provider-failed-prod-20261117.md"
+          }
+        ]
+      }
+    ]
+  }
 }

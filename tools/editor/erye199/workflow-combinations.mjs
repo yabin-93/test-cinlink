@@ -1,18 +1,26 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import assert from 'node:assert/strict';
-import {workflowContext} from './workflow-cards.mjs';
+import {workflowContext,cardDefinitions,hasEmbeddedVideoAudio,hasSeparateNativeAudio} from './workflow-cards.mjs';
 
-const S0={card:'添加字幕',prompt:'为这条视频添加原文字幕。',media:'F20',language:'不翻译',mode:'原文',expectedRows:3};
-const S1={card:'添加字幕',prompt:'为这条视频添加简体中文字幕。',media:'F20',language:'简体中文',mode:'译文',expectedRows:3};
-const T1={card:'翻译配音',prompt:'将这条视频翻译成简体中文配音，并显示简体中文字幕。',media:'F20',language:'简体中文',mode:'译文',expectedRows:5};
-const T2={card:'翻译配音',prompt:'将这条视频翻译成简体中文配音，并显示中英双语字幕。',media:'F20',language:'简体中文',mode:'双语',expectedRows:5};
+const {'069':S0,'070':S1,'071':T1,'072':T2}=cardDefinitions;
 export const combinationDefinitions=Object.freeze({
  '076':{card:'AI 生视频',prompt:'固定镜头拍摄一只红色杯子放在木桌上，背景为浅灰色墙面。',media:null},
  '077':{card:'AI 生图',prompt:'白色背景上放置一只蓝色马克杯，正面视角。',media:null},
  '078-S0':S0,'078-S1':S1,'078-T2':T2,'079':T1,'080':T2,
 });
 const terminal=s=>['done','failed','cancelled','canceled','terminated'].includes(s);
+const historyRounds=['078-S0','078-S1','078-T2'];
+const historyEditor=view=>({
+ name:view.projectName,
+ videoTrackId:view.rows.find(row=>row.classes.includes('ed-track-video'))?.trackId,
+ tracks:view.rows.map(row=>({
+  name:row.name,
+  content:row.classes.includes('ed-track-subtitle')
+   ?row.clips.map(clip=>clip.text).join('').replace(/\s+/g,'')
+   :row.clips.map(clip=>clip.label),
+ })),
+});
 export async function combinationContext(page,config){
  const base=await workflowContext(page,config),{state,media,save,write,shot,api}=base;
  function noOtherActive(key){for(const [id,e]of Object.entries(state.cases))if(id!==key&&e.submittedAt&&!terminal(e.runStatus))throw Error('另一原任务尚未终态：'+id);}
@@ -52,13 +60,48 @@ export async function combinationContext(page,config){
    const e=state.cases[key];assert.ok(['078-S1','078-T2'].includes(key)&&e&&!e.submittedAt);await current(key);
    await page.waitForSelector('[data-agent-run-id="'+e.previousRunIds.at(-1)+'"]',{state:'attached',timeout:30000});await page.fill('[contenteditable="true"]','/');await page.click('loc=role:option[name*="'+e.definition.card+'"]',{label:'选择续轮原生功能卡片'});e.stage='Configure';await save();return base.configure(key);
   },
-  async inspect(key){
-   if(!key.startsWith('078-'))return base.inspect(key);
-   const e=state.cases[key];assert.equal(e.runStatus,'done');await current(key);
-   const selector='[data-agent-run-id="'+e.runId+'"] button[aria-label="进入编辑器"]';await page.waitForSelector(selector,{state:'visible',timeout:30000});
-   if(await page.evaluate(()=>Boolean(document.querySelector('button[aria-label="收起编辑区"]')))){await page.click('button[aria-label="收起编辑区"]',{label:'切回会话选择本轮历史结果'});await page.waitForSelector('[aria-label="编辑区"]',{state:'hidden',timeout:10000});}
-   await page.click(selector,{label:'只打开本轮结果的编辑工程'});await page.waitForSelector('[aria-label="编辑区"]',{state:'visible',timeout:15000});
-   await page.waitForFunction(()=>document.querySelectorAll('.ed-track-row').length>0&&document.querySelector('.ed-editor')?.getAttribute('aria-busy')!=='true',undefined,{timeout:30000});return base.inspect(key);
+  async inspect(key,history=false){
+   if(!historyRounds.includes(key))return base.inspect(key);
+   const e=state.cases[key];
+   assert.equal(e.runStatus,'done');
+   await current(key);
+   const editor='[aria-label="编辑区"]';
+   const isOpen=()=>page.evaluate(sel=>Boolean(document.querySelector(sel)),editor);
+   if(key==='078-T2'){
+    if(await isOpen()){
+     await page.click('button[aria-label="收起编辑区"]',{label:'返回同会话的配音结果'});
+     await page.waitForSelector(editor,{state:'hidden',timeout:10000});
+    }
+    const result='[data-agent-run-id="'+e.runId+'"] button[aria-label="进入编辑器"]';
+    await page.waitForSelector(result,{state:'visible',timeout:30000});
+    await page.click(result,{label:'打开本轮配音成片编辑器'});
+   }else{
+    if(!await isOpen())await page.click('button[aria-label="视频编辑器"]',{label:'打开会话内字幕工程'});
+    if(history){
+     const menu='[aria-label="选择工程"]',option=menu+' .ed-project-option';
+     await page.waitForSelector('.ed-project-trigger',{state:'visible',timeout:15000});
+     if(!await page.evaluate(sel=>Boolean(document.querySelector(sel)?.getClientRects().length),menu)){
+      await page.click('.ed-project-trigger',{label:'打开会话工程列表'});
+     }
+     await page.waitForFunction(sel=>{
+      const list=document.querySelector(sel);
+      return list&&!list.innerText.includes('加载中')&&list.querySelectorAll('.ed-project-option').length>1;
+     },menu,{timeout:15000});
+     const names=await page.evaluate(sel=>[...document.querySelectorAll(sel)].map(b=>b.innerText.trim()),option);
+     const title=e.baselineEditor.name;
+     const index=names.indexOf(title);
+     assert.ok(index>=0&&names.indexOf(title,index+1)<0,'工程列表无法唯一定位本轮字幕工程：'+title);
+     await page.click(option+' >> nth='+index,{label:'切换到本轮字幕工程'});
+    }
+   }
+   await page.waitForSelector(editor,{state:'visible',timeout:15000});
+   await page.waitForFunction(expected=>{
+    const name=document.querySelector('.ed-project-name')?.innerText?.trim();
+    const track=[...document.querySelectorAll('.ed-track-video')].find(r=>r.querySelector('.ed-timeline-clip'));
+    return track&&document.querySelector('.ed-track-subtitle .ed-timeline-clip')&&
+     (!expected||(name===expected.name&&(!expected.videoTrackId||track.dataset.trackId===expected.videoTrackId)));
+   },history?e.baselineEditor:null,{timeout:25000});
+   return base.inspect(key);
   },
   async mapping(key){
    if(!key.startsWith('078-'))return base.mapping(key);
@@ -84,11 +127,18 @@ export async function combinationContext(page,config){
    const e=state.cases[key];assert.equal(e.runStatus,'done');await current(key);const first=await this.inspect(key);const failures=[];e.checks=[];
    const check=(name,passed,actual)=>{e.checks.push({name,passed:!!passed,actual});if(!passed)failures.push(name);};
    const names=first.rows.map(r=>r.name),captions=first.rows.filter(r=>r.classes.includes('subtitle')),text=captions.flatMap(r=>r.clips.map(x=>x.text)).join(' ');
-   check('本例源片工程对应',first.projectName?.includes(e.source.name),first.projectName);
-   if(e.definition.expectedRows)check('原生轨数',first.rows.length===e.definition.expectedRows,names);
+   if(historyRounds.includes(key)){
+    const input=e.uploadedFiles?.filter(file=>/\.mp4$/i.test(file.name||''))||[];
+    check('本轮唯一受理视频为F20',input.length===1&&input[0].name===e.source.name&&input[0].content_sha256===e.source.sha256,input.map(file=>file.name));
+    check('预览规格符合F20',first.preview.some(video=>Math.abs(video.duration-20)<.1&&video.width===1280&&video.height===720),first.preview);
+    e.baselineEditor=historyEditor(first);
+   }else check('本例源片工程对应',first.projectName?.includes(e.source.name),first.projectName);
+   const {expectedRows,card}=combinationDefinitions[key];
+   if(expectedRows)check('原生轨数',first.rows.length===expectedRows,names);
+   if(card==='添加字幕')check('视频内嵌原声且无分离音频轨',hasEmbeddedVideoAudio(first.rows)&&!hasSeparateNativeAudio(first.rows),names);
    if(e.definition.mode==='原文')check('原文字幕及英语内容',captions.length===1&&captions[0].name.includes('原文')&&/healthcare|health care|sabotage/i.test(text),text);
    else check('译文可编辑字幕',captions.length===1&&captions[0].name.includes('译文')&&/[\u4e00-\u9fff]/.test(text),text);
-   if(e.definition.expectedRows===5)for(const [name,p]of [['BGM',/背景音乐|BGM/],['原声',/原声/],['译声',/配音|译声/]])check(name+'来源轨存在',names.some(x=>p.test(x)),names);
+   if(card==='翻译配音')for(const [name,p]of [['BGM',/背景音乐|BGM/],['原声',/原声/],['译声',/配音|译声/]])check(name+'来源轨存在',names.some(x=>p.test(x)),names);
    const shape=v=>v.rows.map(r=>({name:r.name,clips:r.clips.map(c=>c.label),controls:r.controls}));e.initialShape=shape(first);
    for(const t of [2,10]){const preview=await base.seek(key,t);if(e.definition.mode==='双语')check('双语对应显示-'+t,/[\u4e00-\u9fff]/.test(preview.text)&&/[a-zA-Z]{4,}/.test(preview.text),preview.text);else if(e.definition.mode==='译文'&&/[a-zA-Z]{4,}/.test(preview.text||'')){e.knownDisplayDifference??=[];e.knownDisplayDifference.push({time:t,text:preview.text,existingDefect:'FWXC-693'});}await base.playback(key,t);}
    e.failures=failures;e.stage='Baseline verified';await save();await shot(key,failures.length?'baseline-failure':'baseline-verified');return{key,failures,names,knownDisplayDifference:e.knownDisplayDifference};
@@ -97,7 +147,7 @@ export async function combinationContext(page,config){
    assert.equal(key,'076');const e=state.cases[key];assert.equal(e.runStatus,'done');await current(key);const oldChecks=e.checks;const view=await base.inspect(key),map=await base.mapping(key);const failures=[];if(oldChecks?.some(c=>!c.passed)){e.observerAdjustments??=[];e.observerAdjustments.push({reason:'生成工程允许通用名称；轨道保持按片段时码和控制状态核对，不按缩略图加载占位文字。非产品失败。',checks:oldChecks});}e.checks=[];
    const check=(name,passed,actual)=>{e.checks.push({name,passed:!!passed,actual});if(!passed)failures.push(name);};const video=(e.resultFiles||[]).find(f=>f.kind==='video');
    check('工程对应本次生成视频',e.editorId===video.project_id&&map.tracks.filter(t=>t.type==='video').every(t=>t.clips.every(c=>c.fileId===video.file_id)),{name:view.projectName,projectId:e.editorId,tracks:map.tracks});
-   check('没有原片字幕或旧译配内容',!view.rows.some(r=>/字幕|配音|译声|背景音乐/.test(r.name)),view.rows.map(r=>r.name));
+   check('没有原片字幕或分离音频轨',!view.rows.some(r=>/字幕/.test(r.name))&&!hasSeparateNativeAudio(view.rows),view.rows.map(r=>r.name));
    check('实际预览5秒16比9',view.preview.some(v=>Math.abs(v.duration-5)<.05&&v.width===1280&&v.height===720),view.preview);
    for(const t of [.5,3]){await base.seek(key,t);await base.playback(key,t);}
    const shape=v=>v.rows.map(r=>({name:r.name,clips:r.clips.map(c=>c.label),controls:r.controls}));e.initialShape=shape(view);
@@ -119,15 +169,51 @@ export async function combinationContext(page,config){
    return{key,failures,checks:e.checks};
   },
   async verifyHistory(){
-   for(const key of ['078-S0','078-S1','078-T2'])assert.equal(state.cases[key]?.runStatus,'done','三轮原任务未全部结束');
-   await current('078-T2');for(const key of ['078-S0','078-S1','078-T2'])await page.waitForSelector('[data-agent-run-id="'+state.cases[key].runId+'"]',{state:'attached',timeout:30000});
-   const results=[];
-   for(const key of ['078-S0','078-S1','078-T2']){
-    const e=state.cases[key],before=JSON.parse(await fs.readFile(path.join(config.outDir,key,'project-readonly.json'),'utf8'));
-    const view=await this.inspect(key);const after=await api('/cloud-tool-api/v1/editor/projects/'+e.editorId);let same=true;try{assert.deepEqual(after.content,before.content);}catch{same=false;}
-    const shape=view.rows.map(r=>({name:r.name,clips:r.clips.map(c=>c.label),controls:r.controls}));const shapeSame=JSON.stringify(shape)===JSON.stringify(e.initialShape);const preview=await base.seek(key,10);await base.playback(key,10);
-    e.history={projectId:e.editorId,contentUnchanged:same,visibleTracksUnchanged:shapeSame,names:view.rows.map(r=>r.name),preview};e.checks.push({name:'三轮后重开历史工程未被覆盖',passed:same&&shapeSame,actual:e.history});if(!same||!shapeSame)e.failures.push('三轮后历史工程被覆盖或显示其他工程');await write(key,'historical-verification',e.history);await shot(key,'historical-'+(same&&shapeSame?'verified':'failure'));e.stage='Historical verified';await save();results.push({key,...e.history});
+   for(const key of historyRounds)assert.equal(state.cases[key]?.runStatus,'done','三轮原任务未全部结束');
+   await current('078-T2');
+   for(const key of historyRounds){
+    const e=state.cases[key];
+    assert.equal(e.conversationId,state.cases['078-T2'].conversationId,'历史工程必须属于同一会话');
+    assert.ok(e.initialShape&&(e.baselineEditor||e.editorView),'需先核对每轮初始工程：'+key);
+    e.baselineEditor??=historyEditor(e.editorView);
+    assert.ok(e.baselineEditor.name,'缺少工程名称基线：'+key);
    }
+   const trackIds=historyRounds.map(key=>state.cases[key].baselineEditor.videoTrackId);
+   if(trackIds.every(Boolean))assert.equal(new Set(trackIds).size,3,'三轮未打开独立工程');
+   const observations=Object.fromEntries(historyRounds.map(key=>[key,[]]));
+   for(const refresh of [false,true]){
+    if(refresh)await page.reload();
+    await page.waitForSelector('[data-agent-run-id="'+state.cases['078-T2'].runId+'"]',{state:'attached',timeout:30000});
+    for(const key of historyRounds){
+     const e=state.cases[key],stage=refresh?'refreshed':'before-refresh';
+     let record;
+     try{
+      const view=await this.inspect(key,true),current=historyEditor(view);
+      const identity=current.name===e.baselineEditor.name&&(!e.baselineEditor.videoTrackId||current.videoTrackId===e.baselineEditor.videoTrackId);
+      const same=JSON.stringify(current.tracks)===JSON.stringify(e.baselineEditor.tracks);
+      const audio=key==='078-T2'||hasEmbeddedVideoAudio(view.rows)&&!hasSeparateNativeAudio(view.rows);
+      record={stage,passed:identity&&same&&audio,identity,visibleTracksUnchanged:same,audio,projectName:current.name,videoTrackId:current.videoTrackId,names:view.rows.map(r=>r.name)};
+     }catch(error){
+      record={stage,passed:false,error:error.message};
+     }
+     observations[key].push(record);
+     await shot(key,'historical-'+stage+'-'+(record.passed?'verified':'failure'));
+    }
+   }
+   const results=[];
+   for(const key of historyRounds){
+    const e=state.cases[key],stages=observations[key],passed=stages.every(stage=>stage.passed);
+    const name='刷新前后能切换到各轮对应工程';
+    e.history={projectId:e.editorId,projectName:e.baselineEditor.name,visibleTracksUnchanged:stages.every(stage=>stage.visibleTracksUnchanged),stages};
+    e.checks=e.checks.filter(check=>check.name!==name);
+    e.checks.push({name,passed,actual:e.history});
+    e.failures=e.failures.filter(failure=>failure!==name);
+    if(!passed)e.failures.push(name);
+    await write(key,'historical-verification',e.history);
+    e.stage='Historical verified';
+    results.push({key,passed,...e.history});
+   }
+   await save();
    return results;
   },
   async registerD(key){

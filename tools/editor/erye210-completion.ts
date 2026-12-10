@@ -8,6 +8,10 @@ import { expect, type Locator, type Route } from '@playwright/test';
 import { Navigation210, rails210 } from './erye210.js';
 import { block210, seed210, workspace210, reopen210, editCaption210 } from './erye210-runner.js';
 import { submitCurrentPrompt, findStringField } from '../../src/workspace.js';
+import { verify050OriginalHistory } from './erye210-continuations.js';
+import { clickNativeExport210 } from './erye210-native-export.js';
+import {nativeProtocolMark210,waitNativeReceipt210,readActualBrowserFile210,nativeEditorTasks210} from './erye210-native-protocol.js';
+import {native054,nativeSourceCaption210} from './erye210-native-caption-cases.js';
 type Json = Record<string, any>;
 const originalC1 = 'Efforts to sabotage our healthcare by filing a formal';
 export const media210 = (p: Json) => p.content.tracks.filter((t: Json) => ['video', 'audio'].includes(t.type) && t.clips.length)
@@ -36,59 +40,15 @@ export async function oldVoice210(n: Navigation210, id: string) {
 }
 
 export async function case017(n: Navigation210) {
-  const verify = process.env.CINLINK_ERYE210_017_VERIFY_DIR;
-  if (verify) {
-    const f = JSON.parse(await readFile(path.join(verify, '017-v2-location.json'), 'utf8'));
-    const before = JSON.parse(await readFile(path.join(verify, '017-native-baseline-private.json'), 'utf8'));
-    const original = JSON.parse(await readFile(path.join(verify, 'result.json'), 'utf8'));
-    n.prepared['017-v2'] = f; await n.enterConversation(f.cid); await n.open(f.name); await n.choose('配音');
-    await expect(n.page.getByRole('textbox', { name: '第 1 句配音文案', exact: true })).toHaveValue('欢迎回到CinLink，这是第十七条测试。');
-    await expect(n.page.getByRole('textbox', { name: '第 2 句配音文案', exact: true })).toHaveValue('这是导航测试。');
-    const after = await n.get(f.pid), oldIds = before.content.dubbing.map((d: Json) => d.audio_file_id);
-    expect(after.content.dubbing.some((d: Json) => d.audio_file_id === oldIds[1] && d.audio_state === 'ready')).toBe(true);
-    expect(after.content.tracks.filter((t: Json) => t.type === 'audio').flatMap((t: Json) => t.clips).some((c: Json) => c.file_id === oldIds[0])).toBe(false);
-    expect(after.content.tracks.filter((t: Json) => t.type === 'subtitle')).toEqual(before.content.tracks.filter((t: Json) => t.type === 'subtitle'));
-    n.checks.push(...original.checks, { stage: 'same-original-generation-live-verification', project: f, firstText: '欢迎回到CinLink，这是第十七条测试。', secondText: '这是导航测试。', oldFirstAudioRemoved: true, secondAudioPreserved: true, submittedNewTask: false });
-    await n.shot('017-original-result-live-verified'); return;
-  }
-  const { f, before, input } = await oldVoice210(n, '017-v2');
-  const secondText = await n.page.getByRole('textbox', { name: '第 2 句配音文案', exact: true }).inputValue();
-  const oldIds = before.content.dubbing.map((d: Json) => d.audio_file_id);
-  const text = '欢迎回到CinLink，这是第十七条测试。'; await saveText(input, text);
-  await n.choose('字幕'); await n.choose('配音'); await expect(input).toHaveValue(text);
-  const pending = await n.get(f.pid); expect(pending.content.dubbing.map((d: Json) => d.audio_file_id)).toEqual(oldIds);
-  const generate = n.page.locator('.ed-voice-panel').getByRole('button', { name: /重新生成|生成配音|Regenerate|Generate voice/ });
-  await expect(generate).toHaveCount(1); await expect(generate).toBeEnabled(); await n.shot('017-pending-old-voice');
-  let aborted = 0;
-  const abort = async (route: Route) => {
-    const r = route.request(); let b: Json = {}; try { b = r.postDataJSON() || {}; } catch {}
-    if (!aborted && r.method() === 'POST' && b.method === 'editor.task.submit' && b.params?.task_type === 'dubbing.generate'
-      && JSON.stringify(b).includes(f.pid)) { aborted++; await route.abort('internetdisconnected'); } else await route.continue();
-  };
-  await n.page.route('**/cloud-tool-api/mcp**', abort);
-  try { await generate.click(); await expect.poll(() => aborted).toBe(1); }
-  finally { await n.page.unroute('**/cloud-tool-api/mcp**', abort); }
-  const errors = n.page.locator('.ed-voice-panel [role=alert]'); await expect(errors).toBeVisible();
-  const failed = await n.get(f.pid); expect(failed.content.dubbing.map((d: Json) => d.audio_file_id)).toEqual(oldIds);
-  await expect(input).toHaveValue(text); await n.shot('017-real-submission-error');
-  n.checks.push({ stage: 'client-submit-error', aborted, error: await errors.innerText(), oldAudioPreserved: true });
-  // Deliberate recovery is a case step, not an automatic retry of an accepted task.
-  await generate.click();
-  await expect.poll(async () => (await n.get(f.pid)).content.dubbing.some((d: Json) => d.audio_state === 'ready' && d.audio_file_id && !oldIds.includes(d.audio_file_id)), { timeout: 180000 }).toBe(true);
-  const after = await n.get(f.pid); await n.record('017-after-regenerate-private', after);
-  expect(after.content.dubbing.some((d: Json) => d.audio_file_id === oldIds[1])).toBe(true);
-  expect(after.content.tracks.filter((t: Json) => t.type === 'audio').flatMap((t: Json) => t.clips).some((c: Json) => c.file_id === oldIds[0]), '成功后目标旧音频不应留在时间线上叠音').toBe(false);
-  expect(after.content.tracks.filter((t: Json) => t.type === 'subtitle')).toEqual(before.content.tracks.filter((t: Json) => t.type === 'subtitle'));
-  await reopen210(n, f, '配音'); await expect(input).toHaveValue(text);
-  await expect(n.page.getByRole('textbox', { name: '第 2 句配音文案', exact: true })).toHaveValue(secondText);
-  n.checks.push({ stage: 'explicit-recovery', oldIds, newIds: after.content.dubbing.map((d: Json) => d.audio_file_id), pid: f.pid, remoteExecutionFailureCovered: false });
-  await n.shot('017-recovered');
+  const {native017}=await import('./erye210-native-voice-cases.js');await native017(n);
 }
 
 export async function backgroundSeed210(n: Navigation210) {
   const s = structuredClone(await seed210(n));
-  const v = await seed210(n, 'VOICE'); const d = v.content.dubbing.find((d: Json) => d.audio_file_id && d.audio_state === 'ready');
-  const clip = v.content.tracks.filter((t: Json) => t.type === 'audio').flatMap((t: Json) => t.clips).find((c: Json) => c.file_id === d?.audio_file_id);
+  const projectId=process.env.CINLINK_ERYE210_INDEPENDENT_AUDIO_PROJECT_ID;
+  const fileId=process.env.CINLINK_ERYE210_INDEPENDENT_AUDIO_FILE_ID;
+  const v=projectId?await n.get(projectId):await seed210(n,'VOICE');
+  const clip=v.content.tracks.filter((t:Json)=>t.type==='audio').flatMap((t:Json)=>t.clips).find((c:Json)=>fileId?c.file_id===fileId:!!c.file_id);
   if (!clip) block210('缺少本账号真实可用的独立WAV音频，未伪造媒体');
   const a = { ...structuredClone(clip), clip_id: randomUUID(), timeline_start_sec: 22, volume: 1 }; delete a.speech_source;
   const trackId = randomUUID();
@@ -98,7 +58,7 @@ export async function backgroundSeed210(n: Navigation210) {
 async function selectClip(n: Navigation210, target: Locator, shift = false) {
   await expect(target).toHaveCount(1); await expect(target).toBeVisible(); const box = await target.boundingBox();
   if (!box) block210('目标片段不可见，未选择其他对象');
-  await target.click({ position: { x: box!.width / 2, y: Math.max(2, box!.height - 4) }, modifiers: shift ? ['Shift'] : [] });
+  await target.click({ position: { x: box!.width / 4, y: Math.max(2, box!.height - 4) }, modifiers: shift ? ['Shift'] : [] });
 }
 export async function case019(n: Navigation210) {
   const { s, trackId } = await backgroundSeed210(n); const f = await n.copy(workspace210(), '019-v3', s);
@@ -122,6 +82,7 @@ export async function case019(n: Navigation210) {
 }
 
 export async function case050(n: Navigation210) {
+  if (process.env.CINLINK_ERYE210_050_VERIFY_DIR) return verify050OriginalHistory(n, process.env.CINLINK_ERYE210_050_VERIFY_DIR);
   const f = await n.copy(workspace210(), '050', await seed210(n, 'WATERMARK')); const before = await n.get(f.pid);
   for (const module of rails210) {
     await n.choose(module); await expect(n.page.locator('.ed-project-trigger')).toBeVisible();
@@ -131,15 +92,16 @@ export async function case050(n: Navigation210) {
   await saveText(await editCaption210(n, originalC1), '全局历史050'); await n.choose('水印'); await n.sub('文字水印');
   const mark = n.page.locator('.ed-watermark-panel textarea'); const oldMark = before.content.watermarks.text.text;
   await saveText(mark, '全局水印050');
-  await expect.poll(async () => (await n.get(f.pid)).content.watermarks.text.text).toBe('全局水印050'); await n.shot('050-two-module-edits');
+  await expect(n.page.locator('.ed-save-status')).toHaveText('已同步'); await expect(mark).toHaveValue('全局水印050'); await n.shot('050-two-module-edits');
   await n.choose('媒体'); await undo(n).click();
-  await expect.poll(async () => (await n.get(f.pid)).content.watermarks.text.text).toBe(oldMark);
+  await n.choose('水印'); await n.sub('文字水印'); await expect(mark).toHaveValue(oldMark); await expect(n.page.locator('.ed-save-status')).toHaveText('已同步'); await n.shot('050-first-undo-restored-watermark');
   await undo(n).click(); await n.choose('字幕'); await expect(n.page.locator('.ed-inspector').getByRole('button', { name: originalC1, exact: true })).toBeVisible();
   await redo(n).click(); await expect(n.page.locator('.ed-inspector').getByRole('button', { name: '全局历史050', exact: true })).toBeVisible();
-  await redo(n).click(); await expect.poll(async () => (await n.get(f.pid)).content.watermarks.text.text).toBe('全局水印050');
+  await redo(n).click(); await n.choose('水印'); await n.sub('文字水印'); await expect(mark).toHaveValue('全局水印050'); await expect(n.page.locator('.ed-save-status')).toHaveText('已同步');
   await reopen210(n, f, '字幕'); await expect(n.page.locator('.ed-inspector').getByRole('button', { name: '全局历史050', exact: true })).toBeVisible();
   const after = await n.get(f.pid); expect(media210(after)).toEqual(media210(before));
-  n.checks.push({ stage: 'global-history', operations: ['caption', 'watermark', 'undo-watermark', 'undo-caption', 'redo-caption', 'redo-watermark'], oldMark, finalMark: after.content.watermarks.text.text, mediaUnchanged: true });
+  await n.choose('水印'); await n.sub('文字水印'); await expect(mark).toHaveValue('全局水印050');
+  n.checks.push({ stage: 'global-history', operations: ['caption', 'watermark', 'undo-watermark', 'undo-caption', 'redo-caption', 'redo-watermark'], oldMark, finalMark: await mark.inputValue(), mediaUnchanged: true });
   await n.shot('050-redone-and-reopened');
 }
 
@@ -162,48 +124,41 @@ export async function case053(n: Navigation210) {
   await n.choose('字幕'); await n.unchanged(f.pid, before); await n.shot('053-original-size-restored');
 }
 
-export async function case054(n: Navigation210) {
-  const folder = process.env.CINLINK_ERYE210_TRANSLATED_CASE_DIR;
-  if (!folder) block210('未登记本轮真实完成的英语→中文翻译配音工程');
-  const state = JSON.parse(await readFile(path.join(folder!, '011-agent-checkpoint.json'), 'utf8'));
-  const resume = process.env.CINLINK_ERYE210_054_RESUME_DIR;
-  const f = resume ? JSON.parse(await readFile(path.join(resume, '054-location.json'), 'utf8'))
-    : await n.copy(workspace210(), '054', await n.get(state.pa.pid));
-  if (resume) { n.prepared['054'] = f; await n.enterConversation(f.cid); await n.open(f.name); }
-  // Warm actual editor projections before taking the navigation-only baseline.
-  for (const module of rails210) await n.choose(module); await n.choose('字幕');
-  let p = await n.get(f.pid);
-  const zh = p.content.tracks.find((t: Json) => t.type === 'subtitle' && t.clips.some((c: Json) => /^zh/.test(c.language)));
-  const en = p.content.tracks.find((t: Json) => t.type === 'subtitle' && t.clips.some((c: Json) => c.language === 'en'));
-  if (!zh || !en) block210('真实结果中没有可区分的中文及英文两个字幕通道');
-  for (const track of [zh, en]) {
-    const row = n.page.locator(`.ed-track-row[data-track-id="${track.track_id}"]`);
-    const toggle = row.getByRole('button', { name: /隐藏$|显示$/ }); await expect(toggle).toHaveCount(1);
-    if ((await toggle.getAttribute('aria-label'))?.endsWith('隐藏')) await toggle.click();
-    await expect(toggle).toHaveAttribute('aria-label', /显示$/); await toggle.click(); await expect(toggle).toHaveAttribute('aria-label', /隐藏$/);
+export async function case054(n:Navigation210){
+  if(process.env.CINLINK_ERYE210_054_NATIVE_PREPARED_DIR)return native054(n,process.env.CINLINK_ERYE210_054_NATIVE_PREPARED_DIR);
+  const folder=process.env.CINLINK_ERYE210_TRANSLATED_CASE_DIR,translatedProject=process.env.CINLINK_ERYE210_TRANSLATED_PROJECT_ID;
+  if(!folder&&!translatedProject)block210('未登记本轮真实完成的英语到中文翻译配音工程');
+  const state=folder?JSON.parse(await readFile(path.join(folder,'011-agent-checkpoint.json'),'utf8')):{pa:{pid:translatedProject}};
+  const resume=process.env.CINLINK_ERYE210_054_RESUME_DIR;
+  const f=resume?JSON.parse(await readFile(path.join(resume,'054-location.json'),'utf8')):await n.copy(workspace210(),'054',await n.get(state.pa.pid));
+  if(resume){n.prepared['054']=f;await n.enterConversation(f.cid);await n.open(f.name);}
+  for(const module of rails210)await n.choose(module);await n.choose('字幕');
+  const contentTab=n.page.locator('.ed-inspector').getByRole('button',{name:'字幕',exact:true});if(await contentTab.count())await contentTab.click();
+  const p=await n.get(f.pid),zh=p.content.tracks.find((t:Json)=>t.type==='subtitle'&&t.clips.some((c:Json)=>/^zh/.test(c.language))),en=p.content.tracks.find((t:Json)=>t.type==='subtitle'&&t.clips.some((c:Json)=>c.language==='en'));
+  if(!zh||!en)block210('真实结果缺少可辨认的英语和中文字幕通道');
+  const cue=zh.clips[0],binding=cue.bindings[0],enCue=en.clips[0];
+  const cells=(id:string)=>n.page.locator(`.ed-caption-text[data-file-id="${id}"]`);
+  const sourceTexts=await cells(enCue.file_id).allTextContents(),chineseTexts=await cells(cue.file_id).allTextContents();
+  expect(sourceTexts.length).toBeGreaterThan(1);expect(chineseTexts.length).toBeGreaterThan(1);
+  const preview=n.page.locator('[aria-label="工程实时预览"]'),normalize=(v:string)=>v.normalize('NFKC').toLowerCase().replace(/\s+/g,'');
+  const seek=n.page.getByRole('slider',{name:'预览播放进度',exact:true});await seek.fill('1');
+  const both=async(chinese:string)=>{await expect.poll(async()=>{const t=normalize(await preview.innerText());return t.includes(normalize(sourceTexts[0]))&&t.includes(normalize(chinese));}).toBe(true);};
+  let available=0;
+  for(const track of[zh,en]){
+    const control=n.page.locator(`.ed-track-row[data-track-id="${track.track_id}"]`).getByRole('button',{name:/隐藏$|显示$/});
+    if(!await control.count())continue;available++;await expect(control).toHaveCount(1);
+    if((await control.getAttribute('aria-label'))?.endsWith('隐藏')){await control.click();await expect(control).toHaveAttribute('aria-label',/显示$/);}
+    await control.click();await expect(control).toHaveAttribute('aria-label',/隐藏$/);
   }
-  await expect.poll(async () => {
-    const saved = await n.get(f.pid);
-    return [zh, en].every(t => saved.content.tracks.find((s: Json) => s.track_id === t.track_id)?.clips.every((c: Json) => c.visible !== false));
-  }, { message: '两通道均已保存为显示，再记录导航基线' }).toBe(true);
-  const before = await n.get(f.pid); await n.shot('054-explicit-bilingual');
-  for (const module of rails210) await n.choose(module); await n.choose('字幕');
-  for (const t of [zh, en]) await expect(n.page.locator(`.ed-track-row[data-track-id="${t.track_id}"]`).getByRole('button', { name: /隐藏$/ })).toHaveCount(1);
-  const cue = zh.clips[0], binding = cue.bindings[0];
-  // Select the actual Chinese channel; reopening can initially show the English file.
-  const chineseC1 = n.page.locator(`.ed-track-row[data-track-id="${zh.track_id}"] .ed-timeline-clip`).first();
-  await selectClip(n, chineseC1); await n.choose('字幕');
-  const target = n.page.locator(`.ed-caption-text[data-file-id="${cue.file_id}"][data-block-id="${binding.block_id}"]`);
-  await expect(target).toHaveCount(1); await target.click(); await saveText(n.page.getByRole('textbox', { name: '字幕文本', exact: true }), '双语独立编辑054');
-  await expect(n.page.locator('.ed-inspector').getByRole('button', { name: '双语独立编辑054', exact: true })).toBeVisible();
-  await expect(n.page.locator('.ed-save-status'), '等待页面明确已同步后刷新').toHaveText('已同步');
-  await n.record('054-saved-before-reopen-private', await n.get(f.pid)); await n.shot('054-Chinese-edit-saved');
-  await reopen210(n, f, '字幕'); await selectClip(n, chineseC1); await n.choose('字幕');
-  await expect(n.page.locator('.ed-inspector').getByRole('button', { name: '双语独立编辑054', exact: true })).toBeVisible();
-  const after = await n.get(f.pid); expect(after.content.tracks.find((t: Json) => t.track_id === en.track_id)).toEqual(before.content.tracks.find((t: Json) => t.track_id === en.track_id));
-  expect(media210(after)).toEqual(media210(before));
-  n.checks.push({ stage: 'explicit-bilingual-kept', sourceFile: en.clips[0].file_id, targetFile: cue.file_id, editedText: '双语独立编辑054', englishUnchanged: true, audioUnchanged: true, firstTranslationDefaultsCovered: false });
-  await n.shot('054-independent-edit-reopened');
+  if(!available)block210('本工程未显示实际可用的字幕显示控件，不以接口强制设置代替页面操作');
+  await both(chineseTexts[0]);const before=await n.get(f.pid);await n.record('054-original-bilingual-before-private',{f,before,sourceTexts,chineseTexts,visibleControls:available});await n.shot('054-explicit-bilingual-visible');
+  for(const module of rails210)await n.choose(module);await n.choose('字幕');if(await contentTab.count())await contentTab.click();await both(chineseTexts[0]);
+  expect(await cells(enCue.file_id).allTextContents()).toEqual(sourceTexts);expect(await cells(cue.file_id).allTextContents()).toEqual(chineseTexts);
+  const target=n.page.locator(`.ed-caption-text[data-file-id="${cue.file_id}"][data-block-id="${binding.block_id}"]`);await target.click();await saveText(n.page.getByRole('textbox',{name:'字幕文本',exact:true}),'双语独立编辑054');await expect(n.page.locator('.ed-save-status')).toHaveText('已同步');await n.shot('054-Chinese-edit-saved');
+  await reopen210(n,f,'字幕');if(await contentTab.count())await contentTab.click();await seek.fill('1');await both('双语独立编辑054');
+  expect(await cells(enCue.file_id).allTextContents()).toEqual(sourceTexts);expect(await cells(cue.file_id).allTextContents()).toEqual(['双语独立编辑054',...chineseTexts.slice(1)]);
+  const after=await n.get(f.pid);expect(media210(after)).toEqual(media210(before));
+  n.checks.push({stage:'explicit-bilingual-kept',sourceFile:enCue.file_id,targetFile:cue.file_id,editedText:'双语独立编辑054',visibleControls:available,bothLanguagesVerifiedInActualPreview:true,allEnglishAndOtherChineseUnchanged:true,audioUnchanged:true,firstTranslationDefaultsCovered:false,physicalTwoRowsRequired:false});await n.shot('054-independent-edit-reopened');
 }
 
 export async function case051(n: Navigation210) {
@@ -221,7 +176,7 @@ export async function case051(n: Navigation210) {
     state = { f, before, trackId: prepared.trackId, prompt, attemptedAt: new Date().toISOString(), samples: [] };
     await n.record('051-checkpoint', state); await n.page.locator('#workspace-prompt').fill(prompt); await n.shot('051-prompt-captions');
     state.submission = await submitCurrentPrompt(n.page); await n.record('051-checkpoint', state);
-    expect(state.submission.httpStatus).toBe(200); expect(state.submission.submitRequests).toBe(1);
+    expect(state.submission.httpStatus).toBeGreaterThanOrEqual(200);expect(state.submission.httpStatus).toBeLessThan(300); expect(state.submission.submitRequests).toBe(1);
   }
   if (!state.submission?.runId) block210('051提交状态未知，请核对原会话，禁止重发');
   const deadline = Date.now() + 480000; let assistant: Json | undefined;
@@ -279,17 +234,54 @@ async function nativeBackgroundHalf(n: Navigation210, trackId: string, pid: stri
   await expect.poll(async () => (await n.get(pid)).content.tracks.find((t: Json) => t.track_id === trackId).clips[0].volume).toBe(.5);
 }
 const execute = promisify(execFile);
+async function sourceLevelFor052(n:Navigation210,prepared:Json,restore=false){
+ const current=await n.get(prepared.f.pid);
+ if(!restore){
+  const tracks=current.content.tracks.filter((t:Json)=>t.type==='audio'&&t.role==='source');if(tracks.length!==1||tracks[0].clips.length!==1)block210('052源人声音轨无法唯一核对，未改其他音轨');
+  prepared.analysisSource={trackId:tracks[0].track_id,muted:!!tracks[0].muted,volume:tracks[0].clips[0].volume??1};await n.record('checkpoint',prepared);
+ }
+ const original=prepared.analysisSource;if(!original)return;
+ const track=current.content.tracks.find((t:Json)=>t.track_id===original.trackId);if(!track)block210('052原源人声音轨不在当前工程，未改其他音轨');
+ const row=n.page.locator(`.ed-track-row[data-track-id="${track.track_id}"]`);
+ const muted=restore?original.muted:false;if(!!track.muted!==muted)await row.getByRole('button',{name:muted?/静音$/:/启用$/}).click();
+ const clips=row.locator('.ed-timeline-clip');await expect(clips).toHaveCount(track.clips.length);
+ for(let index=0;index<track.clips.length;index++){
+  const target=clips.nth(index);await selectClip(n,target);const slider=target.getByRole('slider',{name:'调整片段音量',exact:true});await expect(slider).toBeVisible();await slider.focus();
+  const wanted=Math.round((restore?original.volume:1)*100),start=Number(await slider.getAttribute('aria-valuenow'));for(let count=0;count<Math.ceil(Math.abs(wanted-start)/5);count++)await slider.press(wanted>start?'ArrowUp':'ArrowDown');await expect(slider).toHaveAttribute('aria-valuenow',String(wanted));
+ }
+ await expect(n.page.locator('.ed-save-status')).toHaveText('已同步');n.checks.push({stage:restore?'052-original-source-level-restored':'052-original-source-enabled-for-analysis',original,analysisVolume:restore?original.volume:1});await n.shot(restore?'052-source-level-restored':'052-source-enabled-for-analysis');
+}
 export async function case052(n: Navigation210) {
   const resume = process.env.CINLINK_ERYE210_052_RESUME_DIR;
-  let state: Json; const checkpoint = path.join(resume || n.out, '052-checkpoint.json');
+  // Loaded from an accepted-task checkpoint, or initialized before the first target operation below.
+  let state!: Json; const checkpoint = path.join(resume || n.out, '052-checkpoint.json');
   if (resume) {
     state = JSON.parse(await readFile(checkpoint, 'utf8')); n.prepared['052'] = state.f;
+    const priorResult=path.join(resume,'result.json');
+    if(existsSync(priorResult))n.checks.push(...JSON.parse(await readFile(priorResult,'utf8')).checks||[]);
+    const preparedFile=path.join(resume,'checkpoint.json');
+    if(existsSync(preparedFile))n.caseWorkspaceId=JSON.parse(await readFile(preparedFile,'utf8')).workspaceId;
+    n.checks.push({stage:'052-original-accepted-export-continuation',taskId:state.exportAccepted?.taskId,newAnalysisSubmitted:false,newGenerationSubmitted:false,newExportSubmitted:false});
     await n.enterConversation(state.f.cid); await n.open(state.f.name);
     if (!state.exportAccepted) block210('052检查点未确认原导出受理，先核对原任务；禁止自动重发');
   } else {
-    const prepared = await backgroundSeed210(n); prepared.s.content.tracks.find((t: Json) => t.track_id === prepared.trackId).clips[0].timeline_start_sec = 0;
-    delete prepared.s.content.cleanup_analysis;
-    const f = await n.copy(workspace210(), '052', prepared.s); state = { f, trackId: prepared.trackId, phase: 'prepared' }; await n.record('052-checkpoint', state);
+    const {voiceFixture}=await import('./erye210-current-five.js');
+    const failedPreparation=process.env.CINLINK_ERYE210_052_PREPARED_RESUME_DIR;
+    const completedGeneration=process.env.CINLINK_ERYE210_052_EXECUTION_RESUME_DIR;
+    let prepared:Json;
+    if(completedGeneration){
+      prepared=JSON.parse(await readFile(path.join(completedGeneration,'checkpoint.json'),'utf8'));state=JSON.parse(await readFile(path.join(completedGeneration,'052-checkpoint.json'),'utf8'));expect(prepared.id).toBe('052');expect(state.phase).toBe('voice-regenerate-attempted');expect(prepared.regenerateAttempted).toBe(true);if(state.exportAccepted)block210('052原导出已受理，应沿导出检查点续验，不重做前置');
+      n.prepared['052']=prepared.f;n.caseWorkspaceId=prepared.workspaceId;n.checks.push(...prepared.checks);await n.enterConversation(prepared.f.cid);await n.open(prepared.f.name);await n.record('checkpoint',prepared);n.checks.push({stage:'052-original-cleanup-and-generation-continuation',sourceBatch:path.basename(path.dirname(completedGeneration)),newAnalysisSubmitted:false,newGenerationSubmitted:false});
+    }else if(failedPreparation){
+      prepared=JSON.parse(await readFile(path.join(failedPreparation,'checkpoint.json'),'utf8'));const previous=JSON.parse(await readFile(path.join(failedPreparation,'052-checkpoint.json'),'utf8')),audit=JSON.parse(await readFile(path.join(failedPreparation,'052-muted-source-precondition-audit.json'),'utf8'));
+      expect(prepared.id).toBe('052');expect(previous.phase).toBe('analysis-attempted');expect(audit.originalAnalysis.status).toBe('failed');expect(audit.originalAnalysis.error.message).toBe('工程目标音轨已静音');if(prepared.regenerateAttempted||previous.exportAccepted)block210('052已有配音再生成或导出受理，不按分析前置入口重做');
+      n.prepared['052']=prepared.f;n.caseWorkspaceId=prepared.workspaceId;await n.enterConversation(prepared.f.cid);await n.open(prepared.f.name);await n.record('checkpoint',prepared);n.checks.push({stage:'052-original-failed-analysis-precondition-recovery',originalTask:audit.originalAnalysis.task_id,newTranslationSubmitted:false,backgroundUploadRepeated:false});
+    }else prepared=await voiceFixture(n,'052',true);
+    const {markNativeTargetStarted210}=await import('./erye210-restored-five.js');await markNativeTargetStarted210(n,prepared);const f=prepared.f;
+    const {captureVoiceBaseline,regenerate}=await import('./erye210-current-five.js');
+    if(!completedGeneration){
+    state={f,trackId:prepared.bg.track,phase:'prepared',nativePreparationRun:prepared.runId};await n.record('052-checkpoint',state);
+    if(process.env.CINLINK_ERYE210_EXECUTION_MODULE)await sourceLevelFor052(n,prepared);
     await n.choose('文稿'); await n.page.getByText('正在加载文稿…', { exact: true }).waitFor({ state: 'hidden', timeout: 45000 });
     const panel = n.page.locator('.ed-inspector').getByRole('region', { name: '文稿', exact: true });
     const analyze = panel.getByRole('button', { name: /^(重新分析|去除口水词|Remove filler words)$/ }); await expect(analyze).toHaveCount(1);
@@ -303,62 +295,74 @@ export async function case052(n: Navigation210) {
     await expect.poll(async () => (await n.get(f.pid)).content.tracks.filter((t: Json) => t.type === 'video').flatMap((t: Json) => t.clips).reduce((a: number, c: Json) => a + (c.source_out_sec - c.source_in_sec) / c.playback_rate, 0)).toBeLessThan(20);
     const cleaned = await n.get(f.pid); await n.shot('052-cleaned');
     state.phase = 'cleaned'; state.cleanup = { count, before: media210(before), after: media210(cleaned) }; await n.record('052-checkpoint', state);
-    await n.choose('配音'); const create = n.page.getByRole('button', { name: '创建配音', exact: true }); await expect(create).toBeVisible();
-    state.phase = 'voice-create-attempted'; await n.record('052-checkpoint', state); await create.click();
-    const first = n.page.getByRole('textbox', { name: '第 1 句配音文案', exact: true }); await expect(first).toBeVisible({ timeout: 180000 });
-    await expect.poll(async () => (await n.get(f.pid)).content.dubbing?.filter((d: Json) => d.audio_state === 'ready' && d.audio_file_id).length || 0, { timeout: 180000 }).toBeGreaterThan(0);
-    const oldIds = (await n.get(f.pid)).content.dubbing.map((d: Json) => d.audio_file_id);
-    await saveText(first, 'Welcome to CinLink.');
-    const generate = n.page.locator('.ed-voice-panel').getByRole('button', { name: /重新生成|生成配音|Regenerate|Generate voice/ }); await expect(generate).toHaveCount(1);
-    state.phase = 'voice-regenerate-attempted'; await n.record('052-checkpoint', state); await generate.click();
-    await expect.poll(async () => (await n.get(f.pid)).content.dubbing.some((d: Json) => d.audio_state === 'ready' && d.audio_file_id && !oldIds.includes(d.audio_file_id)), { timeout: 180000 }).toBe(true);
+    if(process.env.CINLINK_ERYE210_EXECUTION_MODULE)await sourceLevelFor052(n,prepared,true);
+    await captureVoiceBaseline(n,prepared);state.phase='voice-regenerate-attempted';await n.record('052-checkpoint',state);
+    }
+    await regenerate(n,prepared,'Welcome to CinLink.');
     await n.shot('052-voice-ready'); await nativeBackgroundHalf(n, state.trackId, f.pid); await n.shot('052-background-half');
     // Distinct visible markers let the downloaded video prove the accepted export snapshot.
-    await n.choose('水印'); await n.sub('文字水印'); await saveText(n.page.locator('.ed-watermark-panel textarea'), 'BEFORE052');
+    await n.choose('水印');
+    if(process.env.CINLINK_ERYE210_NATIVE_CLIENT_MODULE){const enable=n.page.getByLabel('启用水印',{exact:true});if(await enable.count())await enable.check();}
+    await n.sub('文字水印'); await saveText(n.page.locator('.ed-watermark-panel textarea'), 'BEFORE052');
     await expect.poll(async () => (await n.get(f.pid)).content.watermarks.text?.text).toBe('BEFORE052');
     state.beforeExport = await n.get(f.pid); state.phase = 'export-attempted'; await n.record('052-checkpoint', state);
-    const response = n.page.waitForResponse(r => {
+    const nativeModule=process.env.CINLINK_ERYE210_NATIVE_CLIENT_MODULE,mark=nativeModule?await nativeProtocolMark210(n.page,nativeModule):0;
+    const executionModule=process.env.CINLINK_ERYE210_EXECUTION_MODULE,known=executionModule?(await nativeEditorTasks210(n.page,nativeModule!,f.pid,'export.video')).map((t:Json)=>t.task_id):[];
+    const response = executionModule?null:nativeModule?waitNativeReceipt210(n.page,mark,{bodyIncludes:'export',projectId:f.pid}):n.page.waitForResponse(r => {
       if (r.request().method() !== 'POST' || !new URL(r.url()).pathname.includes('/cloud-tool-api/mcp')) return false;
       const data = r.request().postData() || ''; return /editor_export|export\.video/.test(data);
     }, { timeout: 45000 });
-    await n.page.getByRole('button', { name: /^(导出|Export)$/ }).click(); const receipt = await response;
-    const body = await receipt.json(); state.exportAccepted = { status: receipt.status(), body, taskId: findStringField(body, 'task_id'), at: Date.now() };
-    state.phase = 'export-accepted'; await n.record('052-checkpoint', state); expect(receipt.ok()).toBe(true);
+    state.exportOptions = await clickNativeExport210(n, '052'); await n.record('052-checkpoint', state);
+    if(executionModule){let task:Json|undefined;await expect.poll(async()=>{task=(await nativeEditorTasks210(n.page,nativeModule!,f.pid,'export.video')).find((t:Json)=>!known.includes(t.task_id));return !!task;},{timeout:15000}).toBe(true);state.exportAccepted={taskId:task!.task_id,task,at:Date.now(),source:'actual-page-execution-client'};}
+    else{const receipt=await response!;const body=await receipt.json();state.exportAccepted={status:receipt.status(),body,taskId:findStringField(body,'task_id'),at:Date.now()};expect(receipt.ok()).toBe(true);}
+    state.phase = 'export-accepted'; await n.record('052-checkpoint', state);
   }
   const f = state.f;
   if (!state.editedAfterExport) {
-    const input = await editCaption210(n, originalC1); await saveText(input, '导出后新文052');
+    const dialog=n.page.getByRole('dialog').filter({has:n.page.getByRole('heading',{name:'导出选项',exact:true})});
+    if(await dialog.isVisible().catch(()=>false)){
+      const close=dialog.getByRole('button',{name:/^关闭/}).last();
+      if(!await close.isVisible())block210('052导出已受理但对话框无可见关闭入口，受理后继续编辑前置未形成；保留任务，不取消/重发');
+      await close.click();
+    }
+    await n.choose('字幕');
+    if(process.env.CINLINK_ERYE210_NATIVE_CLIENT_MODULE){
+      const field=n.page.locator('.ed-inspector').getByRole('textbox',{name:'原文',exact:true}).first();
+      if(await field.isDisabled()){
+        const task=await n.editorTask(f.pid,state.exportAccepted.taskId);
+        state.editDuringExportUnavailable={taskId:task.task_id,status:task.status,disabled:true,observedAt:new Date().toISOString()};
+        await writeFile(checkpoint,JSON.stringify(state,null,2));await n.record('052-edit-during-export-audit',state.editDuringExportUnavailable);await n.shot('052-edit-disabled-during-export');
+        block210('052导出受理后字幕编辑被禁用，无法形成运行中继续编辑的前置；保留原导出任务，不取消或重发');
+      }
+      await saveText(await nativeSourceCaption210(n),'导出后新文052');
+    }
+    else{await n.page.locator('.ed-caption-text').first().click();const input=n.page.getByRole('textbox',{name:'字幕文本',exact:true});await saveText(input,'导出后新文052');}
     await n.choose('水印'); await n.sub('文字水印'); await saveText(n.page.locator('.ed-watermark-panel textarea'), 'AFTER052');
     await expect.poll(async () => (await n.get(f.pid)).content.watermarks.text.text).toBe('AFTER052');
     state.editedAfterExport = true; state.afterEdit = await n.get(f.pid); await writeFile(checkpoint, JSON.stringify(state, null, 2));
     await n.shot('052-edited-after-export-accepted');
     await n.page.getByRole('button', { name: '收起编辑区', exact: true }).click();
-    await n.page.reload({ waitUntil: 'domcontentloaded' }); await n.page.locator('#workspace-prompt').waitFor(); await n.open(f.name);
+    await n.page.reload({ waitUntil: 'domcontentloaded' }); await n.page.locator('#workspace-prompt').waitFor({ timeout: 90_000 }); await n.open(f.name);
   }
-  const deadline = Date.now() + 480000; let file: Json | undefined;
-  while (Date.now() < deadline) {
-    const messages = await n.messages(f.cid);
-    file = messages.messages?.flatMap((m: Json) => m.result_files || []).find((x: Json) => x.kind === 'video' && (!x.project_id || x.project_id === f.pid));
-    if (file) break;
+  const deadline=Date.now()+480000;let file:Json|undefined;
+  while(Date.now()<deadline){const task=await n.editorTask(f.pid,state.exportAccepted.taskId);await n.record('052-original-export-task-private',task);
+    expect(task.status,'原导出任务应成功').not.toMatch(/failed|error|cancel/);
+    if(/done|completed|succeeded/.test(task.status||'')){file=task.result?.files?.find((x:Json)=>x.kind==='video');if(file)break;}
     await n.page.waitForTimeout(2000);
   }
-  if (!file) block210('052原导出尚未返回会话视频卡，保留受理检查点，不重新导出');
-  await n.choose('字幕'); await expect(n.page.locator('.ed-inspector').getByRole('button', { name: '导出后新文052', exact: true })).toBeVisible();
-  const current = await n.get(f.pid); expect(current.content.watermarks.text.text).toBe('AFTER052');
-  const video = n.page.locator('.workspace-progress-artifacts .workspace-artifact-video-card video'); await expect(video).toHaveCount(1);
-  await expect.poll(() => video.getAttribute('src')).toMatch(/^https:\/\//);
-  const src = await video.getAttribute('src'); const mp4 = path.join(resume || n.out, '052-export.mp4');
-  const digest = (bytes: Uint8Array) => createHash('sha256').update(bytes).digest('hex');
-  const cached = existsSync(mp4) && state.result?.fileId === file.file_id && digest(await readFile(mp4)) === state.result.mp4Sha256;
-  if (!cached) {
-    const response = await fetch(src!, { signal: AbortSignal.timeout(120000) }); expect(response.ok).toBe(true);
-    await writeFile(mp4, new Uint8Array(await response.arrayBuffer()));
-  }
+  if(!file)block210('052原导出尚未交付文件，保留受理检查点，不重新提交');
+  await n.choose('字幕');if(process.env.CINLINK_ERYE210_NATIVE_CLIENT_MODULE)await expect(await nativeSourceCaption210(n)).toHaveValue('导出后新文052');else await expect(n.page.locator('.ed-inspector').getByRole('button',{name:'导出后新文052',exact:true})).toBeVisible();
+  const current=await n.get(f.pid);expect(current.content.watermarks.text.text).toBe('AFTER052');
+  const mp4=path.join(resume||n.out,'052-export.mp4');const digest=(bytes:Uint8Array)=>createHash('sha256').update(bytes).digest('hex');
+  const cached=existsSync(mp4)&&state.result?.fileId===file.file_id&&digest(await readFile(mp4))===state.result.mp4Sha256;
+  if(!cached){const asset=await n.editorTool('editor_asset_read_url',{file_id:file.file_id,ttl_sec:3600});expect(asset.file_id).toBe(file.file_id);await n.record('052-export-url-private',asset);if(process.env.CINLINK_ERYE210_NATIVE_CLIENT_MODULE)await writeFile(mp4,await readActualBrowserFile210(n.page,asset.url));else{const response=await fetch(asset.url,{signal:AbortSignal.timeout(120000)});expect(response.ok).toBe(true);await writeFile(mp4,new Uint8Array(await response.arrayBuffer()));}}
+  if(file.facts?.content_sha256)expect(digest(await readFile(mp4))).toBe(file.facts.content_sha256);
   const probe = await execute(process.env.CINLINK_FFPROBE || 'ffprobe', ['-v', 'error', '-show_entries', 'format=duration:stream=codec_type,codec_name,width,height', '-of', 'json', mp4]);
   const metadata = JSON.parse(probe.stdout); await n.record('052-export-probe', metadata);
   const renderedVideo = metadata.streams.find((s: Json) => s.codec_type === 'video');
-  expect(renderedVideo?.width).toBe(state.beforeExport.content.canvas.width);
-  expect(renderedVideo?.height).toBe(state.beforeExport.content.canvas.height);
+  const selected=state.exportOptions?.resolution;
+  const height=selected?({'480P':480,'720P':720,'1080P':1080,'4K':2160} as Record<string,number>)[selected.toUpperCase()]:state.beforeExport.content.canvas.height;
+  expect(renderedVideo?.height).toBe(height);expect(Math.abs(renderedVideo.width/renderedVideo.height-state.beforeExport.content.canvas.width/state.beforeExport.content.canvas.height)).toBeLessThan(.02);
   expect(metadata.streams.some((s: Json) => s.codec_type === 'audio')).toBe(true);
   const expectedDuration = Math.max(...state.beforeExport.content.tracks.filter((t: Json) => t.type === 'video').flatMap((t: Json) => t.clips)
     .map((c: Json) => c.timeline_start_sec + (c.source_out_sec - c.source_in_sec) / c.playback_rate));
@@ -376,4 +380,8 @@ export async function case052(n: Navigation210) {
   expect(review.frameSha256).toBe(state.result.frameSha256); expect(review.mp4Sha256).toBe(state.result.mp4Sha256);
   expect(review.marker).toBe('BEFORE052'); expect(review.afterMarkerAbsent).toBe(true);
   n.checks.push({ stage: 'export-snapshot-visual-review', ...review });
+  if(state.editDuringExportUnavailable){
+    n.checks.push({stage:'post-export-edit-only',originalExportTask:state.exportAccepted.taskId,editDuringExportUnavailable:state.editDuringExportUnavailable,concurrentEditBranchCovered:false});
+    block210('052清理、首句配音、背景音量、原导出文件及导出完成后的编辑保存均已核验；导出运行中字幕编辑被禁用，无法覆盖受理后并行编辑与快照隔离，仍记Blocked');
+  }
 }

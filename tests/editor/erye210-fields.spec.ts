@@ -1,9 +1,11 @@
 import { expect } from '@playwright/test';
+import { continue021SavedFields } from '../../tools/editor/erye210-continuations.js';
 import { rails210 } from '../../tools/editor/erye210.js';
 import { test210 as test, guarded210, block210, coverage210, fixture210, seed210, workspace210, c1English210, editCaption210, reopen210 } from '../../tools/editor/erye210-runner.js';
 type Json = Record<string, any>;
 
 test('ERYE210-021 v2 字幕水印切页及手工还原字段隔离 @ERYE-210', async ({ nav210:n }) => guarded210(async()=>{
+  if (process.env.CINLINK_ERYE210_021_VERIFY_DIR) return continue021SavedFields(n, process.env.CINLINK_ERYE210_021_VERIFY_DIR);
   const f=await fixture210(n,'021','WATERMARK'); const before=await n.get(f.pid);
   let input=await editCaption210(n,c1English210);await input.fill('CAPTION_021');await input.press('Enter');
   await n.choose('水印');await n.sub('文字水印');const wm=n.page.locator('.ed-watermark-panel textarea');

@@ -1,0 +1,518 @@
+{
+  "verified": true,
+  "mode": "Status",
+  "project": "cinlink-WEB",
+  "plan": "用例批量回归",
+  "planId": "da591274a8987f63baa23a9100",
+  "directory": "ERYE-210 编辑器默认TAB调整",
+  "directoryId": "97e4ab9b6590fdde525b59abc0",
+  "url": "https://devops.aliyun.com/testhub/plan/da591274a8987f63baa23a9100/case#selectedTreeIdentifier=97e4ab9b6590fdde525b59abc0",
+  "count": 56,
+  "observedAt": "2026-12-03T16:17:46.6659773+08:00",
+  "cases": [
+    {
+      "id": "ERYE210-001",
+      "cloudCode": "WLAX-908",
+      "cloudCaseId": "49df97e62e2bfac6a39c26ba8d",
+      "priority": "P0",
+      "localStatus": "Passed",
+      "cloudStatus": "PASS",
+      "subject": "【ERYE210-001】主编辑器的五个功能入口及顺序"
+    },
+    {
+      "id": "ERYE210-002",
+      "cloudCode": "WLAX-909",
+      "cloudCaseId": "c7949b08148f3cd4026bd97b5e",
+      "priority": "P0",
+      "localStatus": "Passed",
+      "cloudStatus": "PASS",
+      "subject": "【ERYE210-002】首次导入原片后默认进入素材页"
+    },
+    {
+      "id": "ERYE210-003",
+      "cloudCode": "WLAX-910",
+      "cloudCaseId": "b622ae1ca18724bd4600c008ce",
+      "priority": "P0",
+      "localStatus": "Passed",
+      "cloudStatus": "PASS",
+      "subject": "【ERYE210-003】从字幕入口进入对应工程的字幕页"
+    },
+    {
+      "id": "ERYE210-004",
+      "cloudCode": "WLAX-911",
+      "cloudCaseId": "ba089ef8503d0500a9e539b90f",
+      "priority": "P0",
+      "localStatus": "Passed",
+      "cloudStatus": "PASS",
+      "subject": "【ERYE210-004】配音第一句和第二句分别定位播放头"
+    },
+    {
+      "id": "ERYE210-005",
+      "cloudCode": "WLAX-912",
+      "cloudCaseId": "106bd7b82e9b72238fe912f3f4",
+      "priority": "P0",
+      "localStatus": "Passed",
+      "cloudStatus": "PASS",
+      "subject": "【ERYE210-005】跨页返回后保持停顿候选及审核设置"
+    },
+    {
+      "id": "ERYE210-006",
+      "cloudCode": "WLAX-913",
+      "cloudCaseId": "a278a36a8bc1388db418dbc36a",
+      "priority": "P0",
+      "localStatus": "Passed",
+      "cloudStatus": "PASS",
+      "subject": "【ERYE210-006】从明确入口进入文字或图片水印子页"
+    },
+    {
+      "id": "ERYE210-007",
+      "cloudCode": "WLAX-914",
+      "cloudCaseId": "126d2daa118cd9850bb895e441",
+      "priority": "P0",
+      "localStatus": "Passed",
+      "cloudStatus": "PASS",
+      "subject": "【ERYE210-007】收起及刷新后恢复图片水印子页"
+    },
+    {
+      "id": "ERYE210-008",
+      "cloudCode": "WLAX-915",
+      "cloudCaseId": "5f4315060ddc240fa9a5583e0f",
+      "priority": "P0",
+      "localStatus": "Passed",
+      "cloudStatus": "PASS",
+      "subject": "【ERYE210-008】当前功能入口可收起和展开对应面板"
+    },
+    {
+      "id": "ERYE210-009",
+      "cloudCode": "WLAX-916",
+      "cloudCaseId": "934220c86eec154ae5be2c790a",
+      "priority": "P0",
+      "localStatus": "Passed",
+      "cloudStatus": "PASS",
+      "subject": "【ERYE210-009】跨功能切页保留播放头和选区"
+    },
+    {
+      "id": "ERYE210-010",
+      "cloudCode": "WLAX-917",
+      "cloudCaseId": "caae47f8ecc28d4dfb691d827e",
+      "priority": "P0",
+      "localStatus": "Passed",
+      "cloudStatus": "PASS",
+      "subject": "【ERYE210-010】同账号两工程各自恢复所选功能页"
+    },
+    {
+      "id": "ERYE210-011",
+      "cloudCode": "WLAX-918",
+      "cloudCaseId": "fff7a2ed1508a337f7524b27b5",
+      "priority": "P0",
+      "localStatus": "Passed",
+      "cloudStatus": "PASS",
+      "subject": "【ERYE210-011】后台翻译配音不抢占当前工程"
+    },
+    {
+      "id": "ERYE210-012",
+      "cloudCode": "WLAX-919",
+      "cloudCaseId": "1e6194a0cac43d7eaeeec738ff",
+      "priority": "P0",
+      "localStatus": "Passed",
+      "cloudStatus": "PASS",
+      "subject": "【ERYE210-012】无字幕或配音时仍可进入相应功能页"
+    },
+    {
+      "id": "ERYE210-013",
+      "cloudCode": "WLAX-920",
+      "cloudCaseId": "842962e3e491781c45750d6680",
+      "priority": "P0",
+      "localStatus": "Passed",
+      "cloudStatus": "PASS",
+      "subject": "【ERYE210-013】纯音频工程限制水印写操作"
+    },
+    {
+      "id": "ERYE210-014",
+      "cloudCode": "WLAX-921",
+      "cloudCaseId": "359c631c942767f3c6a4fee21a",
+      "priority": "P0",
+      "localStatus": "Passed",
+      "cloudStatus": "PASS",
+      "subject": "【ERYE210-014】水印总开关跨页保持并恢复两类设置"
+    },
+    {
+      "id": "ERYE210-015",
+      "cloudCode": "WLAX-922",
+      "cloudCaseId": "2e1199389fdb919a8bcf274e1a",
+      "priority": "P0",
+      "localStatus": "Passed",
+      "cloudStatus": "PASS",
+      "subject": "【ERYE210-015】未选中时禁用分割，选中后分割并撤销"
+    },
+    {
+      "id": "ERYE210-016",
+      "cloudCode": "WLAX-923",
+      "cloudCaseId": "1f0626baa83992100e71440790",
+      "priority": "P0",
+      "localStatus": "Passed",
+      "cloudStatus": "PASS",
+      "subject": "【ERYE210-016】无图片水印时的控件限制及上传后恢复"
+    },
+    {
+      "id": "ERYE210-017",
+      "cloudCode": "WLAX-924",
+      "cloudCaseId": "d0b4a75471c870e196f040ea41",
+      "priority": "P0",
+      "localStatus": "Passed",
+      "cloudStatus": "PASS",
+      "subject": "【ERYE210-017】配音提交失败保留旧声并可明确恢复"
+    },
+    {
+      "id": "ERYE210-018",
+      "cloudCode": "WLAX-925",
+      "cloudCaseId": "9b5e26296424b65911fe19a82b",
+      "priority": "P0",
+      "localStatus": "Passed",
+      "cloudStatus": "PASS",
+      "subject": "【ERYE210-018】后台生成配音时独立编辑水印"
+    },
+    {
+      "id": "ERYE210-019",
+      "cloudCode": "WLAX-926",
+      "cloudCaseId": "bfe1958460400c61164c60e77b",
+      "priority": "P0",
+      "localStatus": "Passed",
+      "cloudStatus": "PASS",
+      "subject": "【ERYE210-019】混合删除合法字幕和独立音频并一次撤销"
+    },
+    {
+      "id": "ERYE210-020",
+      "cloudCode": "WLAX-927",
+      "cloudCaseId": "92a10e0494c9614533d41e4413",
+      "priority": "P0",
+      "localStatus": "Passed",
+      "cloudStatus": "PASS",
+      "subject": "【ERYE210-020】配音文稿编辑的撤销、重做及刷新保持"
+    },
+    {
+      "id": "ERYE210-021",
+      "cloudCode": "WLAX-928",
+      "cloudCaseId": "4d69e6595e54cd152cfa217f7c",
+      "priority": "P0",
+      "localStatus": "Passed",
+      "cloudStatus": "PASS",
+      "subject": "【ERYE210-021】字幕和文字水印分别保存并手工恢复字幕"
+    },
+    {
+      "id": "ERYE210-022",
+      "cloudCode": "WLAX-929",
+      "cloudCaseId": "21ae54ef92a90663681b3e86d0",
+      "priority": "P0",
+      "localStatus": "Passed",
+      "cloudStatus": "PASS",
+      "subject": "【ERYE210-022】非法数值不覆盖已保存值"
+    },
+    {
+      "id": "ERYE210-023",
+      "cloudCode": "WLAX-930",
+      "cloudCaseId": "cb1ef5a9e55fbd3cf001bb43a6",
+      "priority": "P0",
+      "localStatus": "Passed",
+      "cloudStatus": "PASS",
+      "subject": "【ERYE210-023】拖动数值控件后保存及撤销"
+    },
+    {
+      "id": "ERYE210-024",
+      "cloudCode": "WLAX-931",
+      "cloudCaseId": "800f9d256a5ff9fe51df57f511",
+      "priority": "P0",
+      "localStatus": "Passed",
+      "cloudStatus": "PASS",
+      "subject": "【ERYE210-024】开关或菜单选项跨页后不重复应用"
+    },
+    {
+      "id": "ERYE210-025",
+      "cloudCode": "WLAX-932",
+      "cloudCaseId": "74378d7a9257ccb12069f9cb19",
+      "priority": "P0",
+      "localStatus": "Passed",
+      "cloudStatus": "PASS",
+      "subject": "【ERYE210-025】会话输入草稿跨功能和工程保留"
+    },
+    {
+      "id": "ERYE210-026",
+      "cloudCode": "WLAX-933",
+      "cloudCaseId": "f680edf73c86d44e064cd2ae35",
+      "priority": "P0",
+      "localStatus": "Passed",
+      "cloudStatus": "PASS",
+      "subject": "【ERYE210-026】已保存字幕刷新后保持"
+    },
+    {
+      "id": "ERYE210-027",
+      "cloudCode": "WLAX-934",
+      "cloudCaseId": "0035eb47dc86d0e699f14cfc8f",
+      "priority": "P0",
+      "localStatus": "Passed",
+      "cloudStatus": "PASS",
+      "subject": "【ERYE210-027】同一会话两工程的文字水印独立保存"
+    },
+    {
+      "id": "ERYE210-028",
+      "cloudCode": "WLAX-935",
+      "cloudCaseId": "1bb93eaeb8ea6a4da4ca2d91bf",
+      "priority": "P0",
+      "localStatus": "Passed",
+      "cloudStatus": "PASS",
+      "subject": "【ERYE210-028】默认打开文稿页不触发分析"
+    },
+    {
+      "id": "ERYE210-029",
+      "cloudCode": "WLAX-936",
+      "cloudCaseId": "e8d56c8d5ed5bdefb546087a1b",
+      "priority": "P0",
+      "localStatus": "Passed",
+      "cloudStatus": "PASS",
+      "subject": "【ERYE210-029】停顿候选筛选、定位和未应用保护"
+    },
+    {
+      "id": "ERYE210-030",
+      "cloudCode": "WLAX-937",
+      "cloudCaseId": "2f3c5e38a312e119911a798202",
+      "priority": "P0",
+      "localStatus": "Passed",
+      "cloudStatus": "PASS",
+      "subject": "【ERYE210-030】应用停顿清理及一次撤销"
+    },
+    {
+      "id": "ERYE210-031",
+      "cloudCode": "WLAX-938",
+      "cloudCaseId": "e6e14c3688a61fb17d21c51866",
+      "priority": "P0",
+      "localStatus": "Passed",
+      "cloudStatus": "PASS",
+      "subject": "【ERYE210-031】清理结果重开后保持且不重复应用"
+    },
+    {
+      "id": "ERYE210-032",
+      "cloudCode": "WLAX-939",
+      "cloudCaseId": "ce4a606bb3ac0460edde749eb6",
+      "priority": "P0",
+      "localStatus": "Passed",
+      "cloudStatus": "PASS",
+      "subject": "【ERYE210-032】停顿清理保留字幕内容并对齐时码"
+    },
+    {
+      "id": "ERYE210-033",
+      "cloudCode": "WLAX-940",
+      "cloudCaseId": "d013512fc4f3939c41a9dde05a",
+      "priority": "P0",
+      "localStatus": "Passed",
+      "cloudStatus": "PASS",
+      "subject": "【ERYE210-033】停顿阈值非法输入和合法值恢复"
+    },
+    {
+      "id": "ERYE210-034",
+      "cloudCode": "WLAX-941",
+      "cloudCaseId": "d070a4b74843881d3de385e0d5",
+      "priority": "P0",
+      "localStatus": "Passed",
+      "cloudStatus": "PASS",
+      "subject": "【ERYE210-034】清理后单条字幕编辑不再次裁剪"
+    },
+    {
+      "id": "ERYE210-035",
+      "cloudCode": "WLAX-942",
+      "cloudCaseId": "e17de8eb4a6910378a0cc322be",
+      "priority": "P0",
+      "localStatus": "Passed",
+      "cloudStatus": "PASS",
+      "subject": "【ERYE210-035】停顿清理只修改目标工程"
+    },
+    {
+      "id": "ERYE210-036",
+      "cloudCode": "WLAX-943",
+      "cloudCaseId": "8f52ea24ba6ac664b2b824bd34",
+      "priority": "P0",
+      "localStatus": "Passed",
+      "cloudStatus": "PASS",
+      "subject": "【ERYE210-036】字幕原文及样式编辑不影响译文和配音"
+    },
+    {
+      "id": "ERYE210-037",
+      "cloudCode": "WLAX-944",
+      "cloudCaseId": "5ac1f059ad4f1079c047633d45",
+      "priority": "P0",
+      "localStatus": "Passed",
+      "cloudStatus": "PASS",
+      "subject": "【ERYE210-037】更换配音角色后保留旧声音直至明确更新"
+    },
+    {
+      "id": "ERYE210-038",
+      "cloudCode": "WLAX-945",
+      "cloudCaseId": "a21907671c8ee210833c48d53a",
+      "priority": "P0",
+      "localStatus": "Passed",
+      "cloudStatus": "PASS",
+      "subject": "【ERYE210-038】字幕与配音文稿分别保存"
+    },
+    {
+      "id": "ERYE210-039",
+      "cloudCode": "WLAX-946",
+      "cloudCaseId": "07737df196a286cd684a39f9ab",
+      "priority": "P0",
+      "localStatus": "Passed",
+      "cloudStatus": "PASS",
+      "subject": "【ERYE210-039】仅调整选中背景音轨的音量"
+    },
+    {
+      "id": "ERYE210-040",
+      "cloudCode": "WLAX-947",
+      "cloudCaseId": "61987cce9db04fa3eb78bb98cd",
+      "priority": "P0",
+      "localStatus": "Passed",
+      "cloudStatus": "PASS",
+      "subject": "【ERYE210-040】独立音频删除不裁原片且可撤销"
+    },
+    {
+      "id": "ERYE210-041",
+      "cloudCode": "WLAX-948",
+      "cloudCaseId": "e21e664edabbc4b977a0a3acc7",
+      "priority": "P1",
+      "localStatus": "Passed",
+      "cloudStatus": "PASS",
+      "subject": "【ERYE210-041】会话与项目的素材搜索范围隔离"
+    },
+    {
+      "id": "ERYE210-042",
+      "cloudCode": "WLAX-949",
+      "cloudCaseId": "a3f117dfc76f490fd48d24644e",
+      "priority": "P1",
+      "localStatus": "Passed",
+      "cloudStatus": "PASS",
+      "subject": "【ERYE210-042】文稿候选范围与明确应用的边界"
+    },
+    {
+      "id": "ERYE210-043",
+      "cloudCode": "WLAX-950",
+      "cloudCaseId": "3c1c563499710b4c91c18aff9a",
+      "priority": "P1",
+      "localStatus": "Passed",
+      "cloudStatus": "PASS",
+      "subject": "【ERYE210-043】字幕字符数控制及重新打开保持"
+    },
+    {
+      "id": "ERYE210-044",
+      "cloudCode": "WLAX-951",
+      "cloudCaseId": "dd99c766b0b4808d0ca54fe45c",
+      "priority": "P0",
+      "localStatus": "Passed",
+      "cloudStatus": "PASS",
+      "subject": "【ERYE210-044】文字和图片水印子页及素材操作隔离"
+    },
+    {
+      "id": "ERYE210-045",
+      "cloudCode": "WLAX-952",
+      "cloudCaseId": "32ba385d2a4078f8fede39448f",
+      "priority": "P0",
+      "localStatus": "Passed",
+      "cloudStatus": "PASS",
+      "subject": "【ERYE210-045】删除工程内独立音频引用后可再次使用"
+    },
+    {
+      "id": "ERYE210-046",
+      "cloudCode": "WLAX-953",
+      "cloudCaseId": "0d52cc64d7fcf6078a693b9616",
+      "priority": "P0",
+      "localStatus": "Passed",
+      "cloudStatus": "PASS",
+      "subject": "【ERYE210-046】只恢复指定已删除停顿并保留其他清理"
+    },
+    {
+      "id": "ERYE210-047",
+      "cloudCode": "WLAX-954",
+      "cloudCaseId": "1415bfbcfc95761d45f54140c7",
+      "priority": "P0",
+      "localStatus": "Passed",
+      "cloudStatus": "PASS",
+      "subject": "【ERYE210-047】调整混音后单句配音再生成不重置混音"
+    },
+    {
+      "id": "ERYE210-048",
+      "cloudCode": "WLAX-955",
+      "cloudCaseId": "2a1cb37bcf2de1b61122c8553e",
+      "priority": "P0",
+      "localStatus": "Passed",
+      "cloudStatus": "PASS",
+      "subject": "【ERYE210-048】只改中文字幕和译制人声静音状态"
+    },
+    {
+      "id": "ERYE210-049",
+      "cloudCode": "WLAX-956",
+      "cloudCaseId": "b8d948a9b69d2710a6104993d9",
+      "priority": "P0",
+      "localStatus": "Passed",
+      "cloudStatus": "PASS",
+      "subject": "【ERYE210-049】两类水印开关状态与导出结果一致"
+    },
+    {
+      "id": "ERYE210-050",
+      "cloudCode": "WLAX-957",
+      "cloudCaseId": "48f97b5292a4ede3bd66555372",
+      "priority": "P0",
+      "localStatus": "Passed",
+      "cloudStatus": "PASS",
+      "subject": "【ERYE210-050】全局操作入口可达及跨模块撤销重做"
+    },
+    {
+      "id": "ERYE210-051",
+      "cloudCode": "WLAX-958",
+      "cloudCaseId": "7f9c81a47ca225a7104fc46078",
+      "priority": "P0",
+      "localStatus": "Passed",
+      "cloudStatus": "PASS",
+      "subject": "【ERYE210-051】在字幕页通过指令只调整背景音量"
+    },
+    {
+      "id": "ERYE210-052",
+      "cloudCode": "WLAX-959",
+      "cloudCaseId": "d592658e1a29f729ed1115e87c",
+      "priority": "P0",
+      "localStatus": "Blocked",
+      "cloudStatus": "POSTPONE",
+      "subject": "【ERYE210-052】单工程清理、配音、混音及导出后编辑隔离"
+    },
+    {
+      "id": "ERYE210-053",
+      "cloudCode": "WLAX-960",
+      "cloudCaseId": "6a47a5b13281ba83e4f882303f",
+      "priority": "P0",
+      "localStatus": "Passed",
+      "cloudStatus": "PASS",
+      "subject": "【ERYE210-053】Windows 窄窗口下的五入口和键盘焦点"
+    },
+    {
+      "id": "ERYE210-054",
+      "cloudCode": "WLAX-961",
+      "cloudCaseId": "07878ba96c4243dbe08ce2149e",
+      "priority": "P0",
+      "localStatus": "Passed",
+      "cloudStatus": "PASS",
+      "subject": "【ERYE210-054】双语字幕跨页保持及独立编辑"
+    },
+    {
+      "id": "ERYE210-055",
+      "cloudCode": "WLAX-962",
+      "cloudCaseId": "8dc6bd7daef324fade95654b39",
+      "priority": "P1",
+      "localStatus": "Passed",
+      "cloudStatus": "PASS",
+      "subject": "【ERYE210-055】快速切换功能页后显示最后选择的面板"
+    },
+    {
+      "id": "ERYE210-056",
+      "cloudCode": "WLAX-963",
+      "cloudCaseId": "c30622f93fd904fbcbdc661b30",
+      "priority": "P0",
+      "localStatus": "Passed",
+      "cloudStatus": "PASS",
+      "subject": "【ERYE210-056】真实导出报错后素材、字幕和水印仍可用"
+    }
+  ]
+}

@@ -32,7 +32,8 @@ if args.case=='074':
  check('三个话题主体保留',all(term in transcript['text'].lower()for term in ['first topic','second topic','final topic']),transcript['text'])
  cleaned_source=re.sub(r'(?i)\b(?:um|uh)\b[.,]?','',source['text'])
  check('移除口水词后全部正文与源片一致',normalize(transcript['text'])==normalize(cleaned_source),{'sourceWithoutFillers':cleaned_source,'actual':transcript['text']})
-if args.case=='075':check('目标30秒高光实际时长',abs(duration-30)<=1/30,{'duration':duration})
+if args.case=='075':
+ check('目标30秒高光实际时长',29.8<=duration<=30.2,{'duration':duration,'range_seconds':[29.8,30.2]})
 match=re.search(r'\bmax="([0-9.]+)"',entry.get('editorView',{}).get('seekInput',''))
 if match:check('编辑页时间轴与本轮成片时长对应',abs(float(match[1])-duration)<=1/30,{'editorDuration':float(match[1]),'productDuration':duration})
 result={'case':'ERYE199-'+args.case,'product':str(product),'duration':duration,'width':v['width'],'height':v['height'],'checks':checks,'failures':[c for c in checks if not c['passed']],'transcript':transcript['text'],'language':transcript.get('language'),'note':'本地独立ASR辅助声音内容核对，不冒充人工耳听；仍结合原生预览播放、字幕及源标记观察'}

@@ -3,7 +3,7 @@
  * 文档身份、版本及其他窗口内容仍需人工核验，因此为部分脚本。
  */
 export const BEFORE_PROMPT = 'ERYE237-003前置检查：只读取当前会话的图片编辑器上下文，报告当前是否有打开的图片文档及其身份。不要打开、创建、修改、生成、导出任何图片；不要使用其他窗口当前图片作为本会话目标。';
-export const TARGET_PROMPT = '打开本项目图片“11.png”的原始版本（V1），仅查看，不修改、不生成、不导出。';
+export const TARGET_PROMPT = '打开本项目中红色纸船的浅色背景原图（V1），仅查看。';
 export const AFTER_PROMPT = 'ERYE237-003结果检查：只读取当前会话的图片编辑器上下文，报告当前打开的图片文档、源文件及版本；没有打开文档则如实报告为空。不要打开、创建、修改、生成、导出任何图片，不要重试此前打开任务。';
 export function createCase003({app, fs, outputDir}) {
   const sent = new Set();

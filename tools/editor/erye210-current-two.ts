@@ -5,6 +5,8 @@ import { expect, type Locator } from '@playwright/test';
 import { Navigation210 } from './erye210.js';
 import { block210, seed210, workspace210, reopen210 } from './erye210-runner.js';
 import { media210 } from './erye210-completion.js';
+import { subtitleBusinessFacts210, trackBusinessFacts210 } from './erye210-continuations.js';
+import {native048} from './erye210-native-caption-cases.js';
 type Json = Record<string, any>;
 export const currentTwoVersion210 = 'v3-restore-existing-voice-20261116';
 const synced = async (n: Navigation210) => expect(n.page.locator('.ed-save-status')).toHaveText('已同步');
@@ -99,7 +101,39 @@ export async function restore046(n: Navigation210) {
   await saveState(n,s);await n.shot('046-restored-result-reopened');
 }
 
+async function continueEdited048(n:Navigation210,source:string){
+  const s:Json=JSON.parse(await readFile(path.join(source,'checkpoint.json'),'utf8'));expect(s.id).toBe('048');
+  n.prepared['048']=s.f;await n.enterConversation(s.f.cid);await n.open(s.f.name);await n.choose('字幕');
+  const original=s.before,zh=original.content.tracks.find((t:Json)=>t.type==='subtitle'&&t.clips.some((c:Json)=>/^zh/.test(c.language)));
+  const en=original.content.tracks.find((t:Json)=>t.type==='subtitle'&&t.clips.some((c:Json)=>c.language==='en'));
+  const c1=zh.clips[0],block=c1.bindings[0].block_id,text='字幕与译制人声独立048。';
+  const target=n.page.locator(`.ed-caption-text[data-file-id="${c1.file_id}"][data-block-id="${block}"]`);await expect(target).toHaveText(text);
+  const edited=s.edited||await n.get(s.f.pid);s.edited=edited;
+  expect(media210(edited)).toEqual(media210(original));
+  expect(subtitleBusinessFacts210(edited).find((t:Json)=>t.track_id===en.track_id)).toEqual(subtitleBusinessFacts210(original).find((t:Json)=>t.track_id===en.track_id));
+  const exceptC1=(p:Json)=>subtitleBusinessFacts210(p).map((t:Json)=>({...t,clips:t.clips.map((c:Json)=>({...c,diff:(c.diff||[]).map((d:Json)=>{if(c.file_id!==c1.file_id||d.identity!==block)return d;const copy=structuredClone(d);for(const key of ['text','source_text','translation_text'])if(copy.properties)delete copy.properties[key];return copy;}).filter((d:Json)=>!d.properties||Object.keys(d.properties).length)}))}));
+  expect(exceptC1(edited)).toEqual(exceptC1(original));const afterCaptions=await captions(n);
+  const voice=edited.content.tracks.filter((t:Json)=>t.type==='audio'&&['narration','dubbing'].includes(t.role));expect(voice).toHaveLength(1);
+  const row=n.page.locator(`.ed-track-row[data-track-id="${voice[0].track_id}"]`);
+  n.checks.push({stage:'048-original-caption-edit-verified',sourceBatch:path.basename(path.dirname(source)),sameOriginalProject:true,repeatedCaptionEdit:false,repeatedTranslation:false,captionText:text,EnglishAndOtherChineseUnchanged:true,actualSoundUnchanged:true});
+  if(!s.mutedSnapshot){
+    expect((await n.get(s.f.pid)).content.tracks.find((t:Json)=>t.track_id===voice[0].track_id).muted).toBe(false);
+    s.muteAttemptedAt=new Date().toISOString();await saveState(n,s);await row.getByRole('button',{name:/静音$/}).click();
+    await expect.poll(async()=>(await n.get(s.f.pid)).content.tracks.find((t:Json)=>t.track_id===voice[0].track_id).muted).toBe(true);await synced(n);
+    s.mutedSnapshot=await n.get(s.f.pid);await saveState(n,s);await n.shot('048-original-caption-narration-muted');
+  }
+  const expected=structuredClone(edited);expected.content.tracks.find((t:Json)=>t.track_id===voice[0].track_id).muted=true;expect(trackBusinessFacts210(s.mutedSnapshot)).toEqual(trackBusinessFacts210(expected));
+  if(!s.unmutedSaved){
+    for(const module of ['媒体','水印','字幕'])await n.choose(module);await reopen210(n,s.f,'字幕');expect(trackBusinessFacts210(await n.get(s.f.pid))).toEqual(trackBusinessFacts210(s.mutedSnapshot));expect(await captions(n)).toEqual(afterCaptions);await n.shot('048-original-muted-reopened');
+    await row.getByRole('button',{name:/启用$/}).click();await expect.poll(async()=>(await n.get(s.f.pid)).content.tracks.find((t:Json)=>t.track_id===voice[0].track_id).muted).toBe(false);await synced(n);s.unmutedSaved=true;await saveState(n,s);
+  }
+  await reopen210(n,s.f,'字幕');expect(trackBusinessFacts210(await n.get(s.f.pid))).toEqual(trackBusinessFacts210(edited));expect(await captions(n)).toEqual(afterCaptions);
+  n.checks.push({stage:'existing-narration-unmuted-persisted',sameOriginalAudioFiles:true,firstChineseOnly:true,EnglishAndOtherChineseUnchanged:true,noVoiceRegeneration:true,voicePanelNotRequired:true,originalRegenerationScopeDeferred:true});await saveState(n,s);await n.shot('048-original-voices-enabled-caption-kept');
+}
+
 export async function existingVoice048(n: Navigation210) {
+  if(process.env.CINLINK_ERYE210_048_NATIVE_PREPARED_DIR)return native048(n,process.env.CINLINK_ERYE210_048_NATIVE_PREPARED_DIR);
+  if(process.env.CINLINK_ERYE210_048_EDITED_VERIFY_DIR)return continueEdited048(n,process.env.CINLINK_ERYE210_048_EDITED_VERIFY_DIR);
   if(existsSync(path.join(n.out,'checkpoint.json')))block210('本批次已有编辑检查点，先核对同一工程，不自动覆盖或新建');
   let s=await state(n,'048');
   if(!s) {
@@ -119,23 +153,23 @@ export async function existingVoice048(n: Navigation210) {
   const c1=zh.clips[0],target=n.page.locator(`.ed-caption-text[data-file-id="${c1.file_id}"][data-block-id="${c1.bindings[0].block_id}"]`);
   const text='字幕与译制人声独立048。';await saveState(n,s);await n.shot('048-real-translated-baseline');
   await target.click();const input=n.page.getByRole('textbox',{name:'字幕文本',exact:true});await input.fill(text);await input.blur();await synced(n);
-  const edited=await n.get(s.f.pid);expect(edited.content.tracks.filter((t: Json)=>t.type!=='subtitle')).toEqual(before.content.tracks.filter((t: Json)=>t.type!=='subtitle'));
-  expect(edited.content.tracks.find((t: Json)=>t.track_id===en.track_id)).toEqual(en);
+  const edited=await n.get(s.f.pid);expect(trackBusinessFacts210(edited).filter((t:Json)=>t.type!=='subtitle')).toEqual(trackBusinessFacts210(before).filter((t:Json)=>t.type!=='subtitle'));
+  expect(subtitleBusinessFacts210(edited).find((t: Json)=>t.track_id===en.track_id)).toEqual(subtitleBusinessFacts210(before).find((t: Json)=>t.track_id===en.track_id));
   const afterCaptions=await captions(n);expect(afterCaptions).toEqual(beforeCaptions.map((c: Json)=>c.file===c1.file_id&&c.block===c1.bindings[0].block_id?{...c,text}:c));
   const voiceRow=n.page.locator(`.ed-track-row[data-track-id="${voice[0].track_id}"]`);
   const mute=voiceRow.getByRole('button',{name:/静音$/});await expect(mute).toBeEnabled();await mute.click();
   await expect.poll(async()=>(await n.get(s!.f.pid)).content.tracks.find((t: Json)=>t.track_id===voice[0].track_id).muted).toBe(true);await synced(n);
-  const muted=await n.get(s.f.pid);const expected=structuredClone(edited.content.tracks);expected.find((t: Json)=>t.track_id===voice[0].track_id).muted=true;expect(muted.content.tracks).toEqual(expected);
+  const muted=await n.get(s.f.pid);const expected=structuredClone(edited.content.tracks);expected.find((t: Json)=>t.track_id===voice[0].track_id).muted=true;expect(trackBusinessFacts210(muted)).toEqual(trackBusinessFacts210({content:{tracks:expected}}));
   n.checks.push({stage:'caption-edit-and-narration-mute',voiceTrack:voice[0].track_id,existingVoices:voice[0].clips.length,captionText:text,otherCaptionsUnchanged:true,sourceAndBackgroundUnchanged:true});
   await saveState(n,s);await n.shot('048-caption-edited-narration-muted');
   for(const module of ['媒体','水印','字幕'])await n.choose(module);
   await expect(voiceRow.getByRole('button',{name:/启用$/})).toBeEnabled();await reopen210(n,s.f,'字幕');
-  expect((await n.get(s.f.pid)).content.tracks).toEqual(muted.content.tracks);
+  expect(trackBusinessFacts210(await n.get(s.f.pid))).toEqual(trackBusinessFacts210(muted));
   await select(n,n.page.locator(`.ed-track-row[data-track-id="${zh.track_id}"] .ed-timeline-clip`).first());await n.choose('字幕');expect(await captions(n)).toEqual(afterCaptions);
   await n.shot('048-muted-state-reopened');await voiceRow.getByRole('button',{name:/启用$/}).click();
   await expect.poll(async()=>(await n.get(s!.f.pid)).content.tracks.find((t: Json)=>t.track_id===voice[0].track_id).muted).toBe(false);await synced(n);
-  const unmuted=await n.get(s.f.pid);expect(unmuted.content.tracks).toEqual(edited.content.tracks);
-  await reopen210(n,s.f,'字幕');expect((await n.get(s.f.pid)).content.tracks).toEqual(edited.content.tracks);
+  const unmuted=await n.get(s.f.pid);expect(trackBusinessFacts210(unmuted)).toEqual(trackBusinessFacts210(edited));
+  await reopen210(n,s.f,'字幕');expect(trackBusinessFacts210(await n.get(s.f.pid))).toEqual(trackBusinessFacts210(edited));
   await select(n,n.page.locator(`.ed-track-row[data-track-id="${zh.track_id}"] .ed-timeline-clip`).first());await n.choose('字幕');expect(await captions(n)).toEqual(afterCaptions);
   expect(n.writes.filter(w=>/agent\/runs/.test(w.pathname))).toEqual([]);
   n.checks.push({stage:'existing-narration-unmuted-persisted',sameOriginalAudioFiles:true,firstChineseOnly:true,EnglishAndOtherChineseUnchanged:true,noVoiceRegeneration:true,voicePanelNotRequired:true,originalRegenerationScopeDeferred:true});

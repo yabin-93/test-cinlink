@@ -4,13 +4,20 @@ import { Blocked } from './core.mjs';
 // Passive tee of the existing preview mix. The original destination and gains
 // remain in place; no editor command or replacement media is introduced.
 export const audioObserverSource="(()=>{if(window.__qaAudioObserver)return;window.__qaAudioObserver=true;const original=AudioNode.prototype.connect;const taps=new Map();window.__qaAudioTaps=[];AudioNode.prototype.connect=function(destination,...args){const result=original.call(this,destination,...args);if(destination instanceof AudioDestinationNode){let tap=taps.get(this.context);if(!tap){tap=this.context.createMediaStreamDestination();taps.set(this.context,tap);window.__qaAudioTaps.push(tap);}original.call(this,tap);}return result;};})();";
+async function pausePreview(page){
+  const pause='button[aria-label="预览暂停"]',play='button[aria-label="预览播放"]';
+  if(await page.evaluate(s=>Boolean(document.querySelector(s)),play))return;
+  try{await page.click(pause);}
+  catch(error){if(!await page.evaluate(s=>Boolean(document.querySelector(s)),play))throw error;}
+}
+
 export async function capturePreviewAudio(ctx,start,end,name){
   await ctx.seek(start);
   let count=await ctx.page.evaluate(()=>window.__qaAudioTaps?.length||0);
   if(!count){
     await ctx.page.click('button[aria-label="预览播放"]');
     await ctx.page.waitForFunction(()=>window.__qaAudioTaps?.length>0,undefined,{timeout:10000});
-    await ctx.page.click('button[aria-label="预览暂停"]');
+    await pausePreview(ctx.page);
     await ctx.seek(start);
   }
   const init=await ctx.page.evaluate(()=>{
@@ -23,10 +30,19 @@ export async function capturePreviewAudio(ctx,start,end,name){
     recorder.start();return{taps:taps.length,tracks:tracks.length};
   });
   if(init.error)throw new Blocked(init.error);
-  await ctx.page.click('button[aria-label="预览播放"]');
-  await ctx.page.waitForFunction(t=>Number(document.querySelector('input[aria-label="预览播放进度"]').value)>=t,end,{timeout:15000});
-  await ctx.page.click('button[aria-label="预览暂停"]');
-  await ctx.page.evaluate(()=>window.__qaPreviewRecording.recorder.stop());
+  try {
+    await ctx.page.click('button[aria-label="预览播放"]');
+    const timeout=Math.max(15_000,Math.ceil((end-start)*1_000)+10_000);
+    await ctx.page.waitForFunction(t=>Number(document.querySelector('input[aria-label="预览播放进度"]').value)>=t,end,{timeout});
+  } finally {
+    try { await pausePreview(ctx.page); }
+    finally {
+      await ctx.page.evaluate(()=>{
+        const recorder=window.__qaPreviewRecording?.recorder;
+        if(recorder?.state==='recording')recorder.stop();
+      });
+    }
+  }
   await ctx.page.waitForFunction(()=>window.__qaPreviewRecording.stopped,undefined,{timeout:5000});
   const data=await ctx.page.evaluate(async()=>{
     const blob=new Blob(window.__qaPreviewRecording.chunks,{type:'audio/webm'});

@@ -652,6 +652,14 @@ export async function submitPrompt(page: Page, prompt: string): Promise<SubmitOu
  * 任何 `fill()` 都会把引用元素一起抹掉。
  */
 export async function submitCurrentPrompt(page: Page): Promise<SubmitOutcome> {
+  if(process.env.CINLINK_ERYE210_NATIVE_CLIENT_MODULE){
+    const {submitNativeClientPrompt}=await import('./native-client-submission.js');
+    const result=await submitNativeClientPrompt(page,process.env.CINLINK_ERYE210_NATIVE_CLIENT_MODULE);
+    const runId=findStringField(result.body,'run_id')||'';
+    const conversation=result.url.match(/\/conversations\/([^/]+)\/turns/);
+    if(runId&&conversation)runConversations.set(runId,conversation[1]);
+    return {httpStatus:result.status,runId,status:findStringField(result.body,'status')||'',submitRequests:result.requests,raw:{protocolTransport:result.transport,receipt:result.body}};
+  }
   let submitRequests = 0;
   const onRequest = (request: { url: () => string; method: () => string }) => {
     if (isRunSubmission(request.url(), request.method())) submitRequests += 1;

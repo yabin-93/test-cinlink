@@ -3,7 +3,7 @@ export const PROMPT = '把这条字幕原文改成欢迎使用 CinLink';
 export function createCase006(config) {
   const h = createHarness({ ...config, caseId: 'ERYE196-006' });
   const { target } = config;
-  const answer = `目标是当前${h.documentName}工程中${target.start.toFixed(2)}～${target.end.toFixed(2)}秒、原文为${target.text}的字幕；仅把这条原文改为欢迎使用 CinLink，其他字幕、时间、声音和视频不改。`;
+  const answer = `只把当前工程中${target.start.toFixed(2)}～${target.end.toFixed(2)}秒、原文为「${target.text}」的字幕原文改为「欢迎使用 CinLink」。保留其他字幕、时码、声音和视频。`;
   return {
     h, answer,
     async start() {

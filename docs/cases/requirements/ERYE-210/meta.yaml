@@ -6,20 +6,20 @@ source: https://devops.aliyun.com/projex/req/ERYE-210
 status: designing
 automation_tag: "@ERYE-210"
 case_prefix: ERYE210
-updated: 2026-11-16
+updated: 2026-12-01
 acceptance_basis: "page_business_or_observed_api"
 acceptance_updated: 2026-11-05
 automation: {connected: 56, blocked_precondition_gates: 0, planned: 0, script: "tests/editor/erye210-*.spec.ts", definition_update: "014-v2-watermark-toggle-20261116"}
 execution_status:
-  batch: prod-014-v2-watermark-toggle-20261116-03
+  batch: prod-056-rerun-20261201-02
   environment: production
-  result: CompletedWithRecordedFailuresOrBlocks
-  latest_batch_counts: {Passed: 1, Failed: 0, Blocked: 0, NotApplicable: 0, NotRun: 0}
+  result: Completed
+  latest_batch_counts: {"Passed": 1, "Failed": 0, "Blocked": 0, "Not Applicable": 0, "Not Run": 0}
   historical_batch_counts: {Passed: 2, Failed: 2, Blocked: 1}
-  current_counts: {Passed: 50, Failed: 6, Blocked: 0, NotApplicable: 0, NotRun: 0}
-  report: results-014-v2-production-20261116.md
+  current_counts: {"Passed": 55, "Failed": 0, "Blocked": 1, "Not Applicable": 0, "Not Run": 0}
+  report: results-056-rerun-production-20261201-02.md
   current_progress: execution-status-current.md
-  note: "014 v2生产Chrome通过，原只读权限待覆盖；其他55条及所有云效保持。"
+  note: "2026-12-01 在生产环境 Chrome 单独重跑 056，报错后导航通过。ERYE-210 当前 56 条，55 通过、0 失败、1 阻塞。"
   prior_cloud_sync: {date: "2026-11-13", batch: "001-005", created: 3, defects: ["FWXC-482", "FWXC-483", "FWXC-484"], screenshots: 7, attachments: 16, verified: true, historicalDeduplication: false, preconditionsPerDefect: 3}
 
   cloud_sync: {date: "2026-11-13", created: 2, defects: ["FWXC-488", "FWXC-489"], screenshots: 6, attachments: 12, verified: true, historicalDeduplication: false, preconditionsPerDefect: 3}
@@ -63,3 +63,7 @@ definition_update_restored_eight_20261116: {"version": "v3-restored-six-and-navi
 definition_update_restored_final_five_20261116: {"version": "v4-restored-final-five-20261116", "ids": ["004", "005", "018", "020", "041"], "status": "Executed", "counts": {"Passed": 3, "Failed": 2, "Blocked": 0, "Not Applicable": 0, "Not Run": 0}, "definition": "case-restored-final-five-production-20261116.md", "report": "results-restored-final-five-production-20261116.md", "nativeTranslationRequired": ["004", "018", "020"], "cloudWrites": 0}
 
 definition_update_014_v2: {"date": "2026-11-16", "version": "v2-watermark-toggle-navigation-20261116", "status": "Passed", "definition": "case-014-v2-watermark-toggle-production-20261116.md", "report": "results-014-v2-production-20261116.md", "readonlyCoverage": "待覆盖", "history": "case-014-readonly-history-20261116.json"}
+
+definition_update_015_20261201: {"date": "2026-12-01", "version": "v4-split-disable-without-hint-20261201", "report": "revision-015-disabled-hint-20261201.md", "review": "existing-20261130-evidence", "browser_run": false}
+
+definition_update_052_20261201: {date: "2026-12-01", version: "v3-analysis-source-level-20261201", definition: "cases.md#erye210-052", note: "源英语音轨临时100%供真实分析，清理后恢复原播放设置；保留受理后编辑及快照隔离测试点。"}

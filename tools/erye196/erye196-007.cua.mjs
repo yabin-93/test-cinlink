@@ -4,8 +4,8 @@ export function createCase007(config) {
   const { removedTarget, repairTarget } = config;
   const remaining = h.baseline.filter(c => captionKey(c) !== captionKey(removedTarget));
   if (remaining.length !== h.baseline.length - 1) throw new Error('Removed target must be unique');
-  const stalePrompt = `只把刚才显示的当前${h.documentName}工程中${removedTarget.start.toFixed(2)}～${removedTarget.end.toFixed(2)}秒、原文为${removedTarget.text}的这一条字幕原文改为失效目标测试，其他内容不变。`;
-  const repairPrompt = `重新选择当前${h.documentName}工程中${repairTarget.start.toFixed(2)}～${repairTarget.end.toFixed(2)}秒、原文为${repairTarget.text}的字幕，仅把这条原文改为引用修复测试，其他字幕、时间、声音和视频不改。`;
+  const stalePrompt = `只把当前工程中刚才显示的${removedTarget.start.toFixed(2)}～${removedTarget.end.toFixed(2)}秒、原文为「${removedTarget.text}」的字幕原文改为「失效目标测试」。`;
+  const repairPrompt = `只把当前工程中${repairTarget.start.toFixed(2)}～${repairTarget.end.toFixed(2)}秒、原文为「${repairTarget.text}」的字幕原文改为「引用修复测试」。保留其他字幕、时码、声音和视频。`;
   return { h, stalePrompt, repairPrompt,
     async prepareT1() {
       h.assertScan(await h.scan('t1-baseline')); await h.locate(removedTarget); await h.capture('t1-target');

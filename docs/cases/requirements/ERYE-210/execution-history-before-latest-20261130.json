@@ -1,0 +1,4330 @@
+{
+  "requirement": "ERYE-210",
+  "updated": "2026-11-25",
+  "counts": {
+    "Passed": 47,
+    "Failed": 3,
+    "Blocked": 6,
+    "Not Applicable": 0,
+    "Not Run": 0
+  },
+  "definitionNote": "56有效/0退役；014已按用户确认以水印总开关跨TAB恢复替换并实跑，原只读定义及Blocked保留历史、权限待覆盖。其他55条结果和全部云效关联保持。",
+  "automation": "56个唯一AUTO入口，无BLOCKED登记门禁；014 v2生产ChromePassed，原只读权限单列待覆盖，不计为已验收。",
+  "cases": [
+    {
+      "id": "ERYE210-001",
+      "status": "Passed",
+      "reason": "",
+      "automated": true,
+      "workspaceId": "9e4181e9-909e-49ea-894b-9f884022cabc",
+      "annotations": [],
+      "projects": {
+        "001": {
+          "pid": "185e40a4-a3e7-48be-9162-154fc3c3d32e",
+          "cid": "270818ce-8798-4d36-865b-9f4b00341e57",
+          "name": "ERYE210-001-185e40a4"
+        }
+      },
+      "checks": [
+        {
+          "name": "ERYE210-001-185e40a4",
+          "module": [
+            "媒体"
+          ],
+          "playhead": "0",
+          "selected": [],
+          "media": [
+            {
+              "paused": true,
+              "duration": 20
+            }
+          ]
+        },
+        {
+          "name": "ERYE210-001-185e40a4",
+          "module": [
+            "文稿"
+          ],
+          "playhead": "0",
+          "selected": [],
+          "media": [
+            {
+              "paused": true,
+              "duration": 20
+            }
+          ]
+        },
+        {
+          "name": "ERYE210-001-185e40a4",
+          "module": [
+            "字幕"
+          ],
+          "playhead": "0",
+          "selected": [],
+          "media": [
+            {
+              "paused": true,
+              "duration": 20
+            }
+          ]
+        },
+        {
+          "name": "ERYE210-001-185e40a4",
+          "module": [
+            "配音"
+          ],
+          "playhead": "0",
+          "selected": [],
+          "media": [
+            {
+              "paused": true,
+              "duration": 20
+            }
+          ]
+        },
+        {
+          "name": "ERYE210-001-185e40a4",
+          "module": [
+            "水印"
+          ],
+          "playhead": "0",
+          "selected": [],
+          "media": [
+            {
+              "paused": true,
+              "duration": 20
+            }
+          ]
+        },
+        {
+          "name": "ERYE210-001-185e40a4",
+          "module": [
+            "媒体"
+          ],
+          "playhead": "0",
+          "selected": [],
+          "media": [
+            {
+              "paused": true,
+              "duration": 20
+            }
+          ]
+        }
+      ],
+      "screenshot": "001\\ERYE210-001-passed.png",
+      "finishedAt": "2026-11-25T11:50:10.182Z",
+      "report": "results-latest-production-20261125.md",
+      "sourceBatch": "prod-latest-20261125-07",
+      "evidence": "evidence-latest-production-20261125/001/result.json",
+      "actual": "当前生产Chrome已完成本例所有脚本验收步骤；详见逐项检查和本轮截图。"
+    },
+    {
+      "id": "ERYE210-002",
+      "status": "Passed",
+      "reason": "",
+      "automated": true,
+      "workspaceId": "26f0ae8b-4016-4b1f-84f1-5d0d99394857",
+      "caseVersion": "v3-restored-six-and-navigation-20261116",
+      "annotations": [
+        {
+          "type": "case-version",
+          "description": "v3-restored-six-and-navigation-20261116"
+        }
+      ],
+      "projects": {
+        "002": {
+          "cid": "ced4368a-442b-45b3-96ec-9ed72753b091",
+          "pid": "936f32a9-17a6-41f8-b23e-475d483f836f",
+          "name": "E196-A.mp4"
+        }
+      },
+      "checks": [
+        {
+          "stage": "first-import-before-navigation",
+          "state": {
+            "name": "E196-A.mp4",
+            "module": [
+              "媒体"
+            ],
+            "playhead": "0",
+            "selected": [],
+            "media": [
+              {
+                "paused": true,
+                "duration": 20
+              }
+            ]
+          },
+          "alerts": [],
+          "seconds": 20
+        },
+        {
+          "stage": "no-automatic-generation",
+          "messageCount": 0,
+          "hasGeneratedResults": false
+        }
+      ],
+      "screenshot": "002\\ERYE210-002-passed.png",
+      "finishedAt": "2026-11-25T10:44:26.639Z",
+      "report": "results-latest-production-20261125.md",
+      "sourceBatch": "prod-latest-20261125-02",
+      "evidence": "evidence-latest-production-20261125/002/result.json",
+      "actual": "当前生产Chrome已完成本例所有脚本验收步骤；详见逐项检查和本轮截图。",
+      "historicalDefect": {
+        "serialNumber": "FWXC-482",
+        "workitemId": "b484370e7d2723d8befafd0441",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=b484370e7d2723d8befafd0441",
+        "verifiedAt": "2026-11-13T15:09:26.8935645+08:00",
+        "screenshots": 1,
+        "status": "🤔AI提缺陷",
+        "localRecord": "docs/defects/ERYE210-002-default-tab-production-20261113.md",
+        "attachmentCount": 3
+      }
+    },
+    {
+      "id": "ERYE210-003",
+      "status": "Passed",
+      "reason": "",
+      "automated": true,
+      "workspaceId": "9e4181e9-909e-49ea-894b-9f884022cabc",
+      "annotations": [],
+      "projects": {
+        "003": {
+          "cid": "89252c33-0b4c-4524-b18e-74e4a6287c81",
+          "pid": "043acc43-3432-4987-8ffc-7b5ad671ee72",
+          "name": "E196-A.mp4"
+        }
+      },
+      "checks": [
+        {
+          "name": "E196-A.mp4",
+          "module": [
+            "字幕"
+          ],
+          "playhead": "0",
+          "selected": [],
+          "media": [
+            {
+              "paused": true,
+              "duration": 20
+            }
+          ]
+        }
+      ],
+      "screenshot": "003\\ERYE210-003-passed.png",
+      "finishedAt": "2026-11-25T13:14:15.658Z",
+      "report": "results-latest-production-20261125.md",
+      "sourceBatch": "prod-latest-20261125-09",
+      "evidence": "evidence-latest-production-20261125/003/result.json",
+      "actual": "当前生产Chrome已完成本例所有脚本验收步骤；详见逐项检查和本轮截图。"
+    },
+    {
+      "id": "ERYE210-004",
+      "status": "Passed",
+      "reason": "",
+      "automated": true,
+      "workspaceId": "bfcf70c3-2a8a-4201-a4a9-6ad4124d6677",
+      "caseVersion": "v4-restored-final-five-20261116",
+      "annotations": [
+        {
+          "type": "case-version",
+          "description": "v4-restored-final-five-20261116"
+        }
+      ],
+      "projects": {
+        "004": {
+          "pid": "a0c4c286-e453-4fd5-8a80-35df78206b9c",
+          "cid": "4a6050c6-e873-4bd3-a35c-1c3678e1f959",
+          "name": "E196-A.mp4"
+        }
+      },
+      "checks": [
+        {
+          "stage": "native-translation-prerequisite-ready",
+          "runId": "run_v2_a3d4e488a70043289e97c13bcd255978",
+          "voiceSentences": 8,
+          "realAudioFiles": 8,
+          "targetLanguage": "简体中文"
+        },
+        {
+          "stage": "voice-sentence-seek",
+          "sentence": 1,
+          "expectedStart": 0.16,
+          "text": "通过正式提出申请，试图破坏我们的医疗保障，"
+        },
+        {
+          "stage": "voice-sentence-seek",
+          "sentence": 2,
+          "expectedStart": 3.66,
+          "text": "要求全面废除我国的"
+        }
+      ],
+      "screenshot": "004\\ERYE210-004-passed.png",
+      "finishedAt": "2026-11-25T11:30:10.828Z",
+      "report": "results-latest-production-20261125.md",
+      "sourceBatch": "prod-latest-20261125-05",
+      "evidence": "evidence-latest-production-20261125/004/result.json",
+      "runnerWorkspaceId": "9e4181e9-909e-49ea-894b-9f884022cabc",
+      "workspaceProvenance": "使用本例原生准备检查点的实际工程工作区；runner工作区另列。",
+      "actual": "当前生产Chrome已完成本例所有脚本验收步骤；详见逐项检查和本轮截图。",
+      "historicalDefect": {
+        "serialNumber": "FWXC-483",
+        "workitemId": "bc663b74e4bf60d0019f5c04e3",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=bc663b74e4bf60d0019f5c04e3",
+        "verifiedAt": "2026-11-13T15:09:40.2779699+08:00",
+        "screenshots": 3,
+        "status": "🤔AI提缺陷",
+        "localRecord": "docs/defects/ERYE210-004-voice-result-entry-production-20261113.md",
+        "attachmentCount": 8
+      }
+    },
+    {
+      "id": "ERYE210-005",
+      "status": "Passed",
+      "reason": "",
+      "automated": true,
+      "workspaceId": "094af68e-2e76-463d-8db3-6f42b5ef7ac5",
+      "caseVersion": "v4-restored-final-five-20261116",
+      "annotations": [
+        {
+          "type": "case-version",
+          "description": "v4-restored-final-five-20261116"
+        }
+      ],
+      "projects": {
+        "005": {
+          "cid": "d33d0e73-8443-441e-b5ad-b235c714964a",
+          "pid": "4b4281e1-4422-4bcb-952a-166d27cabe28",
+          "name": "ERYE210-005-4b4281e1"
+        }
+      },
+      "checks": [
+        {
+          "stage": "unapplied-cleanup-review-before-tabs",
+          "candidates": [
+            {
+              "id": "candidate_929fa00fbbd3d1c84c2d74c6",
+              "text": "[0.9s]"
+            },
+            {
+              "id": "candidate_05d860a39e668c9f5596bc45",
+              "text": "[0.8s]"
+            }
+          ],
+          "state": {
+            "name": "ERYE210-005-4b4281e1",
+            "module": [
+              "文稿"
+            ],
+            "playhead": "7.68",
+            "selected": [],
+            "media": [
+              {
+                "paused": true,
+                "duration": 20
+              }
+            ]
+          }
+        },
+        {
+          "stage": "unapplied-review-returned",
+          "candidates": [
+            {
+              "id": "candidate_929fa00fbbd3d1c84c2d74c6",
+              "text": "[0.9s]"
+            },
+            {
+              "id": "candidate_05d860a39e668c9f5596bc45",
+              "text": "[0.8s]"
+            }
+          ],
+          "state": {
+            "name": "ERYE210-005-4b4281e1",
+            "module": [
+              "文稿"
+            ],
+            "playhead": "7.68",
+            "selected": [],
+            "media": [
+              {
+                "paused": true,
+                "duration": 20
+              }
+            ]
+          },
+          "sameThreshold": true,
+          "automaticCut": false
+        }
+      ],
+      "screenshot": "005\\ERYE210-005-passed.png",
+      "finishedAt": "2026-11-25T10:56:59.326Z",
+      "report": "results-latest-production-20261125.md",
+      "sourceBatch": "prod-latest-20261125-02",
+      "evidence": "evidence-latest-production-20261125/005/result.json",
+      "actual": "当前生产Chrome已完成本例所有脚本验收步骤；详见逐项检查和本轮截图。",
+      "historicalDefect": {
+        "serialNumber": "FWXC-484",
+        "workitemId": "f97b390bf7704588fed0bfa706",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=f97b390bf7704588fed0bfa706",
+        "verifiedAt": "2026-11-13T15:09:52.7784786+08:00",
+        "screenshots": 3,
+        "status": "🤔AI提缺陷",
+        "localRecord": "docs/defects/ERYE210-005-review-return-production-20261113.md",
+        "attachmentCount": 5
+      }
+    },
+    {
+      "id": "ERYE210-006",
+      "status": "Passed",
+      "reason": "",
+      "automated": true,
+      "workspaceId": "9e4181e9-909e-49ea-894b-9f884022cabc",
+      "annotations": [
+        {
+          "type": "coverage",
+          "description": "验证当前真实Watermark一级→Text/Image二级控件；不宣称存在独立结果卡快捷入口。"
+        }
+      ],
+      "projects": {
+        "006": {
+          "cid": "2d5325de-7507-4c2b-a5d3-1c0b829605fc",
+          "pid": "e7839f02-6fc1-4396-aefd-c7ffde6d66a2",
+          "name": "ERYE210-006-e7839f02"
+        }
+      },
+      "checks": [
+        {
+          "child": "文字水印",
+          "state": {
+            "name": "ERYE210-006-e7839f02",
+            "module": [
+              "水印"
+            ],
+            "playhead": "0",
+            "selected": [],
+            "media": [
+              {
+                "paused": true,
+                "duration": 20
+              }
+            ]
+          }
+        },
+        {
+          "child": "图片水印",
+          "state": {
+            "name": "ERYE210-006-e7839f02",
+            "module": [
+              "水印"
+            ],
+            "playhead": "0",
+            "selected": [],
+            "media": [
+              {
+                "paused": true,
+                "duration": 20
+              }
+            ]
+          }
+        },
+        {
+          "child": "文字水印",
+          "state": {
+            "name": "ERYE210-006-e7839f02",
+            "module": [
+              "水印"
+            ],
+            "playhead": "0",
+            "selected": [],
+            "media": [
+              {
+                "paused": true,
+                "duration": 20
+              }
+            ]
+          }
+        },
+        {
+          "child": "图片水印",
+          "state": {
+            "name": "ERYE210-006-e7839f02",
+            "module": [
+              "水印"
+            ],
+            "playhead": "0",
+            "selected": [],
+            "media": [
+              {
+                "paused": true,
+                "duration": 20
+              }
+            ]
+          }
+        }
+      ],
+      "screenshot": "006\\ERYE210-006-passed.png",
+      "finishedAt": "2026-11-25T11:54:33.759Z",
+      "report": "results-latest-production-20261125.md",
+      "sourceBatch": "prod-latest-20261125-07",
+      "evidence": "evidence-latest-production-20261125/006/result.json",
+      "actual": "当前生产Chrome已完成本例所有脚本验收步骤；详见逐项检查和本轮截图。"
+    },
+    {
+      "id": "ERYE210-007",
+      "status": "Passed",
+      "reason": "",
+      "automated": true,
+      "workspaceId": "26f0ae8b-4016-4b1f-84f1-5d0d99394857",
+      "caseVersion": "v3-restored-six-and-navigation-20261116",
+      "annotations": [
+        {
+          "type": "case-version",
+          "description": "v3-restored-six-and-navigation-20261116"
+        }
+      ],
+      "projects": {
+        "007": {
+          "cid": "89dbdf3e-9f11-46b3-896e-d73939b78f72",
+          "pid": "b47e5e42-9ba6-42a5-a618-4627968bc4f2",
+          "name": "ERYE210-007-b47e5e42"
+        }
+      },
+      "checks": [
+        {
+          "stage": "after-close-reopen",
+          "state": {
+            "name": "ERYE210-007-b47e5e42",
+            "module": [
+              "水印"
+            ],
+            "playhead": "0",
+            "selected": [],
+            "media": []
+          },
+          "imagePressed": "true"
+        },
+        {
+          "stage": "after-refresh",
+          "state": {
+            "name": "ERYE210-007-b47e5e42",
+            "module": [
+              "水印"
+            ],
+            "playhead": "0",
+            "selected": [],
+            "media": []
+          },
+          "imagePressed": "true"
+        }
+      ],
+      "screenshot": "007\\ERYE210-007-passed.png",
+      "finishedAt": "2026-11-25T10:45:16.934Z",
+      "report": "results-latest-production-20261125.md",
+      "sourceBatch": "prod-latest-20261125-02",
+      "evidence": "evidence-latest-production-20261125/007/result.json",
+      "actual": "当前生产Chrome已完成本例所有脚本验收步骤；详见逐项检查和本轮截图。",
+      "cloudDefect": {
+        "identifier": "FWXC-585",
+        "workitemId": "b16072b80de8184ee47ca7bb12",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=b16072b80de8184ee47ca7bb12",
+        "status": "🤔AI提缺陷",
+        "verified": true,
+        "verifiedAt": "2026-11-16T14:40:18.8368279+08:00",
+        "screenshots": 3,
+        "attachmentCount": 6,
+        "syncReport": "defects-007-015-restored-production-20261116.md"
+      },
+      "historicalDefect": {
+        "serialNumber": "FWXC-488",
+        "workitemId": "015794cee8eba6c88c1078ec6b",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=015794cee8eba6c88c1078ec6b",
+        "verifiedAt": "2026-11-13T16:20:09.7889984+08:00",
+        "screenshots": 3,
+        "status": "🤔AI提缺陷",
+        "localRecord": "docs/defects/ERYE210-007-view-memory-production-20261113.md",
+        "attachmentCount": 6
+      }
+    },
+    {
+      "id": "ERYE210-008",
+      "status": "Blocked",
+      "reason": "",
+      "automated": true,
+      "workspaceId": "9e4181e9-909e-49ea-894b-9f884022cabc",
+      "annotations": [],
+      "projects": {
+        "008": {
+          "cid": "ac29e4e6-a687-44aa-908e-a16faeab29b5",
+          "pid": "c6d3b0b3-aef8-4362-afd1-9bc9fc06175d",
+          "name": "ERYE210-008-c6d3b0b3"
+        }
+      },
+      "checks": [],
+      "screenshot": "008\\ERYE210-008-failed.png",
+      "finishedAt": "2026-11-25T13:15:50.299Z",
+      "rawRunnerStatus": "Failed",
+      "actual": "新工程已创建，进入会话后编辑器持续显示空白工程，收起/展开目标步骤尚未开始；沿原新工程继续，不把准备加载超时当作面板功能失败。",
+      "report": "results-latest-production-20261125.md",
+      "sourceBatch": "prod-latest-20261125-09",
+      "evidence": "evidence-latest-production-20261125/008/result.json"
+    },
+    {
+      "id": "ERYE210-009",
+      "status": "Passed",
+      "reason": "",
+      "automated": true,
+      "workspaceId": "9e4181e9-909e-49ea-894b-9f884022cabc",
+      "annotations": [
+        {
+          "type": "coverage",
+          "description": "核验页面积分及任务未新增；未提交Agent写操作，不宣称Agent目标执行/服务端账本专项通过。"
+        }
+      ],
+      "projects": {
+        "009": {
+          "cid": "48204117-0dc6-4428-9f21-e06edcd88789",
+          "pid": "4a82c7a3-c353-44be-97e1-2b51c5062e5b",
+          "name": "ERYE210-009-4a82c7a3"
+        }
+      },
+      "checks": [
+        {
+          "step": "媒体",
+          "name": "ERYE210-009-4a82c7a3",
+          "module": [
+            "媒体"
+          ],
+          "playhead": "12",
+          "selected": [
+            "原文字幕 Efforts to sabotage our healthcare by filing a formal 00:00.16–00:03.60"
+          ],
+          "media": [
+            {
+              "paused": true,
+              "duration": 20
+            }
+          ]
+        },
+        {
+          "step": "Media/聊天",
+          "name": "ERYE210-009-4a82c7a3",
+          "module": [
+            "媒体"
+          ],
+          "playhead": "12",
+          "selected": [
+            "原文字幕 Efforts to sabotage our healthcare by filing a formal 00:00.16–00:03.60"
+          ],
+          "media": [
+            {
+              "paused": true,
+              "duration": 20
+            }
+          ]
+        },
+        {
+          "step": "Media/工程",
+          "name": "ERYE210-009-4a82c7a3",
+          "module": [
+            "媒体"
+          ],
+          "playhead": "12",
+          "selected": [
+            "原文字幕 Efforts to sabotage our healthcare by filing a formal 00:00.16–00:03.60"
+          ],
+          "media": [
+            {
+              "paused": true,
+              "duration": 20
+            }
+          ]
+        },
+        {
+          "step": "文稿",
+          "name": "ERYE210-009-4a82c7a3",
+          "module": [
+            "文稿"
+          ],
+          "playhead": "12",
+          "selected": [
+            "原文字幕 Efforts to sabotage our healthcare by filing a formal 00:00.16–00:03.60"
+          ],
+          "media": [
+            {
+              "paused": true,
+              "duration": 20
+            }
+          ]
+        },
+        {
+          "step": "字幕",
+          "name": "ERYE210-009-4a82c7a3",
+          "module": [
+            "字幕"
+          ],
+          "playhead": "12",
+          "selected": [
+            "原文字幕 Efforts to sabotage our healthcare by filing a formal 00:00.16–00:03.60"
+          ],
+          "media": [
+            {
+              "paused": true,
+              "duration": 20
+            }
+          ]
+        },
+        {
+          "step": "Captions/Style",
+          "name": "ERYE210-009-4a82c7a3",
+          "module": [
+            "字幕"
+          ],
+          "playhead": "12",
+          "selected": [
+            "原文字幕 Efforts to sabotage our healthcare by filing a formal 00:00.16–00:03.60"
+          ],
+          "media": [
+            {
+              "paused": true,
+              "duration": 20
+            }
+          ]
+        },
+        {
+          "step": "Captions/Subtitles",
+          "name": "ERYE210-009-4a82c7a3",
+          "module": [
+            "字幕"
+          ],
+          "playhead": "12",
+          "selected": [
+            "原文字幕 Efforts to sabotage our healthcare by filing a formal 00:00.16–00:03.60"
+          ],
+          "media": [
+            {
+              "paused": true,
+              "duration": 20
+            }
+          ]
+        },
+        {
+          "step": "配音",
+          "name": "ERYE210-009-4a82c7a3",
+          "module": [
+            "配音"
+          ],
+          "playhead": "12",
+          "selected": [
+            "原文字幕 Efforts to sabotage our healthcare by filing a formal 00:00.16–00:03.60"
+          ],
+          "media": [
+            {
+              "paused": true,
+              "duration": 20
+            }
+          ]
+        },
+        {
+          "step": "水印",
+          "name": "ERYE210-009-4a82c7a3",
+          "module": [
+            "水印"
+          ],
+          "playhead": "12",
+          "selected": [
+            "原文字幕 Efforts to sabotage our healthcare by filing a formal 00:00.16–00:03.60"
+          ],
+          "media": [
+            {
+              "paused": true,
+              "duration": 20
+            }
+          ]
+        },
+        {
+          "step": "Watermark/文字水印",
+          "name": "ERYE210-009-4a82c7a3",
+          "module": [
+            "水印"
+          ],
+          "playhead": "12",
+          "selected": [
+            "原文字幕 Efforts to sabotage our healthcare by filing a formal 00:00.16–00:03.60"
+          ],
+          "media": [
+            {
+              "paused": true,
+              "duration": 20
+            }
+          ]
+        },
+        {
+          "step": "Watermark/图片水印",
+          "name": "ERYE210-009-4a82c7a3",
+          "module": [
+            "水印"
+          ],
+          "playhead": "12",
+          "selected": [
+            "原文字幕 Efforts to sabotage our healthcare by filing a formal 00:00.16–00:03.60"
+          ],
+          "media": [
+            {
+              "paused": true,
+              "duration": 20
+            }
+          ]
+        },
+        {
+          "step": "字幕",
+          "name": "ERYE210-009-4a82c7a3",
+          "module": [
+            "字幕"
+          ],
+          "playhead": "12",
+          "selected": [
+            "原文字幕 Efforts to sabotage our healthcare by filing a formal 00:00.16–00:03.60"
+          ],
+          "media": [
+            {
+              "paused": true,
+              "duration": 20
+            }
+          ]
+        },
+        {
+          "step": "Captions/Style",
+          "name": "ERYE210-009-4a82c7a3",
+          "module": [
+            "字幕"
+          ],
+          "playhead": "12",
+          "selected": [
+            "原文字幕 Efforts to sabotage our healthcare by filing a formal 00:00.16–00:03.60"
+          ],
+          "media": [
+            {
+              "paused": true,
+              "duration": 20
+            }
+          ]
+        },
+        {
+          "step": "Captions/Subtitles",
+          "name": "ERYE210-009-4a82c7a3",
+          "module": [
+            "字幕"
+          ],
+          "playhead": "12",
+          "selected": [
+            "原文字幕 Efforts to sabotage our healthcare by filing a formal 00:00.16–00:03.60"
+          ],
+          "media": [
+            {
+              "paused": true,
+              "duration": 20
+            }
+          ]
+        }
+      ],
+      "screenshot": "009\\ERYE210-009-passed.png",
+      "finishedAt": "2026-11-25T11:55:45.063Z",
+      "report": "results-latest-production-20261125.md",
+      "sourceBatch": "prod-latest-20261125-07",
+      "evidence": "evidence-latest-production-20261125/009/result.json",
+      "actual": "当前生产Chrome已完成本例所有脚本验收步骤；详见逐项检查和本轮截图。"
+    },
+    {
+      "id": "ERYE210-010",
+      "status": "Passed",
+      "reason": "",
+      "automated": true,
+      "workspaceId": "26f0ae8b-4016-4b1f-84f1-5d0d99394857",
+      "caseVersion": "v3-restored-six-and-navigation-20261116",
+      "annotations": [
+        {
+          "type": "case-version",
+          "description": "v3-restored-six-and-navigation-20261116"
+        }
+      ],
+      "projects": {
+        "010": {
+          "cid": "b74e3a3c-6264-4d57-a997-a59533ed12a7",
+          "pid": "beff50be-fda7-4934-b8c4-f40210787a0a",
+          "name": "ERYE210-010-beff50be"
+        },
+        "010-PB": {
+          "cid": "b74e3a3c-6264-4d57-a997-a59533ed12a7",
+          "pid": "a0d80d78-03cf-422f-9aa9-faf14e47fc53",
+          "name": "ERYE210-010-PB-a0d80d78"
+        }
+      },
+      "checks": [
+        {
+          "stage": "in-page-project-memory",
+          "project": "ERYE210-010-beff50be",
+          "expectedModule": "字幕",
+          "state": {
+            "name": "ERYE210-010-beff50be",
+            "module": [
+              "字幕"
+            ],
+            "playhead": "0",
+            "selected": [],
+            "media": [
+              {
+                "paused": true,
+                "duration": 20
+              }
+            ]
+          }
+        },
+        {
+          "stage": "in-page-project-memory",
+          "project": "ERYE210-010-PB-a0d80d78",
+          "expectedModule": "媒体",
+          "state": {
+            "name": "ERYE210-010-PB-a0d80d78",
+            "module": [
+              "媒体"
+            ],
+            "playhead": "0",
+            "selected": [],
+            "media": [
+              {
+                "paused": true,
+                "duration": 20
+              }
+            ]
+          }
+        },
+        {
+          "stage": "refreshed-project-memory",
+          "project": "ERYE210-010-PB-a0d80d78",
+          "expectedModule": "媒体",
+          "state": {
+            "name": "ERYE210-010-PB-a0d80d78",
+            "module": [
+              "媒体"
+            ],
+            "playhead": "0",
+            "selected": [],
+            "media": []
+          }
+        },
+        {
+          "stage": "refreshed-project-memory",
+          "project": "ERYE210-010-beff50be",
+          "expectedModule": "字幕",
+          "state": {
+            "name": "ERYE210-010-beff50be",
+            "module": [
+              "字幕"
+            ],
+            "playhead": "0",
+            "selected": [],
+            "media": []
+          }
+        }
+      ],
+      "screenshot": "010\\ERYE210-010-passed.png",
+      "finishedAt": "2026-11-25T10:47:15.365Z",
+      "report": "results-latest-production-20261125.md",
+      "sourceBatch": "prod-latest-20261125-02",
+      "evidence": "evidence-latest-production-20261125/010/result.json",
+      "actual": "当前生产Chrome已完成本例所有脚本验收步骤；详见逐项检查和本轮截图。",
+      "historicalDefect": {
+        "serialNumber": "FWXC-489",
+        "workitemId": "8f1fd31451866906c2a5208cd2",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=8f1fd31451866906c2a5208cd2",
+        "verifiedAt": "2026-11-13T16:20:31.6389415+08:00",
+        "screenshots": 3,
+        "status": "🤔AI提缺陷",
+        "localRecord": "docs/defects/ERYE210-010-project-view-memory-production-20261113.md",
+        "attachmentCount": 6
+      }
+    },
+    {
+      "id": "ERYE210-011",
+      "status": "Passed",
+      "reason": "",
+      "automated": true,
+      "acceptanceMethod": "completed-original-business-evidence-review",
+      "newBrowserExecution": false,
+      "sourceEvidence": "C:\\Users\\chen\\Documents\\ChatGPT\\test-cinlink\\reports\\editor-210\\prod-latest-20261125-08\\011",
+      "workspaceId": "9e4181e9-909e-49ea-894b-9f884022cabc",
+      "projects": {
+        "011-PA": {
+          "cid": "e1cce932-778c-43af-bcd5-8b23ed53891c",
+          "pid": "9fa157b9-b679-44f5-9d36-547f3a6905e3",
+          "name": "ERYE210-011-PA-EN-ZH-9fa157b9"
+        },
+        "011-PB": {
+          "cid": "e1cce932-778c-43af-bcd5-8b23ed53891c",
+          "pid": "0b0eaa42-ddfa-4a34-ba0d-1950366b37f8",
+          "name": "ERYE210-011-PB-CONTROL-0b0eaa42"
+        }
+      },
+      "checks": [
+        {
+          "stage": "agent-completed-background",
+          "runIds": [
+            "run_v2_13a02ca340234218a250026c6ac77784"
+          ],
+          "completed": {
+            "at": 1795608938065,
+            "status": "done"
+          },
+          "violations": [],
+          "samples": 26
+        },
+        {
+          "stage": "target-language-content",
+          "targetDrafts": [
+            {
+              "sentence": 1,
+              "text": "有人试图破坏我们的医疗保障，正式提交了"
+            },
+            {
+              "sentence": 2,
+              "text": "一项请求，要求废除我国整部"
+            },
+            {
+              "sentence": 3,
+              "text": "医疗保健法。"
+            },
+            {
+              "sentence": 4,
+              "text": "无论人们对《平价医疗法案》有何看法，"
+            },
+            {
+              "sentence": 5,
+              "text": "我们知道，对辛勤工作的家庭来说，没有什么问题"
+            },
+            {
+              "sentence": 6,
+              "text": "比医疗保健更重要。"
+            },
+            {
+              "sentence": 7,
+              "text": "这是一个切身问题。"
+            },
+            {
+              "sentence": 8,
+              "text": "它影响着"
+            }
+          ],
+          "narrationTrackVisible": true,
+          "originalPostReloadScreenshotSha256": "dbfe192419ca0e535113a9082ee60e2617215d916e83617e7e7fa7538dd2d46a"
+        },
+        {
+          "stage": "v3-explicit-editor-navigation",
+          "passed": true,
+          "entry": "original project picker then Voiceover and reload",
+          "sameOriginalAcceptedRun": true,
+          "completedEvidenceReview": true
+        }
+      ],
+      "screenshot": "",
+      "finishedAt": "2026-11-25T13:27:33.521Z",
+      "actual": "本轮原PA翻译配音任务已完成，PB后台观察无抢占/串改；原工程选择入口、配音页及刷新后原生截图和页面快照已复核，右侧8句中文目标稿、中文字幕及真实配音音轨可见。修正旧断言误纳入英文原文列；本次仅核验已完成步骤的原始证据，不重发任务，不据此推断编辑性或音色质量。",
+      "report": "results-latest-production-20261125.md",
+      "sourceBatch": "prod-latest-20261125-10",
+      "evidence": "evidence-latest-production-20261125/011/result.json"
+    },
+    {
+      "id": "ERYE210-012",
+      "status": "Passed",
+      "reason": "",
+      "automated": true,
+      "workspaceId": "9e4181e9-909e-49ea-894b-9f884022cabc",
+      "annotations": [],
+      "projects": {
+        "012": {
+          "cid": "3c4c4fc4-196c-4fb6-af6a-35994e030d5d",
+          "pid": "2fb7b3e0-f8bf-45e1-9819-104e717a5113",
+          "name": "ERYE210-012-2fb7b3e0"
+        }
+      },
+      "checks": [
+        {
+          "module": "Captions",
+          "text": "字幕\n样式\n\n暂无字幕。\n\n根据您的视频生成字幕，\n或导入 SRT 文件开始。\n\n生成字幕",
+          "state": {
+            "name": "ERYE210-012-2fb7b3e0",
+            "module": [
+              "字幕"
+            ],
+            "playhead": "0",
+            "selected": [],
+            "media": [
+              {
+                "paused": true,
+                "duration": 20
+              }
+            ]
+          }
+        },
+        {
+          "module": "Voiceover",
+          "text": "配音\n\n暂无配音。\n\n创建配音",
+          "state": {
+            "name": "ERYE210-012-2fb7b3e0",
+            "module": [
+              "配音"
+            ],
+            "playhead": "0",
+            "selected": [],
+            "media": [
+              {
+                "paused": true,
+                "duration": 20
+              }
+            ]
+          }
+        },
+        {
+          "stage": "final",
+          "beforeRevision": 1,
+          "afterRevision": 1,
+          "savedContentUnchanged": true,
+          "messagesBefore": 0,
+          "messagesAfter": 0,
+          "writesDuringNavigation": []
+        }
+      ],
+      "screenshot": "012\\ERYE210-012-passed.png",
+      "finishedAt": "2026-11-25T11:56:52.862Z",
+      "report": "results-latest-production-20261125.md",
+      "sourceBatch": "prod-latest-20261125-07",
+      "evidence": "evidence-latest-production-20261125/012/result.json",
+      "actual": "当前生产Chrome已完成本例所有脚本验收步骤；详见逐项检查和本轮截图。"
+    },
+    {
+      "id": "ERYE210-013",
+      "status": "Passed",
+      "reason": "",
+      "automated": true,
+      "workspaceId": "26f0ae8b-4016-4b1f-84f1-5d0d99394857",
+      "caseVersion": "v3-restored-six-and-navigation-20261116",
+      "annotations": [
+        {
+          "type": "case-version",
+          "description": "v3-restored-six-and-navigation-20261116"
+        }
+      ],
+      "projects": {
+        "013": {
+          "cid": "11613fd0-3b48-4b23-aff4-75932c49eb5c",
+          "pid": "b88df632-3064-44b4-aac5-0dc6f028be95",
+          "name": "A1-independent.wav"
+        }
+      },
+      "checks": [
+        {
+          "stage": "audio-only-text",
+          "enabled": false,
+          "panel": "水印\n\n请先添加视频或图片画面，再编辑水印。\n\nAa 文字\n图片\n水印文字\n排版\nGeist\n28px\n半粗\n文字颜色\nF6BBD3\n不透明度\n75%\n位置\n右上\n边缘边距\npx\n\n在预览中拖动以调整位置"
+        },
+        {
+          "stage": "audio-only-image",
+          "enabled": false,
+          "panel": "水印\n\n请先添加视频或图片画面，再编辑水印。\n\nAa 文字\n图片\n水印图片\n上传图片\n\nPNG、JPG 或 SVG · 最大 10MB\n\n字号\n160px\n不透明度\n75%\n位置\n右上\n边缘边距\npx\n\n在预览中拖动以调整位置"
+        }
+      ],
+      "screenshot": "013\\ERYE210-013-passed.png",
+      "finishedAt": "2026-11-25T11:46:53.759Z",
+      "report": "results-latest-production-20261125.md",
+      "sourceBatch": "prod-latest-20261125-07",
+      "evidence": "evidence-latest-production-20261125/013/result.json",
+      "runnerWorkspaceId": "9e4181e9-909e-49ea-894b-9f884022cabc",
+      "workspaceProvenance": "使用本例原生准备检查点的实际工程工作区；runner工作区另列。",
+      "actual": "当前生产Chrome已完成本例所有脚本验收步骤；详见逐项检查和本轮截图。",
+      "historicalDefect": {
+        "case": "ERYE210-013",
+        "key": "ERYE210-013-AUDIO-WATERMARK-PROD-20261113",
+        "attachments": [
+          {
+            "id": "be32536d0a222968902a72ecb0",
+            "size": 128107,
+            "name": "013-text-write-result.png",
+            "sha256": "c7db754493434984d4e555f6253ea40c147327273008306186c656417770268c"
+          },
+          {
+            "id": "573fe1916803f44c4244474aac",
+            "size": 125921,
+            "name": "ERYE210-013-failed.png",
+            "sha256": "4ecbdd8d8212821d07feda8ba65aada9d3426a7fe49aceaace188dba024b99c1"
+          },
+          {
+            "id": "d9e2a2c4628c707ee06bdeb0c2",
+            "size": 4367,
+            "name": "case-evidence.json",
+            "sha256": "03328b2ebc42dfdce2262e3533930b7d34484f11b163775d16d8112509aee207"
+          }
+        ],
+        "screenshots": 2,
+        "verifiedAt": "2026-11-13T16:59:55.1914477+08:00",
+        "createdNow": true,
+        "serialNumber": "FWXC-492",
+        "verified": true,
+        "workitemId": "0c412f96615825b3473edd810a",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=0c412f96615825b3473edd810a",
+        "status": "🤔AI提缺陷",
+        "assignedTo": "牛诗晴",
+        "sprint": "重构10-29",
+        "labels": [
+          "生产环境"
+        ],
+        "priority": "中",
+        "severity": "3-一般",
+        "attachmentCount": 3,
+        "localRecord": "docs/defects/ERYE210-013-audio-watermark-production-20261113.md",
+        "method": "official OpenAPI",
+        "historicalDeduplication": false,
+        "preconditionsPerDefect": 3
+      }
+    },
+    {
+      "id": "ERYE210-014",
+      "status": "Passed",
+      "reason": "",
+      "automated": true,
+      "workspaceId": "9e4181e9-909e-49ea-894b-9f884022cabc",
+      "caseVersion": "v2-watermark-toggle-navigation-20261116",
+      "annotations": [
+        {
+          "type": "case-version",
+          "description": "v2-watermark-toggle-navigation-20261116"
+        },
+        {
+          "type": "coverage",
+          "description": "原只读身份与权限拒绝仍待覆盖；本例只验证水印开关、跨TAB控件状态和保存恢复。"
+        }
+      ],
+      "projects": {
+        "014": {
+          "cid": "b6b05f5e-e32c-4375-b046-68e32c5fef73",
+          "pid": "a4572e46-1970-4f99-b959-d0d2f2ac74c2",
+          "name": "ERYE210-014-a4572e46"
+        }
+      },
+      "checks": [
+        {
+          "stage": "disabled-controls-and-hidden-overlays",
+          "textDisabled": true,
+          "imageControlsDisabled": true,
+          "previewOverlaysHidden": true
+        },
+        {
+          "stage": "off-after-five-tabs",
+          "sameProject": true,
+          "controlsRemainDisabled": true,
+          "watermarkSettingsPreserved": true
+        },
+        {
+          "stage": "enabled-again",
+          "originalOverlaysRestored": true,
+          "parametersRestored": true,
+          "controlsEnabled": true
+        },
+        {
+          "stage": "014-original-final-refresh-continuation",
+          "sameOriginalProject": true,
+          "repeatedToggles": false,
+          "repeatedTextEdits": false,
+          "finalEnabled": true,
+          "finalText": "WM014_EDITED",
+          "imageAndOtherMediaUnchanged": true
+        }
+      ],
+      "screenshot": "014\\ERYE210-014-passed.png",
+      "finishedAt": "2026-11-25T11:49:39.038Z",
+      "report": "results-latest-production-20261125.md",
+      "sourceBatch": "prod-latest-20261125-07",
+      "evidence": "evidence-latest-production-20261125/014/result.json",
+      "actual": "当前生产Chrome已完成本例所有脚本验收步骤；详见逐项检查和本轮截图。",
+      "deferredCoverage": {
+        "status": "待覆盖",
+        "scope": "真实只读身份浏览及写入拒绝",
+        "reason": "缺少真实只读身份及对应授权工程",
+        "history": "case-014-readonly-history-20261116.json"
+      }
+    },
+    {
+      "id": "ERYE210-015",
+      "status": "Failed",
+      "reason": "Error: 缺选区应明确提示先选择片段\n\nexpect(received).toBe(expected) // Object.is equality\n\nExpected: true\nReceived: false",
+      "automated": true,
+      "workspaceId": "a9413f84-6b7c-414c-b965-9c0354c40597",
+      "caseVersion": "v3-restored-six-and-navigation-20261116",
+      "annotations": [
+        {
+          "type": "case-version",
+          "description": "v3-restored-six-and-navigation-20261116"
+        }
+      ],
+      "projects": {
+        "015": {
+          "cid": "9df4e5cf-1cf4-4fcf-b9bf-404f8679ffa7",
+          "pid": "d48efa96-eb93-4027-8c8e-ffec7ef6d109",
+          "name": "ERYE210-015-d48efa96"
+        }
+      },
+      "checks": [
+        {
+          "stage": "no-selection",
+          "disabled": true,
+          "explanation": [
+            "分割所选片段"
+          ]
+        }
+      ],
+      "screenshot": "015\\ERYE210-015-failed.png",
+      "finishedAt": "2026-11-25T10:51:20.901Z",
+      "actual": "未选中片段时分割按钮禁用，缺少明确的不可用原因提示（当前标题仅分割所选片段）。本例未选中提示分支失败；后续有效分割/撤销分支不据此计通过。",
+      "report": "results-latest-production-20261125.md",
+      "sourceBatch": "prod-latest-20261125-02",
+      "evidence": "evidence-latest-production-20261125/015/result.json",
+      "cloudDefect": {
+        "identifier": "FWXC-586",
+        "workitemId": "d5da04deb674cf55972715cfb1",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=d5da04deb674cf55972715cfb1",
+        "status": "🤔AI提缺陷",
+        "verified": true,
+        "verifiedAt": "2026-11-16T14:40:53.1758298+08:00",
+        "screenshots": 3,
+        "attachmentCount": 6,
+        "syncReport": "defects-007-015-restored-production-20261116.md"
+      },
+      "historicalDefect": {
+        "case": "ERYE210-015",
+        "attachments": [
+          {
+            "name": "015-no-selection.png",
+            "id": "7594b68802bd5608067e6fef8b",
+            "sha256": "62d541dffc758f2f1b386b3d84ddb4879fdbc9adbcccc0ec3d9e9392ce15068b",
+            "size": 618866
+          },
+          {
+            "name": "015-split-completed.png",
+            "id": "72092b7e69ee33f65c4955ee2e",
+            "sha256": "6f049e437ca9ac3dc04e073c08020471dd1bb6a4e06a2b76259339b86750912f",
+            "size": 633865
+          },
+          {
+            "name": "case-evidence.json",
+            "id": "5a4637e49b4f9b96a396e8dad7",
+            "sha256": "8e9db6db18098f889cd675b5f23573dbba9688470e70ffebebd69581abc08614",
+            "size": 2670
+          },
+          {
+            "name": "E196-A.mp4",
+            "id": "78ea33796bb8a4146b82dd56de",
+            "sha256": "c453166c6396fe1c427c8a045ad2f84a8f5d4e4ff0f905b47d79114172829d15",
+            "size": 10274419
+          },
+          {
+            "name": "E196-source-en.srt",
+            "id": "d53379b1870007d4eb0b489242",
+            "sha256": "4d52152ac06ca6be6667e3be97f0f3e3e654d03d4b92f7c97cde5189dff371d4",
+            "size": 573
+          }
+        ],
+        "screenshots": 2,
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=e5fffc8428963d66f61e42d154",
+        "workitemId": "e5fffc8428963d66f61e42d154",
+        "verified": true,
+        "verifiedAt": "2026-11-13T17:00:09.6514317+08:00",
+        "createdNow": true,
+        "serialNumber": "FWXC-493",
+        "key": "ERYE210-015-SELECTION-GUIDANCE-PROD-20261113",
+        "status": "🤔AI提缺陷",
+        "assignedTo": "牛诗晴",
+        "sprint": "重构10-29",
+        "labels": [
+          "生产环境"
+        ],
+        "priority": "低",
+        "severity": "4-轻微",
+        "attachmentCount": 5,
+        "localRecord": "docs/defects/ERYE210-015-selection-guidance-production-20261113.md",
+        "method": "official OpenAPI",
+        "historicalDeduplication": false,
+        "preconditionsPerDefect": 3
+      }
+    },
+    {
+      "id": "ERYE210-016",
+      "status": "Passed",
+      "reason": "",
+      "automated": true,
+      "workspaceId": "9e4181e9-909e-49ea-894b-9f884022cabc",
+      "annotations": [
+        {
+          "type": "coverage",
+          "description": "v2只验证Windows Chrome中图片素材前置缺失→补齐后控件恢复，不依赖mac或未发布样本；不将该场景当作未发布/端侧不支持对照已通过。"
+        }
+      ],
+      "projects": {
+        "016": {
+          "cid": "6a2d362c-a2ea-4e42-b84b-fab816f12840",
+          "pid": "157303dd-f07c-46bf-b589-b06ca666f53e",
+          "name": "ERYE210-016-157303dd"
+        }
+      },
+      "checks": [
+        {
+          "stage": "no-image",
+          "uploadEnabled": true,
+          "widthDisabled": true,
+          "opacityDisabled": true,
+          "instruction": "水印\nAa 文字\n图片\n水印图片\n上传图片\n\nPNG、JPG 或 SVG · 最大 10MB\n\n字号\n160px\n不透明度\n75%\n位置\n右上\n边缘边距\npx\n\n在预览中拖动以调整位置",
+          "revision": 1
+        },
+        {
+          "stage": "image-editable",
+          "image": {
+            "width": 120,
+            "timing": {
+              "mode": "whole_project",
+              "end_sec": null,
+              "start_sec": 0
+            },
+            "file_id": "file_cloud_3f35z6rzcmkprtduwrvioqeopg",
+            "opacity": 0.6,
+            "placement": {
+              "mode": "preset",
+              "preset": "top-right",
+              "position": null,
+              "margin_px": 24
+            },
+            "watermark_id": "9313eebd-e20d-4e9c-b8bd-7a64975deda6"
+          },
+          "revision": 11
+        },
+        {
+          "stage": "reopened",
+          "projectId": "157303dd-f07c-46bf-b589-b06ca666f53e",
+          "image": {
+            "width": 120,
+            "timing": {
+              "mode": "whole_project",
+              "end_sec": null,
+              "start_sec": 0
+            },
+            "file_id": "file_cloud_3f35z6rzcmkprtduwrvioqeopg",
+            "opacity": 0.6,
+            "placement": {
+              "mode": "preset",
+              "preset": "top-right",
+              "position": null,
+              "margin_px": 24
+            },
+            "watermark_id": "9313eebd-e20d-4e9c-b8bd-7a64975deda6"
+          },
+          "mediaUnchanged": true,
+          "navigationContentUnchanged": true
+        }
+      ],
+      "screenshot": "016\\ERYE210-016-passed.png",
+      "finishedAt": "2026-11-25T11:58:16.051Z",
+      "report": "results-latest-production-20261125.md",
+      "sourceBatch": "prod-latest-20261125-07",
+      "evidence": "evidence-latest-production-20261125/016/result.json",
+      "actual": "当前生产Chrome已完成本例所有脚本验收步骤；详见逐项检查和本轮截图。"
+    },
+    {
+      "id": "ERYE210-017",
+      "status": "Passed",
+      "reason": "",
+      "automated": true,
+      "workspaceId": "3488b74b-4531-4fb6-95b6-f16d60594d56",
+      "caseVersion": "v2-client-submit-recovery-20261113",
+      "annotations": [
+        {
+          "type": "case-version",
+          "description": "v2-client-submit-recovery-20261113"
+        }
+      ],
+      "projects": {
+        "017": {
+          "pid": "e341586b-cbe4-43b5-80e4-216cf45b4583",
+          "cid": "43bdf217-3007-44ad-a55d-507552c22da5",
+          "name": "E196-A.mp4"
+        }
+      },
+      "checks": [
+        {
+          "stage": "native-translation-prerequisite-ready",
+          "runId": "run_v2_71102147cc3043aaa6c74a2bed27b9cb",
+          "voiceSentences": 8,
+          "realAudioFiles": 8,
+          "targetLanguage": "简体中文"
+        },
+        {
+          "stage": "client-submit-error",
+          "aborted": 1,
+          "error": "执行请求结果未知，请使用原请求确认，勿重复发起。×",
+          "oldAudioPreserved": true,
+          "serverTaskAccepted": false
+        },
+        {
+          "stage": "draft-save-and-tabs-no-automatic-generation",
+          "firstText": "欢迎回到CinLink，这是第十七条测试。",
+          "automaticGenerationRequests": 0
+        },
+        {
+          "stage": "single-explicit-regeneration",
+          "oldFirst": "file_cloud_jzlxphh6fso45vghgseg6ky2w7",
+          "preservedSecond": "file_cloud_2vctukjdpq2be4e3tmlxfsygvv",
+          "text": "欢迎回到CinLink，这是第十七条测试。",
+          "newFiles": [
+            "file_cloud_kg7vdfwuzkjwkyvyikkg5uevin"
+          ]
+        },
+        {
+          "stage": "explicit-recovery",
+          "realSentenceCount": 8,
+          "otherSentencesPreserved": true,
+          "remoteExecutionFailureCovered": false
+        }
+      ],
+      "screenshot": "017\\ERYE210-017-passed.png",
+      "finishedAt": "2026-11-25T12:53:43.931Z",
+      "report": "results-latest-production-20261125.md",
+      "sourceBatch": "prod-latest-20261125-09",
+      "evidence": "evidence-latest-production-20261125/017/result.json",
+      "runnerWorkspaceId": "9e4181e9-909e-49ea-894b-9f884022cabc",
+      "workspaceProvenance": "使用本例原生准备检查点的实际工程工作区；runner工作区另列。",
+      "actual": "当前生产Chrome已完成本例所有脚本验收步骤；详见逐项检查和本轮截图。"
+    },
+    {
+      "id": "ERYE210-018",
+      "status": "Blocked",
+      "reason": "只读请求仍中断：/cloud-tool-api/v1/editor/projects/b329b153-6e34-4c10-9c48-46fc95299c37；保留原工程/任务，无业务重发",
+      "automated": true,
+      "workspaceId": "40e157a3-1b02-4aa5-bcc7-5e07a6af1e6c",
+      "caseVersion": "v4-restored-final-five-20261116",
+      "annotations": [
+        {
+          "type": "case-version",
+          "description": "v4-restored-final-five-20261116"
+        },
+        {
+          "type": "blocked",
+          "description": "只读请求仍中断：/cloud-tool-api/v1/editor/projects/b329b153-6e34-4c10-9c48-46fc95299c37；保留原工程/任务，无业务重发"
+        },
+        {
+          "type": "skip",
+          "description": "只读请求仍中断：/cloud-tool-api/v1/editor/projects/b329b153-6e34-4c10-9c48-46fc95299c37；保留原工程/任务，无业务重发",
+          "location": {
+            "file": "C:\\Users\\chen\\Documents\\ChatGPT\\test-cinlink\\tools\\editor\\erye210-runner.ts",
+            "line": 74,
+            "column": 91
+          }
+        }
+      ],
+      "projects": {
+        "018": {
+          "pid": "b329b153-6e34-4c10-9c48-46fc95299c37",
+          "cid": "dcfd0e92-a5da-47d3-b794-991222856e64",
+          "name": "E196-A.mp4"
+        }
+      },
+      "checks": [],
+      "screenshot": "018\\ERYE210-018-blocked.png",
+      "finishedAt": "2026-11-25T13:07:30.703Z",
+      "report": "results-latest-production-20261125.md",
+      "sourceBatch": "prod-latest-20261125-09",
+      "evidence": "evidence-latest-production-20261125/018/result.json",
+      "runnerWorkspaceId": "9e4181e9-909e-49ea-894b-9f884022cabc",
+      "workspaceProvenance": "使用本例原生准备检查点的实际工程工作区；runner工作区另列。",
+      "actual": "只读请求仍中断：/cloud-tool-api/v1/editor/projects/b329b153-6e34-4c10-9c48-46fc95299c37；保留原工程/任务，无业务重发",
+      "cloudDefect": {
+        "identifier": "FWXC-588",
+        "workitemId": "6b9e807ea6785e241aae941423",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=6b9e807ea6785e241aae941423",
+        "status": "🤔AI提缺陷",
+        "verified": true,
+        "verifiedAt": "2026-11-16T15:22:20.7454278+08:00",
+        "screenshots": 3,
+        "attachmentCount": 6,
+        "syncReport": "defects-018-020-restored-production-20261116.md"
+      },
+      "historicalDefect": {
+        "case": "ERYE210-018",
+        "verified": true,
+        "workitemId": "df279e880064725c26669adc36",
+        "attachments": [
+          {
+            "sha256": "f2351e0a29e98dfaee4db76ed05fa07b58e21261b7b4e54bbda30aa7556817b0",
+            "name": "018-during-generation.png",
+            "id": "ba7391f99d8564634c37b61e33",
+            "size": 541399
+          },
+          {
+            "sha256": "55be1e5310ae04b368658e48863756697b1dc8e7ea37e1e667c8a238d1d9f32e",
+            "name": "018-independent-edit.png",
+            "id": "40b7d5d59ffdd2cf4a65079df3",
+            "size": 543456
+          },
+          {
+            "sha256": "407e126c51b5520981d55c186a4b1ec35b327244090e7d118bf07e5e97f2f500",
+            "name": "018-task-error-visible.png",
+            "id": "1967c17d7b8e2afc896b58e3f8",
+            "size": 526421
+          },
+          {
+            "sha256": "60c300d94114c6e0a76cbe8277bb716f1fe7f8fabd1b6a5bb0696ee583e255b2",
+            "name": "case-evidence.json",
+            "id": "c812b30c29169eaf16250445af",
+            "size": 3359
+          },
+          {
+            "sha256": "c453166c6396fe1c427c8a045ad2f84a8f5d4e4ff0f905b47d79114172829d15",
+            "name": "E196-A.mp4",
+            "id": "364fe3d349a9e1c2a822d274d7",
+            "size": 10274419
+          },
+          {
+            "sha256": "777e6c8bcac2cbbf82eeac0c4716dfb7b3186c2c82075fc12353aa6b4d24087b",
+            "name": "voiceover-zh-preparation.srt",
+            "id": "59e5b6a37e3cf2b4db035281c5",
+            "size": 118
+          }
+        ],
+        "verifiedAt": "2026-11-13T18:16:25.1935424+08:00",
+        "serialNumber": "FWXC-506",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=df279e880064725c26669adc36",
+        "createdNow": true,
+        "screenshots": 3,
+        "key": "ERYE210-018-VOICE-INDEPENDENT-EDIT-PROD-20261113",
+        "status": "🤔AI提缺陷",
+        "assignedTo": "牛诗晴",
+        "sprint": "重构10-29",
+        "labels": [
+          "生产环境"
+        ],
+        "priority": "高",
+        "severity": "2-严重",
+        "attachmentCount": 6,
+        "localRecord": "docs/defects/ERYE210-018-voice-independent-edit-production-20261113.md",
+        "method": "official OpenAPI",
+        "historicalDeduplication": false,
+        "preconditionsPerDefect": 3
+      }
+    },
+    {
+      "id": "ERYE210-019",
+      "status": "Failed",
+      "reason": "Error: expect(received).toEqual(expected) // deep equality\n\n- Expected  - 16\n+ Received  +  0\n\n@@ -29,22 +29,6 @@\n      \"muted\": false,\n      \"offset\": 0,\n      \"role\": \"source\",\n      \"type\": \"audio\",\n    },\n-   Object {\n-     \"clips\": Array [\n-       Object {\n-         \"file\": \"file_cloud_b42mih23tjwh7thdqiyjjhohca\",\n-         \"in\": 0,\n-         \"out\": 1.3931972789115645,\n-         \"rate\": 1,\n-         \"start\": 22,\n-         \"volume\": 1,\n-       },\n-     ],\n-     \"muted\": false,\n-     \"offset\": 0,\n-     \"role\": \"background\",\n-     \"type\": \"audio\",\n-   },\n  ]",
+      "automated": true,
+      "workspaceId": "9e4181e9-909e-49ea-894b-9f884022cabc",
+      "caseVersion": "v3-legal-mixed-delete-20261113",
+      "annotations": [
+        {
+          "type": "case-version",
+          "description": "v3-legal-mixed-delete-20261113"
+        }
+      ],
+      "projects": {
+        "019-v3": {
+          "cid": "35415d7d-23d6-4856-8db5-e487a18f91ae",
+          "pid": "d522ef3d-bb3d-4ea5-9192-d348659b926d",
+          "name": "ERYE210-019-v3-d522ef3d"
+        }
+      },
+      "checks": [
+        {
+          "stage": "legal-mixed-delete-undo",
+          "beforeMedia": [
+            {
+              "type": "video",
+              "role": "",
+              "muted": false,
+              "offset": 0,
+              "clips": [
+                {
+                  "file": "file_cloud_wykauk4fh57l2i7cgbkbbspha3",
+                  "start": 0,
+                  "in": 0,
+                  "out": 20,
+                  "rate": 1,
+                  "volume": 1
+                }
+              ]
+            },
+            {
+              "type": "audio",
+              "role": "source",
+              "muted": false,
+              "offset": 0,
+              "clips": [
+                {
+                  "file": "file_cloud_wykauk4fh57l2i7cgbkbbspha3",
+                  "start": 0,
+                  "in": 0,
+                  "out": 20,
+                  "rate": 1,
+                  "volume": 1
+                }
+              ]
+            },
+            {
+              "type": "audio",
+              "role": "background",
+              "muted": false,
+              "offset": 0,
+              "clips": [
+                {
+                  "file": "file_cloud_b42mih23tjwh7thdqiyjjhohca",
+                  "start": 22,
+                  "in": 0,
+                  "out": 1.3931972789115645,
+                  "rate": 1,
+                  "volume": 1
+                }
+              ]
+            }
+          ],
+          "deletedMedia": [
+            {
+              "type": "video",
+              "role": "",
+              "muted": false,
+              "offset": 0,
+              "clips": [
+                {
+                  "file": "file_cloud_wykauk4fh57l2i7cgbkbbspha3",
+                  "start": 0,
+                  "in": 0,
+                  "out": 20,
+                  "rate": 1,
+                  "volume": 1
+                }
+              ]
+            },
+            {
+              "type": "audio",
+              "role": "source",
+              "muted": false,
+              "offset": 0,
+              "clips": [
+                {
+                  "file": "file_cloud_wykauk4fh57l2i7cgbkbbspha3",
+                  "start": 0,
+                  "in": 0,
+                  "out": 20,
+                  "rate": 1,
+                  "volume": 1
+                }
+              ]
+            }
+          ],
+          "restoredMedia": [
+            {
+              "type": "video",
+              "role": "",
+              "muted": false,
+              "offset": 0,
+              "clips": [
+                {
+                  "file": "file_cloud_wykauk4fh57l2i7cgbkbbspha3",
+                  "start": 0,
+                  "in": 0,
+                  "out": 20,
+                  "rate": 1,
+                  "volume": 1
+                }
+              ]
+            },
+            {
+              "type": "audio",
+              "role": "source",
+              "muted": false,
+              "offset": 0,
+              "clips": [
+                {
+                  "file": "file_cloud_wykauk4fh57l2i7cgbkbbspha3",
+                  "start": 0,
+                  "in": 0,
+                  "out": 20,
+                  "rate": 1,
+                  "volume": 1
+                }
+              ]
+            }
+          ],
+          "selectedCount": 2,
+          "restrictedDeleteCovered": false
+        }
+      ],
+      "screenshot": "019\\ERYE210-019-failed.png",
+      "finishedAt": "2026-11-25T12:17:20.623Z",
+      "actual": "合法多选C1字幕和独立A1背景音，Delete后两者删除；同次页面只撤销一次，字幕恢复，但22秒处独立音频仍缺失。一次撤销未完整恢复本次混合删除，原视频/原声保持；操作前、删除后和一次撤销截图已保存。",
+      "report": "results-latest-production-20261125.md",
+      "sourceBatch": "prod-latest-20261125-08",
+      "evidence": "evidence-latest-production-20261125/019/result.json"
+    },
+    {
+      "id": "ERYE210-020",
+      "status": "Blocked",
+      "reason": "请求中断：/runtime-api/v1/projects/8667f1d9-dce9-4a0d-9093-e8a12d2d4e3e；先核对原工程/任务，不自动重发",
+      "automated": true,
+      "workspaceId": "9e4181e9-909e-49ea-894b-9f884022cabc",
+      "caseVersion": "v4-restored-final-five-20261116",
+      "annotations": [
+        {
+          "type": "case-version",
+          "description": "v4-restored-final-five-20261116"
+        },
+        {
+          "type": "blocked",
+          "description": "请求中断：/runtime-api/v1/projects/8667f1d9-dce9-4a0d-9093-e8a12d2d4e3e；先核对原工程/任务，不自动重发"
+        },
+        {
+          "type": "skip",
+          "description": "请求中断：/runtime-api/v1/projects/8667f1d9-dce9-4a0d-9093-e8a12d2d4e3e；先核对原工程/任务，不自动重发",
+          "location": {
+            "file": "C:\\Users\\chen\\Documents\\ChatGPT\\test-cinlink\\tools\\editor\\erye210-runner.ts",
+            "line": 74,
+            "column": 91
+          }
+        }
+      ],
+      "projects": {},
+      "checks": [],
+      "screenshot": "",
+      "finishedAt": "2026-11-25T13:08:15.745Z",
+      "report": "results-latest-production-20261125.md",
+      "sourceBatch": "prod-latest-20261125-09",
+      "evidence": "evidence-latest-production-20261125/020/result.json",
+      "actual": "请求中断：/runtime-api/v1/projects/8667f1d9-dce9-4a0d-9093-e8a12d2d4e3e；先核对原工程/任务，不自动重发",
+      "cloudDefect": {
+        "identifier": "FWXC-589",
+        "workitemId": "0dd1f5d0d3ba1d48a798f75a03",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=0dd1f5d0d3ba1d48a798f75a03",
+        "status": "🤔AI提缺陷",
+        "verified": true,
+        "verifiedAt": "2026-11-16T15:22:42.9154418+08:00",
+        "screenshots": 3,
+        "attachmentCount": 6,
+        "syncReport": "defects-018-020-restored-production-20261116.md"
+      },
+      "historicalDefect": {
+        "case": "ERYE210-020",
+        "serialNumber": "FWXC-507",
+        "verified": true,
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=4861ae7970e41e1293c07e3612",
+        "workitemId": "4861ae7970e41e1293c07e3612",
+        "createdNow": true,
+        "screenshots": 3,
+        "key": "ERYE210-020-VOICE-TEXT-UNDO-PROD-20261113",
+        "verifiedAt": "2026-11-13T18:16:47.9664907+08:00",
+        "attachments": [
+          {
+            "sha256": "770ac7b5cabbe702ed3fba163a6105070b140ddef5d0d1239c799c6d50ee8a1a",
+            "size": 531214,
+            "name": "020-after-switch.png",
+            "id": "12d75f17e9430a53e25aeebb48"
+          },
+          {
+            "sha256": "02974ab08b2e64d4177662c392f85137fccbd3c4f599e5a7a083ecff041e2f82",
+            "size": 531213,
+            "name": "ERYE210-020-failed.png",
+            "id": "dd8dee23362f93cdca95cba5a3"
+          },
+          {
+            "sha256": "dd9f8dd24bd5a625c6ae0c58c1ddcd5b2fcc604289a71676c6669dd72014424e",
+            "size": 530139,
+            "name": "020-after-undo-reload.png",
+            "id": "391fcb70d927fb49a27904a8c5"
+          },
+          {
+            "sha256": "2ca4f142adb828b6e4922f6af3f5680a78b175bb2ec4dfcc1f525bdb9697a365",
+            "size": 4398,
+            "name": "case-evidence.json",
+            "id": "a0f24a0beaf9fd28009fd9f579"
+          },
+          {
+            "sha256": "c453166c6396fe1c427c8a045ad2f84a8f5d4e4ff0f905b47d79114172829d15",
+            "size": 10274419,
+            "name": "E196-A.mp4",
+            "id": "b5e1d459b6d8429da661ce0617"
+          },
+          {
+            "sha256": "777e6c8bcac2cbbf82eeac0c4716dfb7b3186c2c82075fc12353aa6b4d24087b",
+            "size": 118,
+            "name": "voiceover-zh-preparation.srt",
+            "id": "d859b609e85a9946ef8b873325"
+          }
+        ],
+        "status": "🤔AI提缺陷",
+        "assignedTo": "牛诗晴",
+        "sprint": "重构10-29",
+        "labels": [
+          "生产环境"
+        ],
+        "priority": "中",
+        "severity": "3-一般",
+        "attachmentCount": 6,
+        "localRecord": "docs/defects/ERYE210-020-voice-text-undo-production-20261113.md",
+        "method": "official OpenAPI",
+        "historicalDeduplication": false,
+        "preconditionsPerDefect": 3
+      }
+    },
+    {
+      "id": "ERYE210-021",
+      "status": "Passed",
+      "reason": "",
+      "automated": true,
+      "workspaceId": "9e4181e9-909e-49ea-894b-9f884022cabc",
+      "caseVersion": "v2-current-features-20261113",
+      "annotations": [],
+      "projects": {
+        "021": {
+          "cid": "991a9d7d-9e4f-45a2-b108-69b6ef665cad",
+          "pid": "1361f502-ee9e-494a-a504-f6ec62d77d79",
+          "name": "ERYE210-021-1361f502"
+        }
+      },
+      "checks": [
+        {
+          "stage": "021-original-saved-fields-continuation",
+          "sameOriginalProject": true,
+          "originalCaptionRestored": "Efforts to sabotage our healthcare by filing a formal",
+          "watermarkPreserved": "WATERMARK_021",
+          "originalSavedEditsRepeated": false,
+          "refreshed": true
+        }
+      ],
+      "screenshot": "021\\ERYE210-021-passed.png",
+      "finishedAt": "2026-11-25T11:46:16.267Z",
+      "report": "results-latest-production-20261125.md",
+      "sourceBatch": "prod-latest-20261125-07",
+      "evidence": "evidence-latest-production-20261125/021/result.json",
+      "actual": "当前生产Chrome已完成本例所有脚本验收步骤；详见逐项检查和本轮截图。"
+    },
+    {
+      "id": "ERYE210-022",
+      "status": "Passed",
+      "reason": "",
+      "automated": true,
+      "workspaceId": "26f0ae8b-4016-4b1f-84f1-5d0d99394857",
+      "caseVersion": "original",
+      "annotations": [
+        {
+          "type": "coverage",
+          "description": "本例覆盖当前可文本输入的水印字号，范围取自真实控件；不以浏览器拒绝abc键入判缺陷，不声称音量输入专项通过。"
+        }
+      ],
+      "projects": {
+        "022": {
+          "cid": "a6435c09-549a-4fa5-bf9e-fd104e93c436",
+          "pid": "820b29fa-7f13-44a7-9852-0b69939971c6",
+          "name": "ERYE210-022-820b29fa"
+        }
+      },
+      "checks": [
+        {
+          "label": "abc",
+          "typed": "",
+          "savedFontSize": 28,
+          "alerts": [],
+          "min": "8",
+          "max": 500
+        },
+        {
+          "label": "empty",
+          "typed": "",
+          "savedFontSize": 28,
+          "alerts": [],
+          "min": "8",
+          "max": 500
+        },
+        {
+          "label": "over-max",
+          "typed": "501",
+          "savedFontSize": 28,
+          "alerts": [],
+          "min": "8",
+          "max": 500
+        }
+      ],
+      "screenshot": "022\\ERYE210-022-passed.png",
+      "finishedAt": "2026-11-25T10:42:03.506Z",
+      "report": "results-latest-production-20261125.md",
+      "sourceBatch": "prod-latest-20261125-02",
+      "evidence": "evidence-latest-production-20261125/022/result.json",
+      "actual": "当前生产Chrome已完成本例所有脚本验收步骤；详见逐项检查和本轮截图。"
+    },
+    {
+      "id": "ERYE210-023",
+      "status": "Passed",
+      "reason": "",
+      "automated": true,
+      "workspaceId": "26f0ae8b-4016-4b1f-84f1-5d0d99394857",
+      "caseVersion": "original",
+      "annotations": [
+        {
+          "type": "coverage",
+          "description": "使用真实鼠标连续拖动；页面未提供Esc取消说明，未将该快捷键作为硬条件，不声称支持Esc拖动取消。"
+        }
+      ],
+      "projects": {
+        "023": {
+          "cid": "655c64a2-651a-4da8-805f-b8aafbb4aa86",
+          "pid": "15b028e1-52cc-4c47-80c3-48b6231581fe",
+          "name": "ERYE210-023-15b028e1"
+        }
+      },
+      "checks": [
+        {
+          "stage": "dragged",
+          "original": 0.75,
+          "final": 0.34,
+          "saved": {
+            "text": "NAV006",
+            "color": "#F6BBD3",
+            "opacity": 0.34,
+            "font_name": "Geist",
+            "font_size": 28,
+            "placement": {
+              "mode": "preset",
+              "preset": "top-right",
+              "position": null,
+              "margin_px": 24
+            },
+            "font_weight": 600,
+            "watermark_id": "89ffad04-830a-4efd-8997-aca6a1dd251c"
+          }
+        }
+      ],
+      "screenshot": "023\\ERYE210-023-passed.png",
+      "finishedAt": "2026-11-25T10:42:21.111Z",
+      "report": "results-latest-production-20261125.md",
+      "sourceBatch": "prod-latest-20261125-02",
+      "evidence": "evidence-latest-production-20261125/023/result.json",
+      "actual": "当前生产Chrome已完成本例所有脚本验收步骤；详见逐项检查和本轮截图。"
+    },
+    {
+      "id": "ERYE210-024",
+      "status": "Passed",
+      "reason": "",
+      "automated": true,
+      "workspaceId": "26f0ae8b-4016-4b1f-84f1-5d0d99394857",
+      "caseVersion": "original",
+      "annotations": [],
+      "projects": {
+        "024": {
+          "cid": "6c092647-6e95-49f2-97ac-7f52f09d506f",
+          "pid": "68da04da-7b18-40eb-bb22-5d88cd76e6da",
+          "name": "ERYE210-024-68da04da"
+        }
+      },
+      "checks": [
+        {
+          "stage": "off",
+          "watermarks": {
+            "text": {
+              "text": "NAV006",
+              "color": "#F6BBD3",
+              "opacity": 0.75,
+              "font_name": "Geist",
+              "font_size": 28,
+              "placement": {
+                "mode": "preset",
+                "preset": "top-right",
+                "position": null,
+                "margin_px": 24
+              },
+              "font_weight": 600,
+              "watermark_id": "89ffad04-830a-4efd-8997-aca6a1dd251c"
+            },
+            "image": {
+              "width": 160,
+              "file_id": "file_cloud_3f35z6rzcmkprtduwrvioqeopg",
+              "opacity": 0.75,
+              "placement": {
+                "mode": "preset",
+                "preset": "top-right",
+                "position": null,
+                "margin_px": 24
+              },
+              "watermark_id": "09350e95-0fef-4601-8f66-032a312d77bb"
+            },
+            "timing": {
+              "mode": "whole_project",
+              "end_sec": null,
+              "start_sec": 0
+            },
+            "enabled": false
+          },
+          "revision": 2
+        },
+        {
+          "stage": "undo",
+          "watermarks": {
+            "text": {
+              "text": "NAV006",
+              "color": "#F6BBD3",
+              "opacity": 0.75,
+              "font_name": "Geist",
+              "font_size": 28,
+              "placement": {
+                "mode": "preset",
+                "preset": "top-right",
+                "position": null,
+                "margin_px": 24
+              },
+              "font_weight": 600,
+              "watermark_id": "89ffad04-830a-4efd-8997-aca6a1dd251c"
+            },
+            "image": {
+              "width": 160,
+              "file_id": "file_cloud_3f35z6rzcmkprtduwrvioqeopg",
+              "opacity": 0.75,
+              "placement": {
+                "mode": "preset",
+                "preset": "top-right",
+                "position": null,
+                "margin_px": 24
+              },
+              "watermark_id": "09350e95-0fef-4601-8f66-032a312d77bb"
+            },
+            "timing": {
+              "mode": "whole_project",
+              "end_sec": null,
+              "start_sec": 0
+            }
+          }
+        }
+      ],
+      "screenshot": "024\\ERYE210-024-passed.png",
+      "finishedAt": "2026-11-25T10:43:03.557Z",
+      "report": "results-latest-production-20261125.md",
+      "sourceBatch": "prod-latest-20261125-02",
+      "evidence": "evidence-latest-production-20261125/024/result.json",
+      "actual": "当前生产Chrome已完成本例所有脚本验收步骤；详见逐项检查和本轮截图。"
+    },
+    {
+      "id": "ERYE210-025",
+      "status": "Passed",
+      "reason": "",
+      "automated": true,
+      "workspaceId": "26f0ae8b-4016-4b1f-84f1-5d0d99394857",
+      "caseVersion": "v2-current-features-20261113",
+      "annotations": [],
+      "projects": {
+        "025": {
+          "cid": "3f455b41-6ae9-4d8e-92d7-dc42409e4b95",
+          "pid": "61362d1e-5053-404a-beb8-9758b54f83bd",
+          "name": "ERYE210-025-61362d1e"
+        },
+        "025-PB": {
+          "cid": "3f455b41-6ae9-4d8e-92d7-dc42409e4b95",
+          "pid": "d5817bee-6884-4039-b0ff-cb17de61451e",
+          "name": "ERYE210-025-PB-d5817bee"
+        }
+      },
+      "checks": [
+        {
+          "stage": "v2-unsent-cleared",
+          "text": "仅保留未发送输入025，不执行任何处理。",
+          "agentSubmitted": false,
+          "scope": "输入属于同一会话；切工程保留不是将文本写入工程"
+        }
+      ],
+      "screenshot": "025\\ERYE210-025-passed.png",
+      "finishedAt": "2026-11-25T10:43:23.997Z",
+      "report": "results-latest-production-20261125.md",
+      "sourceBatch": "prod-latest-20261125-02",
+      "evidence": "evidence-latest-production-20261125/025/result.json",
+      "actual": "当前生产Chrome已完成本例所有脚本验收步骤；详见逐项检查和本轮截图。"
+    },
+    {
+      "id": "ERYE210-026",
+      "status": "Passed",
+      "reason": "",
+      "automated": true,
+      "workspaceId": "26f0ae8b-4016-4b1f-84f1-5d0d99394857",
+      "caseVersion": "v2-current-features-20261113",
+      "annotations": [],
+      "projects": {
+        "026": {
+          "cid": "3690aac7-398b-457c-a72d-a81a86a78d64",
+          "pid": "a60a606b-faa5-4641-b235-92b3c300f2d5",
+          "name": "ERYE210-026-a60a606b"
+        }
+      },
+      "checks": [
+        {
+          "stage": "v2-saved-refresh",
+          "sameProject": "a60a606b-faa5-4641-b235-92b3c300f2d5",
+          "savedRevision": 2,
+          "scope": "不含未提交草稿恢复或双标签冲突"
+        }
+      ],
+      "screenshot": "026\\ERYE210-026-passed.png",
+      "finishedAt": "2026-11-25T10:43:45.855Z",
+      "report": "results-latest-production-20261125.md",
+      "sourceBatch": "prod-latest-20261125-02",
+      "evidence": "evidence-latest-production-20261125/026/result.json",
+      "actual": "当前生产Chrome已完成本例所有脚本验收步骤；详见逐项检查和本轮截图。"
+    },
+    {
+      "id": "ERYE210-027",
+      "status": "Passed",
+      "reason": "",
+      "automated": true,
+      "workspaceId": "26f0ae8b-4016-4b1f-84f1-5d0d99394857",
+      "caseVersion": "v2-current-features-20261113",
+      "annotations": [],
+      "projects": {
+        "027-PA": {
+          "cid": "6855d301-edb8-4ed7-b1df-6cac08c32d32",
+          "pid": "5a40e827-4b6d-4407-bc6c-d355d6509984",
+          "name": "ERYE210-027-PA-5a40e827"
+        },
+        "027-PB": {
+          "cid": "6855d301-edb8-4ed7-b1df-6cac08c32d32",
+          "pid": "43b071fc-74dc-4b0f-9aa9-9470c570dd1e",
+          "name": "ERYE210-027-PB-43b071fc"
+        }
+      },
+      "checks": [
+        {
+          "stage": "v2-project-isolation",
+          "pa": {
+            "text": "PA_UPDATED_027",
+            "color": "#F6BBD3",
+            "opacity": 0.75,
+            "font_name": "Geist",
+            "font_size": 28,
+            "placement": {
+              "mode": "preset",
+              "preset": "top-right",
+              "position": null,
+              "margin_px": 24
+            },
+            "font_weight": 600,
+            "watermark_id": "89ffad04-830a-4efd-8997-aca6a1dd251c"
+          },
+          "pb": {
+            "text": "PB_TEXT_027",
+            "color": "#F6BBD3",
+            "opacity": 0.75,
+            "font_name": "Geist",
+            "font_size": 28,
+            "placement": {
+              "mode": "preset",
+              "preset": "top-right",
+              "position": null,
+              "margin_px": 24
+            },
+            "font_weight": 600,
+            "watermark_id": "89ffad04-830a-4efd-8997-aca6a1dd251c"
+          },
+          "scope": "仅同账号同设备；跨账号单独保留待环境"
+        }
+      ],
+      "screenshot": "027\\ERYE210-027-passed.png",
+      "finishedAt": "2026-11-25T10:44:12.728Z",
+      "report": "results-latest-production-20261125.md",
+      "sourceBatch": "prod-latest-20261125-02",
+      "evidence": "evidence-latest-production-20261125/027/result.json",
+      "actual": "当前生产Chrome已完成本例所有脚本验收步骤；详见逐项检查和本轮截图。"
+    },
+    {
+      "id": "ERYE210-028",
+      "status": "Passed",
+      "reason": "",
+      "automated": true,
+      "workspaceId": "fb6b4e19-fa1e-4400-9fa6-eb67dfec7f0e",
+      "caseVersion": "original",
+      "annotations": [],
+      "projects": {
+        "028": {
+          "cid": "3624f7a6-0eff-4c68-9f2e-9d82d9d1ab89",
+          "pid": "bafc0c9b-64d4-461b-ae81-33dac1d41668",
+          "name": "ERYE210-028-bafc0c9b"
+        }
+      },
+      "checks": [
+        {
+          "stage": "analysis-ready",
+          "submissions": [],
+          "text": "去除口水词 · 文稿\n2 检测到口水词\n0\n个口水词\n2\n个停顿\n最短停顿时长\ns\n移除\n说话人 1\n\nEfforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law.[0.9s]Regardless of people's opinions of the Affordable Care Act, we know there's no single issue that matters more to hardworking families than healthcare.[0.8s]It's a personal issue. It affects"
+        },
+        {
+          "stage": "analysis-only",
+          "beforeRevision": 1,
+          "afterRevision": 2,
+          "mediaUnchanged": true
+        }
+      ],
+      "screenshot": "028\\ERYE210-028-passed.png",
+      "finishedAt": "2026-11-25T10:19:09.617Z",
+      "report": "results-latest-production-20261125.md",
+      "sourceBatch": "prod-latest-20261125-01",
+      "evidence": "evidence-latest-production-20261125/028/result.json",
+      "actual": "当前生产Chrome已完成本例所有脚本验收步骤；详见逐项检查和本轮截图。"
+    },
+    {
+      "id": "ERYE210-029",
+      "status": "Passed",
+      "reason": "",
+      "automated": true,
+      "workspaceId": "fb6b4e19-fa1e-4400-9fa6-eb67dfec7f0e",
+      "caseVersion": "v2-current-features-20261113",
+      "annotations": [],
+      "projects": {
+        "029": {
+          "cid": "17bdbf92-1d3f-4747-b541-6fa35f2603f6",
+          "pid": "5009c662-6ed0-413f-8d00-77e9a31cc050",
+          "name": "ERYE210-029-5009c662"
+        }
+      },
+      "checks": [
+        {
+          "stage": "analysis-ready",
+          "submissions": [],
+          "text": "去除口水词 · 文稿\n2 检测到口水词\n0\n个口水词\n2\n个停顿\n最短停顿时长\ns\n移除\n说话人 1\n\nefforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law.[0.9s]Regardless of people's opinions of the Affordable Care Act, we know there's no single issue that matters more to hardworking families than healthcare.[0.8s]It's a personal issue. It affects"
+        },
+        {
+          "stage": "v2-selection-only",
+          "initial": 2,
+          "restored": 2,
+          "mediaUnchanged": true
+        }
+      ],
+      "screenshot": "029\\ERYE210-029-passed.png",
+      "finishedAt": "2026-11-25T10:20:18.985Z",
+      "report": "results-latest-production-20261125.md",
+      "sourceBatch": "prod-latest-20261125-01",
+      "evidence": "evidence-latest-production-20261125/029/result.json",
+      "actual": "当前生产Chrome已完成本例所有脚本验收步骤；详见逐项检查和本轮截图。"
+    },
+    {
+      "id": "ERYE210-030",
+      "status": "Passed",
+      "reason": "",
+      "automated": true,
+      "workspaceId": "fb6b4e19-fa1e-4400-9fa6-eb67dfec7f0e",
+      "caseVersion": "v2-current-features-20261113",
+      "annotations": [],
+      "projects": {
+        "030": {
+          "cid": "6f36aa2f-bc39-4c95-a19a-291710457e4f",
+          "pid": "9911451c-0532-475b-b3c4-71c53a1c0d16",
+          "name": "ERYE210-030-9911451c"
+        }
+      },
+      "checks": [
+        {
+          "stage": "analysis-ready",
+          "submissions": [],
+          "text": "去除口水词 · 文稿\n2 检测到口水词\n0\n个口水词\n2\n个停顿\n最短停顿时长\ns\n移除\n说话人 1\n\nEfforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law.[0.9s]Regardless of people's opinions of the Affordable Care Act, we know there's no single issue that matters more to hardworking families than healthcare.[0.8s]It's a personal issue. It affects e-"
+        },
+        {
+          "stage": "v2-before-apply",
+          "selected": [
+            {
+              "text": "[0.9s]",
+              "title": null
+            },
+            {
+              "text": "[0.8s]",
+              "title": null
+            }
+          ],
+          "scope": "按页面当前停顿组验证应用；不判定ASR候选是否为真实口水词"
+        },
+        {
+          "stage": "v2-group-undo",
+          "beforeSeconds": 20,
+          "afterSeconds": 18.715875000000004,
+          "restoredSeconds": 20
+        }
+      ],
+      "screenshot": "030\\ERYE210-030-passed.png",
+      "finishedAt": "2026-11-25T10:20:52.921Z",
+      "report": "results-latest-production-20261125.md",
+      "sourceBatch": "prod-latest-20261125-01",
+      "evidence": "evidence-latest-production-20261125/030/result.json",
+      "actual": "当前生产Chrome已完成本例所有脚本验收步骤；详见逐项检查和本轮截图。"
+    },
+    {
+      "id": "ERYE210-031",
+      "status": "Passed",
+      "reason": "",
+      "automated": true,
+      "workspaceId": "fb6b4e19-fa1e-4400-9fa6-eb67dfec7f0e",
+      "caseVersion": "v2-current-features-20261113",
+      "annotations": [],
+      "projects": {
+        "031": {
+          "cid": "459d2b71-47d2-4aa3-9cb6-b9ec07979d0d",
+          "pid": "23373f6b-d424-4a9d-8122-5f337ef684f5",
+          "name": "ERYE210-031-23373f6b"
+        }
+      },
+      "checks": [
+        {
+          "stage": "analysis-ready",
+          "submissions": [],
+          "text": "去除口水词 · 文稿\n2 检测到口水词\n0\n个口水词\n2\n个停顿\n最短停顿时长\ns\n移除\n说话人 1\n\nEfforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law.[0.9s]Regardless of people's opinions of the Affordable Care Act, we know there's no single issue that matters more to hardworking families than healthcare.[0.8s]It's a personal issue. It affects e-"
+        },
+        {
+          "stage": "v2-before-apply",
+          "selected": [
+            {
+              "text": "[0.9s]",
+              "title": null
+            },
+            {
+              "text": "[0.8s]",
+              "title": null
+            }
+          ],
+          "scope": "按页面当前停顿组验证应用；不判定ASR候选是否为真实口水词"
+        },
+        {
+          "stage": "v2-reopened-twice",
+          "seconds": 18.715875000000004,
+          "repeatedApply": false
+        }
+      ],
+      "screenshot": "031\\ERYE210-031-passed.png",
+      "finishedAt": "2026-11-25T10:21:39.642Z",
+      "report": "results-latest-production-20261125.md",
+      "sourceBatch": "prod-latest-20261125-01",
+      "evidence": "evidence-latest-production-20261125/031/result.json",
+      "actual": "当前生产Chrome已完成本例所有脚本验收步骤；详见逐项检查和本轮截图。"
+    },
+    {
+      "id": "ERYE210-032",
+      "status": "Passed",
+      "reason": "",
+      "automated": true,
+      "workspaceId": "fb6b4e19-fa1e-4400-9fa6-eb67dfec7f0e",
+      "caseVersion": "v2-current-features-20261113",
+      "annotations": [],
+      "projects": {
+        "032": {
+          "cid": "7ab14df9-9990-40e6-b544-11a6426a2b18",
+          "pid": "d9823fa1-fc2d-4010-81b4-e2284428f775",
+          "name": "ERYE210-032-d9823fa1"
+        }
+      },
+      "checks": [
+        {
+          "stage": "analysis-ready",
+          "submissions": [],
+          "text": "去除口水词 · 文稿\n2 检测到口水词\n0\n个口水词\n2\n个停顿\n最短停顿时长\ns\n移除\n说话人 1\n\nEfforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law.[0.9s]Regardless of people's opinions of the Affordable Care Act, we know there's no single issue that matters more to hardworking families than healthcare.[0.8s]It's a personal issue. It affects e-"
+        },
+        {
+          "stage": "v2-before-apply",
+          "selected": [
+            {
+              "text": "[0.9s]",
+              "title": null
+            },
+            {
+              "text": "[0.8s]",
+              "title": null
+            }
+          ],
+          "scope": "按页面当前停顿组验证应用；不判定ASR候选是否为真实口水词"
+        },
+        {
+          "stage": "v2-retained-cues",
+          "checks": [
+            {
+              "text": "Efforts to sabotage our healthcare by filing a formal",
+              "expected": [
+                0.16,
+                3.6
+              ],
+              "actual": [
+                0.16,
+                3.6
+              ]
+            },
+            {
+              "text": "request to strike down the entirety of our nation's",
+              "expected": [
+                3.66,
+                6.9
+              ],
+              "actual": [
+                3.66,
+                6.9
+              ]
+            },
+            {
+              "text": "healthcare law.",
+              "expected": [
+                6.92,
+                7.68
+              ],
+              "actual": [
+                6.92,
+                7.68
+              ]
+            },
+            {
+              "text": "Regardless of people's opinions of the Affordable Care Act,",
+              "expected": [
+                7.92,
+                10.82
+              ],
+              "actual": [
+                7.92,
+                10.82
+              ]
+            },
+            {
+              "text": "we know there's no single issue that matters more to",
+              "expected": [
+                11.3,
+                14.5
+              ],
+              "actual": [
+                11.3,
+                14.5
+              ]
+            },
+            {
+              "text": "hardworking families than healthcare.",
+              "expected": [
+                14.56,
+                16.4
+              ],
+              "actual": [
+                14.56,
+                16.4
+              ]
+            },
+            {
+              "text": "It's a personal issue.",
+              "expected": [
+                16.68,
+                17.68
+              ],
+              "actual": [
+                16.68,
+                17.68
+              ]
+            },
+            {
+              "text": "It affects",
+              "expected": [
+                18.1,
+                18.54
+              ],
+              "actual": [
+                18.1,
+                18.54
+              ]
+            }
+          ],
+          "scope": "核已有SRT文字与保留画面时段；不覆盖跨词语义边界听审"
+        }
+      ],
+      "screenshot": "032\\ERYE210-032-passed.png",
+      "finishedAt": "2026-11-25T10:22:10.401Z",
+      "report": "results-latest-production-20261125.md",
+      "sourceBatch": "prod-latest-20261125-01",
+      "evidence": "evidence-latest-production-20261125/032/result.json",
+      "actual": "当前生产Chrome已完成本例所有脚本验收步骤；详见逐项检查和本轮截图。"
+    },
+    {
+      "id": "ERYE210-033",
+      "status": "Passed",
+      "reason": "",
+      "automated": true,
+      "workspaceId": "9e4181e9-909e-49ea-894b-9f884022cabc",
+      "caseVersion": "v2-current-features-20261113",
+      "annotations": [],
+      "projects": {
+        "033": {
+          "cid": "ed907b62-479a-41df-97c7-f62fd96c7b59",
+          "pid": "cd79b35c-07f5-4316-a0c3-32a82be950cb",
+          "name": "ERYE210-033-cd79b35c"
+        }
+      },
+      "checks": [
+        {
+          "stage": "analysis-ready",
+          "submissions": [],
+          "text": "去除口水词 · 文稿\n2 检测到口水词\n0\n个口水词\n2\n个停顿\n最短停顿时长\ns\n移除\n说话人 1\n\nEfforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law.[0.9s]Regardless of people's opinions of the Affordable Care Act, we know there's no single issue that matters more to hardworking families than healthcare.[0.8s]It's a personal issue. It affects e-"
+        },
+        {
+          "stage": "v2-invalid-threshold",
+          "invalid": "",
+          "min": 0.2,
+          "max": 10,
+          "retained": "0.8"
+        },
+        {
+          "stage": "v2-invalid-threshold",
+          "invalid": "abc",
+          "min": 0.2,
+          "max": 10,
+          "retained": "0.8"
+        },
+        {
+          "stage": "v2-invalid-threshold",
+          "invalid": "0.1",
+          "min": 0.2,
+          "max": 10,
+          "retained": "0.8"
+        },
+        {
+          "stage": "v2-invalid-threshold",
+          "invalid": "11",
+          "min": 0.2,
+          "max": 10,
+          "retained": "0.8"
+        }
+      ],
+      "screenshot": "033\\ERYE210-033-passed.png",
+      "finishedAt": "2026-11-25T11:31:42.771Z",
+      "report": "results-latest-production-20261125.md",
+      "sourceBatch": "prod-latest-20261125-06",
+      "evidence": "evidence-latest-production-20261125/033/result.json",
+      "actual": "当前生产Chrome已完成本例所有脚本验收步骤；详见逐项检查和本轮截图。"
+    },
+    {
+      "id": "ERYE210-034",
+      "status": "Passed",
+      "reason": "",
+      "automated": true,
+      "workspaceId": "9e4181e9-909e-49ea-894b-9f884022cabc",
+      "caseVersion": "v2-current-features-20261113",
+      "annotations": [],
+      "projects": {
+        "034": {
+          "pid": "75a97a77-21f1-42ff-b168-ae2380a59095",
+          "cid": "11396737-2329-4056-9a4e-395e6158fadd",
+          "name": "ERYE210-034-75a97a77"
+        }
+      },
+      "checks": [
+        {
+          "stage": "analysis-ready",
+          "submissions": [],
+          "text": "去除口水词 · 文稿\n2 检测到口水词\n0\n个口水词\n2\n个停顿\n最短停顿时长\ns\n移除\n说话人 1\n\nefforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law.[0.9s]Regardless of people's opinions of the Affordable Care Act, we know there's no single issue that matters more to hardworking families than healthcare.[0.8s]It's a personal issue. It affects e-"
+        },
+        {
+          "stage": "v2-before-apply",
+          "selected": [
+            {
+              "text": "[0.9s]",
+              "title": null
+            },
+            {
+              "text": "[0.8s]",
+              "title": null
+            }
+          ],
+          "scope": "按页面当前停顿组验证应用；不判定ASR候选是否为真实口水词"
+        },
+        {
+          "stage": "original-034-refresh-only-continuation",
+          "sourceBatch": "prod-latest-20261125-02",
+          "sameOriginalProject": true,
+          "repeatedAnalysis": false,
+          "repeatedCleanup": false,
+          "repeatedTextEdit": false,
+          "savedTextVisible": "清理后字幕034",
+          "mediaAndOtherCaptionPropertiesUnchanged": true
+        }
+      ],
+      "screenshot": "034\\ERYE210-034-passed.png",
+      "finishedAt": "2026-11-25T11:32:11.526Z",
+      "report": "results-latest-production-20261125.md",
+      "sourceBatch": "prod-latest-20261125-06",
+      "evidence": "evidence-latest-production-20261125/034/result.json",
+      "actual": "当前生产Chrome已完成本例所有脚本验收步骤；详见逐项检查和本轮截图。"
+    },
+    {
+      "id": "ERYE210-035",
+      "status": "Passed",
+      "reason": "",
+      "automated": true,
+      "workspaceId": "8a246774-07eb-4f6c-bfde-24859d36d7b3",
+      "caseVersion": "v2-current-features-20261113",
+      "annotations": [],
+      "projects": {
+        "035-PA": {
+          "cid": "6959ab5f-c2d2-47a5-a1ec-97232db644aa",
+          "pid": "5cb1657d-0395-4603-927c-0b1541955997",
+          "name": "ERYE210-035-PA-5cb1657d"
+        },
+        "035-PB": {
+          "cid": "6959ab5f-c2d2-47a5-a1ec-97232db644aa",
+          "pid": "828cdb84-79bd-4265-93e6-7a098dee9088",
+          "name": "ERYE210-035-PB-828cdb84"
+        }
+      },
+      "checks": [
+        {
+          "stage": "analysis-ready",
+          "submissions": [],
+          "text": "去除口水词 · 文稿\n2 检测到口水词\n0\n个口水词\n2\n个停顿\n最短停顿时长\ns\n移除\n说话人 1\n\nEfforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law.[0.9s]Regardless of people's opinions of the Affordable Care Act, we know there's no single issue that matters more to hardworking families than healthcare.[0.8s]It's a personal issue. It affects e-"
+        },
+        {
+          "stage": "v2-before-apply",
+          "selected": [
+            {
+              "text": "[0.9s]",
+              "title": null
+            },
+            {
+              "text": "[0.8s]",
+              "title": null
+            }
+          ],
+          "scope": "按页面当前停顿组验证应用；不判定ASR候选是否为真实口水词"
+        },
+        {
+          "stage": "v2-same-source-isolation",
+          "paSeconds": 18.715875000000004,
+          "pbSeconds": 20,
+          "sharedSource": true
+        }
+      ],
+      "screenshot": "035\\ERYE210-035-passed.png",
+      "finishedAt": "2026-11-25T10:31:31.326Z",
+      "report": "results-latest-production-20261125.md",
+      "sourceBatch": "prod-latest-20261125-02",
+      "evidence": "evidence-latest-production-20261125/035/result.json",
+      "actual": "当前生产Chrome已完成本例所有脚本验收步骤；详见逐项检查和本轮截图。"
+    },
+    {
+      "id": "ERYE210-036",
+      "status": "Passed",
+      "reason": "",
+      "automated": true,
+      "workspaceId": "9e4181e9-909e-49ea-894b-9f884022cabc",
+      "caseVersion": "original",
+      "annotations": [],
+      "projects": {
+        "036": {
+          "pid": "d6d48a15-3b39-4df6-8afb-c2473674d5ce",
+          "cid": "c7732648-1d4c-4782-a0fd-0c32da7ea644",
+          "name": "E196-A.mp4"
+        }
+      },
+      "checks": [
+        {
+          "stage": "036-original-saved-content-page-verification",
+          "sameOriginalProject": true,
+          "sourceBatch": "prod-latest-20261125-08",
+          "sourceCaption": "字幕测试",
+          "fontSize": 80,
+          "allVoiceTextsAndAudioUnchanged": true,
+          "translationContentAndTimingUnchanged": true,
+          "repeatedTranslation": false,
+          "repeatedEdit": false,
+          "automaticLayoutIdentitiesNotProductDefect": true
+        }
+      ],
+      "screenshot": "036\\ERYE210-036-passed.png",
+      "finishedAt": "2026-11-25T12:42:33.502Z",
+      "report": "results-latest-production-20261125.md",
+      "sourceBatch": "prod-latest-20261125-09",
+      "evidence": "evidence-latest-production-20261125/036/result.json",
+      "actual": "当前生产Chrome已完成本例所有脚本验收步骤；详见逐项检查和本轮截图。"
+    },
+    {
+      "id": "ERYE210-037",
+      "status": "Blocked",
+      "reason": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: \"E196-A.mp4\"\nReceived: \"空白工程\"\n\nCall Log:\n- Timeout 90000ms exceeded while waiting on the predicate",
+      "automated": true,
+      "workspaceId": "70b143e2-26ad-4ef6-ad1d-1c002b84025c",
+      "caseVersion": "original",
+      "annotations": [],
+      "projects": {
+        "037": {
+          "pid": "fd76240e-4a91-4df0-a13b-0a0a1126cae3",
+          "cid": "7f546990-a7d1-4c7f-b97f-2cb3284bcc6a",
+          "name": "E196-A.mp4"
+        }
+      },
+      "checks": [
+        {
+          "stage": "native-translation-prerequisite-ready",
+          "runId": "run_v2_cb374353c4bf4903ab5ad23e95588128",
+          "voiceSentences": 8,
+          "realAudioFiles": 8,
+          "targetLanguage": "简体中文"
+        },
+        {
+          "stage": "draft-save-and-tabs-no-automatic-generation",
+          "firstText": "欢迎回到 CinLink，这是第三十七条测试。",
+          "automaticGenerationRequests": 0
+        },
+        {
+          "stage": "single-explicit-regeneration",
+          "oldFirst": "file_cloud_otob36sqmmyj2azyqdovb43h3x",
+          "preservedSecond": "file_cloud_u3jltgal4cz3pdst4er55owq3s",
+          "text": "欢迎回到 CinLink，这是第三十七条测试。",
+          "newFiles": [
+            "file_cloud_jua4xqsmynz5v64jadxizss7tt"
+          ]
+        }
+      ],
+      "screenshot": "037\\ERYE210-037-failed.png",
+      "finishedAt": "2026-11-25T12:46:51.517Z",
+      "rawRunnerStatus": "Failed",
+      "actual": "原生译制、改稿不自动生成及一次明确生成均已完成，C1新声音替换且其他7句保持；刷新后工程加载超时，尚待沿原工程只读核验保存，不重新生成。",
+      "report": "results-latest-production-20261125.md",
+      "sourceBatch": "prod-latest-20261125-09",
+      "evidence": "evidence-latest-production-20261125/037/result.json",
+      "runnerWorkspaceId": "9e4181e9-909e-49ea-894b-9f884022cabc",
+      "workspaceProvenance": "使用本例原生准备检查点的实际工程工作区；runner工作区另列。"
+    },
+    {
+      "id": "ERYE210-038",
+      "status": "Passed",
+      "reason": "",
+      "automated": true,
+      "workspaceId": "9e4181e9-909e-49ea-894b-9f884022cabc",
+      "caseVersion": "original",
+      "annotations": [],
+      "projects": {
+        "038": {
+          "pid": "89d0fe71-8caa-4477-95b0-c621c40658a1",
+          "cid": "57c8aeda-3ecf-4d14-9c93-fd8f421b4d31",
+          "name": "E196-A.mp4"
+        }
+      },
+      "checks": [
+        {
+          "stage": "native-translation-prerequisite-ready",
+          "runId": "run_v2_2f4d79a678df482caf50e91a27d3f43a",
+          "voiceSentences": 8,
+          "realAudioFiles": 8,
+          "targetLanguage": "简体中文"
+        },
+        {
+          "stage": "typed-caption",
+          "value": "字幕独立稿038",
+          "target": {
+            "file": "file_cloud_mexmukd3ym6y4mp7sv7qpwsmil",
+            "block": "cue_0299803bf7b0132075a0fa6d"
+          }
+        },
+        {
+          "stage": "038-original-independent-scripts-reload-verified",
+          "sameOriginalProject": true,
+          "sourceBatch": "prod-latest-20261125-08",
+          "caption": "字幕独立稿038",
+          "voiceDraft": "配音独立稿038",
+          "otherVoiceDraftsPreserved": 7,
+          "actualAudioFilesAndPlaybackUnchanged": true,
+          "translationCaptionUnchanged": true,
+          "scriptSourceRebindingNotSoundGeneration": true,
+          "repeatedTranslation": false,
+          "repeatedEdit": false
+        }
+      ],
+      "screenshot": "038\\ERYE210-038-passed.png",
+      "finishedAt": "2026-11-25T12:47:50.706Z",
+      "report": "results-latest-production-20261125.md",
+      "sourceBatch": "prod-latest-20261125-09",
+      "evidence": "evidence-latest-production-20261125/038/result.json",
+      "actual": "当前生产Chrome已完成本例所有脚本验收步骤；详见逐项检查和本轮截图。"
+    },
+    {
+      "id": "ERYE210-039",
+      "status": "Passed",
+      "reason": "",
+      "automated": true,
+      "workspaceId": "9e4181e9-909e-49ea-894b-9f884022cabc",
+      "caseVersion": "original",
+      "annotations": [],
+      "projects": {
+        "039": {
+          "cid": "171fab7d-f2df-4498-ba9f-9769adbcc811",
+          "pid": "86fb19fe-8308-47ec-9bd4-936c29be21ba",
+          "name": "ERYE210-039-86fb19fe"
+        }
+      },
+      "checks": [
+        {
+          "stage": "mix-offset",
+          "track": {
+            "role": "background",
+            "type": "audio",
+            "clips": [
+              {
+                "volume": 0.5,
+                "clip_id": "1e81f0d6-c32c-4824-afd2-9328df86662d",
+                "file_id": "file_cloud_b42mih23tjwh7thdqiyjjhohca",
+                "playback_rate": 1,
+                "source_in_sec": 0,
+                "source_out_sec": 1.3931972789115645,
+                "timeline_start_sec": 14.995804988662131
+              }
+            ],
+            "muted": true,
+            "track_id": "d496e3c1-8014-41d2-80ae-9a20e7d7ef7f",
+            "offset_sec": 0,
+            "linked_video_track_id": null
+          },
+          "otherMediaUnchanged": true,
+          "volumePercent": 50,
+          "dbApprox": -6.0206
+        }
+      ],
+      "screenshot": "039\\ERYE210-039-passed.png",
+      "finishedAt": "2026-11-25T12:11:56.923Z",
+      "report": "results-latest-production-20261125.md",
+      "sourceBatch": "prod-latest-20261125-08",
+      "evidence": "evidence-latest-production-20261125/039/result.json",
+      "actual": "当前生产Chrome已完成本例所有脚本验收步骤；详见逐项检查和本轮截图。"
+    },
+    {
+      "id": "ERYE210-040",
+      "status": "Passed",
+      "reason": "",
+      "automated": true,
+      "workspaceId": "77979fc6-b9e7-4b89-8bc9-68d9d2eac6bc",
+      "caseVersion": "v3-restored-six-and-navigation-20261116",
+      "annotations": [
+        {
+          "type": "case-version",
+          "description": "v3-restored-six-and-navigation-20261116"
+        }
+      ],
+      "projects": {
+        "040": {
+          "cid": "6343b70d-419b-41e1-bb5f-37fe97f8ff5f",
+          "pid": "a370c183-ca3a-453d-8f8f-3924d884c077",
+          "name": "ERYE210-040-a370c183"
+        }
+      },
+      "checks": [
+        {
+          "stage": "overlapping-audio-only-deleted",
+          "target": {
+            "track": "040a0187-c24d-4a82-8d0f-e4eaad85be50",
+            "file": "file_cloud_b42mih23tjwh7thdqiyjjhohca",
+            "clip": "b0efe402-18a3-4dab-82e4-f3ea76e674c5",
+            "start": 14.066666666666666
+          },
+          "beforeSeconds": 20,
+          "afterSeconds": 20,
+          "otherMediaUnchanged": true
+        },
+        {
+          "stage": "undo-restored",
+          "sameMediaReferences": true,
+          "seconds": 20
+        }
+      ],
+      "screenshot": "040\\ERYE210-040-passed.png",
+      "finishedAt": "2026-11-25T10:52:14.644Z",
+      "report": "results-latest-production-20261125.md",
+      "sourceBatch": "prod-latest-20261125-02",
+      "evidence": "evidence-latest-production-20261125/040/result.json",
+      "actual": "当前生产Chrome已完成本例所有脚本验收步骤；详见逐项检查和本轮截图。",
+      "historicalDefect": {
+        "id": "FWXC-516",
+        "serialNumber": "FWXC-516",
+        "workitemId": "f319c777b70fbfb7010c5a15ad",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=f319c777b70fbfb7010c5a15ad",
+        "verified": true,
+        "screenshots": 2,
+        "attachments": 5,
+        "state": "🤔AI提缺陷"
+      }
+    },
+    {
+      "id": "ERYE210-041",
+      "status": "Passed",
+      "reason": "",
+      "automated": true,
+      "workspaceId": "094af68e-2e76-463d-8db3-6f42b5ef7ac5",
+      "caseVersion": "v4-restored-final-five-20261116",
+      "annotations": [
+        {
+          "type": "case-version",
+          "description": "v4-restored-final-five-20261116"
+        }
+      ],
+      "projects": {
+        "041": {
+          "cid": "0cd319c1-d746-488e-9c07-3ec5acf17733",
+          "pid": "da1fcf5d-d66c-4473-9492-0a1729aea1cf",
+          "name": "ERYE210-041-da1fcf5d"
+        },
+        "041-C2": {
+          "cid": "943d6ed4-7ae3-488f-9a81-cadef85a9d70",
+          "pid": "9f6e0807-9351-4bc6-9807-bb86fddd86ed",
+          "name": "ERYE210-041-C2-9f6e0807"
+        }
+      },
+      "checks": [
+        {
+          "stage": "real-library-scope-baselines",
+          "chatBaseline": "subtitle.srt\n+\nE196-A.mp4",
+          "projectBaseline": "A1-independent.wav\nE196-A.mp4\nspeech-audio.wav",
+          "A": "E196-A.mp4",
+          "B": "A1-independent.wav"
+        },
+        {
+          "stage": "media-search-and-clear",
+          "scope": "聊天",
+          "positive": "E196-A.mp4",
+          "noMatchEmpty": true,
+          "baselineRestored": true
+        },
+        {
+          "stage": "media-search-and-clear",
+          "scope": "工程",
+          "positive": "A1-independent.wav",
+          "noMatchEmpty": true,
+          "baselineRestored": true
+        },
+        {
+          "stage": "library-search-no-timeline-change",
+          "sameProject": true,
+          "noAssetAddedBySearch": true
+        }
+      ],
+      "screenshot": "041\\ERYE210-041-passed.png",
+      "finishedAt": "2026-11-25T10:59:55.819Z",
+      "report": "results-latest-production-20261125.md",
+      "sourceBatch": "prod-latest-20261125-02",
+      "evidence": "evidence-latest-production-20261125/041/result.json",
+      "actual": "当前生产Chrome已完成本例所有脚本验收步骤；详见逐项检查和本轮截图。",
+      "historicalDefect": {
+        "id": "FWXC-518",
+        "serialNumber": "FWXC-518",
+        "workitemId": "775dbf83cad7c40e3d8432d74e",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=775dbf83cad7c40e3d8432d74e",
+        "verified": true,
+        "screenshots": 2,
+        "attachments": 3,
+        "state": "🤔AI提缺陷"
+      }
+    },
+    {
+      "id": "ERYE210-042",
+      "status": "Passed",
+      "reason": "",
+      "automated": true,
+      "workspaceId": "8a246774-07eb-4f6c-bfde-24859d36d7b3",
+      "caseVersion": "original",
+      "annotations": [],
+      "projects": {
+        "042": {
+          "cid": "5cb6f368-499a-4891-9337-475281dc44f5",
+          "pid": "293f1ee8-5e40-4652-b978-8ae9f0602f0b",
+          "name": "ERYE210-042-293f1ee8"
+        }
+      },
+      "checks": [
+        {
+          "stage": "analysis-ready",
+          "submissions": [],
+          "text": "去除口水词 · 文稿\n2 检测到口水词\n0\n个口水词\n2\n个停顿\n最短停顿时长\ns\n移除\n说话人 1\n\nEfforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law.[0.9s]Regardless of people's opinions of the Affordable Care Act, we know there's no single issue that matters more to hardworking families than healthcare.[0.8s]It's a personal issue. It affects"
+        },
+        {
+          "stage": "filter-only",
+          "oldText": "去除口水词 · 文稿\n2 检测到口水词\n0\n个口水词\n2\n个停顿\n最短停顿时长\ns\n移除\n说话人 1\n\nEfforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law.[0.9s]Regardless of people's opinions of the Affordable Care Act, we know there's no single issue that matters more to hardworking families than healthcare.[0.8s]It's a personal issue. It affects",
+          "newText": "去除口水词 · 文稿\n0 检测到口水词\n0\n个口水词\n0\n个停顿\n最短停顿时长\ns\n移除\n说话人 1\n\nEfforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law. Regardless of people's opinions of the Affordable Care Act, we know there's no single issue that matters more to hardworking families than healthcare. It's a personal issue. It affects",
+          "min": 0.2,
+          "max": 10,
+          "mediaUnchanged": true
+        }
+      ],
+      "screenshot": "042\\ERYE210-042-passed.png",
+      "finishedAt": "2026-11-25T10:31:57.996Z",
+      "report": "results-latest-production-20261125.md",
+      "sourceBatch": "prod-latest-20261125-02",
+      "evidence": "evidence-latest-production-20261125/042/result.json",
+      "actual": "当前生产Chrome已完成本例所有脚本验收步骤；详见逐项检查和本轮截图。"
+    },
+    {
+      "id": "ERYE210-043",
+      "status": "Passed",
+      "reason": "",
+      "automated": true,
+      "workspaceId": "9e4181e9-909e-49ea-894b-9f884022cabc",
+      "caseVersion": "original",
+      "annotations": [
+        {
+          "type": "coverage",
+          "description": "真实鼠标落点得到当前合法值，记录实际值而不强制样例30；保存重开指收起/展开编辑器，一次撤销后另刷新验证恢复值。"
+        }
+      ],
+      "projects": {
+        "043": {
+          "cid": "d37678b6-a8e2-4778-acc7-dd77ac734c23",
+          "pid": "ade5bf96-9dc8-47fe-9d0a-268b6f5def00",
+          "name": "ERYE210-043-ade5bf96"
+        }
+      },
+      "checks": [
+        {
+          "stage": "restored",
+          "old": "60",
+          "changed": 31,
+          "wordsAndTimingUnchanged": true
+        }
+      ],
+      "screenshot": "043\\ERYE210-043-passed.png",
+      "finishedAt": "2026-11-25T11:41:35.167Z",
+      "report": "results-latest-production-20261125.md",
+      "sourceBatch": "prod-latest-20261125-07",
+      "evidence": "evidence-latest-production-20261125/043/result.json",
+      "actual": "当前生产Chrome已完成本例所有脚本验收步骤；详见逐项检查和本轮截图。"
+    },
+    {
+      "id": "ERYE210-044",
+      "status": "Passed",
+      "reason": "",
+      "automated": true,
+      "workspaceId": "9e4181e9-909e-49ea-894b-9f884022cabc",
+      "caseVersion": "original",
+      "annotations": [],
+      "projects": {
+        "044": {
+          "cid": "a07f26e3-940d-4603-9d38-344b7ebe1259",
+          "pid": "bc304033-3464-4d10-86d7-084bbaf22f09",
+          "name": "ERYE210-044-bc304033"
+        }
+      },
+      "checks": [
+        {
+          "stage": "044-original-preparation-continuation",
+          "sourceBatch": "prod-latest-20261125-02",
+          "previousReplacementInputWasSameImage": true,
+          "newProjectCreated": false
+        },
+        {
+          "stage": "replace-remove",
+          "oldImage": {
+            "width": 160,
+            "file_id": "file_cloud_3f35z6rzcmkprtduwrvioqeopg",
+            "opacity": 0.75,
+            "placement": {
+              "mode": "preset",
+              "preset": "top-right",
+              "position": null,
+              "margin_px": 24
+            },
+            "watermark_id": "09350e95-0fef-4601-8f66-032a312d77bb"
+          },
+          "newImage": {
+            "width": 160,
+            "file_id": "file_cloud_qcxfibe6zeri2ieowjqjkkgcua",
+            "opacity": 0.75,
+            "placement": {
+              "mode": "preset",
+              "preset": "top-right",
+              "position": null,
+              "margin_px": 24
+            },
+            "watermark_id": "09350e95-0fef-4601-8f66-032a312d77bb"
+          },
+          "textPreserved": true,
+          "mediaUnchanged": true
+        }
+      ],
+      "screenshot": "044\\ERYE210-044-passed.png",
+      "finishedAt": "2026-11-25T11:42:17.735Z",
+      "report": "results-latest-production-20261125.md",
+      "sourceBatch": "prod-latest-20261125-07",
+      "evidence": "evidence-latest-production-20261125/044/result.json",
+      "actual": "当前生产Chrome已完成本例所有脚本验收步骤；详见逐项检查和本轮截图。"
+    },
+    {
+      "id": "ERYE210-045",
+      "status": "Passed",
+      "reason": "",
+      "automated": true,
+      "workspaceId": "09c2931e-6114-4e4c-b54a-e0f7d9eb4353",
+      "caseVersion": "v2-current-functions-20261116",
+      "annotations": [
+        {
+          "type": "case-version",
+          "description": "v2-current-functions-20261116"
+        }
+      ],
+      "projects": {
+        "045": {
+          "cid": "9bde8bc6-1f08-4add-be3f-bd06f852187d",
+          "pid": "a4cd57e2-3d10-4154-ae2d-661b66886e99",
+          "name": "ERYE210-045-a4cd57e2"
+        },
+        "045-PB": {
+          "cid": "9bde8bc6-1f08-4add-be3f-bd06f852187d",
+          "pid": "c23c0e72-1fe7-4d04-a0dc-e9eb3e96c8d2",
+          "name": "ERYE210-045-PB-c23c0e72"
+        }
+      },
+      "checks": [
+        {
+          "stage": "shared-reference-delete-reuse",
+          "pa": {
+            "cid": "9bde8bc6-1f08-4add-be3f-bd06f852187d",
+            "pid": "a4cd57e2-3d10-4154-ae2d-661b66886e99",
+            "name": "ERYE210-045-a4cd57e2"
+          },
+          "pb": {
+            "cid": "9bde8bc6-1f08-4add-be3f-bd06f852187d",
+            "pid": "c23c0e72-1fe7-4d04-a0dc-e9eb3e96c8d2",
+            "name": "ERYE210-045-PB-c23c0e72"
+          },
+          "sharedFile": "file_cloud_b42mih23tjwh7thdqiyjjhohca",
+          "deleteOnlyPA": true,
+          "PBPlayable": true,
+          "sameOriginalFileReused": true
+        }
+      ],
+      "screenshot": "045\\ERYE210-045-passed.png",
+      "finishedAt": "2026-11-25T10:38:43.254Z",
+      "report": "results-latest-production-20261125.md",
+      "sourceBatch": "prod-latest-20261125-02",
+      "evidence": "evidence-latest-production-20261125/045/result.json",
+      "actual": "当前生产Chrome已完成本例所有脚本验收步骤；详见逐项检查和本轮截图。"
+    },
+    {
+      "id": "ERYE210-046",
+      "status": "Passed",
+      "reason": "",
+      "automated": true,
+      "workspaceId": "09c2931e-6114-4e4c-b54a-e0f7d9eb4353",
+      "caseVersion": "v3-restore-existing-voice-20261116",
+      "annotations": [
+        {
+          "type": "case-version",
+          "description": "v3-restore-existing-voice-20261116"
+        }
+      ],
+      "projects": {
+        "046": {
+          "cid": "8aca4152-a86a-4cad-8b5f-52ae45c75402",
+          "pid": "e0f59025-24a0-4c76-8064-2ea2e7a5dd6d",
+          "name": "ERYE210-046-e0f59025"
+        }
+      },
+      "checks": [
+        {
+          "stage": "restore-baseline",
+          "deletedIds": [
+            "candidate_929fa00fbbd3d1c84c2d74c6",
+            "candidate_05d860a39e668c9f5596bc45"
+          ],
+          "selectedId": "candidate_929fa00fbbd3d1c84c2d74c6",
+          "restoreSourceRange": [
+            7.8,
+            8.48
+          ],
+          "beforeSeconds": 18.715875000000004,
+          "captions": [
+            {
+              "file": "file_cloud_c7kyuocu543kpnakk5k2qdeot5",
+              "block": "a96f9a3c-6f6d-4fa3-9b6a-a0b52f16888e",
+              "text": "Efforts to sabotage our healthcare by filing a formal"
+            },
+            {
+              "file": "file_cloud_c7kyuocu543kpnakk5k2qdeot5",
+              "block": "cded20bd-b3ed-46a2-9827-8b475a9f2fb0",
+              "text": "request to strike down the entirety of our nation's"
+            },
+            {
+              "file": "file_cloud_c7kyuocu543kpnakk5k2qdeot5",
+              "block": "beab89dd-f4bd-44d0-bc2b-4f667f9547bb",
+              "text": "healthcare law."
+            },
+            {
+              "file": "file_cloud_c7kyuocu543kpnakk5k2qdeot5",
+              "block": "d25680f8-0f49-4e2c-b181-610a058265ba",
+              "text": "Regardless of people's opinions of the Affordable Care Act,"
+            },
+            {
+              "file": "file_cloud_c7kyuocu543kpnakk5k2qdeot5",
+              "block": "53984651-0e0f-4276-afff-b1475ac82cb1",
+              "text": "we know there's no single issue that matters more to"
+            },
+            {
+              "file": "file_cloud_c7kyuocu543kpnakk5k2qdeot5",
+              "block": "56664367-8edb-46bd-b53d-10746248f43f",
+              "text": "hardworking families than healthcare."
+            },
+            {
+              "file": "file_cloud_c7kyuocu543kpnakk5k2qdeot5",
+              "block": "08d89cd8-48dc-45c6-a953-b9aca3f1706f",
+              "text": "It's a personal issue."
+            },
+            {
+              "file": "file_cloud_c7kyuocu543kpnakk5k2qdeot5",
+              "block": "fe5e8cd0-5511-4758-833c-ec58f438c2dc",
+              "text": "It affects"
+            }
+          ]
+        },
+        {
+          "stage": "single-restore-persisted",
+          "restoredSourceRange": [
+            7.8,
+            8.48
+          ],
+          "otherDeletedIds": [
+            "candidate_05d860a39e668c9f5596bc45"
+          ],
+          "afterSeconds": 19.395875000000004,
+          "sourceVideoAudioAligned": true,
+          "captionTextAndTimingPreserved": true,
+          "reopened": true,
+          "repeatAnalysisExecuted": false
+        }
+      ],
+      "screenshot": "046\\ERYE210-046-passed.png",
+      "finishedAt": "2026-11-25T10:39:19.623Z",
+      "report": "results-latest-production-20261125.md",
+      "sourceBatch": "prod-latest-20261125-02",
+      "evidence": "evidence-latest-production-20261125/046/result.json",
+      "actual": "当前生产Chrome已完成本例所有脚本验收步骤；详见逐项检查和本轮截图。"
+    },
+    {
+      "id": "ERYE210-047",
+      "status": "Passed",
+      "reason": "",
+      "automated": true,
+      "workspaceId": "7da7692b-ba8a-45f9-bf89-f8bfdbe3a9fa",
+      "caseVersion": "v2-translated-prerequisite-20261116",
+      "annotations": [
+        {
+          "type": "case-version",
+          "description": "v2-translated-prerequisite-20261116"
+        }
+      ],
+      "projects": {
+        "047": {
+          "pid": "4e2f9bd4-8818-4e3c-99a9-69f2fa98de0a",
+          "cid": "2c503771-bcea-4cd3-9aa3-f75f651b4080",
+          "name": "E196-A.mp4"
+        }
+      },
+      "checks": [
+        {
+          "stage": "native-translation-prerequisite-ready",
+          "runId": "run_v2_888a79077b6a4d02ba4b1a764b88a3fd",
+          "voiceSentences": 8,
+          "realAudioFiles": 8,
+          "targetLanguage": "简体中文"
+        },
+        {
+          "stage": "target-steps-began",
+          "id": "047",
+          "realVoiceSentences": 8
+        },
+        {
+          "stage": "draft-save-and-tabs-no-automatic-generation",
+          "firstText": "混音后重新生成047。",
+          "automaticGenerationRequests": 0
+        },
+        {
+          "stage": "single-explicit-regeneration",
+          "oldFirst": "file_cloud_i475prfpdm4cinb7lwawx4ujhk",
+          "preservedSecond": "file_cloud_625v3ls5zoac63izhhsl56exvk",
+          "text": "混音后重新生成047。",
+          "newFiles": [
+            "file_cloud_3igimfdtfgfxd5mnsdoxdvwohj"
+          ]
+        },
+        {
+          "stage": "mix-survives-regeneration",
+          "background": {
+            "track": "c51a2153-025a-4855-a67b-63cc34e7b5e8",
+            "clip": "941991e7-7059-4039-8eb1-b5f84058e21a",
+            "file": "file_cloud_b42mih23tjwh7thdqiyjjhohca"
+          },
+          "volumeBefore": 1,
+          "volumeAfter": 0.5,
+          "actualMouseDragPx": 12,
+          "otherMediaUnchanged": true
+        }
+      ],
+      "screenshot": "047\\ERYE210-047-passed.png",
+      "finishedAt": "2026-11-25T13:01:22.386Z",
+      "report": "results-latest-production-20261125.md",
+      "sourceBatch": "prod-latest-20261125-09",
+      "evidence": "evidence-latest-production-20261125/047/result.json",
+      "runnerWorkspaceId": "9e4181e9-909e-49ea-894b-9f884022cabc",
+      "workspaceProvenance": "使用本例原生准备检查点的实际工程工作区；runner工作区另列。",
+      "actual": "当前生产Chrome已完成本例所有脚本验收步骤；详见逐项检查和本轮截图。",
+      "cloudDefect": {
+        "identifier": "FWXC-579",
+        "workitemId": "d4687bf3633ef6956037e3a63c",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=d4687bf3633ef6956037e3a63c",
+        "status": "🤔AI提缺陷",
+        "verified": true,
+        "verifiedAt": "2026-11-16T12:52:16.4063712+08:00",
+        "screenshots": 3,
+        "attachmentCount": 6,
+        "syncReport": "defects-047-049-production-20261116.md"
+      }
+    },
+    {
+      "id": "ERYE210-048",
+      "status": "Blocked",
+      "reason": "原会话导航未完成；保留原工程/任务，未重新提交业务动作",
+      "automated": true,
+      "workspaceId": "9e4181e9-909e-49ea-894b-9f884022cabc",
+      "caseVersion": "v3-restore-existing-voice-20261116",
+      "annotations": [
+        {
+          "type": "case-version",
+          "description": "v3-restore-existing-voice-20261116"
+        },
+        {
+          "type": "blocked",
+          "description": "原会话导航未完成；保留原工程/任务，未重新提交业务动作"
+        },
+        {
+          "type": "skip",
+          "description": "原会话导航未完成；保留原工程/任务，未重新提交业务动作",
+          "location": {
+            "file": "C:\\Users\\chen\\Documents\\ChatGPT\\test-cinlink\\tools\\editor\\erye210-runner.ts",
+            "line": 74,
+            "column": 91
+          }
+        }
+      ],
+      "projects": {
+        "048": {
+          "cid": "3e2a1596-26d3-4dfc-bb9c-29e1a3f00b4b",
+          "pid": "d7452d73-0dd3-4ac1-a605-5b09557dff8a",
+          "name": "ERYE210-048-d7452d73"
+        }
+      },
+      "checks": [],
+      "screenshot": "",
+      "finishedAt": "2026-11-25T13:02:22.419Z",
+      "report": "results-latest-production-20261125.md",
+      "sourceBatch": "prod-latest-20261125-09",
+      "evidence": "evidence-latest-production-20261125/048/result.json",
+      "actual": "原会话导航未完成；保留原工程/任务，未重新提交业务动作"
+    },
+    {
+      "id": "ERYE210-049",
+      "status": "Passed",
+      "reason": "",
+      "automated": true,
+      "acceptanceMethod": "completed-original-business-evidence-review",
+      "newBrowserExecution": false,
+      "sourceEvidence": "C:\\Users\\chen\\Documents\\ChatGPT\\test-cinlink\\reports\\editor-210\\prod-latest-20261125-07\\049",
+      "workspaceId": "09c2931e-6114-4e4c-b54a-e0f7d9eb4353",
+      "projects": {
+        "049": {
+          "cid": "977e0a3d-47ed-4157-a3e6-e069fed31172",
+          "pid": "02e6af81-fc40-4c9d-985d-e622e00d273a",
+          "name": "ERYE210-049-02e6af81"
+        }
+      },
+      "checks": [
+        {
+          "stage": "049-original-dialog-not-submitted",
+          "originalAttempt": "2026-11-25T10:39:35.271Z",
+          "acceptedExportsBeforeContinuation": 0,
+          "firstActualConfirmationPending": true
+        },
+        {
+          "stage": "049-nonoverlapping-input-marks",
+          "textPlacement": "top-left",
+          "imagePlacement": {
+            "mode": "preset",
+            "preset": "top-right",
+            "position": null,
+            "margin_px": 24
+          },
+          "preparedBeforeAnyAcceptedExport": true
+        },
+        {
+          "stage": "native-export-OFF",
+          "taskId": "8d5fca99-cf53-47d8-a786-6c188635e5d5",
+          "fileId": "file_cloud_ib67jpdlwedkxhapa4fhcjrspd",
+          "mp4Sha256": "04dc72a20f957bf2895d593e85f215a8f676946a7c0cb41a1452b7b6d3f68774",
+          "frameSha256": "c5877a905bd985c97c832651d48ee3a29d203fdcb6436075daca3c1e2549bf33",
+          "frame": "049-OFF-1s.png",
+          "metadata": {
+            "programs": [],
+            "stream_groups": [],
+            "streams": [
+              {
+                "codec_type": "video",
+                "width": 854,
+                "height": 480
+              },
+              {
+                "codec_type": "audio"
+              }
+            ],
+            "format": {
+              "duration": "20.000000"
+            }
+          }
+        },
+        {
+          "stage": "native-export-ON",
+          "taskId": "34544d04-e28f-484d-96c9-7186f134e05a",
+          "fileId": "file_cloud_ktghslo6yvfqtnxcj3wiq5a4ea",
+          "mp4Sha256": "7bb54af2fd4076be987b3cf4e7a1c119ccf8656160c6991dc49b3a561e0826b9",
+          "frameSha256": "60241b420b28d6f71b47d8f3cf4fa95aa9122399f8ed4f5c90e60a33a38008d4",
+          "frame": "049-ON-1s.png",
+          "metadata": {
+            "programs": [],
+            "stream_groups": [],
+            "streams": [
+              {
+                "codec_type": "video",
+                "width": 854,
+                "height": 480
+              },
+              {
+                "codec_type": "audio"
+              }
+            ],
+            "format": {
+              "duration": "20.000000"
+            }
+          },
+          "originalTaskOnly": true,
+          "newExportSubmitted": false
+        },
+        {
+          "stage": "native-off-on-video-visual-review",
+          "OFF": {
+            "mp4Sha256": "04dc72a20f957bf2895d593e85f215a8f676946a7c0cb41a1452b7b6d3f68774",
+            "frameSha256": "c5877a905bd985c97c832651d48ee3a29d203fdcb6436075daca3c1e2549bf33",
+            "textPresent": false,
+            "imagePresent": false
+          },
+          "ON": {
+            "mp4Sha256": "7bb54af2fd4076be987b3cf4e7a1c119ccf8656160c6991dc49b3a561e0826b9",
+            "frameSha256": "60241b420b28d6f71b47d8f3cf4fa95aa9122399f8ed4f5c90e60a33a38008d4",
+            "textPresent": true,
+            "imagePresent": true
+          },
+          "review": {
+            "method": "Visually viewed both unmodified actual MP4 1-second frames",
+            "OFF": "WM049 and quadrant PNG absent",
+            "ON": "WM049 top left and original quadrant PNG top right present",
+            "sourceTopRedBar": "Viewed source frame; red top bar is part of the original source, not a watermark",
+            "newExportSubmitted": false
+          },
+          "originalExportTasksReused": true,
+          "completedEvidenceReview": true
+        }
+      ],
+      "screenshot": "",
+      "finishedAt": "2026-11-25T13:27:34.483Z",
+      "actual": "本轮原OFF/ON均已保存重开并完成真实MP4导出；原任务、文件及原始抽帧哈希一致，20秒/480P/含音频。原OFF帧无两类水印，原ON帧同时显示WM049及图片水印，已人工核对；本次归档原完成证据，无新导出。",
+      "report": "results-latest-production-20261125.md",
+      "sourceBatch": "prod-latest-20261125-10",
+      "evidence": "evidence-latest-production-20261125/049/result.json",
+      "runnerWorkspaceId": "9e4181e9-909e-49ea-894b-9f884022cabc",
+      "workspaceProvenance": "使用本例原生准备检查点的实际工程工作区；runner工作区另列。",
+      "cloudDefect": {
+        "identifier": "FWXC-580",
+        "workitemId": "d07993186a112f50ec9926b266",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=d07993186a112f50ec9926b266",
+        "status": "🤔AI提缺陷",
+        "verified": true,
+        "verifiedAt": "2026-11-16T12:52:39.4211186+08:00",
+        "screenshots": 2,
+        "attachmentCount": 5,
+        "syncReport": "defects-047-049-production-20261116.md"
+      }
+    },
+    {
+      "id": "ERYE210-050",
+      "status": "Passed",
+      "reason": "",
+      "automated": true,
+      "workspaceId": "9e4181e9-909e-49ea-894b-9f884022cabc",
+      "caseVersion": "current-global-history-20261113",
+      "annotations": [
+        {
+          "type": "case-version",
+          "description": "current-global-history-20261113"
+        }
+      ],
+      "projects": {
+        "050": {
+          "cid": "4a503e88-ef2d-44dd-9919-66274cef5220",
+          "pid": "b6d67492-02ed-4654-9abd-2217323cfba1",
+          "name": "ERYE210-050-b6d67492"
+        }
+      },
+      "checks": [
+        {
+          "stage": "050-original-two-redos-refresh-verification",
+          "sameOriginalProject": true,
+          "sourceOperations": [
+            "caption",
+            "watermark",
+            "undo-watermark",
+            "undo-caption",
+            "redo-caption",
+            "redo-watermark"
+          ],
+          "repeatedEdits": false,
+          "repeatedUndoOrRedo": false,
+          "actualReloadedCaption": "全局历史050",
+          "actualReloadedWatermark": "全局水印050"
+        }
+      ],
+      "screenshot": "050\\ERYE210-050-passed.png",
+      "finishedAt": "2026-11-25T11:34:37.034Z",
+      "report": "results-latest-production-20261125.md",
+      "sourceBatch": "prod-latest-20261125-06",
+      "evidence": "evidence-latest-production-20261125/050/result.json",
+      "actual": "当前生产Chrome已完成本例所有脚本验收步骤；详见逐项检查和本轮截图。"
+    },
+    {
+      "id": "ERYE210-051",
+      "status": "Passed",
+      "reason": "",
+      "automated": true,
+      "workspaceId": "9e4181e9-909e-49ea-894b-9f884022cabc",
+      "caseVersion": "current-agent-background-20261113",
+      "annotations": [
+        {
+          "type": "case-version",
+          "description": "current-agent-background-20261113"
+        }
+      ],
+      "projects": {
+        "051": {
+          "cid": "55b5067d-cb02-4800-ba5d-12bbb33fad08",
+          "pid": "1aea0fc2-6678-49bd-904e-30e637a00032",
+          "name": "ERYE210-051-1aea0fc2"
+        }
+      },
+      "checks": [
+        {
+          "stage": "agent-background-volume",
+          "runId": "run_v2_820c0ce336f5443abf59b5a07cdf8cd0",
+          "before": {
+            "role": "background",
+            "type": "audio",
+            "clips": [
+              {
+                "volume": 1,
+                "clip_id": "0512a0f5-c2ae-4762-982a-358de07de164",
+                "file_id": "file_cloud_b42mih23tjwh7thdqiyjjhohca",
+                "playback_rate": 1,
+                "source_in_sec": 0,
+                "source_out_sec": 1.3931972789115645,
+                "timeline_start_sec": 0
+              }
+            ],
+            "muted": false,
+            "track_id": "c29e140f-5b53-41ae-9da8-ba578a03b40b",
+            "offset_sec": 0,
+            "linked_video_track_id": null
+          },
+          "after": {
+            "role": "background",
+            "type": "audio",
+            "clips": [
+              {
+                "volume": 0.5011872336272722,
+                "clip_id": "0512a0f5-c2ae-4762-982a-358de07de164",
+                "file_id": "file_cloud_b42mih23tjwh7thdqiyjjhohca",
+                "playback_rate": 1,
+                "source_in_sec": 0,
+                "source_out_sec": 1.3931972789115645,
+                "timeline_start_sec": 0
+              }
+            ],
+            "muted": false,
+            "track_id": "c29e140f-5b53-41ae-9da8-ba578a03b40b",
+            "offset_sec": 0,
+            "linked_video_track_id": null
+          },
+          "status": "done",
+          "view": {
+            "name": "ERYE210-051-1aea0fc2",
+            "module": [
+              "字幕"
+            ],
+            "playhead": "0",
+            "selected": [],
+            "media": [
+              {
+                "paused": true,
+                "duration": 20
+              }
+            ]
+          }
+        },
+        {
+          "stage": "explicit-volume-location",
+          "control": "音频轴上可上下拖拽的音量线",
+          "ariaValue": "50",
+          "readOnly": true,
+          "manualDragPerformed": false,
+          "project": {
+            "cid": "55b5067d-cb02-4800-ba5d-12bbb33fad08",
+            "pid": "1aea0fc2-6678-49bd-904e-30e637a00032",
+            "name": "ERYE210-051-1aea0fc2"
+          }
+        }
+      ],
+      "screenshot": "051\\ERYE210-051-passed.png",
+      "finishedAt": "2026-11-25T12:18:11.743Z",
+      "report": "results-latest-production-20261125.md",
+      "sourceBatch": "prod-latest-20261125-08",
+      "evidence": "evidence-latest-production-20261125/051/result.json",
+      "actual": "当前生产Chrome已完成本例所有脚本验收步骤；详见逐项检查和本轮截图。"
+    },
+    {
+      "id": "ERYE210-052",
+      "status": "Failed",
+      "reason": "Error: expect(locator).toBeEnabled() failed\n\nLocator:  locator('.ed-inspector').getByRole('region', { name: '文稿', exact: true }).getByRole('button', { name: '口水词与停顿', exact: true })\nExpected: enabled\nReceived: disabled\nTimeout:  240000ms\n\nCall log:\n  - Expect \"toBeEnabled\" locator('.ed-inspector').getByRole('region', { name: '文稿', exact: true }).getByRole('button', { name: '口水词与停顿', exact: true }) with timeout 240000ms\n  - waiting for locator('.ed-inspector').getByRole('region', { name: '文稿', exact: true }).getByRole('button', { name: '口水词与停顿', exact: true })\n    437 × locator resolved to <button disabled class=\"is-active\" aria-label=\"口水词与停顿\" aria-expanded=\"true\">…</button>\n        - unexpected value \"disabled\"\n",
+      "automated": true,
+      "workspaceId": "c9df437c-4a04-44ad-80b6-24522b6679f9",
+      "caseVersion": "v2-current-export-20261113",
+      "annotations": [
+        {
+          "type": "case-version",
+          "description": "v2-current-export-20261113"
+        }
+      ],
+      "projects": {
+        "052": {
+          "pid": "14f3ed90-7e0c-4689-8af7-c5f204e7ea27",
+          "cid": "27fce5e5-07ef-495c-a3ed-f3b114e263be",
+          "name": "E196-A.mp4"
+        }
+      },
+      "checks": [
+        {
+          "stage": "native-translation-prerequisite-ready",
+          "runId": "run_v2_2922d96e91f1497a9dbab6791a72d884",
+          "voiceSentences": 8,
+          "realAudioFiles": 8,
+          "targetLanguage": "简体中文"
+        }
+      ],
+      "screenshot": "052\\ERYE210-052-failed.png",
+      "finishedAt": "2026-11-25T12:58:02.035Z",
+      "actual": "本例原生翻译配音工程和独立背景音已准备完成；首次明确分析后，页面显示两处真实停顿（0.9秒/0.8秒），同时提示“时间轴已更改。请重新分析。”，口水词与停顿/移除按钮持续禁用，无法继续清理。分析期间未另行编辑时间线；后续单句配音、混音及导出后编辑分支未执行，不推断双语不受支持。",
+      "report": "results-latest-production-20261125.md",
+      "sourceBatch": "prod-latest-20261125-09",
+      "evidence": "evidence-latest-production-20261125/052/result.json",
+      "runnerWorkspaceId": "9e4181e9-909e-49ea-894b-9f884022cabc",
+      "workspaceProvenance": "使用本例原生准备检查点的实际工程工作区；runner工作区另列。"
+    },
+    {
+      "id": "ERYE210-053",
+      "status": "Passed",
+      "reason": "",
+      "automated": true,
+      "workspaceId": "09c2931e-6114-4e4c-b54a-e0f7d9eb4353",
+      "caseVersion": "v2-windows-keyboard-20261113",
+      "annotations": [
+        {
+          "type": "case-version",
+          "description": "v2-windows-keyboard-20261113"
+        }
+      ],
+      "projects": {
+        "053": {
+          "cid": "c79f7678-ebb8-47f3-9360-d7b9e32ed8cc",
+          "pid": "d16e999a-4e00-4890-b0e7-c00b19a70e6d",
+          "name": "ERYE210-053-d16e999a"
+        }
+      },
+      "checks": [
+        {
+          "stage": "windows-narrow-keyboard",
+          "size": {
+            "width": 1024,
+            "height": 768
+          },
+          "modules": [
+            "媒体",
+            "文稿",
+            "字幕",
+            "配音",
+            "水印"
+          ],
+          "exportFocused": true,
+          "macCovered": false
+        },
+        {
+          "stage": "windows-narrow-keyboard",
+          "size": {
+            "width": 1280,
+            "height": 900
+          },
+          "modules": [
+            "媒体",
+            "文稿",
+            "字幕",
+            "配音",
+            "水印"
+          ],
+          "exportFocused": true,
+          "macCovered": false
+        }
+      ],
+      "screenshot": "053\\ERYE210-053-passed.png",
+      "finishedAt": "2026-11-25T10:36:49.096Z",
+      "report": "results-latest-production-20261125.md",
+      "sourceBatch": "prod-latest-20261125-02",
+      "evidence": "evidence-latest-production-20261125/053/result.json",
+      "actual": "当前生产Chrome已完成本例所有脚本验收步骤；详见逐项检查和本轮截图。"
+    },
+    {
+      "id": "ERYE210-054",
+      "status": "Passed",
+      "reason": "",
+      "automated": true,
+      "workspaceId": "9e4181e9-909e-49ea-894b-9f884022cabc",
+      "caseVersion": "current-explicit-bilingual-20261113",
+      "annotations": [
+        {
+          "type": "case-version",
+          "description": "current-explicit-bilingual-20261113"
+        }
+      ],
+      "projects": {
+        "054": {
+          "cid": "a478c90a-a675-4b2e-a17a-6999d27654ba",
+          "pid": "45d579c9-bf7b-4c18-adeb-7d9cefb7a1d4",
+          "name": "ERYE210-054-45d579c9"
+        }
+      },
+      "checks": [
+        {
+          "stage": "explicit-bilingual-kept",
+          "sourceFile": "file_cloud_xqf6btibiamp74bktqcthrr24g",
+          "targetFile": "file_cloud_gpy3pgvhvk4xr5itotj2xf4anu",
+          "editedText": "双语独立编辑054",
+          "visibleControls": 1,
+          "bothLanguagesVerifiedInActualPreview": true,
+          "allEnglishAndOtherChineseUnchanged": true,
+          "audioUnchanged": true,
+          "firstTranslationDefaultsCovered": false,
+          "physicalTwoRowsRequired": false
+        }
+      ],
+      "screenshot": "054\\ERYE210-054-passed.png",
+      "finishedAt": "2026-11-25T12:58:36.465Z",
+      "report": "results-latest-production-20261125.md",
+      "sourceBatch": "prod-latest-20261125-09",
+      "evidence": "evidence-latest-production-20261125/054/result.json",
+      "actual": "当前生产Chrome已完成本例所有脚本验收步骤；详见逐项检查和本轮截图。"
+    },
+    {
+      "id": "ERYE210-055",
+      "status": "Passed",
+      "reason": "",
+      "automated": true,
+      "workspaceId": "77979fc6-b9e7-4b89-8bc9-68d9d2eac6bc",
+      "caseVersion": "v3-restored-six-and-navigation-20261116",
+      "annotations": [
+        {
+          "type": "case-version",
+          "description": "v3-restored-six-and-navigation-20261116"
+        }
+      ],
+      "projects": {
+        "055": {
+          "cid": "0f7379e5-b265-476a-822b-ff24c9478bdd",
+          "pid": "148276c5-bae6-45be-a248-fbbbb17ca3ab",
+          "name": "ERYE210-055-148276c5"
+        }
+      },
+      "checks": [
+        {
+          "stage": "rapid-tabs-settled",
+          "rounds": 3,
+          "finalModule": "水印/图片水印",
+          "observations": [
+            {
+              "name": "ERYE210-055-148276c5",
+              "module": [
+                "水印"
+              ],
+              "playhead": "0",
+              "selected": [],
+              "media": [
+                {
+                  "paused": true,
+                  "duration": 20
+                }
+              ]
+            },
+            {
+              "name": "ERYE210-055-148276c5",
+              "module": [
+                "水印"
+              ],
+              "playhead": "0",
+              "selected": [],
+              "media": [
+                {
+                  "paused": true,
+                  "duration": 20
+                }
+              ]
+            },
+            {
+              "name": "ERYE210-055-148276c5",
+              "module": [
+                "水印"
+              ],
+              "playhead": "0",
+              "selected": [],
+              "media": [
+                {
+                  "paused": true,
+                  "duration": 20
+                }
+              ]
+            },
+            {
+              "name": "ERYE210-055-148276c5",
+              "module": [
+                "水印"
+              ],
+              "playhead": "0",
+              "selected": [],
+              "media": [
+                {
+                  "paused": true,
+                  "duration": 20
+                }
+              ]
+            },
+            {
+              "name": "ERYE210-055-148276c5",
+              "module": [
+                "水印"
+              ],
+              "playhead": "0",
+              "selected": [],
+              "media": [
+                {
+                  "paused": true,
+                  "duration": 20
+                }
+              ]
+            },
+            {
+              "name": "ERYE210-055-148276c5",
+              "module": [
+                "水印"
+              ],
+              "playhead": "0",
+              "selected": [],
+              "media": [
+                {
+                  "paused": true,
+                  "duration": 20
+                }
+              ]
+            }
+          ],
+          "noContentWrites": true
+        }
+      ],
+      "screenshot": "055\\ERYE210-055-passed.png",
+      "finishedAt": "2026-11-25T10:53:32.937Z",
+      "report": "results-latest-production-20261125.md",
+      "sourceBatch": "prod-latest-20261125-02",
+      "evidence": "evidence-latest-production-20261125/055/result.json",
+      "actual": "当前生产Chrome已完成本例所有脚本验收步骤；详见逐项检查和本轮截图。"
+    },
+    {
+      "id": "ERYE210-056",
+      "status": "Blocked",
+      "reason": "本次真实导出未出现模块错误，报错后导航前置未形成；保留原导出，不重复提交或伪造错误",
+      "automated": true,
+      "workspaceId": "77979fc6-b9e7-4b89-8bc9-68d9d2eac6bc",
+      "caseVersion": "v3-restored-six-and-navigation-20261116",
+      "annotations": [
+        {
+          "type": "case-version",
+          "description": "v3-restored-six-and-navigation-20261116"
+        },
+        {
+          "type": "blocked",
+          "description": "本次真实导出未出现模块错误，报错后导航前置未形成；保留原导出，不重复提交或伪造错误"
+        },
+        {
+          "type": "skip",
+          "description": "本次真实导出未出现模块错误，报错后导航前置未形成；保留原导出，不重复提交或伪造错误",
+          "location": {
+            "file": "C:\\Users\\chen\\Documents\\ChatGPT\\test-cinlink\\tools\\editor\\erye210-runner.ts",
+            "line": 74,
+            "column": 91
+          }
+        }
+      ],
+      "projects": {
+        "056": {
+          "cid": "d1f3493c-9244-4af4-9bee-eae484dc830a",
+          "pid": "175d88f5-c3a6-403c-b4e4-95b45e145fa0",
+          "name": "ERYE210-056-175d88f5"
+        }
+      },
+      "checks": [
+        {
+          "stage": "056-original-unconfirmed-dialog-continuation",
+          "sourceBatch": "prod-latest-20261125-02",
+          "acceptedExportsBeforeContinuation": 0,
+          "newProjectCreated": false
+        }
+      ],
+      "screenshot": "056\\ERYE210-056-blocked.png",
+      "finishedAt": "2026-11-25T11:49:26.410Z",
+      "report": "results-latest-production-20261125.md",
+      "sourceBatch": "prod-latest-20261125-07",
+      "evidence": "evidence-latest-production-20261125/056/result.json",
+      "runnerWorkspaceId": "9e4181e9-909e-49ea-894b-9f884022cabc",
+      "workspaceProvenance": "使用本例原生准备检查点的实际工程工作区；runner工作区另列。",
+      "actual": "本次真实导出未出现模块错误，报错后导航前置未形成；保留原导出，不重复提交或伪造错误"
+    }
+  ],
+  "cloudSync007010": {
+    "date": "2026-11-13",
+    "created": 2,
+    "screenshots": 6,
+    "attachments": 12,
+    "verified": true,
+    "defects": [
+      "FWXC-488",
+      "FWXC-489"
+    ]
+  },
+  "latestBatch": "prod-latest-20261125",
+  "cloudSync013015": {
+    "requirement": "ERYE-210",
+    "date": "2026-11-13",
+    "executionBatch": "prod-011-015-reviewed-20261113",
+    "method": "official OpenAPI",
+    "createdThisRequest": 2,
+    "historicalDeduplication": false,
+    "verified": true,
+    "screenshots": 4,
+    "attachments": 8
+  },
+  "cloudSync018020": {
+    "requirement": "ERYE-210",
+    "date": "2026-11-13",
+    "executionBatch": "prod-016-020-reviewed-20261113",
+    "method": "official OpenAPI",
+    "createdThisRequest": 2,
+    "historicalDeduplication": false,
+    "verified": true,
+    "screenshots": 6,
+    "attachments": 12
+  },
+  "latestDefinitionUpdate": {
+    "date": "2026-11-13",
+    "case": "ERYE210-019",
+    "version": "v2",
+    "report": "case-019-v2-linked-delete-20261113.md",
+    "executed": false
+  },
+  "definitionUpdates": [
+    {
+      "date": "2026-11-13",
+      "case": "ERYE210-016",
+      "version": "v2",
+      "report": "case-016-v2-windows-20261113.md",
+      "executed": false
+    }
+  ],
+  "cloudSync019Observation": {
+    "requirement": "ERYE-210",
+    "date": "2026-11-13",
+    "method": "official OpenAPI",
+    "createdThisRequest": 1,
+    "historicalDeduplication": false,
+    "executionBatch": "prod-019-v2-20261113-04",
+    "caseQualificationBatch": "prod-019-v2-20261113-06",
+    "scope": "additional_observation_only",
+    "verified": true,
+    "screenshots": 1,
+    "attachments": 5
+  },
+  "cloudSync040041": {
+    "date": "2026-11-13",
+    "created": 2,
+    "verified": true,
+    "defects": [
+      "FWXC-516",
+      "FWXC-518"
+    ],
+    "screenshots": 4,
+    "attachments": 8,
+    "method": "official OpenAPI",
+    "historicalDeduplication": false,
+    "receipt": "evidence-021-049-prod-20261113/yunxiao-sync-040-041.json"
+  },
+  "definitionUpdate021035": {
+    "date": "2026-11-13",
+    "version": "v2-current-features-20261113",
+    "ids": [
+      "ERYE210-021",
+      "ERYE210-025",
+      "ERYE210-026",
+      "ERYE210-027",
+      "ERYE210-029",
+      "ERYE210-030",
+      "ERYE210-031",
+      "ERYE210-032",
+      "ERYE210-033",
+      "ERYE210-034",
+      "ERYE210-035"
+    ],
+    "status": "Executed",
+    "executed": true,
+    "report": "case-021-035-v2-current-features-20261113.md",
+    "retainedBlocked": [
+      "ERYE210-045",
+      "ERYE210-046",
+      "ERYE210-047",
+      "ERYE210-048",
+      "ERYE210-049"
+    ],
+    "counts": {
+      "Passed": 11
+    },
+    "executionReport": "results-021-035-v2-prod-20261113.md"
+  },
+  "activeCaseCount": 43,
+  "retiredCaseCount": 11,
+  "retirement": {
+    "date": "2026-11-13",
+    "ids": [
+      "ERYE210-002",
+      "ERYE210-004",
+      "ERYE210-005",
+      "ERYE210-007",
+      "ERYE210-010",
+      "ERYE210-013",
+      "ERYE210-015",
+      "ERYE210-018",
+      "ERYE210-020",
+      "ERYE210-040",
+      "ERYE210-041"
+    ],
+    "retainedV2Ids": [
+      "ERYE210-021",
+      "ERYE210-025",
+      "ERYE210-026",
+      "ERYE210-027",
+      "ERYE210-029",
+      "ERYE210-030",
+      "ERYE210-031",
+      "ERYE210-032",
+      "ERYE210-033",
+      "ERYE210-034",
+      "ERYE210-035"
+    ],
+    "historyFile": "retired-failed-cases-20261113.json",
+    "report": "retired-failed-cases-20261113.md",
+    "countsChangedByScopeOnly": true,
+    "cloudDefectsUnchanged": true
+  },
+  "latestExecution": {
+    "date": "2026-11-16",
+    "cases": [
+      "ERYE210-045",
+      "ERYE210-046",
+      "ERYE210-047",
+      "ERYE210-048",
+      "ERYE210-049"
+    ],
+    "report": "results-045-049-current-functions-prod-20261116.md",
+    "note": "047/048必须真实翻译配音前置；初次准备无效不计产品失败；014保留；原迁移目标延期。"
+  },
+  "currentFivePreviousLatestBatch": "prod-021-035-v2-20261113",
+  "cloudSync047049": {
+    "date": "2026-11-16",
+    "method": "official Yunxiao OpenAPI",
+    "project": "cinlink-WEB",
+    "created": 2,
+    "historicalDeduplication": false,
+    "ownCheckpointRecoveryEnabled": true,
+    "screenshots": 5,
+    "attachments": 11,
+    "verified": true,
+    "cases": [
+      {
+        "caseId": "ERYE210-047",
+        "key": "ERYE210-047-VOICE-REGENERATE-PROD-20261116",
+        "identifier": "FWXC-579",
+        "workitemId": "d4687bf3633ef6956037e3a63c",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=d4687bf3633ef6956037e3a63c",
+        "verified": true,
+        "verifiedAt": "2026-11-16T12:52:16.4063712+08:00",
+        "subject": "【生产环境】【ERYE210-047】混音后单句配音重新生成报错，目标旧声未替换",
+        "status": "🤔AI提缺陷",
+        "assignedTo": "牛诗晴",
+        "sprint": "重构10-29",
+        "labels": [
+          "生产环境"
+        ],
+        "priority": "高",
+        "seriousLevel": "2-严重",
+        "screenshots": 3,
+        "attachmentCount": 6,
+        "images": [
+          {
+            "name": "047-01-background-volume-saved.png",
+            "id": "b545fc4be87a52b43bff7465e5",
+            "sha256": "69f46d30bb5ab38d3aa5abb576d8c9badf9425a04bc4d736867522a78291e6c7",
+            "size": 733212,
+            "embedded": true
+          },
+          {
+            "name": "047-02-first-voice-draft.png",
+            "id": "1a603cabbde41231f2451196e5",
+            "sha256": "1e1dd10bbbe00541f1062c751d6821a0e49767eb8b6a2772aa826eefb047612d",
+            "size": 732198,
+            "embedded": true
+          },
+          {
+            "name": "047-03-single-voice-regenerate-failed.png",
+            "id": "3b056cbb2ac692025322a50b8c",
+            "sha256": "4d6e7b84f6b7176bc9b13302463b2343e3134b423bd5619f66d1c31ad1f74963",
+            "size": 741566,
+            "embedded": true
+          }
+        ],
+        "attachments": [
+          {
+            "name": "047-01-background-volume-saved.png",
+            "id": "b545fc4be87a52b43bff7465e5",
+            "sha256": "69f46d30bb5ab38d3aa5abb576d8c9badf9425a04bc4d736867522a78291e6c7",
+            "size": 733212
+          },
+          {
+            "name": "047-02-first-voice-draft.png",
+            "id": "1a603cabbde41231f2451196e5",
+            "sha256": "1e1dd10bbbe00541f1062c751d6821a0e49767eb8b6a2772aa826eefb047612d",
+            "size": 732198
+          },
+          {
+            "name": "047-03-single-voice-regenerate-failed.png",
+            "id": "3b056cbb2ac692025322a50b8c",
+            "sha256": "4d6e7b84f6b7176bc9b13302463b2343e3134b423bd5619f66d1c31ad1f74963",
+            "size": 741566
+          },
+          {
+            "name": "E196-A.mp4",
+            "id": "e05eee7485e4ac86d00ce35e75",
+            "sha256": "c453166c6396fe1c427c8a045ad2f84a8f5d4e4ff0f905b47d79114172829d15",
+            "size": 10274419
+          },
+          {
+            "name": "A1-independent.wav",
+            "id": "344ee9e9f06516a5c5cbcd7f73",
+            "sha256": "717f9c28eb41b30cd0cdd11d9e830e065771eeac995b3a435d848fe067037b34",
+            "size": 122924
+          },
+          {
+            "name": "case-evidence.json",
+            "id": "09da5edde4db560e4ccfe64e01",
+            "sha256": "7403054ea8d443ca944c400e3be9b57b4e981553fe52766d1c022d05f6c7ea12",
+            "size": 2074
+          }
+        ],
+        "localDefect": "../../../defects/ERYE210-047-voice-regenerate-production-20261116.md"
+      },
+      {
+        "caseId": "ERYE210-049",
+        "key": "ERYE210-049-WATERMARK-EXPORT-PROD-20261116",
+        "identifier": "FWXC-580",
+        "workitemId": "d07993186a112f50ec9926b266",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=d07993186a112f50ec9926b266",
+        "verified": true,
+        "verifiedAt": "2026-11-16T12:52:39.4211186+08:00",
+        "subject": "【生产环境】【ERYE210-049】关闭双水印后原生导出报错，页面未交付可下载视频",
+        "status": "🤔AI提缺陷",
+        "assignedTo": "牛诗晴",
+        "sprint": "重构10-29",
+        "labels": [
+          "生产环境"
+        ],
+        "priority": "高",
+        "seriousLevel": "2-严重",
+        "screenshots": 2,
+        "attachmentCount": 5,
+        "images": [
+          {
+            "sha256": "9b1cb879bef7c377d6acb066300e4c4da09345945cfd752057dd1fcdb0190d9a",
+            "id": "71d35b33e095f1de5d049abed0",
+            "size": 524453,
+            "name": "049-01-watermarks-off-saved.png",
+            "embedded": true
+          },
+          {
+            "sha256": "a21ee7ecf6638bbc4cad7ae5115470eee44e9b673d1a61a876ce86df58819d30",
+            "id": "cef482a66a484c2d120802a511",
+            "size": 531957,
+            "name": "049-02-native-export-failed.png",
+            "embedded": true
+          }
+        ],
+        "attachments": [
+          {
+            "sha256": "9b1cb879bef7c377d6acb066300e4c4da09345945cfd752057dd1fcdb0190d9a",
+            "id": "71d35b33e095f1de5d049abed0",
+            "size": 524453,
+            "name": "049-01-watermarks-off-saved.png"
+          },
+          {
+            "sha256": "a21ee7ecf6638bbc4cad7ae5115470eee44e9b673d1a61a876ce86df58819d30",
+            "id": "cef482a66a484c2d120802a511",
+            "size": 531957,
+            "name": "049-02-native-export-failed.png"
+          },
+          {
+            "sha256": "c453166c6396fe1c427c8a045ad2f84a8f5d4e4ff0f905b47d79114172829d15",
+            "id": "1bc011d47ae291fc45c290fe5d",
+            "size": 10274419,
+            "name": "E196-A.mp4"
+          },
+          {
+            "sha256": "4d52152ac06ca6be6667e3be97f0f3e3e654d03d4b92f7c97cde5189dff371d4",
+            "id": "24a78e304020f7a6e620b9bf82",
+            "size": 573,
+            "name": "E196-source-en.srt"
+          },
+          {
+            "sha256": "89452141765ebebdef1b61f358b8091bf07795ea3113f21115839789c8eaa7f9",
+            "id": "2bdd8a95a60d6cd0ee540c0330",
+            "size": 1680,
+            "name": "case-evidence.json"
+          }
+        ],
+        "localDefect": "../../../defects/ERYE210-049-watermark-export-production-20261116.md"
+      }
+    ],
+    "testExecutionStatusUnchanged": true
+  },
+  "latestReport": "results-latest-production-20261125.md",
+  "latestBatchResult": "In Progress"
+}

@@ -4,6 +4,7 @@ import path from 'node:path';
 import { expect } from '@playwright/test';
 import { Navigation210, rails210 } from './erye210.js';
 import { block210, fixture210, workspace210 } from './erye210-runner.js';
+import { verify014OriginalFinalState } from './erye210-continuations.js';
 
 type Json = Record<string, any>;
 export const watermarkToggle014Version = 'v2-watermark-toggle-navigation-20261116';
@@ -12,6 +13,7 @@ const watermarksWithoutEnabled = (p: Json) => { const w = structuredClone(p.cont
 const unchangedContent = (p: Json) => { const c = structuredClone(p.content); delete c.watermarks; delete c.media_context; return c; };
 
 export async function watermarkToggle014(n: Navigation210) {
+  if (process.env.CINLINK_ERYE210_014_FINAL_VERIFY_DIR) return verify014OriginalFinalState(n, process.env.CINLINK_ERYE210_014_FINAL_VERIFY_DIR);
   if (existsSync(path.join(n.out, 'checkpoint.json'))) block210('本批次014已有工程检查点，先核对原现场，不自动重放');
   const resume = process.env.CINLINK_ERYE210_014_RESUME_DIR;
   const previous = resume ? JSON.parse(await readFile(path.join(resume, 'checkpoint.json'), 'utf8')) : null;
@@ -72,7 +74,7 @@ export async function watermarkToggle014(n: Navigation210) {
   const edited = await n.get(f.pid); expect(edited.content.watermarks.image).toEqual(s.before.content.watermarks.image); expect(unchangedContent(edited)).toEqual(unchangedContent(s.before));
   s.phase = 'edited-and-returned'; await checkpoint(); await n.shot('014-05-edited-returned');
 
-  await n.page.reload({ waitUntil: 'domcontentloaded' }); await n.page.locator('#workspace-prompt').waitFor(); await n.open(f.name);
+  await n.page.reload({ waitUntil: 'domcontentloaded' }); await n.page.locator('#workspace-prompt').waitFor({ timeout: 90_000 }); await n.open(f.name);
   await n.choose('水印'); await expect(toggle).toBeChecked(); await n.sub('文字水印'); await expect(text).toBeEnabled(); await expect(text).toHaveValue('WM014_EDITED');
   await expect(previewText('WM014_EDITED')).toBeVisible(); await expect(previewImage).toBeVisible();
   await n.sub('图片水印'); await expect(imageWidth).toBeEnabled(); await expect(imageWidth).toHaveValue(s.imageWidth); await expect(opacity).toHaveValue(s.imageOpacity);

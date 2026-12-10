@@ -10,6 +10,8 @@
 
 2026-11-17 的重编号版本 2026-11-17-contiguous-renumber-v8 曾登记连续 122 个编号，其中批注补充110～122；旧来源覆盖矩阵/报告保持原语义并指向历史存档。见[新旧对照](renumbering-20261117-v8.md)，重新编号不证明需求覆盖或产品修复。
 
+原「选中已有形状后改色」口径于 2026-11-30 退役。2026-12-02 的 020 v2 验收后续绘制的默认颜色与既有形状隔离。 [原口径归档](retired-case-020-20261130.json) · [020 v2 复评](results-020-ego-production-20261201-r2.md)
+
 2026-11-17 删除 22 条重复项，原技术定义与删除历史见[存档](deleted-22-annotation-duplicates-20261117.md)。以下旧范围统计按各历史时点读取，现行范围见[执行规则](execution-guide.md#三层怎么跑)。
 
 2026-11-17最新范围：110～144收敛为图片批注UI，13补充＋22合并，均未新执行。去重依据、推导的UI风险及旧技术退出边界见[修订](revision-110-144-image-annotation-20261117.md)和[历史](archive-110-144-before-annotation-20261117.md)；保留144编号但112独立主入口＋32合并索引，不再声称原技术责任由UI覆盖。
@@ -165,7 +167,7 @@ PRD内链接的是旧Figma文件`aViEDnEJu4EJUmsLtIXmm8`，本次UI证据使用�
 | 需求验收编号 | 本版用例 |
 |---|---|
 | A01 | [ERYE237-001](cases.md#erye237-001)、[ERYE237-002](cases.md#erye237-002)、[ERYE237-003](cases.md#erye237-003)、[ERYE237-008](cases.md#erye237-008)、[ERYE237-009](cases.md#erye237-009) |
-| A02 | [ERYE237-011](cases.md#erye237-011)、[ERYE237-014](cases.md#erye237-014)、[ERYE237-015](cases.md#erye237-015)、[ERYE237-016](cases.md#erye237-016)、[ERYE237-018](cases.md#erye237-018)、[ERYE237-019](cases.md#erye237-019)、[ERYE237-020](cases.md#erye237-020)、[ERYE237-021](cases.md#erye237-021)、[ERYE237-023](cases.md#erye237-023)、[ERYE237-029](cases.md#erye237-029)、[ERYE237-030](cases.md#erye237-030)、[ERYE237-031](cases.md#erye237-031)、[ERYE237-135](archive-110-144-before-annotation-20261117.md#erye237-135-previous) |
+| A02 | [ERYE237-011](cases.md#erye237-011)、[ERYE237-014](cases.md#erye237-014)、[ERYE237-015](cases.md#erye237-015)、[ERYE237-016](cases.md#erye237-016)、[ERYE237-018](cases.md#erye237-018)、[ERYE237-019](cases.md#erye237-019)、[ERYE237-021](cases.md#erye237-021)、[ERYE237-023](cases.md#erye237-023)、[ERYE237-029](cases.md#erye237-029)、[ERYE237-030](cases.md#erye237-030)、[ERYE237-031](cases.md#erye237-031)、[ERYE237-135](archive-110-144-before-annotation-20261117.md#erye237-135-previous) |
 | A03 | [ERYE237-017](cases.md#erye237-017)、[ERYE237-022](cases.md#erye237-022) |
 | A04 | [ERYE237-024](cases.md#erye237-024)、[ERYE237-025](cases.md#erye237-025)、[ERYE237-030](cases.md#erye237-030)、[ERYE237-066](cases.md#erye237-066)、[ERYE237-067](cases.md#erye237-067)、[ERYE237-069](cases.md#erye237-069)、[ERYE237-070](cases.md#erye237-070) |
 | A05 | [ERYE237-033](cases.md#erye237-033)、[ERYE237-034](cases.md#erye237-034)、[ERYE237-035](cases.md#erye237-035)、[ERYE237-036](cases.md#erye237-036)、[ERYE237-038](cases.md#erye237-038)、[ERYE237-039](cases.md#erye237-039)、[ERYE237-040](cases.md#erye237-040)、[ERYE237-041](cases.md#erye237-041)、[ERYE237-042](cases.md#erye237-042) |

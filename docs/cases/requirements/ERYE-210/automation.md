@@ -1,5 +1,56 @@
 # ERYE-210 Chrome自动化
 
+## 2026-12-01 Web v2 兼容与原任务续验
+
+沿用用户指定的生产有头Chrome，按 `CINLINK_ERYE210_TARGET_WINDOW_NAME` 定位专用标签，单worker、零自动重试。当前部署除客户端入口外，还需核对并配置 `CINLINK_ERYE210_SNAPSHOT_MODULE` 和 `CINLINK_ERYE210_EXECUTION_MODULE`；`CINLINK_ERYE210_HOSTED_CLIENT=1` 仅启用Web v2适配，不改变生产环境。模块文件名带构建哈希，必须按实际页面发现，不能照抄历史地址。新工程通过真实工程服务创建，任务状态从当前执行服务读取；不以不存在的旧HTTP路由或成功占位响应替代。
+
+017在实际执行客户端提交前，仅中断本例的一次 `dubbing.generate` 调用，确认未新增受理任务、旧声保留，再由页面明确提交恢复；旧的HTTP观察器不能覆盖当前原生提交时，不以“未拦到”判产品失败。观察器最终恢复原函数。
+
+052分析前同时检查源英语音轨的静音与片段音量，临时启用并调100%，完成真实清理后还原。共享WAV需按实际时间、源区间及播放速度判断首句替换：首句范围内旧声不得重叠，首句以外的原声音与其他四句稿件保持。不能仅凭共享文件的多个句子标签认定串用。导出运行中若字幕框禁用，保存现场和原任务检查点，记该并行编辑分支Blocked；完成后的编辑只能作为独立检查，不能补算运行中编辑通过。
+
+052清理及首句已生成时用 `CINLINK_ERYE210_052_EXECUTION_RESUME_DIR` 沿原检查点续验；导出已受理后改用 `CINLINK_ERYE210_052_RESUME_DIR`，禁止重做清理、配音或导出。实际MP4抽帧完成后，审核原帧并将文件及帧哈希绑定到 `052-visual-review.json`，随后只续验原任务。056必须出现真实模块错误才验收错误后的导航；导出正常完成不能替代此分支，也不注入错误。
+
+本轮归档使用 `python tools/editor/archive-erye210-blocked-rerun-20261201.py`，校验使用 `python tools/editor/validate-erye210-blocked-rerun-20261201.py`；执行中加 `--partial`，四例均有终态后去掉。保留其余52条及015已确认的验收口径，结果详见[四条阻塞复跑报告](results-blocked-rerun-production-20261201.md)。旧日期归档器只对应历史，不得覆盖当前进度。
+
+## 015 禁用状态验收
+
+015 默认执行 `v4-split-disable-without-hint-20261201`：未选中片段只检查分割按钮禁用，选中后核验约12秒分割、20秒总长保持与一次撤销恢复；禁用无需提示，不再断言提示文字。唯一入口仍为 `tests/editor/erye210-restored-eight.spec.ts`，不新增重复用例。修订和原证据复核见[015验收口径调整](revision-015-disabled-hint-20261201.md)。以下按日期保留的旧执行结果不代表当前验收口径。
+
+## 2026-11-30 当前客户端入口适配
+
+生产页面当前通过已部署的客户端管理工程和素材；旧HTTP路径直接请求返回HTML，不能据此执行用例或判断产品失败。使用当前页面实测发现的客户端模块设置`CINLINK_ERYE210_NATIVE_CLIENT_MODULE`，由真实客户端的请求方法进行准备及结果读取。此参数仅在核对部署入口后配置，不猜测模块地址。素材使用仓库真实视频/SRT/WAV/PNG重新导入，旧云端文件ID不能直接充当前置。
+
+新复制的测试工程通过已发布的工程选择器显式定位；首次导入默认TAB仍在未手动切页前验收。Agent、配音和导出的受理观察覆盖当前客户端实际返回的协议回执，观察器透传原请求和结果；017仅中断本浏览器的一次目标提交，恢复时明确提交，不能合成成功响应。实际文件从原任务提供的真实地址保存，按实际视频/音频属性与原始抽帧验收，后端提供哈希时额外核对，不强制字段等价。
+
+`CINLINK_ERYE210_NATIVE_PREPARATION_ONLY=1`可只提交本例新翻译配音前置并保留原run、会话及检查点，结果明确为准备中，不计通过。后续用逐例`CINLINK_ERYE210_NATIVE_PREPARATION_RESUME_<编号>_DIR`恢复，原任务未完成不重发。全量结果与原图分别归档至当日专项报告和证据目录；入口及脚本存在不代表业务已通过。
+
+本轮汇总：`python tools/editor/archive-erye210-latest-20261130.py --partial`；校验：`python tools/editor/validate-erye210-20261130.py --partial`。最终结束后去掉`--partial`，历史与云效关联继续保留。
+
+准备任务使用持续保留的独立标签页；UI测试通过`CINLINK_ERYE210_TARGET_WINDOW_NAME`显式匹配唯一的本轮测试页，不能任意选取用户标签。准备页由当前登录页的正常浏览器打开动作创建，并以原会话的实际客户端读取成功确认会话可用；不以返回HTML的200状态代替登录确认。用例本身的刷新仍真实执行；准备页不随用例重建，不重新提交已受理任务。因运行环境调整中断的分析，只在已保存“原分析已提交且尚未移除”证据时沿同一分析续验，不再次点击分析。
+
+## 2026-11-25 当前生产页面执行方式
+
+当前56个唯一入口均接入仓库脚本。生产回归使用有头Google Chrome、本机CDP、单worker、零自动重试；每轮使用新的批次名。004/017/018/020/036/037/038/047/048/052由各例新建翻译配音项目，实际形成双语字幕、中文配音稿及声音后才执行目标操作；不以历史ready字段或普通字幕工程代替配音前置。017记录本轮真实首句和第二句原稿，不再依赖固定演示文案，其故障保留/明确恢复/其他句保护测试点保持。052的创建配音在原生译制前置中完成，再依次清理、改稿明确生成、混音、导出和受理后编辑。
+
+```powershell
+$env:CINLINK_ERYE210_ORIGIN='https://app.cinlink.ai'
+$env:CINLINK_ERYE210_CDP_ENDPOINT='http://127.0.0.1:9342'
+$env:CINLINK_ERYE210_BATCH='prod-210-新的唯一批次名'
+$env:CINLINK_ERYE210_SEED_PROJECT_ID='当前账号真实20秒英语视频和字幕基线工程ID'
+$env:CINLINK_ERYE210_WATERMARK_PROJECT_ID='当前账号含两类真实水印的基线工程ID'
+$env:CINLINK_ERYE210_SOURCE_VIDEO='本机E196-A.mp4绝对路径'
+$env:CINLINK_ERYE210_INDEPENDENT_AUDIO='本机A1-independent.wav绝对路径'
+npm run test:editor:210
+```
+
+019/039/051的独立音频可设置`CINLINK_ERYE210_INDEPENDENT_AUDIO_PROJECT_ID`和`CINLINK_ERYE210_INDEPENDENT_AUDIO_FILE_ID`，指向当前账号实测可用的真实WAV及其工程；保留真实素材身份，不合成音轨代替。039另需`CINLINK_ERYE210_VOICE_PROJECT_ID`提供可读的实际译制素材输入。054使用`CINLINK_ERYE210_TRANSLATED_PROJECT_ID`或原011完成检查点，目标仍在各自新工程执行。
+
+登录以当前Chrome页面为准。只允许沿原工程续验加载、已保存结果和已受理任务；补槽沿原表单填写，不重新发送完整任务。`CINLINK_ERYE210_NATIVE_PRE_SUBMISSION_DIR`仅允许恢复检查点明确未提交的原工作区；带run/提交尝试标记的检查点禁止此方式重发。各例已受理任务须走专门续验入口。历史续验变量不要带入新的完整回归。
+
+Export按当前可见对话框选择并确认一次，记录实际支持的MP4分辨率，再验收实际文件；不强制点击不可用的1080P。图片替换使用与基线内容不同的有效PNG。文字排版验收以保存的文字、源素材/时序及页面业务为准，不把自动换行数据变化判成产品缺陷。
+
+本轮进度和原图在[最新执行报告](results-latest-production-20261125.md)与[当前进度](execution-status-current.md)。`archive-erye210-latest-20261125.py --partial`仅更新进行中记录，全部56条取得本轮结果后才去掉`--partial`；`validate-erye210-20261125.py`检查统计、历史关联、原图哈希和脱敏。原014只读身份/权限拒绝仍待真实权限环境，不能用014水印开关覆盖记录代替。
+
 <!-- ERYE210-014-V2-20261116 -->
 ERYE210-014 v2（水印开关/跨TAB控件限制及内容恢复）已在本例独立新项目、会话、工程的生产有头Chrome实跑Passed；OFF限制、五TAB保持、ON恢复、文字修改切页与刷新保持、图片及原音视频/字幕不串改全部通过。原真实只读身份浏览/权限拒绝保持待覆盖，旧Blocked定义和记录保留。当前56有效/0退役：50 Passed / 6 Failed / 0 Blocked / 0 Not Applicable / 0 Not Run；其他55条及云效关联保持。56个唯一AUTO入口，旧014门禁不再注册。本轮无产品失败，调试断言修正前截图单列历史；未生成/导出、未写云效或推送Git。 [014本轮报告](results-014-v2-production-20261116.md) · [完整用例](case-014-v2-watermark-toggle-production-20261116.md)。下方旧“014唯一门禁”说明为历史。
 <!-- /ERYE210-014-V2-20261116 -->
@@ -278,4 +329,12 @@ npm run test:editor:210 -- --grep 'ERYE210-011 '
 [完整步骤及提示词](case-011-v2-translation-dubbing-20261113.md) · [本轮结果及截图](results-011-user-project-prod-20261113.md)。
 
 
-054可设置CINLINK_ERYE210_054_RESUME_DIR指向原054目录，等待页面已同步后再刷新，并明确选择中文通道实时核验；不新建工程或生成任务。017/052/054续验按原result.json工作区归属记录，避免新建无关空壳工作区。
+054可设置CINLINK_ERYE210_054_RESUME_DIR指向原054目录，等待页面已同步后再刷新，通过当前实际字幕显示控件与双语预览核验，并只编辑中文C1；不要求两个物理轨道，不新建工程或生成任务。017/052/054续验按原检查点工作区归属记录，避免新建无关空壳工作区。
+
+## 原任务续验与已完成证据复核（2026-11-25）
+
+先核对本例检查点、会话、工程及任务受理状态；付费准备或生成已受理时，不通过新批次重发恢复。`CINLINK_ERYE210_NATIVE_PREPARATION_RESUME_<编号>_DIR`只接受原生译制前置或明确目标尚未开始的检查点；`CINLINK_ERYE210_NATIVE_PRE_SUBMISSION_<编号>_DIR`只接受工作区已核实且尚无会话或提交尝试的准备检查点。037已完成一次生成时，用`CINLINK_ERYE210_037_FINAL_VERIFY_DIR`只复核原保存结果；048已改字幕时，用`CINLINK_ERYE210_048_EDITED_VERIFY_DIR`继续原静音/恢复步骤，不改第二次稿。需要显式选择已知原工程时，可设置`CINLINK_ERYE210_EXPLICIT_PROJECT_RECOVERY=1`；默认入口验收不用此参数。
+
+011与049的业务步骤均已实际完成、仅原断言或文件归档待核对时，可用`node tools/editor/review-erye210-completed.mjs <唯一批次名> <011或049> <本轮原证据目录>`。该命令不操作浏览器、不请求网络；校验原任务、目标稿页面快照、原截图或实际MP4/抽帧的哈希及已记录的人工视觉核验。报告明确标记`completed-original-business-evidence-review`，不能用来替代未执行的业务步骤，不能作为一次新页面执行。截图按原始字节复制，原失败断言与加载异常留历史；不以截图文件名推断用例结果。
+
+汇总使用`python tools/editor/archive-erye210-latest-20261125.py --partial`，全部实际执行或明确阻塞后去掉`--partial`；校验使用`python tools/editor/validate-erye210-20261125.py`，进行中加`--partial`。归档不发起业务或云效写入，保留旧缺陷关联及权限待覆盖点，统一入口仅维护定义与报告导航。

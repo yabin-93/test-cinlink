@@ -8,6 +8,20 @@ const terminal=s=>['done','failed','cancelled','canceled','terminated'].includes
 const ranges=track=>(track?.clips||[]).map(c=>({file:c.file_id,start:c.timeline_start_sec,in:c.source_in_sec,out:c.source_out_sec,rate:c.playback_rate||1,volume:c.volume}));
 const cleanClip=clip=>{const c=structuredClone(clip);delete c.clip_id;delete c.instance_id;delete c.speech_source;return c;};
 const near=(a,b)=>Math.abs(a-b)<=1/30+.001;
+export function sameClipAfterCross(before,after,clip,movedClip,trackType){
+ const old=cleanClip(clip),moved=cleanClip(movedClip);
+ delete old.timeline_start_sec;
+ delete moved.timeline_start_sec;
+ if(trackType==='video'&&old.source_audio===undefined&&moved.source_audio===false){
+  const original=before.content.tracks.find(t=>t.type==='audio'&&t.role==='source'&&t.clips.some(c=>
+   c.file_id===clip.file_id&&near(c.timeline_start_sec,clip.timeline_start_sec)&&
+   near(c.source_in_sec,clip.source_in_sec)&&near(c.source_out_sec,clip.source_out_sec)&&(c.playback_rate||1)===(clip.playback_rate||1)));
+  const current=original&&after.content.tracks.find(t=>t.track_id===original.track_id);
+  if(current?.type==='audio'&&current.role==='source'&&current.muted===original.muted&&
+     JSON.stringify(ranges(current))===JSON.stringify(ranges(original)))delete moved.source_audio;
+ }
+ return near(movedClip.timeline_start_sec,clip.timeline_start_sec)&&JSON.stringify(moved)===JSON.stringify(old);
+}
 export function sameTrackContents(before,after,beforeExclude=[],afterExclude=beforeExclude){
  const view=(doc,exclude)=>businessTracks(doc).filter(t=>!exclude.includes(t.track_id)).map(t=>{const value=structuredClone(t);delete value.track_id;delete value.linked_video_track_id;value.clips=value.clips.map(cleanClip);return JSON.stringify(value);}).sort();
  return JSON.stringify(view(before,beforeExclude))===JSON.stringify(view(after,afterExclude));
@@ -70,9 +84,15 @@ export async function audioCrossContext(page,config){
    const after=await waitContent(key,before);await write(key,'cross-after',after);assert.notDeepEqual(businessTracks(after),businessTracks(before),'跨轨手势未改变内容，先观察入口/命中，不重放手势');
    const instances=after.content.tracks.flatMap(t=>t.clips.map(c=>({track:t,clip:c}))).filter(x=>x.clip.clip_id===clip.clip_id);assert.equal(instances.length,1,'目标实例不是唯一，停止避免操作其他对象');const moved=instances[0];e.destinationTrackId=moved.track.track_id;
    check(key,'目标移入新的同类型轨且仅一个实例',moved.track.track_id!==track.track_id&&moved.track.type===track.type&&moved.track.clips.length===1&&!before.content.tracks.some(t=>t.track_id===moved.track.track_id),{from:track.track_id,to:moved.track.track_id,type:moved.track.type});
-   const oldClip=cleanClip(clip),crossedClip=cleanClip(moved.clip);delete oldClip.timeline_start_sec;delete crossedClip.timeline_start_sec;
-   check(key,'纵向换轨保持源和时间',near(moved.clip.timeline_start_sec,clip.timeline_start_sec)&&JSON.stringify(crossedClip)===JSON.stringify(oldClip),{before:cleanClip(clip),after:cleanClip(moved.clip),startDifference:moved.clip.timeline_start_sec-clip.timeline_start_sec});
-   const source=after.content.tracks.find(t=>t.track_id===track.track_id);check(key,'源轨其余片段保持且无目标残留',JSON.stringify((source?.clips||[]).map(cleanClip))===JSON.stringify(track.clips.filter(c=>c.clip_id!==clip.clip_id).map(cleanClip)),null);
+   check(key,'纵向换轨保持源和时间',sameClipAfterCross(before,after,clip,moved.clip,track.type),{before:cleanClip(clip),after:cleanClip(moved.clip),startDifference:moved.clip.timeline_start_sec-clip.timeline_start_sec});
+   const remainingBefore=track.clips.filter(c=>c.clip_id!==clip.clip_id);
+   const remainingAfter=after.content.tracks.find(t=>t.track_id===track.track_id)?.clips||[];
+   const sourceUnchanged=remainingBefore.length===remainingAfter.length&&remainingBefore.every((original,index)=>{
+    const current=remainingAfter[index];
+    return current.clip_id!==clip.clip_id&&current.timeline_start_sec===original.timeline_start_sec&&
+      sameClipAfterCross(before,after,original,current,track.type);
+   });
+   check(key,'源轨其余片段保持且无目标残留',sourceUnchanged,null);
    const excluded=[track.track_id,...(e.operation==='cross-video'&&e.nativeBgmTrackId?[e.nativeBgmTrackId]:[])],ui=await base.readUI(key),beforeOrder=e.beforeUI?e.beforeUI.rows.filter(r=>r.track!==track.track_id).map(r=>r.name):e.initialShape.filter(r=>r.name!=='视频').map(r=>r.name),afterOrder=ui.rows.filter(r=>r.track!==track.track_id&&r.track!==moved.track.track_id).map(r=>r.name);
    e.crossUI=ui;check(key,'跨轨保留其他轨内容时间和原有行序',sameTrackContents(before,after,excluded,[...excluded,moved.track.track_id])&&JSON.stringify(beforeOrder)===JSON.stringify(afterOrder),{beforeOrder,afterOrder,contentUnchanged:sameTrackContents(before,after,excluded,[...excluded,moved.track.track_id])});
    if(e.operation==='cross-audio'){const shown=ui.rows.find(r=>r.track===moved.track.track_id)?.name;check(key,'换轨后D身份不变为原声或译声',Boolean(shown)&&!/原声|配音|译声/.test(shown),{name:shown,fileId:moved.clip.file_id});}

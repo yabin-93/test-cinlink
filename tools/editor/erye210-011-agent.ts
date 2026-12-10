@@ -4,6 +4,8 @@ import path from 'node:path';
 import { expect, type Response } from '@playwright/test';
 import { submitCurrentPrompt, findStringField } from '../../src/workspace.js';
 import { Navigation210, Prerequisite210 } from './erye210.js';
+import {reviewCompleted011} from './erye210-completed-evidence.js';
+import {nativeProtocolMark210,waitNativeReceipt210} from './erye210-native-protocol.js';
 
 type Json = Record<string, any>;
 const readJson = async (file: string) => JSON.parse(await readFile(file, 'utf8'));
@@ -11,6 +13,7 @@ const failPrerequisite = (reason: string): never => { throw new Prerequisite210(
 
 /** One Agent translation/dubbing request, with a durable checkpoint for original-run continuation. */
 export async function translatedDubbing011(n: Navigation210, workspace: string) {
+  if(process.env.CINLINK_ERYE210_011_COMPLETED_REVIEW_DIR)return reviewCompleted011(n,process.env.CINLINK_ERYE210_011_COMPLETED_REVIEW_DIR);
   const resume = process.env.CINLINK_ERYE210_011_RESUME_DIR;
   const checkpoint = path.resolve(resume || n.out, '011-agent-checkpoint.json');
   let state: Json;
@@ -20,6 +23,23 @@ export async function translatedDubbing011(n: Navigation210, workspace: string) 
     n.prepared['011-PA'] = state.pa; n.prepared['011-PB'] = state.pb;
     await n.enterConversation(state.pa.cid); await n.open();
     if (!state.submitted?.runId) failPrerequisite('原提交结果未知，先核对原会话；禁止重新发送');
+    if(state.pendingLayout?.via==='original-clarification-form'&&!state.pendingLayout.submission){
+      const messages=await n.messages(state.pa.cid),latest=messages.messages?.filter((m:Json)=>m.role==='assistant'&&m.run_id===state.submitted.runId).at(-1);
+      if(latest&&/^(running|done|completed|succeeded|failed|error|cancelled)$/.test(latest.status||'')){
+       state.pendingLayout.submission={runId:state.submitted.runId,actualStatusReadback:latest.status,source:'original-native-clarification-status-readback',newInitialSubmission:false};await writeFile(checkpoint,JSON.stringify(state,null,2));
+       if(/failed|error|cancelled/.test(latest.status)){
+        await n.selectProject(state.pa.name);await n.choose('配音');
+        await n.record('011-original-native-terminal-private',latest);n.checks.push({stage:'original-native-preparation-failed-after-clarification',runId:latest.run_id,status:latest.status,text:latest.text,error:latest.error,clarification:state.pendingLayout,observedPbSamples:state.samples.length,observedPbViolations:state.violations,targetCompletionCovered:false,newPreparationSubmitted:false});
+        await n.record('checkpoint',{id:'011',f:state.pa,workspaceId:process.env.CINLINK_ERYE210_OWNED_WORKSPACE_ID,checks:n.checks});await n.shot('011-original-native-preparation-failed');
+        failPrerequisite('011原翻译配音任务续接后失败：'+(latest.text||latest.error?.message||latest.status)+'；未形成完成基线，后台完成后隔离与结果入口尚未覆盖，不重复准备。');
+       }
+      }else failPrerequisite('原011澄清已提交，但原生状态尚不能证明已续接；保留原任务，不重复表单或初始请求');
+    }
+    if(state.pendingLayout?.submitAttemptedAt&&!state.pendingLayout.submission&&process.env.CINLINK_ERYE210_011_UNSENT_NORMAL_REPLY_PROOF_DIR){
+      const proof=await readJson(path.join(process.env.CINLINK_ERYE210_011_UNSENT_NORMAL_REPLY_PROOF_DIR,'result.json'));
+      const history=await n.messages(state.pa.cid);expect(proof.id).toBe('ERYE210-011');expect(proof.reason).toContain('#workspace-send');expect(history.messages.filter((m:Json)=>m.role==='user'&&m.text===state.pendingLayout.prompt)).toHaveLength(0);
+      state.unsentNormalReplyAttempt=state.pendingLayout;delete state.pendingLayout;await writeFile(checkpoint,JSON.stringify(state,null,2));
+    }
     await n.selectProject(state.pb.name); await n.choose('媒体');
   } else {
     if (existsSync(checkpoint)) failPrerequisite('本批011已有检查点，请续跑原任务，不创建或重复发送');
@@ -80,6 +100,29 @@ export async function translatedDubbing011(n: Navigation210, workspace: string) 
       state.completed = { at: Date.now(), status }; await n.record('011-agent-terminal', { runIds: state.runIds, assistant });
       await n.shot('011-PB-after-completed'); await persist(); break;
     }
+    if(status==='requires_user_input'&&/隐藏原有英文字幕轨/.test(assistant?.text||'')&&process.env.CINLINK_ERYE210_011_COMPLETE_PENDING_USER_INPUT==='1'){
+      if(state.pendingLayout?.submitAttemptedAt){
+       if(state.pendingLayout.submission?.runId&&assistant!.run_id!==state.pendingLayout.submission.runId){await n.page.waitForTimeout(1000);continue;}
+       failPrerequisite('原011编排续接已发送，仍要求用户处理或受理未知；保留原后续任务，不重复确认');
+      }
+      await n.selectProject(state.pa.name);await n.choose('字幕');const original=await n.get(state.pa.pid);
+      const originalTracks=new Set(state.beforePA.content.tracks.filter((t:Json)=>t.type==='subtitle').map((t:Json)=>t.track_id));
+      const english=original.content.tracks.filter((t:Json)=>t.type==='subtitle'&&originalTracks.has(t.track_id));
+      expect(english,'唯一原英文字幕轨').toHaveLength(1);expect(original.content.tracks.some((t:Json)=>t.type==='subtitle'&&t.clips.some((c:Json)=>/^zh/.test(c.language||'')))).toBe(true);
+      const visibility=n.page.locator(`.ed-track-row[data-track-id="${english[0].track_id}"]`).getByRole('button',{name:/隐藏$|显示$/});
+      const manualAvailable=await visibility.count()===1;
+      if(manualAvailable){if((await visibility.getAttribute('aria-label'))?.endsWith('隐藏'))await visibility.click();await expect(n.page.locator('.ed-save-status')).toHaveText('已同步');}
+      await n.shot(manualAvailable?'011-required-old-English-track-hidden':'011-old-English-track-no-separate-UI-control');
+      const prompt=manualAvailable?'已在编辑器隐藏原有英文字幕轨并保留新的中英双语字幕轨。请继续刚才的原任务，关闭水印并导出当前工程成片；不要再次转写、翻译或生成配音。':'当前页面没有旧单语英文字幕轨的独立隐藏按钮。请直接隐藏当前工程中原有的单语英文字幕轨，保留新生成的中英双语字幕轨，继续关闭水印并导出当前工程成片；不要再次转写、翻译或生成配音。';
+      const form=n.page.getByRole('form',{name:'待澄清的问题',exact:true});
+      state.pendingLayout={originalRunId:assistant!.run_id,originalEnglishTrack:english[0].track_id,manualControlAvailable:manualAvailable,prompt,via:await form.isVisible()?'original-clarification-form':'conversation-reply',submitAttemptedAt:Date.now()};await persist();
+      if(await form.isVisible()){
+       await n.page.locator('#workspace-prompt').fill('');await form.getByRole('textbox').fill(prompt);await n.shot('011-original-clarification-filled');
+       const modulePath=process.env.CINLINK_ERYE210_NATIVE_CLIENT_MODULE!,mark=await nativeProtocolMark210(n.page,modulePath),pending=waitNativeReceipt210(n.page,mark,{pathIncludes:'clarification'});
+       await form.getByRole('button',{name:'提交',exact:true}).click();const receipt=await pending,body=await receipt.json();await n.record('011-original-clarification-receipt-private',body);expect(receipt.ok()).toBe(true);const runId=findStringField(body,'run_id')||assistant!.run_id;state.pendingLayout.submission={runId,httpStatus:receipt.status()};if(!state.runIds.includes(runId))state.runIds.push(runId);await persist();
+      }else{await n.page.locator('#workspace-prompt').fill(prompt);const receipt=await submitCurrentPrompt(n.page);state.pendingLayout.submission={runId:receipt.runId,httpStatus:receipt.httpStatus};state.runIds.push(receipt.runId);await persist();}
+      await n.selectProject(state.pb.name);await n.choose('媒体');await n.shot('011-PB-restored-after-required-confirmation');continue;
+    }
     // Confirm the actual displayed plan once. Clarifications are handled separately from plan confirmation.
     const plan = n.page.locator('.node-plan-review__actions button').filter({ hasText: /^(提交|Submit)$/ });
     if (await plan.count() === 1 && await plan.isVisible() && await plan.isEnabled()) {
@@ -128,15 +171,16 @@ export async function translatedDubbing011(n: Navigation210, workspace: string) 
   // Reopen the saved result before evaluating an apparent empty panel; retain both screenshots.
   await n.shot('011-PA-before-result-reopen');
   await n.page.reload({ waitUntil: 'domcontentloaded' });
-  await n.page.locator('#workspace-prompt').waitFor(); await n.open(state.pa.name); await n.choose('配音');
-  await expect.poll(() => n.page.locator('.ed-voice-panel textarea').count(), { timeout: 30000 }).toBeGreaterThan(0);
-  const texts = await n.page.locator('.ed-voice-panel textarea').evaluateAll(es => es.map(e => (e as HTMLTextAreaElement).value));
+  await n.waitForWorkspaceReady(); await n.open(state.pa.name); await n.choose('配音');
+  const targetDrafts = n.page.locator('.ed-voice-panel textarea[aria-label$="配音文案"],.ed-voice-panel textarea[aria-label$="配音文字"]');
+  await expect.poll(() => targetDrafts.count(), { timeout: 30000 }).toBeGreaterThan(0);
+  const texts = await targetDrafts.evaluateAll(es => es.map(e => (e as HTMLTextAreaElement).value));
   expect(texts.every(t => /[\u4e00-\u9fff]/.test(t)), '目标语言中文配音文稿须真实显示').toBe(true);
   const project = await n.get(state.pa.pid);
   expect(project.content.name).toBe(state.pa.name);
   const translations = (project.content.tracks || []).flatMap((t: Json) => t.type === 'subtitle' ? t.clips || [] : [])
     .filter((c: Json) => /^zh(?:-|$)/i.test(c.language));
-  const audioClips = (project.content.tracks || []).filter((t: Json) => t.type === 'audio' && t.role === 'narration')
+  const audioClips = (project.content.tracks || []).filter((t: Json) => t.type === 'audio' && ['narration','dubbing'].includes(t.role))
     .flatMap((t: Json) => t.clips || []).filter((c: Json) => c.file_id);
   expect(translations.length, '结果有真实中文字幕').toBeGreaterThan(0);
   expect(audioClips.length, '结果有真实生成配音音频').toBeGreaterThan(0);

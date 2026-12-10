@@ -1,0 +1,38 @@
+{
+  "date": "2026-11-30",
+  "status": "Retired",
+  "case_id": "ERYE237-020",
+  "reason": "用户确认当前版本暂不支持选中已有形状后改色，要求关闭 FWXC-508 并删除对应现行用例。",
+  "exclude_from_execution": true,
+  "exclude_from_defect_followup": true,
+  "reuse_id": false,
+  "branches_removed": [
+    "UI",
+    "Agent",
+    "Technical"
+  ],
+  "original_rows": {
+    "cases.md": [
+      "| ERYE237-020 | P0 | 登录指定测试环境，本例已保存图片工程及源版可访问，仅准备本条对象；干净图片工程。 | <a id=\"erye237-020\"></a>**[UI] 六类形状可创建并继续编辑**<br>1. 依次创建直线、箭头、矩形、圆形、三角形、星形，记录六个独立对象。<br>2. 收起重开后逐一选中，使用本例已登记的合法样式值修改，再撤销。<br>3. 分别核对可编辑性、撤销对象及其他图形保持。 | 六类均实际出现且可选中编辑；样式修改与撤销作用于所选对象 | Requirement §3.2/A02；Mockup D05 | [PLAN] | — | 1816:52665；overlay.add_shape/update |"
+    ],
+    "agent-checks.md": [
+      "| `ERYE237-020/Agent` | 1. 在当前图创建一个【本行形状：直线/箭头/矩形/圆形/三角形/星形】，红色8源像素描边，几何按【已登记的本行位置和边界】，仅保留为可编辑草稿，不合成或生成。 | [主用例可见结果](cases.md#erye237-020)；重开/文件及任务是否真实发生 |"
+    ],
+    "technical-checks.md": [
+      "| `ERYE237-020/Technical` | 原专项数据：P；B-IMG；B0；BG给定合法几何及颜色；逐形状记录实际菜单名称与几何，空心形状以描边作为可见命中区。技术责任（仅核内部、精度、文件、调用及费用部分）：六类形状的类型、几何和样式真实生效，重开仍可选择编辑；选择/修改/撤销均可用；两入口状态语义一致且无模型费用；菜单可选不等于六形状都已验证，默认样式和旧对象样式分别核验 | [完整原断言](coverage-baseline-20261109.md#erye237-020) |"
+    ]
+  },
+  "original_registry": "ERYE237-020:\n  status: PLAN\n  script: \"\"\n  execution_status: Blocked\n  execution_scope: production_web_headed_partial_branches\n  execution_date: 2026-11-09\n  execution_report: docs/cases/requirements/ERYE-237/results-014-032-prod-20261109.md\n  execution_record_role: historical_before_layered_reorganization\n  execution_record_version: \"2026-11-09-ui-evidence-baseline\"\n  current_case_version: \"2026-11-09-layered-execution\"\n  execution_branches:\n    UI:\n      execution_status: \"Failed\"\n      specification: docs/cases/requirements/ERYE-237/cases.md\n      execution_date: \"2026-11-25\"\n      execution_environment: \"production\"\n      execution_method: \"ego-browser headed;TaskSpace61\"\n      execution_scope: \"六类形状均创建、收起重开及逐一选中；合法红/绿样式修改仅改变工具默认色，六对象仍蓝且画布不变，当前UI未见应用到所选入口。每行撤销作用于上一绘制，已重做恢复后测下一行；稳定回读6对象与原矩阵逐字一致，未把重做保存前5对象快照当最终态。自有草稿已清理。\"\n      execution_report: \"docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md\"\n      execution_evidence: \"reports/erye237-current-ego-prod-20261125/\"\n    Agent:\n      execution_status: Not Run\n      specification: docs/cases/requirements/ERYE-237/agent-checks.md\n    Technical:\n      execution_status: Not Run\n      specification: docs/cases/requirements/ERYE-237/technical-checks.md\n\n",
+  "cloud_reference": {
+    "verifiedAt": "2026-11-30T18:42:45.9991912+08:00",
+    "workitemId": "50ee9fa4d3b0829925f48efd27",
+    "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=50ee9fa4d3b0829925f48efd27",
+    "verified": true,
+    "reason": "用户确认当前版本暂不支持选中已有形状后改色，要求关闭缺陷并删除 ERYE237-020 用例。",
+    "after": "已关闭",
+    "id": "FWXC-508",
+    "caseId": "ERYE237-020",
+    "before": "❌AI未通过"
+  },
+  "latest_regression_report": "docs/defect-regressions/creator-chenyabin-fixed-independent-projects-20261130.md#fwxc-508-再次复跑"
+}

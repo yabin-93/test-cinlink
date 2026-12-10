@@ -1,5 +1,10 @@
 # ERYE-196 当前执行状态
 
+<a id="erye196-testhub-plan-to-plan-20261204"></a>
+
+2026-12-04，按「用例批量回归」源计划的执行状态同步到「重构-2:112-1」中的 ERYE-196 编辑器自然语言目录。34 条逐条回读一致，更新 33 条，ERYE196-022 原状态已一致。目标目录为 23 已通过、8 未通过、2 暂缓、1 待测试。 [源计划](https://devops.aliyun.com/testhub/plan/da591274a8987f63baa23a9100/case#selectedTreeIdentifier=a5d59a2f5bc60dde1bfe65150c) · [目标计划](https://devops.aliyun.com/testhub/plan/6ff4a9994fb67dedd3477f4f2c/case#selectedTreeIdentifier=a5d59a2f5bc60dde1bfe65150c) · [回读记录](../../../../reports/yunxiao/ERYE196-TESTHUB-PLAN-TO-PLAN-20261204-173713/verified.json)
+
+
 <!-- FWXC-339-LEGACY-013-V2-PRODUCTION-20261202 -->
 2026-12-02，FWXC-339 v2 在有头 Chrome 生产新项目、新会话回归。主场景通过，视频裁头 2 秒，两组字幕和两段配音均前移 2 秒，固定 BGM 保持 0～20 秒。刷新重开及实际 1080P 成片验证通过，云效已回读「✅AI通过」。独立预绑定联动因配音无法分别绑定字幕及视频继续记未覆盖。固定自动化 PLAN。 [回归报告](../../../defects/FWXC-339-v2-production-20261202.md)
 <!-- /FWXC-339-LEGACY-013-V2-PRODUCTION-20261202 -->

@@ -1,3 +1,45 @@
+<!-- ERYE210-056-RERUN-20261201 -->
+2026-12-01 在生产环境 Chrome 单独重跑 056，报错后导航通过。ERYE-210 当前 56 条，55 通过、0 失败、1 阻塞。 确认一次 MP4 480P 导出后，页面报「找不到素材 003-subtitle.srt，请重新关联文件」。随后可正常切换素材、字幕和水印，导出停止后面板控件可用，原轨道和两类水印设置保持。报错后导航通过，导出未交付视频。 [本轮报告](cases/requirements/ERYE-210/results-056-rerun-production-20261201-02.md)。
+<!-- /ERYE210-056-RERUN-20261201 -->
+
+<!-- ERYE210-052-RERUN-20261201 -->
+
+2026-12-01 在生产环境 Chrome 单独重跑 052，结果 Blocked。ERYE-210 当前 56 条，54 通过、0 失败、2 阻塞。 052 在新建翻译配音工程完成 2 处停顿清理、首句配音再生成和独立背景音量 50% 检查。此次 MP4 导出成功，导出完成后字幕和水印修改刷新仍保留。导出期间字幕正文及时间编辑控件禁用，运行中编辑与导出快照隔离仍阻塞。 [本轮报告](cases/requirements/ERYE-210/results-052-rerun-production-20261201.md)。
+
+<!-- /ERYE210-052-RERUN-20261201 -->
+
+<!-- ERYE210-BLOCKED-RERUN-20261201 -->
+
+2026-12-01生产有头Chrome复跑011、017、052、056，已记录4/4：2 Passed / 0 Failed / 2 Blocked / 0 Not Applicable / 0 Not Run。当前56条：54 Passed / 0 Failed / 2 Blocked / 0 Not Applicable / 0 Not Run。本轮执行结束。其余52条（含015按用户确认复核Passed）及云效关联保持；本次未写云效。 [本轮报告](cases/requirements/ERYE-210/results-blocked-rerun-production-20261201.md)。
+
+<!-- /ERYE210-BLOCKED-RERUN-20261201 -->
+
+<!-- ERYE210-LATEST-20261130 -->
+
+2026-11-30生产有头Chrome重跑最新56条，已记录56/56条状态：52 Passed / 0 Failed / 4 Blocked / 0 Not Applicable / 0 Not Run。本轮执行已结束，Blocked表示前置未满足且不计通过；11月25日历史47P/3F/6B保留于快照。014原只读身份及权限拒绝仍待覆盖；旧缺陷关联保留，云效状态不作为本轮通过证据。 2026-12-01：用户取消015禁用提示要求，依据11月30日原始分割及撤销证据复核为Passed；本次未重跑，原Failed保留历史。 [本轮报告](cases/requirements/ERYE-210/results-latest-production-20261130.md)。
+
+<!-- /ERYE210-LATEST-20261130 -->
+
+<!-- SSO-001022-20261130 -->
+
+2026-11-30 云效缺陷回读：全状态 4 页，写前 654 条，写后 656 条。FWXC-842、FWXC-843 标题及同步标识唯一，均为 AI 提缺陷、牛诗晴、生产环境。共 9 个附件，7 个正文图片引用与对应附件 ID 一致。 [缺陷关联和证据](design-cases/multi-workflow/sso016-022-defects-20261130.md)
+
+2026-11-30 复核：7 轮按高光审核截取通过计，原始任务停止、时长和未交付记录均保留。SSO-018 第3轮缺少第2轮成片，指定双文件播放未覆盖。云效已回读 17 条通过、4 条未通过（019～022）、1 条暂缓（018）。剩余 6 轮失败的复现、输入记录和截图已汇总。 [缺陷证据](design-cases/multi-workflow/sso016-022-defects-20261130.md)
+
+2026-11-30 19:04：已核对 SSO-001～022 的 104 个计划位置、102 个唯一受理任务和 2 个未提交的依赖轮。22 个整例结论与云效实际状态一致。通过轮均有下载文件、媒体或字幕内容核验及对应历史证据。审核稿超时长的轮次已保留原截图并通过页面停止，来源失败以实际工具参数和成片渲染工程确认。SSO-022 原片与 3 份可用成片最后再次下载，SHA256 全部一致。 [逐轮报告](design-cases/multi-workflow/sso001-022-production-results-20261130.md)
+
+2026-11-30 17:59：登录基线核对通过。SSO-015 原会话历史重下载包括R5自身，6份文件哈希一致，原用户请求集合保持。SSO-016 R5运行中刷新前后是同一任务，高光稿使用原片，但32.78秒超过32秒上限，审核页证据及停止后的终态已保存。云效本批明确结论16条已回读。 [逐轮报告](design-cases/multi-workflow/sso001-022-production-results-20261130.md)
+
+2026-11-30：SSO-001～022新批次执行记录见[独立报告](design-cases/multi-workflow/sso001-022-production-results-20261130.md)。17:44：001～014全Passed且云效14条PASS回读，006中文/014日语实际音频均有用户明确试听确认，ASR及波形原证据保留；015R5待补恢复后当轮重下载，016R1～R4均实际running中刷新后完成并通过内容与全部交付哈希回读，016R5及017～022共31轮未提交。总受理73/104轮，当前因原测试账号登录态失效、Google快捷恢复所得用户ID不同而等待恢复原账号；无新账号下的业务提交。所有会话、源ID、run、实际文件及渲染回执保存，后续提交已增加原平台用户ID保护，禁止跨账号续跑或重发已有任务。待验/未覆盖不计通过，环境等待不计产品失败，旧记录保持。
+
+<!-- /SSO-001022-20261130 -->
+
+<!-- ERYE210-LATEST-20261125 -->
+
+2026-11-25生产有头Chrome重跑最新56条，已记录56/56条状态：47 Passed / 3 Failed / 6 Blocked / 0 Not Applicable / 0 Not Run。本轮仍执行中，Blocked按各例实际停留步骤记录，不能视为业务验收完成；历史50P/6F保留于快照。014原只读身份及权限拒绝仍待覆盖；旧缺陷关联保留，云效状态不作为本轮通过证据。 [本轮报告](cases/requirements/ERYE-210/results-latest-production-20261125.md)。
+
+<!-- /ERYE210-LATEST-20261125 -->
+
 <!-- ERYE196-033-034-TESTHUB-20261203 -->
 2026-12-03，已新增并同步 ERYE196-033、034 至云效测试计划，正文、计划归属和执行结果均已回读核实。 [云效计划目录](https://devops.aliyun.com/testhub/plan/da591274a8987f63baa23a9100/case#selectedTreeIdentifier=a5d59a2f5bc60dde1bfe65150c) · [033～034 同步明细](cases/requirements/ERYE-196/testhub-sync-033-034-20261203.md)
 <!-- /ERYE196-033-034-TESTHUB-20261203 -->
@@ -439,277 +481,414 @@ FWXC-735原场景及两条独立扩散均执行通过，3份实际PNG已下载�
 <!-- /ERYE196-011165-CLOUD-20261126 -->
 
 <!-- GIT-MERGE-SYNC-20261125 -->
+
 2026-11-25按用户要求同步最新代码：本地更新已先提交，合并远程main新增两提交；保留远程编辑器自动化、199有效142条/210有效56条及其预期/来源/脚本映射，保留本地196的165条设计和最新执行/缺陷记录。8处文档冲突已解决；远程完整设计历史及旧入口另行归档，统一入口仅保留导航。628条用例结构0问题、TypeScript检查通过、git diff检查通过。离线130项中125通过；5项真实媒体测试因本机缺少ffmpeg（ENOENT）未通过，未改阈值或跳过后冒称全绿。凭据与签名链接扫描未发现匹配；local.env、认证状态、原始reports及渲染缓存不提交。
+
 <!-- /GIT-MERGE-SYNC-20261125 -->
 
 <!-- ERYE196-011165-RUN-20261125 -->
 2026-11-25～26 Chrome生产ERYE196-011～165已记录155/155，{"Passed": 63, "Failed": 58, "Blocked": 31, "Not Applicable": 3}；阶段complete，本轮已结束。固定脚本PLAN；U2分支按既有指示暂缓。本轮结果见[执行报告](cases/requirements/ERYE-196/results-011-165-chrome-prod-20261125.md)，无云效/Git写入。
+
 <!-- /ERYE196-011165-RUN-20261125 -->
 
 <!-- ERYE196-010-CLOUD-SYNC-20261125 -->
+
 2026-11-25：ERYE196-010“已选视频片段按自然语言分割时定位失败，未引导澄清”已提交云效[FWXC-768](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=3b9e443447949f49a9b452a9a3)。3张原图及1份脱敏审计附件已上传，正文嵌图/附件回读核验通过。首次失败与补充定位后分割、成片验证成功分别记录；010整体Failed及脚本PLAN保持。未重发编辑或导出任务，未提交Git。
+
 <!-- /ERYE196-010-CLOUD-SYNC-20261125 -->
 
 <!-- ERYE196-008-CLOUD-SYNC-20261125 -->
+
 2026-11-25：ERYE196-008“跨工程编辑完成后结果卡缺少目标定位入口”已提交云效[FWXC-767](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=b62eed2930df8ed174cbd57362)。2张对应原图及1份脱敏审计附件已上传，正文嵌图/附件回读核验通过。工程隔离通过，008整体Failed及固定脚本PLAN保持；未重发业务任务，未提交Git。
+
 <!-- /ERYE196-008-CLOUD-SYNC-20261125 -->
 
 <!-- ERYE196-001010-RUN-20261125 -->
+
 2026-11-25 Chrome生产ERYE196-001～010本轮已完成10/10，{"Passed": 7, "Failed": 3}；阶段completed_with_observed_failures。视频/图片须处理返回产物再建工程，前置任务与正式执行分开。每例证据及实际覆盖见[本轮报告](cases/requirements/ERYE-196/results-001-010-chrome-prod-20261125.md)。固定脚本PLAN，暂停接入；未同步云效、未提交Git。
+
 <!-- /ERYE196-001010-RUN-20261125 -->
 
 <!-- ERYE196-COVERAGE-159165-20261125 -->
+
 2026-11-25按用户确认完成覆盖补充：ERYE196新增159～165共7条，主设计165条；分别为字幕新增/分割、静音、图片水印替换的撤销重做，字面内容批量替换、两次相同相对指令、导出下载后的内容撤销。005/B、005/C、006/B新增同文时间/通道定位参数。新增条目及三参数组均Not Run，PLAN/空脚本；原158条预期/优先级/来源/脚本及逐条实际状态完整保持，原registry主结论与证据保持，原有meta1条汇总差异不改判。当前按逐条登记72P/75F/8B/3NA/7NR，不代表新增组已通过；meta仅0NR增至7NR。8条阻塞及失败后的依赖缺口单列补测计划，U2此前暂缓不自动解除。分析与最小数据同步，旧分析全文归档。552条结构校验0问题、保护比对/链接/diff检查通过；无产品执行、素材生成、导出、云效或Git写入。[补充说明](cases/requirements/ERYE-196/coverage-supplement-159-165-20261125.md) · [补测清单](cases/requirements/ERYE-196/pending-coverage-plan-20261125.md)。
+
 <!-- /ERYE196-COVERAGE-159165-20261125 -->
 
 <!-- REQUIREMENT-STEP-FORMAT-20261125 -->
+
 2026-11-25按用户要求整理六个正式需求545条：本次更新421条，ERYE196其余124条保持；全部条目有标题及连续编号步骤，补齐196的34条指令/操作，160/199保留技术入口和计量/精度，206/210展开角色及真实导航，237保留参数表/配对/合并入口并迁出历史执行流水。原编号、优先级、全部预期、来源、自动化及脚本列逐字保持；六份整理前全文完整归档，registry/meta/已有独立状态及统一导航哈希未变。原完整指令/数字参数均保留，545条结构检查0问题，链接及diff检查通过。仅本地编辑，未产品重跑、未同步云效。[整理说明](cases/step-format-revision-20261125.md)。
+
 <!-- /REQUIREMENT-STEP-FORMAT-20261125 -->
 
 <!-- CASE-AUTHORING-POLICY-20261125 -->
+
 2026-11-25按用户要求将后续新增与优化用例的默认写法固化到[编写规范](cases/authoring-guide.md)、九列模板及根AGENTS.md：简短标题、必要前置、完整指令与编号步骤、可观察预期，保留原验收范围、状态、来源及脚本映射；设计与执行记录分离。并清理本地用例和相关说明中的重复格式标签；两份正文共220条的前8列逐字不变，JSON仅简化设计修订标签及说明，实际执行状态不变。用例结构检查545条0问题。本次仅本地文档维护，未执行产品测试、未同步云效。
+
 <!-- /CASE-AUTHORING-POLICY-20261125 -->
 
 <!-- ERYE196-COLLEAGUE-FORMAT-20261125 -->
+
 2026-11-25仅本地整理ERYE196-001～158共158条：标题/明确前置/编号步骤/预期，090～134既有111轮及071/076/088既有7轮原提示词展开到主表；全部原预期逐字保持，110条其余原步骤保持。历史流水/状态说明完整归档，新增独立execution-status.md/JSON；registry.yaml、meta.yaml、脚本、原报告及统一入口未改，全部PLAN。原登记汇总72P/75F/8B/3NA与meta摘要71P/76F/8B/3NA的既有差异单列，不改判。545条校验0问题，无产品执行、云效或Git操作。 [整理说明](cases/requirements/ERYE-196/revision-colleague-format-20261125.md)。
+
 <!-- /ERYE196-COLLEAGUE-FORMAT-20261125 -->
 
 <!-- LF0362-CONCISE-COLLEAGUE-20261125 -->
+
 2026-11-25剩余LF-03～62共60条统一格式，展开素材/前置、保留完整原指令及所有原参数组/验收条件；本地原九列表格和编号对照已更新。云效60条原用例标题/三段正文逐条保存刷新回读，计划60新标题及全部62身份/状态回读一致，LF39/50/59复杂正文抽查一致。原执行状态仍50 Passed/9 Failed/1 Blocked/2 Not Applicable，云效50已通过/9未通过/3暂缓，AUTO3/PLAN59保持；未重跑，LF01/02及历史证据保持。545条文档校验0问题。 [整理说明](design-cases/multi-workflow/local-footage-colleague-revision-03-62-20261125.md)。
+
 <!-- /LF0362-CONCISE-COLLEAGUE-20261125 -->
 
 <!-- LF02-CONCISE-COLLEAGUE-20261125 -->
+
 2026-11-25仅精简LF-02为“背景音乐视频的画面查找”：明确单素材名、已分析1/1和空会话，保留完整原提示词、3步操作、来源/同框及实际播放预期，移除缩写和长技术前置。已更新本地原九列表格、编号对照及云效WLAX-663，用例库与原计划刷新回读三段正文一致；计划已通过状态保持，未重跑、未更改历史结果及其他61条，AUTO3/PLAN59保持；545条文档校验通过。 [云效用例](https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case/fced04e0b2d43952e8da51c977)；回执`reports/testhub-lf02-concise-20261125/result.json`。
+
 <!-- /LF02-CONCISE-COLLEAGUE-20261125 -->
 
 <!-- LF-TESTHUB-EXECUTION-STATUS-20261125 -->
+
 2026-11-25已将当前LF-01～62最新执行状态同步云效原计划目录，并刷新逐条回读62/62一致：50已通过、9未通过、3暂缓（本地1阻塞+2不适用）。未通过为LF-27/29/36/43/44/50/51/59/61；未更改缺陷处理状态、设计正文或实测结论，无产品重跑，AUTO3/PLAN59保持。 [同步报告](design-cases/multi-workflow/local-footage-testhub-status-sync-20261125.md)。
+
 <!-- /LF-TESTHUB-EXECUTION-STATUS-20261125 -->
 
 <!-- LF01-V11-RUN-20261125 -->
+
 2026-11-25按更新后的步骤真实重跑当前LF-01：缓存复用场景Passed。新P4项目仅4原片，逐文件五阶段完成、4/4；无音轨03就绪，原提示词仅发一次，唯一F4候选90.083～102.083秒已实际播放并完整解码288帧、画面与机器人/黑板/桌子金标一致。首次分析未覆盖，助手文字未确认同框单列观察。固定脚本未运行/未适配，AUTO3/PLAN59及其他61条结论保持；全62条仍50 Passed/9 Failed/1 Blocked/2 Not Applicable。云效计划执行结果未同步。TaskSpace59已完成，保留实际结果页。 [执行报告](design-cases/multi-workflow/local-footage-results-01-v11-staging-20261125.md)。
+
 <!-- /LF01-V11-RUN-20261125 -->
 
 <!-- LF01-CONCISE-COLLEAGUE-20261125 -->
+
 2026-11-25仅精简LF-01为同事可直接执行版本：列明4个素材名，保留4步操作、完整原提示词、无音轨分析/机器人同框及缓存区分；取消P/E缩写和通用长前置堆叠。已编辑云效WLAX-662，用例库保存并在原计划回读一致，计划仍待测试；其余61条定义/状态未改。本次仅文案整理，原实测与AUTO3/PLAN59保持，非新测试执行；545条文档校验通过。 [云效样例](https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case/cdc2f1f951a1d00d324d597e2e)；回执`reports/testhub-lf01-concise-20261125/result.json`。
+
 <!-- /LF01-CONCISE-COLLEAGUE-20261125 -->
 
 <!-- LF-TESTHUB-IMPORT-20261125 -->
+
 2026-11-25已按用户指定内置浏览器使用Excel表格导入当前LF-01～62：WLAX用例库cinlink-web下新建“本地素材查找测试用例”，62成功/0失败，并将62条加入“用例批量回归”计划，计划407→469条、新目录62条。LF-42仅短片版本已抽查步骤/预期一致；本地用例定义、实测结论及AUTO3/PLAN59保持，未将执行报告或通过/失败状态导入用例，计划新条目待测试。API令牌TestHub权限403后，按用户指定页面使用UI；没有更改令牌权限。 [云效目录](https://devops.aliyun.com/testhub/plan/da591274a8987f63baa23a9100/case#selectedTreeIdentifier=6c55dbaab748aefe6d1a26f8bc)；回执`reports/testhub-local-footage-import-20261125/import-state.json`。
+
 <!-- /LF-TESTHUB-IMPORT-20261125 -->
 
 <!-- LF42-SHORT-SCOPE-20261125 -->
+
 2026-11-25当前LF-42（原LF-52）V3.1仅测试约2秒短片，移除FLASH首尾闪现分组。按2026-11-24原SHORT项目已分析、真实播放及48帧核对证据重评Passed，非新重跑；旧Blocked/上传失败/闪现查询未执行保留历史，取消闪现补验。全62条50 Passed/9 Failed/1 Blocked/2 Not Applicable，AUTO3/PLAN59。未操作浏览器、云效或Git。 [范围重评](design-cases/multi-workflow/local-footage-results-42-60-r1-staging-20261124.md#lf-42-v31-仅短片范围重评2026-11-25)。
+
 <!-- /LF42-SHORT-SCOPE-20261125 -->
 
 <!-- LF4260-R1-RUN-20261124 -->
+
 当前R1编号LF-42、60预发本轮结束：LF-60 Passed；LF-42原SHORT组Passed，按用户指定test接续的FLASH仍上传失败、分析未开始，首尾查询未发送，整体Blocked。全62条49 Passed/9 Failed/2 Blocked/2 Not Applicable/0 Not Run（不代表阻塞分支均执行）。仅2次唯一原查询，均终态；原窗口58已完成并保留test上传等待页。其他60例、正文/导航/素材SHA保持，AUTO3/PLAN59；无扩散、云效或Git写入。 [报告](design-cases/multi-workflow/local-footage-results-42-60-r1-staging-20261124.md)。
+
 <!-- /LF4260-R1-RUN-20261124 -->
 
 <!-- LF61-R1-CLOUD-SYNC-20261124 -->
+
 当前LF-61（原LF-72）“按完整文件名查找已分析长视频无匹配”已查重新建[FWXC-756](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=a6d1763e57348aefb5c83d423d)；2张原始截图已嵌入、3附件均官方OpenAPI回读验证。只提交续查失败，运行中刷新仍未覆盖；参数改写为观察，未断言唯一根因。568条实时索引/14条明细新GET/554条gmtModified不变缓存比对，未确认同场景重复；相关旧单未改。实测Failed及48 Passed/9 Failed/1 Blocked/2 Not Applicable/2 Not Run、AUTO3/PLAN59保持。无产品重跑、额外扩散、浏览器操作或Git提交；原报告“未同步云效”仅指执行阶段，不包含本次授权同步。 [缺陷记录](defects/LF61-full-filename-search-miss-staging-20261124.md)。
+
 <!-- /LF61-R1-CLOUD-SYNC-20261124 -->
 
 <!-- LF575861-R1-RUN-20261124 -->
+
 当前R1编号LF-57、58、61预发3/3已判定：LF-57 Passed；LF-58同run补槽后Passed；LF-61续查阶段Failed（完整文件名被缩成刘强东演讲.mp4精确查找，已就绪F7无匹配/0候选）。LF-61运行中刷新另记未覆盖，完成后同批次刷新保持。3次唯一原指令/1次澄清提交，均终态，无重发/扩散。F7源保持；LF-58系统登记8项分析输出全部可追溯，未冒称项目登记列表未变。全62条48 Passed/9 Failed/1 Blocked/2 Not Applicable/2 Not Run，AUTO3/PLAN59。文档与证据审计通过，TaskSpace57完成仅保留失败页，未写云效/Git。 [报告](design-cases/multi-workflow/local-footage-results-57-58-61-r1-staging-20261124.md)。
+
 <!-- /LF575861-R1-RUN-20261124 -->
 
 <!-- LF525662-R1-RUN-20261124 -->
+
 当前R1编号LF-52～56、62预发批次已判定6/6：LF-53 Passed；LF-54 Passed；LF-55 Passed；LF-52 Not Applicable；LF-56 Passed；LF-62 Passed。7次唯一查询均done，5 Passed/1 Not Applicable，无本轮失败或仍阻塞；LF-52无明确上限，仅正常对照Passed，边界/超限不适用。LF-53首次分析引用历史实证，本轮复用；LF-56三段实际音频用户确认通过。全62条46 Passed/8 Failed/1 Blocked/2 Not Applicable/5 Not Run；AUTO3/PLAN59，正文/导航保持，545条文档校验通过。TaskSpace56已完成。无额外扩散、云效或Git写入。 [报告](design-cases/multi-workflow/local-footage-results-52-56-62-r1-staging-20261124.md)。
+
 <!-- /LF525662-R1-RUN-20261124 -->
 
 <!-- LF5059-R1-CLOUD-SYNC-20261124 -->
+
 当前R1编号两项确认失败已查重新建：LF-50→[FWXC-750](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=ae53738ca23f2e201b76521be0)；LF-59→[FWXC-751](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=0bd8a803b33f6a80a066fdb251)。7张原始截图嵌入及13个附件均官方OpenAPI回读验证；旧FWXC-402未改，LF-48/49通过未提交。实测结果及41 Passed/8 Failed/1 Blocked/1 Not Applicable/11 Not Run、AUTO3/PLAN59保持。无产品重跑、额外扩散、浏览器操作或Git提交；原报告未同步云效仅指产品执行阶段，不含本次授权同步。[同步详情](defects/LF-R1-50-59-sync-20261124.md)。
+
 <!-- /LF5059-R1-CLOUD-SYNC-20261124 -->
 
 <!-- LF48495059-R1-RUN-20261124 -->
+
 当前R1编号LF-48、49、50、59预发批次已判定4/4：LF-48 Passed；LF-49 Passed；LF-50 Failed；LF-59 Failed。仅正文，无额外扩散；固定PLAN/空脚本，未写云效/Git。 [报告](design-cases/multi-workflow/local-footage-results-48-49-50-59-r1-staging-20261124.md)。
+
 <!-- /LF48495059-R1-RUN-20261124 -->
 
 <!-- LF44-R1-CLOUD-SYNC-20261124 -->
+
 当前LF-44（原LF-54）非零起点视频返回0～3秒纯蓝候选已查重新建[FWXC-749](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=4ecf0572d02dfff28d124a7545)；3张原始UI截图+1张源金标嵌图、2原片+1错误短片+1脱敏审计，共8附件均官方OpenAPI回读核验。相关FWXC-275原状态/正文未改。LF-45、LF-47当前Passed及emoji历史观察未提交；状态仍39 Passed/6 Failed/1 Blocked/1 Not Applicable/15 Not Run、AUTO3/PLAN59。无产品重跑、无额外扩散、无Git操作；原记录“无云效写入”仅指各自产品执行/范围重评阶段。[缺陷记录](defects/LF44-nonzero-start-search-staging-20261124.md)。
+
 <!-- /LF44-R1-CLOUD-SYNC-20261124 -->
 
 <!-- LF47-V31-SCOPE-20261124 -->
+
 用户授权LF-47优化为V3.1，仅保留空格/中文括号及大写扩展名两组；依据本轮真实播放/下载哈希一致证据重评Passed，非新重跑、非产品修复。emoji组原无匹配及原三组Failed保留历史；不计其通过。当前本批LF-44 Failed，LF-45、LF-47 Passed；全62条39 Passed/6 Failed/1 Blocked/1 Not Applicable/15 Not Run，AUTO3/PLAN59不变。原表及下文LF-47 Failed仅表示旧三组范围的实测。[范围与重评说明](design-cases/multi-workflow/local-footage-LF47-v31-scope-20261124.md)。无浏览器/分析/查询/云效/Git操作。
+
 <!-- /LF47-V31-SCOPE-20261124 -->
 
 <!-- LF444547-R1-RUN-20261124 -->
+
 当前R1编号LF-44、45、47预发批次已判定3/3：LF-44 Failed；LF-45 Passed；LF-47 Failed。仅正文，无额外扩散；固定PLAN/空脚本，未写云效/Git。 [报告](design-cases/multi-workflow/local-footage-results-44-45-47-r1-staging-20261124.md)。
+
 <!-- /LF444547-R1-RUN-20261124 -->
 
 <!-- LF-R1-43-51-CLOUD-SYNC-20261124 -->
+
 当前R1编号LF-43、LF-51确认失败已去重新建LF-43→[FWXC-747](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=79a89820864146921dae2f27c1)；LF-51→[FWXC-748](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=369a210a415bd6f3d8099c58a1)；项目归属误报另追加[FWXC-524](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=70fcb61a331c0448bc3ebfb875)评论24516469。8张原图嵌入、3份脱敏审计、12份受控源片，23份附件均官方OpenAPI回读验证。FWXC-524原类型/状态/正文保持；实测结论及AUTO3/PLAN59保持。未重跑、无扩散、未写用例正文或Git。[同步详情](defects/LF-R1-43-51-sync-20261124.md)。原报告“无云效写入”仅指产品测试阶段，不包含本次授权同步。
+
 <!-- /LF-R1-43-51-CLOUD-SYNC-20261124 -->
 
 <!-- LF-SPECIAL-R1-RUN-20261124 -->
+
 当前编号LF-41、43、46、51预发批次，15份受控视频已生成并完整解码，用户听审确认火车台词；已判定4/4：LF-41、46 Passed；LF-43、51 Failed。10个唯一查询均终态（含LF-51续取/填槽），6个分析批次完成；固定PLAN/空脚本，无额外扩散，未写云效/Git。 [报告](design-cases/multi-workflow/local-footage-results-41-43-46-51-r1-staging-20261124.md)。本条使用当前R1编号，下方旧记录仍按其原编号解释。
+
 <!-- /LF-SPECIAL-R1-RUN-20261124 -->
 
 <!-- LF-DELETE-RENUMBER-20261124 -->
+
 按旧编号删除LF-39、LF-40、LF-42、LF-63，当前62条已连续重排为LF-01～62（LF-20261124-R1）；新旧编号对照已保存，历史报告与云效保持旧编号。保留用例实际结果不变，AUTO3/PLAN59，无浏览器/云效/Git操作。 [当前正文](design-cases/multi-workflow/local-footage-p0-cases.md) · [编号对照](design-cases/multi-workflow/local-footage-id-map-20261124.md)。下方历史记录全部按调整前编号解释。
+
 <!-- /LF-DELETE-RENUMBER-20261124 -->
 
 <!-- LF3940-V31-RECHECK-20261124 -->
+
 LF-39、40 V3.1预发适用性复核：本轮已记录2/2，两例按对应能力支持条件检查；已复核项Not Applicable，未重复查询/分析或增删素材，固定PLAN/空脚本。 [报告](design-cases/multi-workflow/local-footage-results-39-40-v31-recheck-staging-20261124.md)。
+
 <!-- /LF3940-V31-RECHECK-20261124 -->
 
 <!-- LF3940-CAPABILITY-20261124 -->
+
 用户确认当前应用没有同项目增量导入、项目素材移除入口。LF-39、LF-40已调整为能力条件适用，当前结果由Blocked重评为Not Applicable，取消对应补跑待办；旧实测及已通过对照保留，不补算整体通过、不视为缺陷。文档重评，未重跑，固定PLAN/空脚本不变。 [范围修订](design-cases/multi-workflow/local-footage-revision-39-40-capability-20261124.md)。下方原Blocked为当时实测历史，不作为当前待补跑状态。
+
 <!-- /LF3940-CAPABILITY-20261124 -->
 
 <!-- LF3940-V3-RUN-20261124 -->
+
 LF-39、LF-40 V3预发均Blocked：新增前无匹配、移除前原片查询/播放/哈希对照已通过；当前页面分别缺同项目增量导入、移除素材入口，后续依赖查询未发送。共2次查询/2个独立run且均终态，0增删素材/新分析/额外扩散；固定PLAN/空脚本不变。 [汇总报告](design-cases/multi-workflow/local-footage-results-39-40-v3-staging-20261124.md)。
+
 <!-- /LF3940-V3-RUN-20261124 -->
 
 <!-- LF-40-V3-RUN-20261124 -->
+
 LF-40 V3预发：V3已执行：移除前F6正确原片查询/播放/哈希Passed；项目菜单及分析页未见移除当前项目素材入口，未移除，移除后新会话查询Not Run。归属误报单独保留观察。 固定PLAN/空脚本，未写云效/Git。 [报告](design-cases/multi-workflow/local-footage-LF40-v3-staging-20261124.md)。
+
 <!-- /LF-40-V3-RUN-20261124 -->
 
 <!-- LF-39-V3-RUN-20261124 -->
+
 LF-39 V3预发：V3已执行：新增前男子查询无匹配、0候选Passed；项目菜单及分析结果页未见同项目增量导入入口，加入/分析F6及同、新会话补查Blocked/Not Run。 固定PLAN/空脚本，未写云效/Git。 [报告](design-cases/multi-workflow/local-footage-LF39-v3-staging-20261124.md)。
+
 <!-- /LF-39-V3-RUN-20261124 -->
 
 <!-- LF38-V3-CLOUD-SYNC-20261124 -->
+
 LF-38本轮已确认的项目归属误报已去重追加至[FWXC-524](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=70fcb61a331c0448bc3ebfb875)：评论24511776，标题含LF-38，2张原图+1份脱敏审计及嵌图已官方OpenAPI回读。原单类型/状态/正文保持；F6时长读取仍为前置阻塞，未作为确认缺陷提交。LF-38整体Blocked、PLAN/空脚本及执行计数不变，未重跑产品。 [本地记录](defects/LF38-project-ownership-staging-20261124.md)。原执行报告中的“无云效写入”仅指产品测试执行阶段，不包含本次用户授权同步。
+
 <!-- /LF38-V3-CLOUD-SYNC-20261124 -->
 
 <!-- LF38-V3-RUN-20261124 -->
+
 LF-38 V3预发已执行：F5已分析查询命中并真实播放/下载哈希一致，F6未就绪查询提示先分析更多视频、0新增候选；补F6分析仍因时长读取失败、确认禁用而阻塞，第三查询未发。整体Blocked；2次查询均终态、0新分析受理、无扩散，固定PLAN/空脚本。 [报告](design-cases/multi-workflow/local-footage-LF38-v3-staging-20261124.md)。
+
 <!-- /LF38-V3-RUN-20261124 -->
 
 <!-- LF37-V32-SCOPE-20261124 -->
+
 LF-37已精简为V3.2：仅验证有素材、未分析时创建项目并跳过分析；移除空素材准备、分析拦截及空素材查询分支。根据本日V3.1已执行通过的A组证据重评当前范围为Passed，非新重跑、非产品修复；旧Blocked及未覆盖事实保留，PLAN/空脚本不变。 [范围与重评](design-cases/multi-workflow/local-footage-LF37-v32-scope-20261124.md)。
+
 <!-- /LF37-V32-SCOPE-20261124 -->
 
 <!-- LF37-V31-RUN-20261124 -->
+
 LF-37 V3.1预发重跑：未分析新建项目Passed，真实0素材分析/查询分支前置Blocked；整体Blocked，无确认产品失败。独立项目已创建并保留，未提交分析或检索；固定脚本PLAN/空路径。 [报告](design-cases/multi-workflow/local-footage-LF37-v31-staging-20261124.md)。
+
 <!-- /LF37-V31-RUN-20261124 -->
 
 <!-- LF37-CREATE-ANALYSIS-RULE-20261124 -->
+
 用户确认：无素材时不允许启动分析；项目创建不以已完成分析为前提。有素材但未分析与真正0素材是不同状态，不能用“已分析0个”推断项目无素材；也不据此推定无素材项目必须允许创建。 LF-37已更新为V3.1三步/两状态设计，未重跑。原Blocked及证据作为历史保留，不据旧空目录创建尝试宣称“未分析不能建项目”；无产品/云效/Git操作。
+
 校验：545条用例、0问题；本次仅LF-37设计正文变更，其他65条及实际执行记录保持。
+
 <!-- /LF37-CREATE-ANALYSIS-RULE-20261124 -->
 
 <!-- LF3773-FORMAT-20261124 -->
+
 LF-37～73沿用原九列表格格式，步骤统一编号并以<br>分行；保留V3精简前置/预期、完整提示词和原参数组。本次仅排版，不重跑、不改状态或证据，不写执行报告进用例正文。
+
 检查通过：66条九列、37条编号步骤连续，全部原提示词/前置/预期和脚本映射保留；状态JSON与状态表逐字节未变。正式用例检查545条0问题。审计：reports/lf3773-format-20261124-151958/final-audit.json。
+
 <!-- /LF3773-FORMAT-20261124 -->
 
 <!-- LF36-V2-CLOUD-SYNC-20261124 -->
+
 LF-36 V2失败已去重关联[FWXC-524](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=70fcb61a331c0448bc3ebfb875)：评论24509985、标题含LF-36，2张原图+1份脱敏审计及嵌图已官方OpenAPI回读；原优化/待确认状态/正文和其他字段保持。仅LF36，未提交阻塞项，未重跑产品、未写用例正文或Git。 [本地记录](defects/LF36-project-ownership-staging-20261124.md)。
+
 <!-- /LF36-V2-CLOUD-SYNC-20261124 -->
 
 <!-- LF3773-COMPACT-V3-20261124 -->
+
 LF-37～73共37条已精简为V3，三项正文长度减少约28.5%；完整提示词/参数组保留，LF36不改，无额外扩散。V3未执行，历史结果保持，脚本AUTO3/PLAN63不变。 [精简说明](design-cases/multi-workflow/local-footage-revision-37-73-v3-20261124.md)。
+
 校验通过：37条完整提示词/标题/优先级/脚本映射保留，正文减少28.5%，LF36及原28条设计不变；历史实测及其证据保持。正式用例检查545条0问题，LF另核66条九列。审计：reports/lf3773-compact-20261124-151556/final-audit.json。
+
 <!-- /LF3773-COMPACT-V3-20261124 -->
 
 <!-- LF3640V2-RUN-20261124 -->
+
 2026-11-24 LF-36～40 V2预发：已记录5/5，{'Failed': 1, 'Blocked': 4}；仅正文无扩散，PLAN未接固定脚本。执行记录只在独立报告/状态/进度维护，用例正文及统一README未改；0云效/Git写入。 [报告](design-cases/multi-workflow/local-footage-results-36-40-v2-staging-20261124-145413.md)。
+
 核验完成：5查询/5新run均终态，证据齐全，原历史及其余61条状态保持；用例正文/统一README字节未改，用户项目6成员不变。审计：reports/local-footage-36-40-v2-20261124-145413/final-audit.json。
+
 <!-- /LF3640V2-RUN-20261124 -->
 
 <!-- LF-DEFINITION-REPORT-SEPARATION-20261124 -->
+
 用户2026-11-24最新要求：执行报告不要写到用例里。用例正文只维护设计（编号、优先级、前置、步骤、提示词、预期、来源、自动化实现/脚本和设计版本）；不写执行结果、报告链接、日期流水、云效状态、批次统计或任务断点。每例结束将实际结果、证据、执行版本及自动化状态更新到独立执行报告、状态表/JSON和进度文档。此规则覆盖旧“向具体用例正文同步执行结果”的约定；原正文已有记录移到独立历史归档，不能丢失。 本次已清理本地素材查找正文66条执行列及运行摘要，原内容完整移入[独立历史归档](design-cases/multi-workflow/local-footage-execution-history-migrated-20261124.md)；状态JSON及实际结果未改，无产品重跑/云效/Git写入。
+
 核查通过：66条九列、原提示词/编号/优先级/脚本映射保持；66执行列及25段原文均在独立归档；状态JSON逐字节未改。正式用例检查545条0问题，LF另行检查。审计：reports/lf-definition-report-separation-20261124-145139/final-audit.json。
+
 <!-- /LF-DEFINITION-REPORT-SEPARATION-20261124 -->
 
 <!-- LF3673-DESIGN-V2-20261124 -->
+
 2026-11-24 LF-36～73共38条已在原正文优化为V2：只执行正文、不额外扩散；共同准备R逐文件先分析，前置/提示词/预期精简，能力条件与多阶段分别判定。LF36复用用户实际项目、取消可选跨项目补查，LF46限定当前项目。38条V2均未重跑；历史最近实测与证据保留，AUTO3/PLAN63不变，0云效/Git写入。 [修订说明](design-cases/multi-workflow/local-footage-revision-36-73-v2-20261124.md)。
+
 校验通过：545条正式需求0问题；LF专项66条九列/唯一编号、38条版本标记、原28条/历史结果/脚本映射保持一致。审计：reports/lf3673-design-v2-20261124-144549/final-audit.json。
+
 <!-- /LF3673-DESIGN-V2-20261124 -->
 
 <!-- LF3673-NO-DIFFUSION-20261124 -->
+
 用户2026-11-24最新确认：LF-36～73只执行各用例正文，不额外设计、生成或执行扩散用例；本范围优先于通用“两条扩散”规则。正文原有步骤、参数组、多轮及必要前置/恢复检查仍按原要求执行。已执行的扩散结果和证据仅作历史额外测试保留，不计入本组必执行项，不影响原用例独立判定；不因取消后续扩散改写已观察事实。 本次仅更新范围规则，未重跑或改变主用例通过/失败状态，AUTO3/PLAN63保持，无云效/Git写入。
+
 <!-- /LF3673-NO-DIFFUSION-20261124 -->
 
 <!-- LF36-USER-PROJECT-20261124 -->
+
 2026-11-24 LF-36在用户指定“查找素材”6文件项目执行：发送前逐文件确认分析完成。原提示词Passed（正确F5原片、播放及SHA一致）；扩散E1/E2均Failed（正确原片但误报归属）。新项目结果不覆盖旧G56失败，不判FWXC-524修复。PLAN未接固定脚本，0云效/Git写入。[报告](design-cases/multi-workflow/local-footage-LF36-user-project-143056-staging-20261124.md)。
+
 <!-- /LF36-USER-PROJECT-20261124 -->
 
 <!-- LF36-ANALYZED-RERUN-20261124 -->
+
 2026-11-24 LF-36执行前逐文件确认分析后重跑Failed；原指令、同义表达E1、另一合法项目E2均0匹配/0预览。每个项目目标素材含检索准备的五阶段已完成。PLAN未接固定脚本；0云效/Git写入。[最新报告](design-cases/multi-workflow/local-footage-LF36-analyzed-rerun-140936-staging-20261124.md)。
+
 <!-- /LF36-ANALYZED-RERUN-20261124 -->
 
 <!-- LF36-ANALYSIS-CONFIRMED-20261124 -->
+
 2026-11-24 LF-36补充逐文件复核：从工作台查看已有批次，7MB.mp4/9s.mp4均复用已完成分析，五阶段（含检索准备）完成；截图已存本轮报告。新分析预算入口时长读取失败已取消，未重发查找，原Failed保留。后续普通检索先逐文件核对分析，不仅依赖2/2数字。
+
 <!-- /LF36-ANALYSIS-CONFIRMED-20261124 -->
 
 <!-- LF36-RERUN-20261124 -->
+
 2026-11-24 LF-36预发重跑Failed：原指令、同义表达E1及另一合法复用项目E2均0匹配/0预览；真实项目含源且分析完成。原回归与两扩散独立保留，旧批次归属误报历史未覆盖。PLAN未接固定脚本，无云效/Git写入；这不是FWXC-524严格原缺陷回归。[报告](design-cases/multi-workflow/local-footage-LF36-rerun-135743-staging-20261124.md)。
+
 <!-- /LF36-RERUN-20261124 -->
 
 <!-- LF3650-RUN-20261124 -->
+
 2026-11-24 LF-36～50预发执行：已记录15/15，结果{'Failed': 2, 'Blocked': 5, 'Passed': 7, 'Not Applicable': 1}，其余0条待执行。当前66条总状态{'Passed': 34, 'Failed': 3, 'Blocked': 5, 'Not Applicable': 1, 'Not Run': 23}；固定AUTO3/PLAN63保持，本轮为ego有头，0云效/Git写入。 [本轮报告](design-cases/multi-workflow/local-footage-results-36-50-staging-20261124.md)。
+
 <!-- /LF3650-RUN-20261124 -->
 
 <!-- LF-DESIGN-EXPANSION-20261124 -->
+
 2026-11-24按用户要求将覆盖评审及特殊/长视频场景落地到本地素材查找原正文：新增LF-36～73共38条，一般补强12/特殊素材16/长视频10。当前66条：27 Passed、1 Failed、38 Not Run；AUTO3/PLAN63。F7核验约39:17.57、1080p25fps、246228833字节及SHA/3抽帧，未全片听审或线上执行。旧28结果/原提示词证据保留；入口和判定范围细化，新增参数未执行；未接脚本、未写云效或Git。 [正文](design-cases/multi-workflow/local-footage-p0-cases.md)。
+
 校验：`npm run cases:check`通过（545条正式需求用例、0问题；该脚本不扫描LF设计专项）；另对LF专项66条做九列格式、唯一编号、锚点、状态表/JSON、P0/P1与AUTO/PLAN统计、旧28条原字段及F7原文件SHA一致性核验，全部通过。明细仅留本机reports/lf-case-expansion-20261124/final-audit.json。
+
 <!-- /LF-DESIGN-EXPANSION-20261124 -->
 
 <!-- LF-CLOUD-SYNC-20261124 -->
+
 2026-11-24本地素材查找预发缺陷已同步：LF-34→[FWXC-745](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=c7efa4b01dcd3245c7471cd75c)（新建）；LF-18、LF-20、LF-21、LF-28、LF-35→[FWXC-524](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=70fcb61a331c0448bc3ebfb875)（追加证据）。本轮27 Passed/1 Failed及独立项目归属偏差分开保留，8原图/2脱敏审计已官方OpenAPI回读；固定AUTO3/PLAN25保持，本次无产品重跑。 [同步报告](defects/LF-STAGING-20261124-sync.md)。此前“0云效写入”仅指产品执行阶段。
+
 <!-- /LF-CLOUD-SYNC-20261124 -->
 
 <!-- LF-FULL-STAGING-20261124 -->
+
 2026-11-24预发本地素材查找全量28条，本轮已判定28/28：{'Passed': 27, 'Failed': 1}，其余0待执行。TaskSpace40；真实目录上传隔离项目、缓存分析成功；有头逐项核验，固定AUTO3/PLAN25保持，0云效/Git写入。见[本轮报告](design-cases/multi-workflow/local-footage-results-staging-20261124.md)。
+
 <!-- /LF-FULL-STAGING-20261124 -->
 
 <!-- SSO-NIGHTLY-20261124 -->
+
 2026-11-24生产SSO执行前Blocked：27例129轮计划，0提交。只读确认38仍user-owned；旧017 R2终态未回读，尚待已告知的明确恢复指示。原片SHA/参数及完整解码重新核验，未验证登录、未接管或新开绕过；不重复通知。[本日报告](design-cases/multi-workflow/sso-nightly-prod-results-20261124.md)。无云效/README/Git写入。
+
 <!-- /SSO-NIGHTLY-20261124 -->
 
 <!-- ERYE199-051-V4-CORRECTION-20261123 -->
+
 2026-11-23：ERYE199-051 v4 创建前的入口预期修正为「选择媒体」。原生产证据覆盖空态显示、选取媒体建成工程及刷新后入口不再显示，按新版预期复核为 Passed。当前 142 条有效用例为 47 Passed、20 Failed、1 Blocked、21 Not Applicable、53 Not Run。 [复核记录](cases/requirements/ERYE-199/revision-051-select-media-20261123.md)
+
 <!-- /ERYE199-051-V4-CORRECTION-20261123 -->
 
 <!-- ERYE199-051-V3-EXEC-20261123 -->
+
 2026-11-23：ERYE199-051 v3 生产实测 Failed。空白会话缺少「新建视频工程」入口，通过「选择媒体」建成工程后和刷新后两项均符合预期。当前 142 条有效用例为 46 Passed、21 Failed、1 Blocked、21 Not Applicable、53 Not Run。 [报告和截图](cases/requirements/ERYE-199/results-051-v3-production-20261123.md)
+
 <!-- /ERYE199-051-V3-EXEC-20261123 -->
 
 <!-- ERYE199-091095-YUNXIAO-20261119 -->
+
 2026-11-19：ERYE199-091～095 的 29 个失败变体已按四种现象同步 [FWXC-717](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=dfda496f8e8460955bf5f689d1)、[FWXC-718](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=556390519ca90daa318f72da8e)、[FWXC-719](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=88b4c5c5123a367fccd6eab8e5)、[FWXC-720](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=fb6bb1e99bf92b757634788d1c)。36 张原始截图已上传并嵌入，48 个附件及正文回读通过。五例保持 Failed，当前 142 条为 46 Passed / 20 Failed / 2 Blocked / 21 Not Applicable / 53 Not Run。 [同步明细](cases/requirements/ERYE-199/defects-091-095-production-20261119.md)。
+
 <!-- /ERYE199-091095-YUNXIAO-20261119 -->
 
 <!-- ERYE199-NATIVE-AUDIO-090095-20261119 -->
+
 2026-11-19：ERYE199-090～095生产实跑1 Passed / 5 Failed；31变体2 Passed / 29 Failed，6条AUTO。当前142条46 Passed / 20 Failed / 2 Blocked / 21 Not Applicable / 53 Not Run；其他136条和既有云效关联保持，090原通过记录保留历史。失败截图已保存，测试结束后已同步云效。 [本轮报告](cases/requirements/ERYE-199/results-090-095-production-20261119.md)。
+
 <!-- /ERYE199-NATIVE-AUDIO-090095-20261119 -->
 
 <!-- ERYE199-086087-YUNXIAO-20261119 -->
+
 2026-11-19：ERYE199-086六个跨视频轨失败变体合并为[FWXC-702](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=8a33feece92eb1599144ce85b9)，087两个独立音频分割失败变体合并为[FWXC-703](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=4141c1deac59c5f123ee27bfb4)。13张原始截图已上传并嵌入，19附件及正文回读通过；两例保持Failed，088～090仍Passed。当前142条46P/15F/2B/21NA/58NR不变，其他140条及既有缺陷关联保持；本次未重跑或修改历史云效缺陷。 [同步明细](cases/requirements/ERYE-199/defects-086-087-production-20261119.md)。已有完成检查点，后续核对不重复创建。
+
 <!-- /ERYE199-086087-YUNXIAO-20261119 -->
 
 <!-- ERYE199-AUDIO-CROSS-086090-20261119 -->
+
 2026-11-19：ERYE199-086～090生产实跑2 Failed / 3 Passed；18个变体10 Passed / 8 Failed，5条接入AUTO。当前142条46 Passed / 15 Failed / 2 Blocked / 21 Not Applicable / 58 Not Run；其他137条及既有云效关联保持。失败及关键步骤截图已保存，后续086/087已同步FWXC-702/FWXC-703。 [本轮报告](cases/requirements/ERYE-199/results-086-090-production-20261119.md)。
+
 <!-- /ERYE199-AUDIO-CROSS-086090-20261119 -->
 
 <!-- ERYE199-081083084085-YUNXIAO-20261119 -->
+
 2026-11-19：ERYE199-081、083、084、085按相同业务问题合并2条，已同步[FWXC-699](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=5358262d15393bcd3c20790044)、[FWXC-700](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=2bcaf2fdf68499e36c6bb14d74)。原声误联动24个变体共用FWXC-699，083-T2额外英文字幕轨关联FWXC-700；31张原始截图已上传并嵌入，38附件及正文回读通过。四例保持Failed，082保持Passed；当前142条43P/13F/2B/21NA/63NR不变，其他138条及既有缺陷关联保持。本次未重跑、未修改旧云效缺陷。 [同步明细](cases/requirements/ERYE-199/defects-081-083-085-production-20261119.md)。本批已有完成检查点，后续只核对，不重复创建。
+
 <!-- /ERYE199-081083084085-YUNXIAO-20261119 -->
 
 <!-- ERYE199-TIMELINE-081085-EXEC-20261118 -->
+
 2026-11-18～19：ERYE199-081～085生产实跑4 Failed / 1 Passed，5条接入AUTO；按35个原生轮次/卡片操作变体逐项记录，结果25 Failed / 10 Passed。当前142条43 Passed / 13 Failed / 2 Blocked / 21 Not Applicable / 63 Not Run；其他137条和071/FWXC-693、078/FWXC-694保持。失败截图已保存，后续已同步FWXC-699/FWXC-700。以下旧统计按日期保留历史。 [本轮报告](cases/requirements/ERYE-199/results-081-085-production-20261118.md)。
+
 <!-- /ERYE199-TIMELINE-081085-EXEC-20261118 -->
 
 <!-- ERYE199-078-YUNXIAO-20261118 -->
+
 本次同步后校验：`npm run cases:check`，618条、0问题；其他141条完整记录及状态统计保持，078仍Failed，FWXC-694回执已验证。
 
 ERYE199-078已同步[FWXC-694](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=c6fcf26c6c51304682eec70a9b)：同会话切换后多出前轮英文字幕轨，第2/3轮实际4/6轨、预期3/5轨。4张提交参数及失败原图已上传并嵌入，另附原片、精简证据，共6附件及正文回读通过。状态🤔AI提缺陷，牛诗晴，生产环境，中/3-一般。用例保持Failed；当前142条42P/9F/2B/21NA/68NR不变。本次仅同步既有失败，未重跑。 [同步明细](cases/requirements/ERYE-199/defects-078-production-20261118.md)。本批检查点已完成，后续仅回查，不重复创建。
+
 <!-- /ERYE199-078-YUNXIAO-20261118 -->
 
 <!-- ERYE199-COMBINATIONS-076080-EXEC-20261118 -->
+
 本批仓库检查：`npm run cases:check`，618条、0问题；工作流卡片及组合脚本安全测试10/10通过，执行模块语法检查通过；115个证据文件、报告26处本地链接及其他137条结果保留校验通过。
 
 2026-11-18：ERYE199-076～080生产实跑4 Passed / 1 Failed，5条接入AUTO；当前142条42 Passed / 9 Failed / 2 Blocked / 21 Not Applicable / 68 Not Run。078同会话切换后字幕轨多出：S1实际4轨、T2实际6轨；原片及历史工程身份保持，失败截图与本地缺陷已保存，后续已同步FWXC-694。079的D流程通过，已知FWXC-693译文显示问题另列未修复。其他137条及原云效关联保持。以下旧统计按日期保留历史。 [本轮报告](cases/requirements/ERYE-199/results-076-080-production-20261118.md)。
+
 <!-- /ERYE199-COMBINATIONS-076080-EXEC-20261118 -->
 
 <!-- ERYE199-071-YUNXIAO-20261118 -->
+
 ERYE199-071已同步[FWXC-693](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=ff5598f33938a383abd2f7590c)：译文模式编辑器仍显示双语，与中文成片不一致。3张页面原图及2张实际文件抽帧已上传并嵌入，另附原片、成片及精简证据，共8附件回读通过。状态🤔AI提缺陷，牛诗晴，生产环境，中/3-一般。用例保持Failed；当前142条38P/8F/2B/21NA/73NR不变。本次仅同步既有失败，未重跑。 [同步明细](cases/requirements/ERYE-199/defects-071-production-20261118.md)。本批已有完成检查点，后续只读回查，不能再次新建。
+
 <!-- /ERYE199-071-YUNXIAO-20261118 -->
 
 <!-- ERYE199-CARDS-069075-EXEC-20261118 -->
+
 本批验证：618条用例文档检查issues=0；两JS语法检查、5项提交与会话安全门禁测试、5个Python文件语法检查通过。7个实际下载文件完整解码及属性核验通过；074/075源内容比对14/11项通过，071页面业务断言失败保留。
 
 TaskSpace6已正常finish一次，未保留页面；当前批次结束。原run均已完成，不为补看结果重新生成。
@@ -717,77 +896,111 @@ TaskSpace6已正常finish一次，未保留页面；当前批次结束。原run�
 2026-11-18最新：ERYE199-069～075生产原生卡片已实跑6 Passed / 1 Failed，7条接入AUTO。071译文模式在编辑器仍显示双语，实际成片仅中文；已存原图和本地缺陷，后续已同步FWXC-693。074清理44.744秒、075高光30秒与本轮原片区间对应。当前142条：38 Passed / 8 Failed / 2 Blocked / 21 Not Applicable / 73 Not Run；其他135条及云效关联保持。以下旧统计按日期保留历史。
 
 [本轮逐例结果、截图与复现](cases/requirements/ERYE-199/results-069-075-production-20261118.md)。仅页面业务和实际文件验收；无computer-use、云效写入或Git推送。
+
 <!-- /ERYE199-CARDS-069075-EXEC-20261118 -->
 
 <!-- ERYE199-EXTRA-COVERAGE-20261118 -->
+
 2026-11-18最新：按用户要求追加ERYE199-117～148共32条，完整定义在[主文档第十六章](cases/requirements/ERYE-199/cases.md#erye199-editor-existing-feature-gaps)。现行142条：32 Passed / 7 Failed / 2 Blocked / 21 Not Applicable / 80 Not Run。原110条定义及结果保持，新增32条PLAN、未执行；无新增脚本/浏览器执行/生成/导出/云效写入。用户确认：V/B删除、复制、剪切粘贴也双向联动；同类型占用位置新建同类型轨、不覆盖，首尾相接另验；其他轨不自动加入关联。旧010覆盖预期及失败保留历史，不能代跑当前138～141，执行旧010前需单独修订脚本。统一入口只写定义/导航，不写执行结果；以下110条/48NR统计为追加前历史。
+
 <!-- /ERYE199-EXTRA-COVERAGE-20261118 -->
 
 <!-- ERYE199-MULTITRACK-MERGE-20261118 -->
+
 2026-11-18最新：用户明确要求将多轨用例补充到ERYE-199，已将原ECMT-001～048正式续编为ERYE199-069～116，完整定义并入[主文档第十五章](cases/requirements/ERYE-199/cases.md#erye199-card-multitrack)。当前110条：32 Passed / 7 Failed / 2 Blocked / 21 Not Applicable / 48 Not Run。新增48条PLAN、未执行，原62条结果/证据/缺陷关联保持。旧ECMT目录只作跳转、不重复登记和计数；本次无浏览器用例执行、生成/导出或云效写入。视频/BGM双向联动，其他轨保持的最新确认规则不变。以下“48条独立专项、正式仍62条”为归并前历史。
+
 <!-- /ERYE199-MULTITRACK-MERGE-20261118 -->
 
 <!-- ECMT-DESIGN-20261118 -->
+
 2026-11-18：完成[48条ECMT工作流专项设计](design-cases/multi-workflow/editor-card-multitrack-cases.md)及统一入口、编写范围说明、PLAN登记同步。当前48条Not Run，不将浏览卡片/既有工程作为执行结果。通过ego-browser只读核对七个首页卡片、字幕模式选项、分割/裁剪/音轨控件；视频/BGM双向及其他轨保持的验收来自用户确认，未实际拖拽/分割验证。没有生成、导出、云效写入或更改正式需求既有执行结果。[页面观察与限制](design-cases/multi-workflow/editor-card-multitrack-design-notes-20261118.md)。
+
 <!-- /ECMT-DESIGN-20261118 -->
 
 <!-- ERYE199-008-SCOPE-CORRECTION-20261118 -->
+
 2026-11-18：ERYE199-008已按用户要求移除素材登记后必须可撤销的预期及自动化分支；保留三类素材登记/放入分离、对应轨道放入与撤销放入。基于2026-11-16原始观察校正Passed，本次未重跑；旧Failed、日志和截图保留。FWXC-486已改为“不是问题”，原正文、7附件及截图引用保留并回读。当前62条：32 Passed / 7 Failed / 2 Blocked / 21 Not Applicable / 0 Not Run，其他61条不变。 [校正说明](cases/requirements/ERYE-199/revision-008-registration-scope-20261118.md)。后续008只按v2执行，不恢复登记撤销断言；统一入口不写执行结果。
+
 <!-- /ERYE199-008-SCOPE-CORRECTION-20261118 -->
 
 <!-- ICP-EC-YUNXIAO-SYNC-20261117 -->
+
 2026-11-17：ICP电商原文既有实测已同步7条云效缺陷FWXC-625～631；15张失败原图已上传、嵌入，45附件及正文/字段回读通过，均🤔AI提缺陷、牛诗晴、生产环境。测试结果未变：5整例Failed、19轮已执行、6轮缺前置；Case01素材/首稿缺口及未触发假设不当产品缺陷。本次未重跑。 [同步清单](design-cases/icp-workflows/defect-sync-production-20261117.md)。检查点均已完成，后续只读回查，不重建。
+
 <!-- /ICP-EC-YUNXIAO-SYNC-20261117 -->
 
 <!-- ERYE199-014056-YUNXIAO-063-RETIRED-20261116 -->
+
 ERYE199-014 → [FWXC-595](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=da802459f8a291e0c713adde60)；ERYE199-056 → [FWXC-596](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=5345dc4d3fcf3d04cf27456949)。3张2026-11-13历史实测原图已上传并嵌入，8附件及正文/字段/图片引用回读通过；状态🤔AI提缺陷，牛诗晴，生产环境，中/3-一般。两例仍Not Applicable；063已按用户要求删除，编号不复用，历史证据保留。当前有效62条：31P/8F/2B/21NA/0NR。本次未重跑、不改旧缺陷，其他60条结果及原8失败云效关联保持；后续只核对本批检查点，不重建。 [同步明细](cases/requirements/ERYE-199/defects-unimplemented-014-056-production-20261116.md)。
+
 本轮校验：538条用例格式检查0问题；ERYE-199运行器15项单测通过，覆盖063单独/混合范围排除和直接执行器不创建浏览器；当前62条统计、原8失败关联、两条NA缺陷、3原图哈希及8附件/图片引用核验通过。
+
 <!-- /ERYE199-014056-YUNXIAO-063-RETIRED-20261116 -->
 
 <!-- ERYE199-063-RETIRED-20261116 -->
+
 063已按用户要求删除，编号不复用，历史证据保留；默认及直接执行器均排除。当前有效62条：**31 Passed / 8 Failed / 2 Blocked / 21 Not Applicable / 0 Not Run**；051～068当前14条。其余业务结果保持，014/056仍不适用，未重跑；后续云效补提独立记录。[退役说明](cases/requirements/ERYE-199/retired-case-063-20261116.md)。以下63条/22NA仅历史。
+
 <!-- /ERYE199-063-RETIRED-20261116 -->
 
 <!-- ERYE210-014-V2-20261116 -->
+
 ERYE210-014 v2（水印开关/跨TAB控件限制及内容恢复）已在本例独立新项目、会话、工程的生产有头Chrome实跑Passed；OFF限制、五TAB保持、ON恢复、文字修改切页与刷新保持、图片及原音视频/字幕不串改全部通过。原真实只读身份浏览/权限拒绝保持待覆盖，旧Blocked定义和记录保留。当前56有效/0退役：50 Passed / 6 Failed / 0 Blocked / 0 Not Applicable / 0 Not Run；其他55条及云效关联保持。56个唯一AUTO入口，旧014门禁不再注册。本轮无产品失败，调试断言修正前截图单列历史；未生成/导出、未写云效或推送Git。 [014本轮报告](cases/requirements/ERYE-210/results-014-v2-production-20261116.md)。原“014保留阻塞”由本次明确替换授权更新，原权限覆盖仍待环境。
+
 <!-- /ERYE210-014-V2-20261116 -->
 
 <!-- ERYE199-017053-V2-YUNXIAO-20261116 -->
+
 ERYE199-017 → [FWXC-590](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=df4df4dc44a01c0fa27b75c627)；ERYE199-053 → [FWXC-591](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=cf695e0a8ad4e178279e339726)。6张本轮原图已上传并嵌入，13附件及正文/字段/图片引用回读通过；状态🤔AI提缺陷，牛诗晴，生产环境。017高/2-严重，053中/3-一般。两例仍Failed，当前63条31P/8F/2B/22NA/0NR，当前8条失败均已有云效关联。本次仅同步既有失败，未重跑；旧FWXC-510子序列缺口保留历史，未改旧缺陷状态。 [同步明细](cases/requirements/ERYE-199/defects-017-053-v2-production-20261116.md)。本批已完成，后续只核对检查点，不重新新建。
+
 <!-- /ERYE199-017053-V2-YUNXIAO-20261116 -->
 
 <!-- ERYE210-018020-YUNXIAO-20261116 -->
+
 ERYE210-018 → [FWXC-588](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=6b9e807ea6785e241aae941423)；ERYE210-020 → [FWXC-589](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=0dd1f5d0d3ba1d48a798f75a03)。6张本轮原图已上传并嵌入，12附件及正文/字段/图片引用回读通过；状态🤔AI提缺陷，牛诗晴，生产环境。018高/2-严重，020中/3-一般。两例仍Failed，当前56条49P/6F/1B；旧FWXC-506/507及其他54条结果保持。本次仅同步既有失败，未重跑产品。 [同步明细](cases/requirements/ERYE-210/defects-018-020-restored-production-20261116.md)。
+
 <!-- /ERYE210-018020-YUNXIAO-20261116 -->
 
 <!-- ERYE199-NINE-V2-EXEC-20261116 -->
+
 ERYE-199九条v2生产实跑：6 Passed / 2 Failed / 1 Blocked / 0 Not Applicable / 0 Not Run。当前有效63条：**31 Passed / 8 Failed / 2 Blocked / 22 Not Applicable / 0 Not Run**。017裁A连带B及其原声从5秒前移3秒，空隙闭合，刷新保持错误；053空SRT静默写入持久空轨，非法时码拒绝和原字幕合法编辑恢复通过，整例Failed；051生产下拉无工程管理/导入媒体新建工程，目标导入未执行而Blocked。每例新项目/会话/工程，共9组，5个Agent请求各一次、无补槽表单/受理重发。8条新版接入cases-current-v2.mjs且默认覆盖旧探测，045仍按021～050人工例外PLAN。所有截图和混音证据留本地；原高级目标/22NA/旧6失败/012阻塞保持，云效未写入。原017/020功能未实现缺陷只属旧高级目标，不代表本轮017失败已提云效；新017/053待同步。
 
 [九条逐例结果及原图](cases/requirements/ERYE-199/results-nine-v2-production-20261116.md) · [当前进度](cases/requirements/ERYE-199/execution-status-current.md)。下方旧批次统计仅历史。
+
 本轮校验：539条用例格式检查0问题；ERYE-199运行器15项单测通过；变更脚本语法和差异检查通过。9组独立项目、5个原run及51张原图哈希/状态/登记/延期/链接核验通过。
+
 <!-- /ERYE199-NINE-V2-EXEC-20261116 -->
 
 <!-- ERYE210-RESTORED5-20261116 -->
+
 当前56条有效、0退役：49 Passed / 6 Failed / 1 Blocked / 0 Not Applicable / 0 Not Run。本轮最后5条：3 Passed / 2 Failed / 0 Blocked / 0 Not Applicable / 0 Not Run。004/018/020分别新建原生翻译配音项目，初次积分不足仅保留历史；用户调积分后在新批次补跑，实际结果逐例记录。原51条及007/FWXC-585、015/FWXC-586、047/FWXC-579、049/FWXC-580关联保持。 [完整定义](cases/requirements/ERYE-210/case-restored-final-five-production-20261116.md) · [执行/截图](cases/requirements/ERYE-210/results-restored-final-five-production-20261116.md)。本轮未云效写入、未推送Git。
+
 <!-- /ERYE210-RESTORED5-20261116 -->
 
 <!-- ERYE210-007015-YUNXIAO-20261116 -->
+
 ERYE210-007 → [FWXC-585](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=b16072b80de8184ee47ca7bb12)；ERYE210-015 → [FWXC-586](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=d5da04deb674cf55972715cfb1)。6张本轮原图已上传/嵌入，12附件及正文/字段/图片引用回读通过；状态🤔AI提缺陷，牛诗晴，生产环境。007中/3-一般，015低/4-轻微。两例仍Failed，当前51条46P/4F/1B；原FWXC-488/493及其余关联保持。本次仅同步既有失败，未重跑产品。 [同步明细](cases/requirements/ERYE-210/defects-007-015-restored-production-20261116.md)。
+
 <!-- /ERYE210-007015-YUNXIAO-20261116 -->
 
 <!-- ERYE199-NA31-REVISION-20261116 -->
+
 ERYE-199当前有效63条：**25 Passed / 6 Failed / 1 Blocked / 22 Not Applicable / 9 Not Run**。原31不适用已逐条复核：011/013/017/020/045/051/052/053/055改当前功能v2、Not Run；另22条保留明确原因和恢复前置/步骤/预期，063属于旧设计目标。仅改定义，未执行浏览器/Agent、未新截图或云效写入；旧25P/6F/1B保持，原高级目标、历史结果、缺陷关联保留。9条新版PLAN且旧脚本门禁，045继续暂不接自动化；不能用旧能力探测或历史日志替代新定义执行。Composer附件接受JSON不构成工程解析支持证据，051只验实际媒体新建工程入口、执行时先核实生产可用。以下历史31NA/0NR由本块取代。
 
 [逐条定义与范围](cases/requirements/ERYE-199/revision-na31-current-capabilities-20261116.md) · [当前进度](cases/requirements/ERYE-199/execution-status-current.md)。
+
 <!-- /ERYE199-NA31-REVISION-20261116 -->
 
 本次定义校验：cases:check检查534条、0问题；ERYE-199运行器13项单测通过；63条当前状态、31条原始归档、9条待执行及22条恢复条件、子范围计数和新链接/锚点一致。上述仅为文档和脚本保护检查，不计业务执行结果。
 
 <!-- ERYE210-RESTORED8-20261116 -->
+
 当前有效51条：46 Passed / 4 Failed / 1 Blocked / 0 Not Applicable / 0 Not Run；仍退役5条（004/005/018/020/041）。本轮8条：6 Passed / 2 Failed / 0 Blocked / 0 Not Applicable / 0 Not Run。014原Blocked及047/FWXC-579、049/FWXC-580原Failed保持，其他43条未重跑。 [完整用例](cases/requirements/ERYE-210/case-restored-eight-production-20261116.md) · [执行及原图](cases/requirements/ERYE-210/results-restored-eight-production-20261116.md)。本轮未云效写入、未推送Git。
+
 <!-- /ERYE210-RESTORED8-20261116 -->
 
 <!-- ERYE199-FAILED10-RERUN-20261116 -->
+
 ## ERYE-199原10失败复测完成（2026-11-16）
 
 10条新工程复测3P/6F/1B：002分割点1.001秒刷新保持、007第二片段选择/媒体面板恢复、064工程素材无504均Passed；008登记独立撤销缺失、010覆盖仍新增轨、029/047/048原生导出协议错误继续Failed；030组合字幕旧字段错误未复现，真实SRT下载比对通过，但MP4协议错误和ASS/SSA未交付令整例Failed。012普通移动/删除留空通过，原删除自动前移未复现，独立波纹删除明确不支持，整例Blocked。
@@ -795,13 +1008,17 @@ ERYE-199当前有效63条：**25 Passed / 6 Failed / 1 Blocked / 22 Not Applicab
 当前63条25P/6F/1B/31NA/0NR；31不适用仍跳过，0未执行不等于所有高级需求通过。002/007/008/010/012/064继续AUTO，029/030/047/048仍PLAN；遇异步字幕及面板操作问题从同一新工程继续，未将脚本问题判产品失败、未重发已受理任务。已有8个云效缺陷关联保留，本轮未新建/上传/改状态；030与012原缺陷未复现的局部结果另写明，不以整例状态冒充旧缺陷仍复现。失败截图与新回归原图已本地归档，TaskSpace正常结束。
 
 [逐例步骤/实际提示词/新截图](cases/requirements/ERYE-199/results-failed-ten-rerun-production-20261116.md) · [当前进度](cases/requirements/ERYE-199/execution-status-current.md)。以下章节为历史时点。
+
 <!-- /ERYE199-FAILED10-RERUN-20261116 -->
 
 <!-- ERYE210-046048-V3-20261116 -->
+
 当前43条：**40 Passed / 2 Failed / 1 Blocked / 0 Not Applicable / 0 Not Run**。046/048 v3生产Chrome实跑2 Passed；014保持原Blocked，047/FWXC-579与049/FWXC-580保持Failed和云效关联。旧二次分析、配音稿修改/单句再生成仍延期，其他41条未重跑。 [完整定义](cases/requirements/ERYE-210/case-046-048-v3-current-controls-20261116.md) · [执行及截图](cases/requirements/ERYE-210/results-046-048-v3-production-20261116.md)。
+
 <!-- /ERYE210-046048-V3-20261116 -->
 
 <!-- ERYE199-006-V2-20261116 -->
+
 ## ERYE199-006当前功能v2生产通过（2026-11-16）
 
 用户要求未实现部分先跳过，006已原位优化并通过原仓库自动化函数在生产Ego有头新工程实跑Passed。真实Agent一次完成中心序列像素(400,200)、50%缩放、顺时针30度，无补槽/重发。普通画布896×504与全屏1509.33×849中，画面中心均(400,200)、未旋转尺寸320×180、角度约30°、旋转边界367.128×315.885；源2秒帧、刷新及播放通过，原片/源范围/10秒时间线/关联原声未改。7张原始核验截图已归档，无本轮失败截图。
@@ -809,9 +1026,11 @@ ERYE-199当前有效63条：**25 Passed / 6 Failed / 1 Blocked / 22 Not Applicab
 独立蒙版、局部锚点及输入局部坐标跳过，原完整定义/旧Blocked另存归档，不计新版覆盖。当前63条22P/10F/0B/31NA/0NR；006 AUTO，原10条失败与云效关联保持，未云效写入、未重跑其他用例。脚本/用例/registry/当前状态/meta已同步；12项离线检查通过，526条用例格式0问题，无新依赖。
 
 [完整用例](cases/requirements/ERYE-199/cases.md#erye199-006-current) · [本轮完整指令/步骤/原图](cases/requirements/ERYE-199/results-006-v2-current-transform-production-20261116.md) · [当前状态](cases/requirements/ERYE-199/execution-status-current.md)。以下计数及006 Blocked为各历史时点。
+
 <!-- /ERYE199-006-V2-20261116 -->
 
 <!-- ERYE210-047049-YUNXIAO-20261116 -->
+
 ## ERYE210-047/049缺陷已同步云效（2026-11-16）
 
 ERYE210-047 → [FWXC-579](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=d4687bf3633ef6956037e3a63c)；ERYE210-049 → [FWXC-580](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=d07993186a112f50ec9926b266)。官方OpenAPI分别新建，5张本轮原图已上传并嵌入，共11附件，正文/字段/附件/图片引用回读核验通过。状态🤔AI提缺陷，负责人牛诗晴，生产环境，高/2-严重。
@@ -819,9 +1038,11 @@ ERYE210-047 → [FWXC-579](https://devops.aliyun.com/projex/project/1e401ac99539
 本次仅同步既有失败，不重跑、不重发配音或导出。047/049仍Failed；014/046/048及其他结果保持，当前43条38P/2F/3B/0NA/0NR。准备错误和未执行分支不报缺陷。
 
 [同步说明与本地缺陷](cases/requirements/ERYE-210/defects-047-049-production-20261116.md) · [当前进度](cases/requirements/ERYE-210/execution-status-current.md)。
+
 <!-- /ERYE210-047049-YUNXIAO-20261116 -->
 
 <!-- ERYE199-EXPORT-COMBINED-YUNXIAO-20261116 -->
+
 ## ERYE199-029/047/048相同导出失败已合并云效（2026-11-16）
 
 按用户最新要求仅新建1条[FWXC-578｜编辑器原生导出报协议错误，未交付可下载结果](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=8997db131fa05bc3a8e6e62ffe)，三条用例共享关联。状态🤔AI提缺陷、负责人牛诗晴、生产环境。三个场景各自失败原图均上传嵌入，另附原片、两份SRT及脱敏摘要，共7附件；正文、字段、附件及图片引用回读核验通过。创建和附件按共享缺陷计一次，未查询历史去重，未重复创建。
@@ -829,9 +1050,11 @@ ERYE210-047 → [FWXC-579](https://devops.aliyun.com/projex/project/1e401ac99539
 本次仅同步既有实测证据，未重测。三例仍Failed/PLAN；当前63条21P/10F/1B/31NA/0NR不变，10条失败均已有关联。原高级能力缺口FWXC-525及其他既有缺陷保持。以下较早执行记录中的“仅本地/未同步”是同步前时点。
 
 [同步记录](cases/requirements/ERYE-199/defects-029-047-048-native-export-production-20261116.md) · [完整缺陷](defects/ERYE199-029-047-048-native-export-protocol-production-20261116.md) · [当前状态](cases/requirements/ERYE-199/execution-status-current.md)。
+
 <!-- /ERYE199-EXPORT-COMBINED-YUNXIAO-20261116 -->
 
 <!-- ERYE210-CURRENT-FIVE-20261116 -->
+
 ## ERYE210-045～049当前功能v2生产Chrome执行（2026-11-16）
 
 本批5条：1 Passed, 2 Failed, 2 Blocked, 0 Not Run；当前43条：**38 Passed / 2 Failed / 3 Blocked / 0 Not Applicable / 0 Not Run**。014原Blocked和完整结果保持，其他用例沿用历史实测；原11条退役不恢复，旧迁移/缓存/回退目标独立延期。
@@ -841,6 +1064,7 @@ ERYE210-047 → [FWXC-579](https://devops.aliyun.com/projex/project/1e401ac99539
 默认仍43个有效脚本入口（42 AUTO、014唯一BLOCKED登记项），自动化接入与实际Blocked分开记录。 [完整用例](cases/requirements/ERYE-210/cases.md) · [本轮执行与截图](cases/requirements/ERYE-210/results-045-049-current-functions-prod-20261116.md) · [当前进度](cases/requirements/ERYE-210/execution-status-current.md)。以下章节保留历史时点。
 
 <!-- ERYE199-CURRENT-SIX-V2-20261116 -->
+
 ## ERYE199六条当前功能v2执行完成（2026-11-16）
 
 生产Ego有头新建专用项目，6条3P/3F：028双语字号、034三个倍率、042片段音量及实际混合声音通过；029混合文字导出、047四类对象导出、048全屏后导出均出现“编辑器执行数据不符合正式 v2 协议，请保留当前工程并核对服务返回。”，未取得可下载MP4，正式文件分支未完成。对应失败原图和局部通过证据已归档；048全屏进出及8.16秒进度保持通过，不等同整例通过。034三次均无补槽，未重发已受理任务；其余无需提示词。
@@ -848,9 +1072,11 @@ ERYE210-047 → [FWXC-579](https://devops.aliyun.com/projex/project/1e401ac99539
 当前有效63条21P/10F/1B/31NA/0NR；仅006 Blocked。新失败029/047/048仅本地，未云效写入；原7失败及原高级能力缺口FWXC-525保持，525不代替本轮新失败提交。用户原021～049暂不自动化授权继续有效，6条仍PLAN，未新增仓库脚本或依赖。其他用例未重跑，原Not Run及更早结果保留历史。
 
 [逐例前置/完整提示词/步骤/原图](cases/requirements/ERYE-199/results-current-six-v2-production-20261116.md) · [当前进度](cases/requirements/ERYE-199/execution-status-current.md) · [本地导出问题](defects/ERYE199-029-047-048-native-export-protocol-production-20261116.md)。
+
 <!-- /ERYE199-CURRENT-SIX-V2-20261116 -->
 
 <!-- ERYE199-064-YUNXIAO-20261116 -->
+
 ## ERYE199-064缺陷已同步云效（2026-11-16）
 
 已通过官方OpenAPI新建[FWXC-577｜媒体→工程报504](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=c8a5ca57b2162f6850176c6ff1)，状态🤔AI提缺陷、负责人牛诗晴、生产环境。上传并嵌入3张本例原图，另附原片/SRT/脱敏摘要，共6附件；正文、字段、图片引用及附件回读核验通过，未去重。
@@ -858,9 +1084,11 @@ ERYE210-047 → [FWXC-579](https://devops.aliyun.com/projex/project/1e401ac99539
 本次仅同步2026-11-13既有失败证据，未重跑。064保持Failed/AUTO；当前63条18P/7F/1B/31NA/6NR不变，7条Failed均已有云效关联。其他需求及既有缺陷未改。
 
 [同步记录](cases/requirements/ERYE-199/defects-064-project-media-504-production-20261116.md) · [当前状态](cases/requirements/ERYE-199/execution-status-current.md)。
+
 <!-- /ERYE199-064-YUNXIAO-20261116 -->
 
 <!-- ERYE210-051-RERUN-20261116 -->
+
 ## ERYE210-051生产Chrome复测通过（2026-11-16）
 
 用户要求重新执行051，恢复登录后使用独立新工程，按原无选区/明确唯一背景音轨前置一次提交。Agent约54秒实际降低6dB，音量1→0.5011872336272722，音频轴可拖拽音量线反馈50%；刷新后仍50%，保存版本1→2。未手动拖动或代执行，运行期间保持Captions，原视频/原声/字幕和目标文件/位置保持。
@@ -868,9 +1096,11 @@ ERYE210-047 → [FWXC-579](https://devops.aliyun.com/projex/project/1e401ac99539
 051最新Passed；当前43条37P/0F/6B/0NA/0NR，014和045～049仍Blocked，其他用例未重跑。11-13旧失败和原截图保留历史，本地缺陷增加本次通过记录；未提交云效或更改云效状态。仓库脚本1 passed，补充刷新核验沿同一结果，无第二次Agent请求。
 
 [完整步骤及本轮原始截图](cases/requirements/ERYE-210/results-051-rerun-prod-20261116.md) · [当前进度](cases/requirements/ERYE-210/execution-status-current.md)。
+
 <!-- /ERYE210-051-RERUN-20261116 -->
 
 <!-- ERYE210-COMPLETION-NINE-20261113 -->
+
 ## ERYE-210三条优化及六条补齐执行完成（2026-11-13）
 
 用户确认优化011/017/019并补齐016/050～054，生产Windows有头Chrome串行零自动重试实跑。**9条8 Passed、1 Failed（051）**；当前43条**36P/1F/6B/0NA/0NR**。默认43个有效脚本入口（37 AUTO、6 BLOCKED门禁），无PLAN；退役11编号仍排除。其他用例和既有云效状态保持。
@@ -880,9 +1110,11 @@ ERYE210-047 → [FWXC-579](https://devops.aliyun.com/projex/project/1e401ac99539
 旧结果卡快捷入口、服务端已受理任务执行失败重试、受限对象批量拒绝、mac/未冻结断点和首次译制默认仍未覆盖；优化通过不算旧分支通过。准备及断言修正日志原样保留，017/052/054沿原场景完成实时核验，没有用历史回放代替当前结果。下文早期38入口、Blocked和旧统计均按对应时点保留。
 
 [九条结果及原始截图](cases/requirements/ERYE-210/results-completion-nine-prod-20261113.md) · [完整前置/输入/步骤](cases/requirements/ERYE-210/case-nine-optimized-supplement-20261113.md) · [当前43条进度](cases/requirements/ERYE-210/execution-status-current.md)。
+
 <!-- /ERYE210-COMPLETION-NINE-20261113 -->
 
 <!-- ERYE210-011-USER-PROJECT-20261113 -->
+
 ## ERYE210-011用户目标语言配音工程补验（2026-11-13）
 
 已改用用户指定项目ad25bc25-b1c6-4105-84b8-1b845b4a4eb5中的新配音会话af0d5043-d30d-4a91-ba15-dea074199400，沿用户原任务执行，未重复提交。英语→简体中文、配音＋双语字幕，约178秒完成；PA版本1→2，PB/Media及完整内容保持1→1。重开PA可见17条中文配音文案、中文字幕及8段生成音频，真实MP4播放/结构抽样通过。
@@ -890,9 +1122,11 @@ ERYE210-047 → [FWXC-579](https://devops.aliyun.com/projex/project/1e401ac99539
 后台隔离与目标语言内容分支Passed；真实结果卡仅提供播放、下载、放大，没有明确直达配音编辑入口，该定位分支未覆盖，011整例仍Blocked。手动选择PA不算结果卡定位通过；当前43条仍28P/0F/9B/0NA/6NR，其他用例和云效不改。011唯一脚本移至erye210-fields.spec.ts，支持原检查点续验，默认仍38入口。
 
 [逐项结果和原始截图](cases/requirements/ERYE-210/results-011-user-project-prod-20261113.md) · [当前进度](cases/requirements/ERYE-210/execution-status-current.md)。
+
 <!-- /ERYE210-011-USER-PROJECT-20261113 -->
 
 <!-- ERYE210-RETIRE-FAILED-11-20261113 -->
+
 ## ERYE-210退役原11条失败用例（2026-11-13）
 
 用户确认退役002/004/005/007/010/013/015/018/020/040/041，保留已通过的021、025～027、029～035 v2原编号，不重复新增。有效用例54→43：28P/0F/9B/0NA/6NR；有效脚本38个（32 AUTO、6 BLOCKED），另5 PLAN。退役编号不复用，并在测试注册前排除。
@@ -900,21 +1134,25 @@ ERYE210-047 → [FWXC-579](https://devops.aliyun.com/projex/project/1e401ac99539
 原失败结果、截图、云效缺陷和回执均保留。当前0 Failed来自范围调整，不表示旧问题已修复；本次没有产品执行或云效写入。以下原54条/49入口及11 Failed统计均属历史时点。
 
 [退役清单与历史](cases/requirements/ERYE-210/retired-failed-cases-20261113.md) · [当前43条进度](cases/requirements/ERYE-210/execution-status-current.md)。
+
 530条用例校验0问题、类型检查、38个有效入口及退役编号0入口验证通过；当前43条/registry一致，11条v2结果、原11条失败和缺陷链接、原始证据哈希均保留。
 
 <!-- /ERYE210-RETIRE-FAILED-11-20261113 -->
 
 <!-- ERYE210-V2-EXECUTION-20261113 -->
+
 ## ERYE-210当前功能11条v2生产Chrome执行（2026-11-13）
 
 本批11 Passed / 0 Failed / 0 Blocked / 0 Not Applicable / 0 Not Run；54条当前28 Passed / 11 Failed / 9 Blocked / 0 Not Applicable / 6 Not Run。021、025～027、029～035新版已实跑，截图及脱敏核验数据归档；原v1历史、其他用例及FWXC-516/518等既有云效关联保持。新项目/独立工程、串行零自动重试，实际失败与脚本/前置错误分开记录；未重复提交受理未知任务。本次没有云效写入或代码推送。
 
 [逐例结果与截图](cases/requirements/ERYE-210/results-021-035-v2-prod-20261113.md) · [当前进度](cases/requirements/ERYE-210/execution-status-current.md)。
+
 原始Playwright报告11 passed/0 unexpected；30 PNG、8 JSON共38个文件哈希核验通过。541条用例校验0问题、类型检查、当前状态/registry/版本/既有缺陷关联、差异空白及报告链接均通过。
 
 <!-- /ERYE210-V2-EXECUTION-20261113 -->
 
 <!-- ERYE210-CURRENT-FEATURES-V2-20261113 -->
+
 ## ERYE-210阻塞用例按现有功能优化（2026-11-13，未执行）
 
 021、025～027、029～035共11条改为v2，明确前置、完整输入、步骤及预期，并同步脚本；新定义Not Run，旧Blocked/截图归档。045～049缺真实旧入口/缓存/回退环境，继续Blocked；当前页面导航不能替代迁移验收。原跨账号、草稿冲突、跨词/无词级/双语配音风险单列保留，未声称新版覆盖。
@@ -922,11 +1160,13 @@ ERYE210-047 → [FWXC-579](https://devops.aliyun.com/projex/project/1e401ac99539
 54条当前17P/11F/9B/0NA/17NR；49个入口43 AUTO、6 BLOCKED门禁，另5 PLAN。040/041仍Failed、FWXC-516/518等回执保持。此次只改定义/脚本/进度，未跑生产任务、未改云效。
 
 [逐条原因和v2用例](cases/requirements/ERYE-210/case-021-035-v2-current-features-20261113.md) · [当前进度](cases/requirements/ERYE-210/execution-status-current.md)。
+
 类型检查、541条用例一致性（0问题）、49条总入口/11条v2入口发现、状态及云效关联一致性、差异空白和报告链接检查通过。未执行生产业务。
 
 <!-- /ERYE210-CURRENT-FEATURES-V2-20261113 -->
 
 <!-- ERYE210-040-041-CLOUD-20261113 -->
+
 ## ERYE210-040/041缺陷已同步云效（2026-11-13）
 
 040 → [FWXC-516](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=f319c777b70fbfb7010c5a15ad)，独立音频删除连带裁视频/原声；041 → [FWXC-518](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=775dbf83cad7c40e3d8432d74e)，Media聊天/工程空素材区缺搜索入口。通过官方OpenAPI按“不去重”分别新建，状态🤔AI提缺陷，负责人牛诗晴，生产环境；4张截图已上传并嵌入，8附件与正文/字段回读通过。
@@ -934,9 +1174,11 @@ ERYE210-047 → [FWXC-579](https://devops.aliyun.com/projex/project/1e401ac99539
 041正文限定空列表场景，有素材搜索与授权边界仍待回归。040/041保持Failed，54条当前17P/11F/20B/0NA/6NR；其他结果及历史缺陷回执保持。
 
 [同步详情](cases/requirements/ERYE-210/defects-040-041-production-20261113.md) · [当前进度](cases/requirements/ERYE-210/execution-status-current.md)。
+
 <!-- /ERYE210-040-041-CLOUD-20261113 -->
 
 <!-- ERYE210-021-049-20261113 -->
+
 ## ERYE210-021～049生产Chrome执行完成（2026-11-13）
 
 本批29条：**11 Passed / 2 Failed / 16 Blocked / 0 Not Applicable / 0 Not Run**。54条当前：**17 Passed / 11 Failed / 20 Blocked / 0 Not Applicable / 6 Not Run**；016 v2及050～054仍Not Run，001～020既有结果和云效回执保留。实际页面分支与11条前置门禁分列，局部通过不算整例通过。
@@ -944,126 +1186,159 @@ ERYE210-047 → [FWXC-579](https://devops.aliyun.com/projex/project/1e401ac99539
 新增021～049脚本，当前49个入口（37 AUTO、12 BLOCKED门禁），其余5条PLAN。脚本/准备错误保留历史；037/039沿原已完成场景复核，无重复生成。失败截图与SHA256清单、步骤及结果已归档；没有云效写入或代码推送。
 
 [本轮报告](cases/requirements/ERYE-210/results-021-049-prod-20261113.md) · [当前逐例进度](cases/requirements/ERYE-210/execution-status-current.md)。
+
 类型检查、541条用例一致性（0问题）、49条入口发现及相关差异空白检查均通过；51个归档文件哈希和相对链接有效。
 
 <!-- /ERYE210-021-049-20261113 -->
 
 <!-- ERYE210-019-AUDIO-DELETE-CLOUD-20261113 -->
+
 ## 019附带独立音频删除异常已同步云效（2026-11-13）
 
 [FWXC-513](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=13b2ef77469fde31d9ca46f97a)：仅删除14秒起独立背景音频，原视频/原声同范围也被裁切，20秒缩短为18.61秒。官方OpenAPI直接新建，不做历史去重；前置三条、详细步骤/实际/预期齐全，1张真实截图上传并嵌入，原片、同一段WAV、准备字幕及JSON共5附件，正文/字段/附件及图片引用回读通过。
 
 019主用例仍Blocked，混合删除未执行；本条仅记录独立删除附带异常，不改变54条6P/9F/4B/0NA/35NR。其他缺陷回执保持。[同步详情](cases/requirements/ERYE-210/defect-independent-audio-delete-production-20261113.md) · [当前进度](cases/requirements/ERYE-210/execution-status-current.md)。
+
 <!-- /ERYE210-019-AUDIO-DELETE-CLOUD-20261113 -->
 
 <!-- ERYE210-019-V2-EXEC-20261113 -->
+
 ## ERYE210-019 v2已执行，冲突前置未成立（2026-11-13）
 
 生产有头Chrome，新工程实跑。22秒起A1独立删除对照通过；删除前核验S1/D1引用一致，但单删S1未出现关联拒绝，S1消失、配音仍ready且文稿引用随后独立。没有真实受限对象，019 v2记Blocked，未新建M或执行混合删除，不判Passed/产品关联保护缺陷。另在14秒A1对照观察到原视频/原声被裁同范围，截图及范围核验单列保留，已同步FWXC-513，1截图/5附件回读通过。
 
 准备脚本的类型值/重复文件绑定问题已修正，原始尝试日志保留；没有伪造关联/锁定、没有主动重发生成。当前54条6P/9F/4B/0NA/35NR，016 v2仍Not Run，其余结果及FWXC-506/507等回执保持。[本轮报告](cases/requirements/ERYE-210/results-019-v2-prod-20261113.md) · [当前进度](cases/requirements/ERYE-210/execution-status-current.md)。以下定义更新时Not Run及旧计数保留历史。
+
 <!-- /ERYE210-019-V2-EXEC-20261113 -->
 
 <!-- ERYE210-019-V2-LINKED-DELETE-20261113 -->
+
 ## ERYE210-019替换关联字幕混合删除场景（2026-11-13）
 
 用户确认采用019 v2：先用独立副本确认A1单删合法、S1因配音D1关联单删被拒绝，再用第三个新工程同时选S1/A1按一次Delete，核对整体拒绝、S1/D1/A1及刷新结果均保留。单删S1没有真实限制时记冲突前置未成立，不强制套用拒绝预期，不仅因缺锁轨入口判不适用。完整前置、步骤、逐步预期及脚本已更新，未执行，Not Run。
 
 旧v1 Not Applicable及原证据保留历史，其入口探测范围不足，不能排除关联冲突。016/019 v2均待执行；54条当前6P/9F/3B/0NA/36NR，其余结果及FWXC-506/507等回执保持。[019 v2完整说明](cases/requirements/ERYE-210/case-019-v2-linked-delete-20261113.md) · [当前进度](cases/requirements/ERYE-210/execution-status-current.md)。以下旧批次计数保留历史。
+
 <!-- /ERYE210-019-V2-LINKED-DELETE-20261113 -->
 
 <!-- ERYE210-016-V2-WINDOWS-20261113 -->
+
 ## ERYE210-016按Windows Chrome优化（2026-11-13）
 
 016 v2验证图片水印“未上传时限制→上传PNG后恢复→120px/60%切页重开保留”，已写明前置、测试图、完整步骤与逐步预期，并替换旧门禁脚本。仅修改、不执行，新定义AUTO/Not Run；不依赖macOS或真实未发布样本。旧v1 Blocked及原始报告/证据保留历史；原发布状态和端侧支持风险仍待真实样本，不宣称已覆盖。
 
 当前54条6P/9F/3B/1NA/35NR；20个脚本入口（19 AUTO、014仅前置门禁）。其他执行结果及FWXC-506/507等缺陷回执保持。[016 v2完整说明](cases/requirements/ERYE-210/case-016-v2-windows-20261113.md) · [当前进度](cases/requirements/ERYE-210/execution-status-current.md)。以下旧批次计数保留历史。
+
 <!-- /ERYE210-016-V2-WINDOWS-20261113 -->
 
 <!-- ERYE210-018-020-CLOUD-20261113 -->
+
 ## ERYE210-018/020缺陷已同步云效（2026-11-13）
 
 - ERYE210-018 → [FWXC-506](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=df279e880064725c26669adc36)：配音期间独立编辑水印后，原配音任务没有可应用结果；优先级高、严重程度2-严重。
+
 - ERYE210-020 → [FWXC-507](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=4861ae7970e41e1293c07e3612)：配音文案撤销未恢复原稿，刷新重开仍显示新稿；优先级中、严重程度3-一般。
 
 通过官方OpenAPI直接新建，不做历史去重。前置各三条，详细复现、输入值和实际/预期已填写；6张真实截图上传并嵌入，原片、回归准备文稿及核验JSON合计12附件，正文、字段、附件ID/名称/字节数和图片引用回读通过。018原因待确认，不推断内部锁或水印修改因果；020只报告撤销未恢复，不将切页保留记为失败。两例保持Failed，当前累计6P/9F/4B/1NA/34NR。[同步详情](cases/requirements/ERYE-210/defects-018-020-production-20261113.md) · [当前进度](cases/requirements/ERYE-210/execution-status-current.md)。
+
 <!-- /ERYE210-018-020-CLOUD-20261113 -->
 
 <!-- ERYE210-016-020-PROD-20261113 -->
+
 ## ERYE210-016～020生产Chrome执行（2026-11-13）
 
 本轮2 Failed / 2 Blocked / 1 Not Applicable。018真实配音期间独立水印保存且保留，但原任务报“当前任务没有可应用结果”、没有两句音频，Failed；020全新稳定基线复核仍撤销不恢复原稿，Failed，切页和重开保留新稿通过。016缺mac/发布状态对照、017未建立真实失败前置，Blocked；019当前Chrome无受限轨道/关联同步冲突入口，按用例约定N/A，不宣称批次原子性通过。
 
 54条当前6P/9F/4B/1NA/34NR。20个脚本入口（18 AUTO、014/016仅BLOCKED门禁），失败截图及前置/适用性记录已归档。没有重提018；020仅在修正准备后新建目标复核；018/020已同步FWXC-506/FWXC-507，6截图12附件回读通过；FWXC-492/493等旧回执保留。[详细报告](cases/requirements/ERYE-210/results-016-020-prod-20261113.md) · [当前进度](cases/requirements/ERYE-210/execution-status-current.md)。以下旧批次统计为历史记录。
+
 <!-- /ERYE210-016-020-PROD-20261113 -->
 
 <!-- ERYE210-013-015-CLOUD-20261113 -->
+
 ## ERYE210-013/015缺陷已同步云效（2026-11-13）
 
 - ERYE210-013 → [FWXC-492](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=0c412f96615825b3473edd810a)：纯音频无画面工程仍可保存文字水印；优先级中、严重程度3-一般。
+
 - ERYE210-015 → [FWXC-493](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=e5fffc8428963d66f61e42d154)：未选片段时分割按钮禁用但缺少原因提示；优先级低、严重程度4-轻微。
 
 通过官方OpenAPI直接新建，不做历史去重。前置各三条，详细复现步骤和边界已填写；4张真实截图已上传并嵌入，连同JSON/原片/字幕共8附件，正文、字段、附件ID/名称/字节数及图片引用回读通过。状态均为🤔AI提缺陷，负责人牛诗晴，重构10-29、生产环境。两例测试结果保持Failed，当前累计6P/7F/2B/39NR。[同步详情](cases/requirements/ERYE-210/defects-013-015-production-20261113.md) · [当前进度](cases/requirements/ERYE-210/execution-status-current.md)。
+
 <!-- /ERYE210-013-015-CLOUD-20261113 -->
 
 <!-- ERYE210-011-015-PROD-20261113 -->
+
 ## ERYE210-011～015生产Chrome执行（2026-11-13）
 
 本轮1 Passed / 2 Failed / 2 Blocked。011后台配音完成不抢PB且不串写通过，但未建立会话结果卡，定位分支Blocked；012空态导航不生成通过；013纯音频可实际保存文字水印Failed；014缺真实只读身份/授权样本Blocked；015无选区缺原因提示Failed，实际分割及撤销通过。
 
 当前54条6P/7F/2B/39NR。15个脚本入口已接入（14 AUTO、014仅BLOCKED前置门禁），失败截图与分支证据已归档；001～010及既有云效缺陷保留；013/015已同步FWXC-492/493，4截图8附件回读通过。[详细报告](cases/requirements/ERYE-210/results-011-015-prod-20261113.md) · [当前进度](cases/requirements/ERYE-210/execution-status-current.md)。以下旧批次统计为历史记录。
+
 <!-- /ERYE210-011-015-PROD-20261113 -->
 
 <!-- ERYE210-007-010-CLOUD-20261113 -->
+
 ## ERYE210-007/010缺陷已同步云效（2026-11-13）
 
 007→[FWXC-488](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=015794cee8eba6c88c1078ec6b)，图片水印重开变文字、刷新变字幕；010→[FWXC-489](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=8f1fd31451866906c2a5208cd2)，PB刷新由Media变Captions。通过官方OpenAPI直接新建2条，不查历史重复；前置各三条，6张原图上传并嵌入，原片/SRT/脱敏数据等共12附件，正文、字段、附件ID/名称/字节数和图片引用回读通过。
 
 两例保持Failed，008 v2 Passed及其余结果保留。同步工具已适配上传name回执，并从附件列表核验fileName/ID/字节数；原007检查点续接完成，没有重复新建或重传首图，21项离线检查通过。[缺陷与回执明细](cases/requirements/ERYE-210/defects-007-010-production-20261113.md) · [当前进度](cases/requirements/ERYE-210/execution-status-current.md)。
+
 <!-- /ERYE210-007-010-CLOUD-20261113 -->
 
 <!-- ERYE210-007-010-RERUN-PROD-20261113 -->
+
 ## ERYE210-007/010生产复测（2026-11-13）
 
 007：Failed，Watermark/Image收起重开变Text、刷新重开变Captions；010：Failed，PA/PB页内分别恢复Captions/Media，但同一PB刷新后变Captions。等待页面就绪与20秒恢复轮询后仍复现；新会话及独立工程，保存内容和版本1→1保持；真实失败截图已归档。
 
 仅007/010本轮重跑，008 v2 Passed及其他结果保留。旧voice迁移、U2账号/D2设备缺前置，未执行。当前54条：5 Passed / 5 Failed / 0 Blocked / 44 Not Run。本轮没有Agent生成任务、云效写入或推送。[本轮结果与截图](cases/requirements/ERYE-210/results-007-010-rerun-prod-20261113.md) · [当前逐例进度](cases/requirements/ERYE-210/execution-status-current.md)。
+
 <!-- /ERYE210-007-010-RERUN-PROD-20261113 -->
 
 <!-- ERYE210-008-V2-PROD-20261113 -->
+
 ## ERYE210-008 v2生产复测（2026-11-13）
 
 仅008重跑，Passed。仓库脚本在有头Chrome、新建项目及独立会话/工程核验五模块收起/展开、收起后切换正确面板；五入口/工程标题/预览保留；原8条字幕及完整保存内容一致，版本1→1。首次字幕异步/隐藏文本比较和旧CSS定位问题修正后，在新工程完成；原始脚本失败日志及截图保留，不算产品缺陷或自动重试。
 
 当前54条为5 Passed / 5 Failed / 0 Blocked / 44 Not Run。008旧v1失效链接Blocked保留历史，006/007/009/010本轮未重跑。没有Agent生成任务、云效写入或推送。[本轮结果与截图](cases/requirements/ERYE-210/results-008-v2-prod-20261113-04.md) · [当前逐例进度](cases/requirements/ERYE-210/execution-status-current.md)。
+
 <!-- /ERYE210-008-V2-PROD-20261113 -->
 
 <!-- ERYE210-006-010-PROD-20261113 -->
+
 ## ERYE-210 006～010生产结果及008新版（2026-11-13）
 
 Chrome生产环境原批次2 Passed（006/009）、2 Failed（007/010）、1 Blocked（008旧定义无失效样本，用户确认缺口）。007：Image收起重开变Text、刷新变Captions；010：页内双工程记忆正常，PB刷新由Media变Captions；旧voice和跨账号/设备分支未覆盖。失败截图已保存，本批未新同步云效。
 
 008已替换为“功能面板收起/展开及收起后切换模块”v2，本轮生产Chrome Passed；历史Blocked不继承到新版。当前54条为5 Passed / 5 Failed / 0 Blocked / 44 Not Run。001～010已接入有头Chrome自动化，串行零重试；脚本接入不抬高实际通过数；001/006额外仓库脚本验证已通过，其他条目未因此重跑。[当前逐例进度](cases/requirements/ERYE-210/execution-status-current.md) · [结果与截图](cases/requirements/ERYE-210/results-006-010-prod-20261113.md) · [运行方法和覆盖边界](cases/requirements/ERYE-210/automation.md)。
+
 <!-- /ERYE210-006-010-PROD-20261113 -->
 
 <!-- ERYE199-002-YUNXIAO-20261113 -->
+
 ## 2026-11-13 ERYE199-002缺陷已提交云效
 
 [FWXC-479](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=9ba270e32cb1770640a69d088f)，状态🤔AI提缺陷，生产环境、中优先级、3-一般。通过官方OpenAPI直接新建1条，不去重，不修改其他工作项；2张原始失败截图上传并嵌入，另附原片及脱敏切点JSON，共4附件，正文/字段/附件ID、名称、字节数和图片引用回读通过。前置操作、完整准备提示词和页面分割/刷新复现步骤已写全；1.000秒未对齐30000/1001帧网格为实际缺陷，不报存储编码差异、未证实的导出丢帧或累计漂移。用例002保持Failed，001新版保持Not Run，本次未重跑或推送。 [本地缺陷](defects/ERYE199-002-frame-align-production-20261113.md)。
+
 <!-- /ERYE199-002-YUNXIAO-20261113 -->
 
 <!-- ERYE210-001-005-PROD-20261113 -->
+
 ## 2026-11-13 ERYE-210 001～005生产测试
 
 Completed；2 Passed、3 Failed；该批结束时49条未执行；当前累计见最新进度。Chrome生产环境，新建专用项目，按页面业务验收。未通过：002：首次导入进入字幕而非Media，另见创建保存500；004：配音结果缺少直接定位Voiceover的编辑入口；005：首次进入Scripts正常；从Media点审阅剪辑仍停Media。005仅分析审核，未应用删除，原run按本例范围保留waiting_for_confirmation。云效已新建[FWXC-482](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=b484370e7d2723d8befafd0441)、[FWXC-483](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=bc663b74e4bf60d0019f5c04e3)、[FWXC-484](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=f97b390bf7704588fed0bfa706)；不做历史去重，7张原图嵌入、16附件及正文回读通过，前置各三条。未重跑业务或推送。 [逐例进度](cases/requirements/ERYE-210/execution-status-20261113.md) · [结果与截图](cases/requirements/ERYE-210/results-001-005-prod-20261113.md)。
+
 <!-- /ERYE210-001-005-PROD-20261113 -->
 
 <!-- ERYE199-001-005-20261113 -->
+
 ## 2026-11-13 ERYE-199 优化版生产复测完成
 
 001/003/005版本2在新项目e649fba1-f3c4-4f82-9a6c-1ca6cbbb32e4及独立新工程完成生产复测，3 Passed；当前001～005为4 Passed、1 Failed，002/FWXC-479未重跑且不变，004沿用旧Passed，其余63条不计本轮。001四类对象与原声采样正确、刷新完整状态不变；003五处呈现帧及刷新与独立VFR源PTS对应，连续93帧时间递增，原片SHA一致；005页面手柄裁头2秒，片段8秒、时间线起点2秒，撤销/重做/刷新保持源映射，原声采样660Hz对应源2～4秒。首次快速按键寻帧存在一帧采样差，微调后的复核帧正确，原记录保留；不声称亚帧精度。图片25%缩放的旧像素换算已更正为当前适配尺寸约90px，并明确图片在视频层上方。
 
 原版Blocked/截图及Graphic、PR tick、关键帧缺口仍保留，不判旧范围已实现。按用户最新明确要求，后续不使用computer-use；目标页面操作用ego-browser。此次无云效写入、产品代码/默认自动化变更或推送。云效前置2～3条精简规则继续沿用。[本轮结果及截图](cases/requirements/ERYE-199/results-v2-production-001-003-005-20261113.md) · [当前状态](cases/requirements/ERYE-199/execution-status-current.md)。
+
 <!-- /ERYE199-001-005-20261113 -->
 
 用户确认执行全部适用正式用例，并确认无第二测试账号/M2授权客户端/macOS Safari等环境。已在预发新建专用项目b5895bb2-a050-4551-8072-fe6d6e2dbc3b，Ego TaskSpace 12（erye196-rerun-20261111）。本轮已实际执行15条：3 Passed（001/009/015）、12 Failed（003/005/006/007/008/010/011/013/014/017/018/020）；002/004沿用用户确认Not Applicable，19条缺环境Blocked，98条尚未执行，不计通过。015超范围21秒请求先拦截，按负向意图填“取消、不修改”后同一run结束，刷新完整状态/版本1及撤销按钮保持。003跨标签未主动更新，手动刷新可恢复；其余多为原编辑目标未完成。014首次夹具时间不匹配先修正源SRT/绑定时间，正常加载后才提交业务，不把准备失败当产品失败。
@@ -1109,22 +1384,27 @@ Ego预发新项目643dc5a7-5451-4737-8003-5cb3f4b07fa6、新会话9b69046e-557a-
 新建项目`FWXC-356复测-20261111`（项目ID `d570e918-3fc9-4a44-9be7-b44c4e10d257`、会话`c013949c-3f78-4d1d-85dd-11bad05a0f80`）后，使用新项目内的`英文30S.mp4`生成可编辑字幕并进入编辑器。首条字幕原为0.08～3.20秒，按FWXC-356原步骤将结束点左拖约0.5秒，实际保存为0.08～2.70秒；页面无`Manual layout does not cover parent`。刷新、重新打开编辑器后仍为0.08～2.70秒，错误提示为空，本轮Passed。证据与哈希见[复测报告](cases/requirements/ERYE-196/results-FWXC-356-rerun-20261111.md)。本轮不修改云效缺陷状态，不把历史项目或历史Failed改写为本轮结果。
 
 <!-- ERYE199-AUTOMATION-001-010-20261113 -->
+
 ## 2026-11-13 ERYE-199 仓库脚本接入与生产执行
 
 001～010均有仓库内逐例步骤、断言和截图输出；006完整蒙版/锚点坐标受前置能力阻塞。统一命令`npm run test:editor:199 -- --base-url https://app.cinlink.ai --cases 001-010`。本轮最终5 Passed、4 Failed、1 Blocked，其余58条未计本轮。001～005已接入并执行验证；原版/v2历史和FWXC-479保留。
 
 使用Ego Lite有头、串行零重试；新建测试项目和独立工程；未使用computer-use。准备/采样脚本问题修正后定向验证，不计作产品缺陷。未写云效、未推送。[完整报告和截图](cases/requirements/ERYE-199/results-automation-001-010-production-20261113.md) · [脚本说明](cases/requirements/ERYE-199/automation.md)。
+
 <!-- /ERYE199-AUTOMATION-001-010-20261113 -->
 
 <!-- ERYE199-CONFIRMED-YUNXIAO-20261113 -->
+
 ## 2026-11-13 ERYE-199 确定失败缺陷同步完成
 
 本轮确定失败的007/008/010已提交云效：007→[FWXC-485](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=3fbd5d5e667e7484e372ef0f6e)；008→[FWXC-486](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=1f7044b8c2c88b7d275ef4f643)；010→[FWXC-487](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=610e1b8f4457eb703db0293ab1)。三条均为“🤔AI提缺陷”，7张截图上传并嵌入、15个附件回读核验通过。002沿用FWXC-479，当前“待确认”、负责人余航，只读核验未改动。006仍为前置Blocked，不提交；业务执行状态5 Passed/4 Failed/1 Blocked保持。
 
 正文包含精简前置、完整页面复现步骤、无对话提示词说明、实际/预期及验证边界。通过官方OpenAPI提交，未使用浏览器或computer-use；负责人牛诗晴、生产环境标签。详见[本轮同步映射](cases/requirements/ERYE-199/defect-sync-20261113.json)。
+
 <!-- /ERYE199-CONFIRMED-YUNXIAO-20261113 -->
 
 <!-- ERYE199-011-015-20261113 -->
+
 ## 2026-11-13 ERYE-199 011～015生产执行
 
 本轮0 Passed、1 Failed、4 Blocked。012普通移动留空隙，但普通Delete删除A后B由7秒自动移至2秒；独立波纹删除不支持。011同步锁、013源绑定字幕、014轨道编辑锁、015solo前置/能力缺口阻塞；015隐藏/静音开关保存恢复及不删内容部分已核对，未完成solo导出隔离。
@@ -1132,9 +1412,11 @@ Ego预发新项目643dc5a7-5451-4737-8003-5cb3f4b07fa6、新会话9b69046e-557a-
 011～015已接入仓库`tools/editor/erye199/cases-011-015.mjs`；命令`npm run test:editor:199 -- --base-url https://app.cinlink.ai --cases 011-015`。Ego Lite有头、同一TaskSpace4、专用新项目和独立工程、串行零重试；无补槽表单，无computer-use、云效写入或推送。修正基线空引用字段后定向执行，未把准备错误当产品缺陷。7项离线校验通过。
 
 001～015当前5 Passed、5 Failed、5 Blocked，其余53条未计本轮；前10条及FWXC-479/485/486/487关联保留。[本轮报告与截图](cases/requirements/ERYE-199/results-011-015-production-20261113.md) · [当前状态](cases/requirements/ERYE-199/execution-status-current.md)。
+
 <!-- /ERYE199-011-015-20261113 -->
 
 <!-- ERYE199-CURRENT-VERSION-SCOPE-20261113 -->
+
 ## 2026-11-13 ERYE-199 本版本范围调整
 
 用户确认011/013/014/015相关功能本版本不做，当前Not Applicable（本版本不适用、后续再测），不计本轮Blocked或缺陷；原需求、原探测脚本和历史Blocked/截图保留，015历史隐藏/静音局部观察不计整例通过。012继续适用，本轮在生产新建项目和独立工程复测，普通Delete删除A后B仍从7秒自动移到2秒，保留Failed；未提交云效。006及其他未点名用例不扩大排除。
@@ -1142,17 +1424,21 @@ Ego预发新项目643dc5a7-5451-4737-8003-5cb3f4b07fa6、新会话9b69046e-557a-
 范围控制已写入`tools/editor/erye199/release-scope.mjs`并接统一运行器；`--cases 011-015`实际只跑012，4条延期输出Not Applicable且executed=false。9项离线校验通过，包含只选延期用例不打开浏览器/不创建工程验证。本轮Ego Lite有头TaskSpace5、串行零重试，无补槽或computer-use，不重复已受理任务。
 
 001～015当前5 Passed、5 Failed、1 Blocked、4 Not Applicable，其余53条未计本轮。[本版本范围及012复测截图](cases/requirements/ERYE-199/results-version-scope-012-rerun-production-20261113.md) · [当前状态](cases/requirements/ERYE-199/execution-status-current.md)。
+
 <!-- /ERYE199-CURRENT-VERSION-SCOPE-20261113 -->
 
 <!-- ERYE199-012-YUNXIAO-20261113 -->
+
 ## 2026-11-13 ERYE-199 012缺陷同步完成
 
 012已提交云效[FWXC-491](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=759a901c1536c53599d1fd4e74)：普通删除前段后，后段自动前移5秒，未保留时间线空隙。状态“🤔AI提缺陷”、负责人牛诗晴、生产环境；2张截图上传并嵌入，原片和脱敏JSON共4附件回读核验通过。012保留Failed；011/013/014/015继续为本版本Not Applicable，未提交。
 
 仅使用官方OpenAPI，无浏览器或computer-use；未查重、不更改旧缺陷，无代码推送。正文保留2～3条精简前置、详细页面步骤、补充验证完整提示词和验证边界。详见[本地缺陷记录](defects/ERYE199-012-normal-delete-gap-production-20261113.md)。
+
 <!-- /ERYE199-012-YUNXIAO-20261113 -->
 
 <!-- ERYE199-015-020-20261113 -->
+
 ## 2026-11-13 ERYE-199 015～020生产执行
 
 015按用户既定本版本范围保持Not Applicable、未执行。016真实子序列创建不支持，017/018引用同批前置缺口记录依赖Blocked，未构造共享实例、越界、循环或深度>8对象。019基础位置(400,200)、等比缩放60%、旋转15度、不透明度50%、背景片段未串改及刷新子步骤通过；锚点/非等比/视频翻转/四边裁剪/混合模式不支持，整例Blocked。020真实关键帧不支持，插值/路径/缓动未执行。新范围合计5 Blocked、1 Not Applicable，没有整例Passed。
@@ -1160,73 +1446,91 @@ Ego预发新项目643dc5a7-5451-4737-8003-5cb3f4b07fa6、新会话9b69046e-557a-
 016～020接入`tools/editor/erye199/cases-016-020.mjs`；命令`npm run test:editor:199 -- --base-url https://app.cinlink.ai --cases 015-020`。生产新专用项目与独立工程、Ego Lite有头TaskSpace6；无补槽表单、computer-use、云效写入或推送。019连续提交终态误归属已修正为按当前完整提示词及新run匹配，并回读原run补核，未重复提交；误观察保留历史，不计产品缺陷。11项离线校验通过。
 
 001～020当前5 Passed、5 Failed、6 Blocked、4 Not Applicable，其余48条未计本轮；原4条版本排除及FWXC-479/485/486/487/491保持。[本轮报告和截图](cases/requirements/ERYE-199/results-015-020-production-20261113.md) · [当前状态](cases/requirements/ERYE-199/execution-status-current.md)。
+
 <!-- /ERYE199-015-020-20261113 -->
 
 <!-- ERYE199-015-V2-20261113 -->
+
 ## 2026-11-13 ERYE-199 015优化版v2通过
 
 用户指出时间轨前方小图标可隐藏画面，并要求015只验已实现部分。015当前仅核验视频隐藏/显示、原声静音/启用、内容不删除及两种状态刷新保持；移除solo和导出隔离步骤，恢复适用。已用生产新工程、Ego Lite有头TaskSpace7真实点击图标完成v2实跑Passed，保存版本1→2→3→4→5；恢复后完整内容与基线一致。无Agent/run、补槽、computer-use或云效写入。
 
 015旧版完整范围Blocked/Not Applicable及历史证据保留，不计为旧版solo能力通过。当前版本仅排除011/013/014，不扩大其他用例排除。11项离线校验通过；统一命令`npm run test:editor:199 -- --base-url https://app.cinlink.ai --cases 015`。001～020当前6 Passed、5 Failed、6 Blocked、3 Not Applicable，其余48条未计本轮；5个云效关联不改。[015新版步骤与截图](cases/requirements/ERYE-199/results-015-v2-visibility-production-20261113.md) · [当前状态](cases/requirements/ERYE-199/execution-status-current.md)。
+
 <!-- /ERYE199-015-V2-20261113 -->
 
 <!-- ERYE199-SKIP-016-018-20261113 -->
+
 ## 2026-11-13 ERYE-199 016～018暂跳过
 
 用户2026-11-13要求：016～018暂不支持，当前先跳过，功能实现后再测；不计通过或当前阻塞，原需求和历史Blocked/截图保留。
 
 范围控制已同步跳过016/017/018，保留原探测脚本，输出Not Applicable且executed=false；当前共排除011/013/014/016/017/018，不扩到006/019/020。015 v2 Passed及5个云效关联不变。001～020当前6 Passed、5 Failed、3 Blocked、6 Not Applicable，其余48条未计本轮。本次无页面执行、Agent提交、云效写入或推送。[范围说明](cases/requirements/ERYE-199/scope-skip-016-018-20261113.md) · [当前状态](cases/requirements/ERYE-199/execution-status-current.md)。
+
 <!-- /ERYE199-SKIP-016-018-20261113 -->
 
 <!-- ERYE199-019-V2-20261113 -->
+
 ## 2026-11-13 ERYE-199 019优化版v2通过
 
 019已按用户要求优化阻塞部分并重新执行，仅保留已实现的位置(400,200)、等比缩放60%、旋转15度、不透明度50%及刷新保持、前景原片/背景/两条原声不串改。移除锚点、非等比、视频翻转、四边裁剪和混合模式探测；关键帧属020。生产新项目/会话/工程、Ego Lite有头TaskSpace8一次完整请求实跑Passed，run `run_v2_ace64eb4364f429081e6162beab1ee33` done，版本1→2；页面组合画面已查看，5张原图与核验JSON及SHA256已归档。旧版Blocked/局部通过保留历史，不视为移除能力已实现。
 
 已更新用例、脚本、registry、当前状态和配置说明；11项离线检查通过。001～020当前7 Passed、5 Failed、2 Blocked、6 Not Applicable；其余48条未计本轮，006/020仍Blocked，6条延期Not Applicable及5条既有云效关联保持。本次无computer-use、云效写入或推送。[019前置、完整提示词、实跑结果和截图](cases/requirements/ERYE-199/results-019-v2-static-transform-production-20261113.md) · [当前状态](cases/requirements/ERYE-199/execution-status-current.md)。
+
 <!-- /ERYE199-019-V2-20261113 -->
 
 <!-- ERYE199-UNIMPLEMENTED-YUNXIAO-20261113 -->
+
 ## 2026-11-13 ERYE-199 016/017/018/020功能未实现已同步
 
 按用户明确要求，通过官方OpenAPI分别新建：016→FWXC-509（真实子序列创建）、017→FWXC-510（共享引用/独立副本前置）、018→FWXC-511（父子范围/嵌套校验前置）、020→FWXC-512（可编辑属性关键帧）。标题均含“功能未实现”，不查历史重复。每条九段正文含精简前置、完整提示词及复现步骤；6张原始截图已上传嵌入，17附件和正文/字段回读验证通过。状态🤔AI提缺陷，负责人牛诗晴，优先级高、2-严重、重构10-29、生产环境。
 
 017/018仅复用016前置失败截图，明确来源；共享/副本、范围/循环/深度目标步骤未执行，未来回归提示词标注未发送。本次不重跑产品、不重发原任务。020同步为本轮Not Applicable并在运行器跳过，原Blocked保留历史；当前7条排除，015/019 v2 Passed、006仍Blocked，原5个云效关联保留，累计9个云效关联。001～020当前7 Passed、5 Failed、1 Blocked、7 Not Applicable，其余48条未计本轮。11项离线检查通过；无computer-use或推送。[本次云效、截图和范围](cases/requirements/ERYE-199/defects-unimplemented-016-018-020-production-20261113.md) · [当前状态](cases/requirements/ERYE-199/execution-status-current.md)。
+
 <!-- /ERYE199-UNIMPLEMENTED-YUNXIAO-20261113 -->
 
 <!-- ERYE199-MANUAL-021-049-20261113 -->
+
 ## 2026-11-13 ERYE-199 021～049页面执行（不含删除040）
 
 用户要求021～050执行且暂不接入自动化，随后明确删除040/050；两条已移除有效用例和registry，原条目归档不复用。当前有效66条，本轮剩余28条；阶段Completed，2 Passed、1 Failed、1 Blocked、24 Not Applicable。使用生产新项目、Ego Lite有头TaskSpace9，不使用computer-use、不提交云效或推送。依赖项只记录本轮源前置证据、未执行目标明确说明，局部通过不替代整例通过。自动化标记全部保留PLAN，脚本为空。
 
 [本轮详细步骤、提示词和截图](cases/requirements/ERYE-199/results-021-049-manual-production-20261113.md) · [当前状态](cases/requirements/ERYE-199/execution-status-current.md)。001～020原实测和9个云效关联保持。
+
 <!-- /ERYE199-MANUAL-021-049-20261113 -->
 
 <!-- ERYE199-030-YUNXIAO-20261113 -->
+
 ## 2026-11-13 ERYE199-030失败已同步云效
 
 通过官方OpenAPI直接新建[FWXC-517](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=a8dc2ee87914e60ad64d64254c)：组合请求导出SRT及样式字幕时整体失败，报Unknown or missing editor fields。正文含3条精简前置、完整失败提示词/单独SRT补充指令、详细复现步骤及边界；3张原始截图上传嵌入，7附件与正文/字段回读验证通过。状态🤔AI提缺陷，负责人牛诗晴，优先级高、2-严重、重构10-29、生产环境。
 
 单独SRT导出成功、ASS/SSA不支持均明确保留，未将未实现格式本身当作故障；030保持Failed、自动化PLAN，未重跑、重发或推送。本轮28条仍2 Passed、1 Failed、1 Blocked、24 Not Applicable，040/050保持删除。当前关联云效共10条（原9条+本次030），其余结果不变。[同步记录与完整缺陷](cases/requirements/ERYE-199/defects-030-combined-subtitle-export-production-20261113.md) · [当前状态](cases/requirements/ERYE-199/execution-status-current.md)。
+
 <!-- /ERYE199-030-YUNXIAO-20261113 -->
 
 <!-- ERYE199-049-V2-20261113 -->
+
 ## 2026-11-13 ERYE199-049按当前发送/停止交互修订
 
 用户明确当前没有独立重试功能，运行中再次点击发送就是停止。049 v2改为从会话发送导出请求→运行中点击同一入口停止→确认停止后新提交→完成后再独立提交并检查产物不覆盖；不把运行中停止点击当作第二次提交，不把停止后新任务称作失败重试。保留对真实任务状态/后续产物的核验，不能将会话停止直接当作已证实渲染子任务停止。
 
 新版Not Run、待复测，原Blocked和截图/产物保留历史；本次只改定义与进度，没有浏览器执行、云效写入或脚本接入。当前本批2 Passed、1 Failed、24 Not Applicable、1 Not Run，其他实测不变；030及FWXC-517、10个云效关联保持。[049 v2完整前置、提示词、步骤和预期](cases/requirements/ERYE-199/revision-049-send-stop-20261113.md) · [当前状态](cases/requirements/ERYE-199/execution-status-current.md)。
+
 <!-- /ERYE199-049-V2-20261113 -->
 
 <!-- ERYE199-049-V2-PASSED-20261113 -->
+
 ## 2026-11-13 ERYE199-049 v2按发送/停止交互复测通过
 
 用户说明发送入口运行时为停止、没有独立失败重试后，049 v2在生产新项目/会话/工程以Ego Lite TaskSpace10实跑Passed。定稿指令按已保存设置导出完整工程，不要求区间/参数覆盖；被停止原请求queued→cancelled且直到两次新任务完成仍无结果，页面恢复发送。随后独立新任务A、B均done且实际下载，B后从A卡再下载，三份哈希相同，均20秒/640×360/30fps/48kHz；两个历史结果入口可访问，工程全内容未改。相同内容返回相同文件引用不单独判失败。
 
 覆盖为已受理排队阶段停止、停止后新提交和完成后独立提交；渲染已经开始后的停止未执行，不声称后台渲染终止已验证。草稿参数/区间请求的明确拒绝也保留记录，不冒充产物成功。原Blocked及修订时Not Run保留历史，本批仍PLAN不接自动化。当前本批3 Passed、1 Failed、24 Not Applicable；030及FWXC-517、10个云效关联不变，无本轮云效写入或推送。[实跑、完整提示词、截图及下载核验](cases/requirements/ERYE-199/results-049-v2-send-stop-production-20261113.md) · [当前状态](cases/requirements/ERYE-199/execution-status-current.md)。
+
 <!-- /ERYE199-049-V2-PASSED-20261113 -->
 
 <!-- ERYE199-NA-CURRENT-CAPABILITIES-20261113 -->
+
 ## 2026-11-13 ERYE199原24条不适用原因及现有能力优化
 
 原24条为18条直接能力／组合范围缺口、6条前置依赖缺失，不等于24条失败。028／029／034／042／047／048按当前支持的全局字幕、混合文字、0.25～4倍速、片段音量、现有对象预览导出及全屏预览优化为v2，完整前置、步骤、提示词／无需提示词、预期已写入正式条目，当前均Not Run。另18条核心能力尚不存在，保留原目标并明确延期和恢复条件，不以其他工作流替代验收。旧24条定义、Not Applicable及截图保留历史。
@@ -1234,17 +1538,21 @@ Ego预发新项目643dc5a7-5451-4737-8003-5cb3f4b07fa6、新会话9b69046e-557a-
 本批28条当前3 Passed、1 Failed、18 Not Applicable、6 Not Run；合并001～020的48条当前10 Passed、6 Failed、1 Blocked、25 Not Applicable、6 Not Run，另051～068有18条未执行，共66条有效、24条待执行。030/FWXC-517及049 v2 Passed保持，既有10个云效关联不变。本次只修订文档和状态，未页面执行、云效写入或推送；本批仍PLAN、脚本为空，不接自动化。
 
 [逐条原因及优化范围](cases/requirements/ERYE-199/revision-na-current-capabilities-20261113.md) · [当前状态](cases/requirements/ERYE-199/execution-status-current.md)。
+
 <!-- /ERYE199-NA-CURRENT-CAPABILITIES-20261113 -->
 
 <!-- ERYE199-UNFINISHED24-YUNXIAO-20261113 -->
+
 ## 2026-11-13 原24条未完成需求已汇总提交云效
 
 按用户“提出未完成需求就好”的最新要求，通过tools/yunxiao官方OpenAPI直接创建[FWXC-525](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=1bea8a02a752c39eb065fe77f6)，标题含功能未实现；正文按15组列清原24条能力缺口，不展开提示词／复杂步骤。6张代表原图已上传嵌入，7附件及正文／字段回读通过；🤔AI提缺陷、牛诗晴、高、2-严重、重构10-29、生产环境。18条直接缺口与6条依赖未执行明确区分；6条v2仍Not Run、另18条仍Not Applicable，不记新失败。累计11个不同云效缺陷，原10个关联保持，24条共享一单不计作24个新建；本次未重跑、未接自动化或推送。
 
 [同步及本地正文](cases/requirements/ERYE-199/defects-unfinished-24-production-20261113.md) · [当前状态](cases/requirements/ERYE-199/execution-status-current.md)。
+
 <!-- /ERYE199-UNFINISHED24-YUNXIAO-20261113 -->
 
 <!-- ERYE199-051-068-PRODUCTION-20261113 -->
+
 ## 2026-11-13 ERYE199-051～059、062～068执行完成
 
 生产新项目、Ego Lite有头TaskSpace11；用户删除060/061，原条目退役不复用，未跑性能负载。本批16条7 Passed、1 Failed、2 Blocked、6 Not Applicable；已接入cases-051-068.mjs及057 crash-recovery.mjs，无新增依赖。054补齐页面选择/目标后完成；059原请求断网恢复通过；057捕获明确Inspector.targetCrashed，用户接管时暂停、明确继续后原场景恢复，仅覆盖未发送保存分支。064媒体→工程提示执行服务未返回有效JSON（504）且列表为空；058缺旧端，068空工程无独立两页入口。051/052/053/055/056/063不适用，依赖或纯内部协议不计产品失败。定位、同义提示、隐藏DOM问题修正并保留历史，不当作产品缺陷。
@@ -1252,14 +1560,19 @@ Ego预发新项目643dc5a7-5451-4737-8003-5cb3f4b07fa6、新会话9b69046e-557a-
 有效64条当前17P/7F/3B/31NA/6NR；原6条优化v2仍Not Run，原11个不同云效缺陷保持。本次无computer-use、云效写入或推送；021～049继续不接自动化。截图/摘要/哈希和逐例范围已归档。
 
 [本次实测与截图](cases/requirements/ERYE-199/results-051-068-production-20261113.md) · [当前状态](cases/requirements/ERYE-199/execution-status-current.md)。
+
 验证：11项定向离线校验、528条用例格式检查、34份证据哈希及文档链接均通过。TaskSpace11已正常结束一次；Ego Lite更新提示未执行升级。
+
 <!-- /ERYE199-051-068-PRODUCTION-20261113 -->
 
 <!-- ERYE237-029-RETIRED-20261113 -->
+
 2026-11-13：用户确认FWXC-532所述默认尺寸变化不作为缺陷，并要求删除ERYE237-029。已移除主用例、Agent配对、Technical分支及registry条目，后续不执行、不回归、不再进入缺陷待办；编号不复用。当前143条有效、46 UI/25 Agent/72 Technical，P0 94/P1 48/P2 1。云效只读核对为已关闭，本次未改云效、未重测。原条目及旧记录仅留历史归档，不计当前待办。
+
 <!-- /ERYE237-029-RETIRED-20261113 -->
 
 <!-- ERYE199-068-V2-PASSED-20261116 -->
+
 ## 2026-11-16 ERYE199-068按当前空工程功能优化并复测通过
 
 用户要求将068旧独立字幕/素材两页空态调整为当前总空态。已在原编号写明前置、步骤和预期，原位同步自动化；生产新测试项目/会话/空工程、Ego Lite有头实跑Passed：空白工程标题及媒体引导可见，选择媒体按钮启用、导出禁用；刷新和收起再展开后仍同一空工程，无新增对象或run。只验证按钮状态，不点媒体选择或做导入，不宣称旧两页目标已覆盖。旧Blocked、修订时Not Run与截图均保留历史；初始化及窗口最小化的执行问题已恢复后继续，不当产品失败。
@@ -1267,219 +1580,321 @@ Ego预发新项目643dc5a7-5451-4737-8003-5cb3f4b07fa6、新会话9b69046e-557a-
 有效64条当前18P/7F/2B/31NA/6NR；原16条范围按现定义8P/1F/1B/6NA，058/006仍Blocked，原6条优化版仍Not Run。其他用例、原云效关联不变。本次无素材上传、Agent生成、computer-use、云效写入或推送；021～049仍不接自动化。
 
 [068 v2实测与4张原图](cases/requirements/ERYE-199/results-068-v2-empty-project-production-20261116.md) · [当前状态](cases/requirements/ERYE-199/execution-status-current.md)。
+
 验证：11项定向离线校验、527条用例格式检查及6份证据文件哈希/链接通过；本次TaskSpace1已正常结束一次，未执行工具升级。
+
 <!-- /ERYE199-068-V2-PASSED-20261116 -->
 
 <!-- ERYE199-058-RETIRED-20261116 -->
+
 ## 2026-11-16 ERYE199-058按用户要求删除
 
 058已从正式用例、registry、自动化函数和后续运行范围移除，原Blocked及截图归档，编号不复用。当前有效63条18P/7F/1B/31NA/6NR，仅006仍Blocked；068 v2 Passed、原六条优化版Not Run和其他用例保持。051～068现行有效15条8P/1F/0B/6NA，范围命令自动排除058/060/061，直接调用执行器也在浏览器/项目准备前排除。历史执行和截图不删除，不把退役计作通过；本次无生产重跑、云效写入或推送。
 
 [058退役范围和原条目](cases/requirements/ERYE-199/retired-case-058-20261116.md) · [当前进度](cases/requirements/ERYE-199/execution-status-current.md)。
+
 验证：12项定向离线校验、526条用例格式检查通过；--list仅列出现行15条，原截图/归档和链接核对通过。
+
 <!-- /ERYE199-058-RETIRED-20261116 -->
 
 <!-- SSO-NIGHTLY-20261123 -->
+
 2026-11-23生产SSO执行前Blocked：27例129轮计划，0提交。只读确认38仍user-owned；旧017 R2终态未回读，尚待已告知的明确恢复指示。原片SHA/参数及完整解码重新核验，未验证登录、未接管或新开绕过；不重复通知。[本日报告](design-cases/multi-workflow/sso-nightly-prod-results-20261123.md)。无云效/README/Git写入。
+
 <!-- /SSO-NIGHTLY-20261123 -->
 
 <!-- SSO-NIGHTLY-20261122 -->
+
 2026-11-22生产SSO执行前Blocked：27例129轮计划，0提交。只读确认38仍user-owned；旧017 R2终态未回读，尚待已告知的明确恢复指示。原片SHA/参数及完整解码重新核验，未验证登录、未接管或新开绕过；不重复通知。[本日报告](design-cases/multi-workflow/sso-nightly-prod-results-20261122.md)。无云效/README/Git写入。
+
 <!-- /SSO-NIGHTLY-20261122 -->
 
 <!-- SSO-NIGHTLY-20261121 -->
+
 2026-11-21生产SSO日批执行前Blocked：27例/129轮计划，0业务提交。只读清单确认38仍为user-owned，未收到明确恢复窗口指示，旧017 R2终态仍未回读；与11月20日阻塞相同，不重复通知。本机原片SHA/参数/完整解码重新核验，登录及产品业务均未执行。详见[本日报告](design-cases/multi-workflow/sso-nightly-prod-results-20261121.md)。不写云效、统一README或Git。
+
 <!-- /SSO-NIGHTLY-20261121 -->
 
 <!-- SSO-NIGHTLY-20261120 -->
+
 2026-11-20 SSO生产日批执行前Blocked：27例/129轮计划，0业务提交；上一批TaskSpace38已结束且为user-owned，SSO017 R2终态未回读，未抢控或新开绕过。需用户明确允许恢复38窗口；本机素材SHA/参数/完整解码已复核，登录未核验。当前无后台driver，保留原run不重发；旧执行锁已标识控制阻塞，尚不能确认上批安全结束。[本日报告](design-cases/multi-workflow/sso-nightly-prod-results-20261120.md)。0云效/README/Git写入。
+
 <!-- /SSO-NIGHTLY-20261120 -->
 
 <!-- SSO-NIGHTLY-20261119 -->
+
 2026-11-19 SSO生产日批补积分后续跑中：用户已补积分，UI5137；014 R1原入口恢复同一run_id，无新增用户提示词；001～013结果保持。最新统计与未覆盖见[实时报告](design-cases/multi-workflow/sso-nightly-prod-results-20261119.md)。原积分中断报告已留本机快照，非最终全量结论。
+
 <!-- /SSO-NIGHTLY-20261119 -->
 
 <!-- E196-NL135158-SYNC-20261118 -->
+
 2026-11-18 135～158失败缺陷已核验9/9组，覆盖17/17例：135/142/152→FWXC-317（追加）；136→FWXC-576（追加）；137→FWXC-666（追加）；138/140/141/155→FWXC-573（追加）；139/148/150/151→FWXC-674（追加）；154→FWXC-349（追加）；143/144→FWXC-689（新建）；149→FWXC-690（新建）；151→FWXC-691（新建）。截图及附件已OpenAPI回读，原6通过/17失败/1阻塞及PLAN保持，未重跑业务。[同步报告](defects/ERYE196-NL-135-158-sync-prod-20261118.md)。下文“未写云效”仅指业务执行阶段。
+
 <!-- /E196-NL135158-SYNC-20261118 -->
 
 <!-- E196-NL135158-RUN-20261118 -->
+
 2026-11-18 ERYE196-135～158 Chrome生产自然语言执行：已登记24/24；通过6、失败17、阻塞1、未执行0；固定脚本PLAN/空路径；逐条实际结果及未执行依赖见报告。[本轮报告](cases/requirements/ERYE-196/results-135-158-nl-chrome-prod-20261118.md)。
+
 <!-- /E196-NL135158-RUN-20261118 -->
 
 <!-- E196-NL135158-DESIGN-20261118 -->
+
 2026-11-18 编辑器自然语言覆盖新增ERYE196-135～158共24条，设计总数158；8类覆盖补充，全部Not Run/PLAN/空脚本，未执行产品或提交云效。001～134既有实测及缺陷关联保持。[详细用例](cases/requirements/ERYE-196/supplement-135-158-natural-language-20261118.md)。静态校验通过：`npm run cases:check` 检查545条、issues=0；新增24条编号/详细正文/链接/状态一致性检查通过。当前环境缺少裸`python`命令，本轮通过临时包装调用已有Python3运行原校验脚本，未修改package.json或系统环境。
+
 <!-- /E196-NL135158-DESIGN-20261118 -->
 
 <!-- ERYE237-050-SINGLE-IMAGE-V11-20261118 -->
+
 2026-11-18 新版050已在生产ego有头TaskSpace37重跑Passed：先I1蓝星完成并核验，再I2原源单独加SYNC50；A/B各Passed，2请求/2生成零重发，来源/引用/成品不串用，原源/全历史及前轮成品保持。自有批注/待发/输入清理、窗口已finish；PLAN/空脚本。Technical未选Not Run，0云端写入；FWXC-599历史状态不因新版通过自动更改。旧单请求双图不适用。 [本轮执行报告](cases/requirements/ERYE-237/results-050-single-image-v11-ego-prod-20261118.md)。
+
 <!-- /ERYE237-050-SINGLE-IMAGE-V11-20261118 -->
 
 <!-- FWXC599-REGRESSION-20261118 -->
+
 2026-11-18 FWXC-599生产ego有头TaskSpace35：严格原回归Failed（旧未知错误未复现，携引用只交付当前I2、遗漏I1无说明）；扩散一Failed（改当前I1只交付I1），扩散二普通Agent执行通过（两原源分别生成并保存正确1024²PNG）。原例状态暂不修复→❌AI未通过；评论24362365及7原图/2JSON回读通过。3请求/4生成零重发，原图复位、历史保留、自有批注及输入清理；PLAN/空脚本。 [完整回归报告](defects/FWXC-599-retest-ego-prod-20261118.md)。
+
 <!-- /FWXC599-REGRESSION-20261118 -->
 
 <!-- ERYE237-019028-CLOUD-SYNC-20261118 -->
+
 2026-11-18 019→FWXC-679新建；028→FWXC-670评论24359000关联；5原图/5JSON及正文评论回读通过，两单AI提缺陷，0产品重跑，3P/2F/0B及PLAN保持。 [同步报告](defects/ERYE237-019-028-cloud-sync-20261118.md)。
+
 <!-- /ERYE237-019028-CLOUD-SYNC-20261118 -->
 
 <!-- E196-NL120134-SYNC-20261118 -->
+
 2026-11-18 120～134失败缺陷已核验9/9组，覆盖12/12例：121/130→FWXC-638（追加）；120/132→FWXC-349（追加）；123→FWXC-674（新建）；125→FWXC-495（追加）；126→FWXC-675（新建）；127→FWXC-571（追加）；128→FWXC-676（新建）；129→FWXC-677（新建）；131/134→FWXC-678（新建）。截图及附件已OpenAPI回读，原3通过/12失败及PLAN保持，未重跑业务。[同步报告](defects/ERYE196-NL-120-134-sync-prod-20261118.md)。下文“未写云效”仅指业务执行阶段。
+
 <!-- /E196-NL120134-SYNC-20261118 -->
 
 <!-- ERYE237-OPT5-RUN-20261118 -->
+
 2026-11-18生产ego-browser有头TaskSpace34重跑优化018/019/028/029/031：{'Passed': 3, 'Failed': 2}；各例独立结论及未覆盖范围见报告。019非法7未拒绝、实际文字变8；029正式8px合成PNG逐像素一致，另1次准备偏差完整保留不计覆盖。默认字号与Agent参数分开；PLAN/空脚本，未写云效。 [本轮报告](cases/requirements/ERYE-237/results-018019028029031-ego-prod-20261118.md)。
+
 <!-- /ERYE237-OPT5-RUN-20261118 -->
 
 <!-- E196-NL120134-RUN-20261118 -->
+
 2026-11-18 ERYE196-120～134 Chrome生产自然语言测试：已登记15/15，{"Failed": 12, "Passed": 3}；120～134全部15条本轮判定完成：3 Passed、12 Failed、0 Blocked；无本批在途请求，PA保留新分支134/R74，PB保留PB-固定，源素材及历史保持。固定脚本PLAN/空路径。固定脚本PLAN/空路径，有头操作不计为固定脚本自动化。[本轮报告](cases/requirements/ERYE-196/results-120-134-nl-chrome-prod-20261118.md)。
+
 <!-- /E196-NL120134-RUN-20261118 -->
 
 <!-- ERYE237-V10-CLOUD-SYNC-20261117 -->
+
 2026-11-17：028→[FWXC-670](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=29354182937908ffb882916ff1)追加双蓝点残片、标题含045/028；088→[FWXC-618](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=1b8cdbc7f080e57509f19c748d)追加在途历史占位/导出禁用，并按用户指示改“再次打开”。4图/4补充附件、2条评论及状态官方回读通过，0新建/0产品重跑；原3P/2F及PLAN保持。[同步报告](defects/ERYE237-v10-028-088-cloud-sync-20261117.md)。
+
 <!-- /ERYE237-V10-CLOUD-SYNC-20261117 -->
 
 <!-- E196-NL111120-SYNC-20261117 -->
+
 2026-11-17 111～120失败缺陷已核验4/4组，覆盖6/6例：113/118→FWXC-638（追加）；115→FWXC-672（新建）；116/119→FWXC-317（追加）；116/119/120→FWXC-349（追加）。116/119分别关联两个问题；截图及附件已OpenAPI回读，原4通过/6失败及PLAN保持，未重跑业务。[同步报告](defects/ERYE196-NL-113-115-116-118-119-120-sync-prod-20261117.md)。下文“未写云效”仅指业务执行阶段。
+
 <!-- /E196-NL111120-SYNC-20261117 -->
 
 <!-- ERYE237-ANNOTATION-V10-DESIGN-20261117 -->
+
 2026-11-17生产ego有头TaskSpace33完成v10实际5入口：057/010/043 Passed，028 Failed（双蓝点成品残缺，整组撤销/重做仅诊断，不算完整V2验收通过），088 Failed（运行中历史导出禁用）；3P/2F/0B。007→088、068→010、069→043仍只索引，不重复计数。2次原任务均done/applied，无业务重发；自有草稿清理、原图/历史保留。PLAN/空脚本，无本轮云效写入。 [执行与证据](cases/requirements/ERYE-237/results-annotation-v10-ego-prod-20261117.md)。
+
 <!-- /ERYE237-ANNOTATION-V10-DESIGN-20261117 -->
 
 <!-- ERYE237-045-BLUE-CLOUD-20261117 -->
+
 2026-11-17：ERYE237-045 v9/10蓝点残缺已通过官方OpenAPI新建[FWXC-670](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=29354182937908ffb882916ff1)，当前🤔AI提缺陷；查重当前483条未见相同问题，原FWXC-540/541未改。2张原始图片＋3份补充证据上传、正文嵌图及附件回读通过。同步不重跑业务，045Failed/046～048Passed/0Blocked和PLAN保持。[本地记录](defects/ERYE237-045-blue-dots-clipped-prod-20261117.md)。
+
 <!-- /ERYE237-045-BLUE-CLOUD-20261117 -->
 
 <!-- E196-NL111120-RUN-20261117 -->
+
 2026-11-17 ERYE196-111～120 Chrome生产自然语言测试：已登记10/10，{"Passed": 4, "Failed": 6}；111～120已完成判定：4 Passed、6 Failed；113 Safari编辑器加载前置未满足，Edge未安装，均未覆盖正式多浏览器分支。无本批在途请求，保留已保存120及原稿/历史；无额外导出，未写云效。固定脚本PLAN/空路径。。固定脚本PLAN/空路径，有头操作不计为固定脚本自动化。[本轮报告](cases/requirements/ERYE-196/results-111-120-nl-chrome-prod-20261117.md)。
+
 <!-- /E196-NL111120-RUN-20261117 -->
 
 <!-- E196-NL101110-SYNC-20261117 -->
+
 2026-11-17 101～110失败缺陷已核验4/4组，覆盖5/5例：105→FWXC-668（新建）；107→FWXC-573（追加）；108→FWXC-317（追加）；109/110→FWXC-349（追加）。截图及附件已OpenAPI回读；原1通过/5失败/4暂缓及PLAN保持，未重跑业务。[同步报告](defects/ERYE196-NL-105-107-108-109-110-sync-prod-20261117.md)。下文“未写云效”仅指业务执行阶段。
+
 <!-- /E196-NL101110-SYNC-20261117 -->
 
 <!-- ERYE237-BOUNDARY-V9-20261117 -->
+
 2026-11-17按用户要求优化045～048：四条改为明确动作的UI主入口；048/11999四条批注各新增蓝点，固定全文/精确长度已生成。provider/费用审计及直接后端校验独立排程，不再造成主UI阻塞。旧UI Passed/Technical Blocked及实际成品完整存档；新版4条Not Run、PLAN/空脚本，不因文档优化补算通过。编号001～122不变、无重复新增、无生产重跑或云效写入。 [本次修订](cases/requirements/ERYE-237/revision-045-048-actionable-boundaries-20261117.md)。当前112独立主入口＝69 UI/26 Agent/17 Technical，另10合并索引。
+
 <!-- /ERYE237-BOUNDARY-V9-20261117 -->
 
 <!-- ERYE237-BOUNDARY6-RUN-20261117 -->
+
 2026-11-17生产ego-browser TaskSpace31完成045～048及IMG-ANN-UI-009/010：两专项完整Passed；四条正式用例12行UI边界及4个独立服务端超限拒绝Passed，Technical整体仍因独立provider/账务审计缺口Blocked。10次真实生成9done/1failed（11999语义范围不明，不重发）；另有红球水平截边本地发现，未写云效。源图/完成历史保留，自有草稿清空，PLAN/空脚本保持。 [本轮报告](cases/requirements/ERYE-237/results-045-048-ann009010-ego-prod-20261117.md)。旧结果仅保留历史，不代表此次尚未执行。
+
 <!-- /ERYE237-BOUNDARY6-RUN-20261117 -->
 
 <!-- E196-NL101110-RUN-20261117 -->
+
 2026-11-17 ERYE196-101～110 Chrome生产自然语言测试：已登记10/10，{"Passed": 1, "Failed": 5, "Blocked": 4}；101～110本轮结束：6条实际执行，1 Passed、5 Failed；4条双账号按用户要求暂缓（Blocked）。无在途正式请求，PA新稿110及105恢复稿保留。固定脚本PLAN/空路径，未写云效。。固定脚本PLAN/空路径，有头操作不计为固定脚本自动化。[本轮报告](cases/requirements/ERYE-196/results-101-110-nl-chrome-prod-20261117.md)。
+
 <!-- /E196-NL101110-RUN-20261117 -->
 
 <!-- E196-NL090100-SYNC-20261117 -->
+
 2026-11-17 090/092/095/097缺陷已核验3/3组，覆盖4/4例：090/092→FWXC-657（追加）；095→FWXC-665（新建）；097→FWXC-666（新建）。真实截图和附件已OpenAPI回读；本批7通过/4失败及PLAN保持，未重跑业务。[同步报告](defects/ERYE196-NL-090-092-095-097-sync-prod-20261117.md)。下文“未写云效”仅指业务执行阶段。
+
 <!-- /E196-NL090100-SYNC-20261117 -->
 
 <!-- E196-NL090100-COMPLETE-20261117 -->
+
 2026-11-17 Chrome生产090～100本轮已完成判定：7 Passed（091/093/094/096/098/099/100），4 Failed（090/092/095/097），无剩余Blocked。099用户要求的PB已生成，前置纠正后完整配对通过；095/097首步失败依赖未发送。PB已保存打开，无额外导出；固定脚本仍PLAN/空路径，本轮未写云效。[执行结果及证据](cases/requirements/ERYE-196/results-090-100-dubbing-nl-chrome-prod-20261117.md)。
+
 <!-- /E196-NL090100-COMPLETE-20261117 -->
 
 <!-- ERYE237-ANN3-RUN-20261117 -->
+
 2026-11-17新版ERYE237-091/096/103在生产ego-browser有头TaskSpace30实际执行：**3 Passed / 0 Failed / 0 Blocked**。空正文添加门禁、输入完成立即添加全文、两浮层切换保留正文均完成。未发送主请求、未新增图片任务或完成版；原图V1像素保持，自有草稿/引用清理，原图及历史保留。PLAN/空脚本保持，无云效或Git写入。 [本轮报告](cases/requirements/ERYE-237/results-091-096-103-annotation-ui-ego-prod-20261117.md)。下方未执行/旧技术状态为历史，不覆盖本次新版UI结果。
+
 <!-- /ERYE237-ANN3-RUN-20261117 -->
 
 <!-- ERYE237-110122-RUN-20261117 -->
+
 2026-11-17新版ERYE237-110～122已在生产ego-browser有头TaskSpace29逐条完成：**13 Passed / 0 Failed / 0 Blocked**。110单次生成的实际PNG确认右侧红球、无未引用白狗；其余12条UI未发送，111～113已在V1完整补核，最终全部按原图基线取证。自有草稿/引用/输入已清理，原图和成品历史保留；PLAN/空脚本保持，无云效或Git写入。 [本轮报告](cases/requirements/ERYE-237/results-110-122-ego-prod-20261117.md)。下文Not Run和改号/去重计数为此前设计阶段记录，最新以本轮报告及registry为准。
+
 <!-- /ERYE237-110122-RUN-20261117 -->
 
 <!-- ERYE237-RENUMBER-20261117 -->
+
 2026-11-17按用户要求更新ERYE237编号：当前001～122连续，001～109不变，旧13个稀疏批注编号顺排为110～122。13条仍Not Run、PLAN/空脚本，内容和历史结果不改；旧报告/归档/云效保留原编号，必须按版本查[新旧对照](cases/requirements/ERYE-237/renumbering-20261117-v8.md)。22已删项没有恢复。仅文档改号，无生产/云效写入或Git提交。
+
 <!-- /ERYE237-RENUMBER-20261117 -->
 
 <!-- E196-FOLLOWUP-TEMPLATE-20261117 -->
+
 2026-11-17后续101～134共34条沿用精简模板：前置负责打开目标工程，提示词保留动作、参数及本例关键限制，不指定新工程名；跨工程和权限保留必要目标，整组撤销/重做要求不变。仅文档更新，Not Run及PLAN/空脚本保持。
+
 <!-- /E196-FOLLOWUP-TEMPLATE-20261117 -->
+
 [当前用例](cases/requirements/ERYE-196/revision-090-134-natural-language-undo-20261117.md#erye196-101)。
 
 <!-- E196-PROMPTS-CONCISE-20261117 -->
+
 2026-11-17按用户最新要求进一步精简ERYE196-090～134：移除固定新工程命名，单工程靠前置打开定位；45条/111轮中70条提示词调整，通用步骤与取证合并说明，跨工程/权限及整组撤销目标保留。仅文档优化，原状态和PLAN/空脚本不变，未发新浏览器任务。[当前提示词及示例](cases/requirements/ERYE-196/revision-090-134-natural-language-undo-20261117.md#提示词写法2026-11-17补充)。
+
 <!-- /E196-PROMPTS-CONCISE-20261117 -->
 
 <!-- ERYE237-DELETE22-20261117 -->
+
 2026-11-17已按用户要求实际删除本批22条重复合并项（当前cases.md和registry.yaml均已移除），只保留13条图片批注补充Not Run。当前122登记＝112独立主入口＋10前批合并；剩余编号不重排，原图/实测/缺陷和历史定义不改。PLAN/空脚本，本次仅文档删除，未执行生产或写云效。[当前13条用例](cases/requirements/ERYE-237/revision-110-144-image-annotation-20261117.md)。
+
 <!-- /ERYE237-DELETE22-20261117 -->
 
 <!-- ERYE237-ANNOTATION35-20261117 -->
+
 2026-11-17用户要求ERYE237-110～144仅图片批注并去重，已更新35编号：13条独立UI补充Not Run，22条仅合并索引不独立执行；全库112独立主入口＋32合并索引，编号仍144。旧技术/拟定定义及登记存档、实际结果/缺陷不改。PLAN/空脚本，本次只设计、无浏览器/生产/云效执行。[完整35条映射及13条步骤](cases/requirements/ERYE-237/revision-110-144-image-annotation-20261117.md)。
+
 <!-- /ERYE237-ANNOTATION35-20261117 -->
 
 <!-- ERYE237-ANNOTATION14-20261117 -->
+
 2026-11-17按用户“不要和之前用例重复”去重：14条重写设计只保留091/096/103三个未覆盖的批注输入/浮层检查，均Not Run；11条合并回010/040/042/043/044/045的UI、085及既有IMG-ANN专项，不独立执行或继承通过。该轮设计时133独立主入口＋11合并索引；全库最新计数见110～144修订；091～110当前4P/2F/3NR＋11合并。旧技术结果及v4定义存档，目标旧状态不改；PLAN/空脚本，本次仅文档修订，无生产/云效写入。[逐项去重对照及三条补充](cases/requirements/ERYE-237/revision-fourteen-image-annotation-20261117.md)。
+
 <!-- /ERYE237-ANNOTATION14-20261117 -->
 
 <!-- E196-NL090100-VOICE-20261117 -->
+
 2026-11-17用户指定在新配音项目执行ERYE196-090～100，并仅使用指定目录素材；已选双人（英）.mp4的20～40秒片段。正式已登记11/11，{"Failed": 4, "Passed": 7}；090～100已完成本轮判定：{"Failed":4,"Passed":7}。099前置已解除并完整配对通过；095/097依赖失败的后续步骤未发送。PB工程已保存并打开，无在途正式任务、无额外导出，固定脚本PLAN。。PLAN/空脚本，账务暂缓；普通090准备任务不计本批。[本轮报告](cases/requirements/ERYE-196/results-090-100-dubbing-nl-chrome-prod-20261117.md)。
+
 <!-- /E196-NL090100-VOICE-20261117 -->
 
 <!-- E196-NL45-UNDO-REVISION-20261117 -->
+
 2026-11-17按用户要求就地优化ERYE196-090～134共45条，仅通过编辑器自然语言测试；122～134为13条撤销/重做专项，覆盖改文、时间、分割、裁剪、删除关联原声、复制、BGM、水印、整组恢复、多层历史和Redo分支。45条新版Not Run、PLAN/空脚本，未重跑生产；090旧失败及FWXC-657保留。原API/故障注入/M2授权专项保留历史，不冒称被本轮覆盖。[完整45条提示词及验收](cases/requirements/ERYE-196/revision-090-134-natural-language-undo-20261117.md)。
+
 <!-- /E196-NL45-UNDO-REVISION-20261117 -->
 
 <!-- E196-NL4-SYNC-20261117 -->
+
 2026-11-17 ERYE196自然语言缺陷同步：已核验4/4组，071、076→FWXC-655（新建）；076→FWXC-638（追加）；088→FWXC-656（新建）；090→FWXC-657（新建）。7张原图及脱敏附件已OpenAPI回读；旧执行Failed和PLAN保持，未重跑生产。[同步报告](defects/ERYE196-NL-071-076-088-090-sync-prod-20261117.md)。下文“未写云效”仅指原业务执行阶段。
+
 <!-- /E196-NL4-SYNC-20261117 -->
 
 <!-- E196-NL4-RUN-20261117 -->
 
-
 2026-11-17 ERYE196自然语言新版071/076/088/090 Chrome生产执行：已登记4/4，{"Failed": 4}；四条自然语言新版已全部执行：071/076/088/090均Failed；各独立成功分支已保留，不混用旧API结论；全部轮次结束、无待重发任务，090原20秒工程保留。PLAN/空脚本，账务暂缓，未写云效。[本轮报告](cases/requirements/ERYE-196/results-nl-four-chrome-prod-20261117.md)。
+
 <!-- /E196-NL4-RUN-20261117 -->
 
 <!-- E196-NL4-REVISION-20261117 -->
+
 2026-11-17用户要求ERYE196-071/076/088/090只测编辑器自然语言，已在原编号改为等待素材后追加、缺失素材纠正后替换导出、取消意图与已完成任务保护、一次导出后三轮只读查询。四条新版Not Run、PLAN/空脚本；旧技术实测仅历史，未判产品修复。当前134条50P/30F/3B/3NA/48NR；070～090为9P/8F/4NR。仅文档修订，无生产/云效写入。[自然语言新版与完整提示词](cases/requirements/ERYE-196/revision-071-076-088-090-natural-language-20261117.md)。
+
 <!-- /E196-NL4-REVISION-20261117 -->
 
 # 验证记录
 
 <!-- E196-5-NO-BILLING-20261117 -->
+
 2026-11-17用户允许新建测试项目，扣费/账单暂不验。最新五条2P/1F/2B：088真实后期取消补测Failed（完成结果仍被标已取消）；090依据上轮幂等实测按非账务范围重判Passed，非新重跑；089沿用Passed，071/076仍缺真实处理窗口/可恢复源失效样本。脚本PLAN/空路径，未写云效。[最新范围与补测](cases/requirements/ERYE-196/results-five-no-billing-chrome-prod-20261117.md)。
+
 <!-- /E196-5-NO-BILLING-20261117 -->
 
 <!-- ERYE237-REVISED17-20261117 -->
+
 2026-11-17 ERYE237优化11条＋补执行6条已完成可执行分支并登记：本轮3 Passed（093/094/099）、4 Failed（092/102/104/106）、10 Blocked；与未重跑095/105/107合并091～110当前4P/6F/10B。Blocked保留缺失的技术控制/审计，不计全量通过；17条无Not Run。TaskSpace28已finish，自有草稿清理至R331、原图/历史/候选保留；PLAN/空script，无本轮云效/Git写入。 [本次报告](cases/requirements/ERYE-237/results-revised-eleven-plus-six-ego-prod-20261117.md)。
+
 <!-- /ERYE237-REVISED17-20261117 -->
 
 <!-- E196-5-REVISED-RERUN-20261117 -->
+
 2026-11-17优化后071/076/088/089/090 Chrome生产重跑：已登记5/5，{"Blocked": 4, "Passed": 1}；优化后5条已重跑：089 Passed，071/076/088/090 Blocked；本轮6个已受理任务已核验终态，20秒原稿content完整保持、网络恢复无限速；未写云效。脚本PLAN/空路径；未自动写云效。[本轮报告](cases/requirements/ERYE-196/results-revised-five-chrome-prod-20261117.md)。
+
 <!-- /E196-5-REVISED-RERUN-20261117 -->
 
 <!-- E196-5-BLOCKED-REV-20261117 -->
+
 2026-11-17按用户要求优化ERYE196-071/076/088/089/090：分开上传/处理/就绪、真实源失效/恢复、取消竞争/账务、三类失败恢复、幂等创建/结算分支。已完成分支可复用，仅阻塞依赖步骤；原验收目标保留。新版5条待重跑，历史Blocked和8P/8F/5B实测不变，固定脚本PLAN/空路径；此次无生产、云效或Git写入。[分步计划](cases/requirements/ERYE-196/blocked-step-plan-071-076-088-089-090-20261117.md)。
+
 <!-- /E196-5-BLOCKED-REV-20261117 -->
 
 <!-- ERYE237-091-110-SYNC-20261117 -->
+
 2026-11-17 ERYE237-091～110失败云效同步：已核验3/3问题；ERYE237-105→FWXC-652（新建）；ERYE237-107→FWXC-653（新建）；ERYE237-105→FWXC-610（原单追加）。RGBA复核已把“黑条”更正为透明条，原图未修改；原执行1P/2F/11B/6NR、PLAN/空脚本保持，无业务重跑/Git提交。 [同步清单](defects/ERYE237-091-110-sync-prod-20261117.md)。
+
 <!-- /ERYE237-091-110-SYNC-20261117 -->
 
 <!-- ERYE237-091-110-20261117 -->
+
 2026-11-17 ERYE237-091～110生产ego有头执行/前置核验完成：1 Passed（095页面业务范围）、2 Failed（105/107）、11 Blocked（096/097/098/099/100/103/104/106/108/109/110）、6 Not Run（091/092/093/094/101/102，沿用不验证参数范围）。失败观察含105合成交付报错、107跨文档工程绑定失败，以及105相关原生AI擦除透明条异常。Blocked为技术控制/事务观测或实际拒绝分支未覆盖，不等同已确认产品缺陷。TaskSpace27已finish，当前原图/完成历史保留、输入和待发引用为空、无本轮在途任务；D2原有空草稿保持。固定脚本PLAN/空路径，无云效/Git写入。 [执行与核验报告](cases/requirements/ERYE-237/results-091-110-ego-prod-20261117.md)。
+
 <!-- /ERYE237-091-110-20261117 -->
 
 <!-- ERYE237-REVISED-THREE-20261117 -->
+
 2026-11-17 ERYE237新版074/089/090生产ego有头执行完成：3 Passed / 0 Failed。074连续扩图，089画笔/标注逐行UI与Agent配对，090先说明再明确改蓝背景；只验页面和真实产物，不验证参数。TaskSpace26已finish，固定脚本PLAN/空路径，无云效/Git写入。074可选Agent配对未执行。071～090当前主分支合并为13 Passed / 7 Failed，其中其余17条沿用最近实测，并非20条全重跑；旧10P7F3NA批次及原契约缺陷保留。 [执行报告](cases/requirements/ERYE-237/results-revised-074-089-090-ego-prod-20261117.md)。
+
 <!-- /ERYE237-REVISED-THREE-20261117 -->
 
 2026-11-17按用户现有功能优化ERYE237-074/089/090：074已完成扩图继续扩图；089 UI/Agent画笔、标注切换配对；090只说明后明确执行真实背景修改。三个新版主分支Not Run、PLAN/空脚本，旧不适用/Failed及云效保留；仅设计未重跑/未写云效。当前071～090按新规格10P/7F/3NR，旧执行批次10P/7F/3NA不回写。[修订与完整步骤](cases/requirements/ERYE-237/optimization-074-089-090-existing-business-20261117.md)。
 
 <!-- E196-070-090-SYNC-20261117 -->
+
 2026-11-17 ERYE196-070～090失败缺陷同步：已核验8/8，073→FWXC-637，077→FWXC-638，080→FWXC-639，081→FWXC-641，083→FWXC-642，084→FWXC-643，086→FWXC-644，087→FWXC-645。448条去重后新建；截图/正文/字段通过官方OpenAPI回读，测试结论与PLAN/空脚本保持。[同步报告](defects/ERYE196-070-090-sync-prod-20261117.md)。
+
 <!-- /E196-070-090-SYNC-20261117 -->
 
 <!-- ERYE237-071-090-SYNC-20261117 -->
+
 2026-11-17 ERYE237-071～090本轮7条Failed已同步云效：1新建FWXC-634（076去背景后丢修改/品牌未保留），7处原单追加证据（371/372/612/603/614/616/618），共8问题映射覆盖7用例；13张原始页面/真实产物图片＋8份脱敏审计，21附件及正文/评论嵌图已回读核验。371/372不是问题、614/616/618已关闭，原状态保留，未重开。076旧613版本冲突未复现，不按同用例误判为同缺陷。结果仍10P/7F/3NA、PLAN/空脚本，无业务重跑或Git提交。 [同步清单](defects/ERYE237-071-090-sync-prod-20261117.md)。
+
 <!-- /ERYE237-071-090-SYNC-20261117 -->
 
 <!-- ERYE237-071-090-20261117 -->
+
 2026-11-17 ERYE237-071～090生产ego-browser有头完成20条登记：{'Not Applicable': 3, 'Failed': 7, 'Passed': 10}。按用户只验页面和实际产物，不验证参数；074无上限、089原契约全集及090纯validate不在范围（089额外画笔配对Passed）。076组合后续成品丢编辑且导出失败，087第21张未被限制；086刷新本轮恢复。TaskSpace25已finish、自有草稿清理，PLAN/空脚本，无云效/Git写入。 [执行报告](cases/requirements/ERYE-237/results-071-090-ego-prod-20261117.md)。
+
 <!-- /ERYE237-071-090-20261117 -->
 
 <!-- E196-070-090-20261117 -->
+
 2026-11-17 ERYE196-070～090 Chrome生产：本轮21/21已登记，{"Passed": 8, "Blocked": 5, "Failed": 8}；检查点：070～090本轮全部21条已登记：8 Passed、8 Failed、5 Blocked；074已自然过期续签补测通过；所有已受理任务终态已核验，无待重发任务；固定脚本PLAN/空路径。固定脚本PLAN/空路径，无云效/Git写入。[执行报告](cases/requirements/ERYE-196/results-070-090-chrome-prod-20261117.md)。
+
 <!-- /E196-070-090-20261117 -->
 
 2026-11-16 ERYE196-055/068失败缺陷已同步云效：055→FWXC-623，068→FWXC-624。436条索引及详情快照去重后新建2条，5张截图及2份核验附件、正文/字段通过官方OpenAPI回读；旧缺陷未修改。Failed及PLAN/空脚本保持。[同步报告](defects/ERYE196-055-068-sync-prod-20261116.md)。
@@ -1495,47 +1910,26 @@ Ego预发新项目643dc5a7-5451-4737-8003-5cb3f4b07fa6、新会话9b69046e-557a-
 2026-11-16按用户授权就地优化ERYE196-055/068：055先核验可控未保存窗口，再做远端保存、冲突保护与明确重新应用；068先核实不同账号U2无工程权限，再在同一浏览器切换核对缓存、后退、草稿及旧订阅。分步缺项单独记录，不以自动保存输入冒充草稿、不以同账号多浏览器代替U2。仅改设计未重跑，最近Blocked及PLAN/空脚本和统计不变。[分步计划](cases/requirements/ERYE-196/blocked-step-plan-055-068-20261116.md)。
 
 <!-- ERYE237-070-090-SYNC-20261116 -->
+
 2026-11-16 ERYE237-070～090失败项云效同步完成：11/11，8条新建（612/613/614/615/616/618/619/620）、3条原单追加证据（070→610、071→371、072→372）；15张原始页面/实际产物图片＋11份脱敏审计，26附件及正文/评论嵌图、字段已回读核验。071/072原单状态“不是问题”保留并注明产品复核；新单负责人余航、生产/重构10-29、状态🤔AI提缺陷。074/082阻塞未提单；Failed和PLAN/空脚本不变，无业务重跑或Git提交。 [同步清单](defects/ERYE237-070-090-sync-prod-20261116.md)。
+
 <!-- /ERYE237-070-090-SYNC-20261116 -->
 
 2026-11-16 ERYE196-048～070去重后已提交3条：049→FWXC-617，061/065→FWXC-621（合并），067→FWXC-622。官方OpenAPI回读验证正文、字段、6张截图和3份核验附件通过；062疑似重复不新建，053待补证。测试结果及PLAN/空脚本保持。[同步报告](defects/ERYE196-048-070-sync-prod-20261116.md)。
 
 <!-- E196-048-070 -->
+
 2026-11-16 ERYE196-048～070 Chrome生产：已登记23/23，13 Passed, 6 Failed, 2 Blocked, 2 Not Applicable；全134：42 Passed; 20 Failed; 5 Blocked; 3 Not Applicable; 64 Not Run。PLAN/空脚本，无云效写入。[本批报告](cases/requirements/ERYE-196/results-048-070-chrome-prod-20261116.md)。
+
 <!-- /E196-048-070 -->
 
 2026-11-16 ERYE196-048～070确认失败/云效去重：原6条Failed中5条现象确认、053待补保存时序；061/065合为一类候选，共4类。官方OpenAPI完整读取425条Bug及详情，确认重复0、疑似1（062→FWXC-339，575相关）、未检出同项3类。只读，云效写入0；原执行结果及PLAN不变。[复核去重报告](defects/ERYE196-048-070-confirmed-dedup-prod-20261116.md)。
 
 <!-- ERYE237-070-090-20261116 -->
+
 2026-11-16 ERYE237-070～090生产ego-browser有头完成21主分支：8 Passed / 11 Failed / 2 Blocked（074真实扩图上限及超限源前置、082当前导出参数校验契约）。独立生图20/21边界及实际PNG已核对；076部分成品后STALE_REVISION、086pending文字刷新丢失等留证。TaskSpace21已finish，本轮自有草稿清理、完成历史保留；PLAN/空脚本，无云效或Git写入。 [本批报告](cases/requirements/ERYE-237/results-070-090-ego-prod-20261116.md)。
+
 <!-- /ERYE237-070-090-20261116 -->
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 2026-11-16 ERYE237优化后六例生产ego重跑完成：2 Passed（056/067）、1 Failed（055真实I2引用冲突误路由）、3部分Blocked（057/068/069内部前置/日志）。056真实澄清选择、透明PNG及返回原图保留历史通过；末句文件交付文案偏差另留证。TaskSpace20已finish，本轮草稿已清理，PLAN/空脚本保持，无云效或Git写入。[完整报告](cases/requirements/ERYE-237/results-six-optimized-ego-prod-20261116.md)。
 
@@ -1578,7 +1972,6 @@ Ego预发新项目643dc5a7-5451-4737-8003-5cb3f4b07fa6、新会话9b69046e-557a-
 本轮执行Failed：一次合法擦除task73bb814b已受理，最终EXECUTION_OUTCOME_UNKNOWN、无成品；未重发。画笔/主擦除25%及200%的1/256共8项、UI边界、四条Agent非法值拒绝通过；受理mask真实PNG1000×666，四笔alpha覆盖积分1/256/1/256，源绑定和上传SHA一致。独立后端非法直径入口及adapter执行日志未覆盖，分别保留Blocked/未覆盖，不据此报笔宽或mask问题。原头/8项历史和源RGB保持，新增图片任务仅1条且终态failed；无待发内容。固定脚本PLAN/空路径，未写云效或Git。022/031 Passed、028 Blocked不变。
 
 [023本轮报告](cases/requirements/ERYE-237/results-023-real-mask-ego-prod-20261116.md)。
-
 
 ## 2026-11-16 ERYE196-028改为字符数滑杆与字幕换行
 
@@ -1696,20 +2089,17 @@ Ego预发新项目643dc5a7-5451-4737-8003-5cb3f4b07fa6、新会话9b69046e-557a-
 
 当前134条10 Passed/5 Failed/119 Not Run；本次指定单条重跑，自动化PLAN/路径为空，继续暂停固定脚本接入。未执行扩散、云效状态/评论或新缺陷提交，FWXC-478云端未改，旧Failed记录保留。原cua_repl仍不可用，已用现有macOS原生控制通道完成Chrome操作，先前工具阻塞准备记录不再代表未执行。[本次报告](cases/requirements/ERYE-196/results-003-rerun-chrome-prod-20261113-r2.md)，证据reports/erye196-003-rerun-chrome-prod-20261113-r2/。无Git提交推送。
 
-
 ## 2026-11-13 ERYE196-011/013/014失败已提交云效
 
 官方OpenAPI独立新建3条：ERYE196-011→[FWXC-494](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=33a3e0253223cd6b65555c2ef4)；ERYE196-013→[FWXC-495](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=44eeb3c21687f5a66aa13a6cd1)；ERYE196-014→[FWXC-496](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=92437cc1e75cd84c9e1b10e35a)。9张本轮生产原始截图均嵌入正文，另附3份审计、013的BGM、014测试源视频及SRT，合计15份附件；正文/业务字段/截图引用及附件ID、名称、字节数全部回读一致。均🤔AI提缺陷、牛诗晴、重构10-29、生产环境。未修改旧缺陷、未重跑业务或继续脚本接入，无Git提交推送。
 
 本批仍2 Passed/3 Failed，自动化均PLAN；现行134条9 Passed/6 Failed/119 Not Run。011分割未执行，013/014明确拒绝所需波纹同步，裁后听审/文件检查未覆盖，不扩写成音画错位。[本批报告](cases/requirements/ERYE-196/results-011-015-chrome-prod-20261113.md)。汇总reports/yunxiao/erye196-011-015-prod-20261113/sync-summary.json，三个独立提交检查点保持。
 
-
 ## 2026-11-13 ERYE196-011～015 Chrome生产完成
 
 本批2 Passed（012、015）/3 Failed（011、013、014）：011已建立A20+B10基线，B内部4秒分割报invalid additionalProperties，刷新仍两段30秒；012选中A在0/20秒分割禁用，内部按钮可用，刷新49条及单段20秒保持；015删21秒明确要求大于0且小于20，未改工程，结束澄清并刷新49条不变。013已准备49字幕/6段配音/固定BGM，Agent明确无法完整波纹与关联同步且排除BGM；014独立受控语音及两句SRT，Agent明确不能保证跨界保留词同步，均未执行裁剪。失败后的播放/文件步骤未到达，不补算通过；014受控金标不冒称人工听审已完成。
 
 每例结果/证据与脚本状态已逐条更新，五例均PLAN、脚本路径为空，按用户保持暂停集成。正式Agent4次、准备4次、UI012，无失败重发；全部任务已结束，云效写入0、Git提交推送0。当前134条9 Passed/6 Failed/119 Not Run，004仍是旧实测需求复核非新重跑。[本轮报告](cases/requirements/ERYE-196/results-011-015-chrome-prod-20261113.md)，证据reports/erye196-011-015-chrome-prod-20261113/。207f1460当前已含013准备的6段配音和BGM，不能沿用旧010两轨清单。
-
 
 ## 2026-11-13 ERYE237-011纯设置入口重跑Passed
 
@@ -1769,16 +2159,13 @@ Ego预发新项目643dc5a7-5451-4737-8003-5cb3f4b07fa6、新会话9b69046e-557a-
 
 用户要求优化精简提缺陷前置并写入文档。已写入AGENTS.md“云效缺陷格式”、tools/yunxiao/README.md及examples/description.md：通常2～3条，仅环境/测试账号、素材关键属性、必要历史状态；上传/输入/审核等动作放复现步骤，完整指令放提示词，ID放实际结果，长SHA/file_id放补充或脱敏附件。必要来源/版本/历史失败状态不能删。FWXC-471～474前置已同步精简为3条，官方OpenAPI回读一致，其他章节/截图引用完全保持，状态/负责人/迭代未改；FWXC-464既有补充评论保持，不重复追加。无业务重跑或Git提交推送。
 
-
 ## 2026-11-13 SSO-023～027失败已同步云效
 
 官方OpenAPI新建4条：FWXC-471（29.42秒方案审核后渲染失败）、472（20/30秒选片超过目标时长）、473（主题标题校验失败）、474（无字幕高光新增中文说明条）。SSO024R3分辨率不符与FWXC-464相同，补充评论24257706及2图；既有正文/状态/负责人/迭代保持，未重建。总计11张真实截图和5份脱敏证据附件均回读确认。7个失败轮按现象关联，13个依赖Blocked不建单，SSO024R4继承偏差不另立新单。四新单均待确认；未重跑业务、未Git提交推送。286条Bug完整分页并比对描述，35条相关详情另读；前批001～022的464～468已存在，本次未重建。报告[本批执行记录](design-cases/multi-workflow/sso023-027-ego-prod-results-20261113.md)，检查点reports/yunxiao/sso023-027-prod-20261113/sync-summary.json。
 
-
 ## 2026-11-13 SSO-023～027生产ego执行结束
 
 使用原TaskSpace6/p6接回生产yabinc18账号，有头串行、零业务重试；5个独立非项目会话、原片各上传登记一次、不@。25轮计划：12轮真实正式提交、13轮依赖阻塞未提交，5 Passed / 7 Failed / 13 Blocked；SSO026五轮通过，023/024/025/027 Failed。高光选片超目标时长、主题标题缺失及29.420秒时间轴被30–30秒渲染约束拒绝导致无交付；024R3实际20秒1080p且新增中文说明条，R4源正确但继承该结果，不能称本轮新增尺寸变化。026母版、INTERNAL/CLIENT分支和两份1440p正式版源正确，字幕/水印隔离已核验。7份实际MP4均下载完整解码，原声三段对照，026每秒抽帧、母版18条字幕与独立ASR复核；验证范围非所有帧/人工全片逐字听审。独立检查点审计5会话/7文件issues0。报告[本批执行记录](design-cases/multi-workflow/sso023-027-ego-prod-results-20261113.md)，证据reports/sso023-027-ego-prod-20261113/。本轮云效写入0，无Git提交推送。前批同步状态见其最新独立记录；本次云效回读已确认FWXC-464～468存在，不重复创建。
-
 
 ## 2026-11-13 原缺陷与新业务偏差分开
 
@@ -1955,6 +2342,7 @@ Passed（UI刷新恢复/预览）：复用P4的LF13会话0600b30c-8563-4c6f-8807
 ## 2026-11-10 LF-04～07缺陷已同步云效
 
 2026-11-10已按用户授权同步云效（不去重）：[FWXC-389](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=ef24914cd54923896d77ba80c2)（LF-04目标漏检，3图+1JSON）；[FWXC-390](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=673e49a905e5a52e8ebff0e073)（LF-05～07混入无关片段，5图+1JSON）。两项新建，旧项修改0；8张图片均嵌入正文，字段/附件/图片引用回读验证通过，4条用例保持Failed，根因未确认。
+
 本机记录docs/defects/lf04-missing-target-staging-20261110.md、docs/defects/lf05-07-unrelated-results-staging-20261110.md；对应同步检查点保留，未重跑CinLink用例。
 
 ## 2026-11-10 LF-04～07预发执行
@@ -2095,7 +2483,6 @@ IMG-ANN-UI-009已整理并通过官方OpenAPI新建[FWXC-367](https://devops.ali
 
 证据：`reports/yunxiao/setup-20261106/api-check.json`及不含密钥的`token-created.png`；脚本检查结果在`reports/yunxiao/check-*/result.json`、`reports/yunxiao/offline-*/result.json`。配置任务不改变ERYE-237的5 Failed/139 Not Run统计。
 
-
 ## 2026-11-06 ERYE237-001～005优化后生产复测
 
 2026-11-06按优化版在生产有头串行复测001～005：先UI各一次去背景补齐纸船/JPEG工程，刷新重开及批注可用，复用水彩生成图。001两Agent打开及002报Open the conversation page before opening its editor；003目标已确认工程但Agent缺上下文未打开；004 UI三版可看而Agent历史工具缺session_id/source_version_id；005蓝底首步计费输入校验失败，无V2所以绿底未发送。6次正式请求均终态、零重试；5 Failed/139 Not Run。账务/远端hash未核，准备任务2次单记。原始证据reports/erye237-001-005-prod-20261106-r2/，未写云效，PLAN保持。见[本轮完整报告](cases/requirements/ERYE-237/results-001-005-prod-20261106-r2.md)。
@@ -2164,8 +2551,6 @@ IMG-ANN-UI-009已整理并通过官方OpenAPI新建[FWXC-367](https://devops.ali
 
 用例正文、registry、meta、统一入口、联合规则、分析/前置及[004执行记录](cases/requirements/ERYE-196/results-004-ui-20261105.md)已同步；134条最新**2 Passed / 2 Not Applicable / 1 Blocked / 129 Not Run**（001/003通过、002/004本轮不适用、005受阻，其余129未执行）。其他用例状态未变，没有新增AI任务、云效写入或产品源码变更。
 
-
-
 ## 2026-11-05 重启浏览器后复测ERYE196-004
 
 文档更新后校验：`npm run cases:check`通过（543条、0问题），134条状态数量、最新报告链接及本轮7张原始PNG哈希核对通过，目标文档差异空白检查通过。
@@ -2173,8 +2558,6 @@ IMG-ANN-UI-009已整理并通过官方OpenAPI新建[FWXC-367](https://devops.ali
 已关闭原受控Chrome并新启动有头Chrome，恢复当前工程独立复测。当前版本9：三项多选/反选音频剩两项正常，但无输入框对象引用，右键无引用操作、时间尺仅定位播放头、@为文件候选；原引用后改文未执行，按云效评论定义的原流程仍Blocked。前后版本9、内容及148条字幕保持，输入/选区/缩放已恢复；保存本轮7张独立截图及读取证据，原版本7批次保留。[最新记录](cases/requirements/ERYE-196/results-004-ui-20261105.md)。
 
 用户询问来源后已明确：引用标签/移除交互来自云效ERYE-196评论§03，已核对最新Figma主页面未展示该完整交互，不能称为设计稿缺陷；未提交产品缺陷。没有AI任务、云效写入或产品源码变更。总计仍2 Passed / 1 Not Applicable / 2 Blocked / 129 Not Run，005未执行。
-
-
 
 ## 2026-11-05 ERYE196-004页面业务核验
 
@@ -2184,8 +2567,6 @@ IMG-ANN-UI-009已整理并通过官方OpenAPI新建[FWXC-367](https://devops.ali
 
 7张本次真实页面受阻/恢复截图保存，前后版本7、完整内容与148条字幕一致；输入/选区已清空，缩放恢复1。[执行记录](cases/requirements/ERYE-196/results-004-ui-20261105.md)，底稿`reports/erye196-004-ui-20261105-1947/`。没有AI任务、云效写入或产品源码修改；005未执行，总计仍2 Passed / 1 Not Applicable / 2 Blocked / 129 Not Run。
 
-
-
 ## 2026-11-05 ERYE196-003页面业务实测通过
 
 更新后`npm run cases:check`通过（543条、0问题）；196的134条状态、registry、执行摘要和报告链接一致，10张原始PNG哈希核对通过，恢复后的完整工程内容与基线一致，目标文档差异空白检查通过。未修改测试框架，未重复全套离线测试。
@@ -2193,8 +2574,6 @@ IMG-ANN-UI-009已整理并通过官方OpenAPI新建[FWXC-367](https://devops.ali
 按用户明确要求，将003原游标读取场景调整为页面业务验收：A浏览中、B仅将6.64～7.12秒solution.改为新版C2，A无需刷新即更新；继续滚动及刷新后各3窗口覆盖148/148，遗漏/额外/重复/文字差异0，只改变目标1条，其余147条及时间、其他轨道和设置不变。随后B撤销本次改文，A同步恢复，完整工程内容与原基线一致；版本5→6→7，测试新增B页已关闭。
 
 **003 Passed（页面业务口径）**；原游标接口专项未执行，不纳本次通过范围。10张真实执行截图、前后/恢复读取及两次全列表对象核验保存于`reports/erye196-003-ui-20261105-1935/`，[执行记录](cases/requirements/ERYE-196/results-003-ui-20261105.md)。没有AI任务、云效写入或产品源码变更。134条最新**2 Passed / 1 Not Applicable / 2 Blocked / 129 Not Run**；004～005未执行，其他需求和既有结果保持。
-
-
 
 ## 2026-11-05 ERYE196-002撤销页面阻塞判定
 
@@ -2204,8 +2583,6 @@ IMG-ANN-UI-009已整理并通过官方OpenAPI新建[FWXC-367](https://devops.ali
 
 用例正文、registry执行状态、meta、统一入口及[002执行记录](cases/requirements/ERYE-196/results-002-20261105.md)已同步。134条最新：**1 Passed / 1 Not Applicable / 3 Blocked / 129 Not Run**；003～005未变。自动化列PLAN仅表示尚未接固定脚本，与本轮不适用状态分开记录。
 
-
-
 ## 2026-11-05 ERYE196-002当前工程核验
 
 记录更新后`npm run cases:check`通过（543条、0问题）；196状态、002摘要及报告链接核对一致，六张原始PNG已登记尺寸/哈希，目标文档差异空白检查通过。未修改测试框架，未重复全套离线测试。
@@ -2213,8 +2590,6 @@ IMG-ANN-UI-009已整理并通过官方OpenAPI新建[FWXC-367](https://devops.ali
 按用户要求继续有头执行002，当前工程张雅婷(Tin)分享的视频.mp4、本批版本5。完整工程/字幕可读取；4个滚动窗口覆盖148/148条，遗漏/额外/单窗口重复/跨窗口标识或文字变化均0；首10秒12条已完成对照，前后版本5、content/updated_at及字幕结果一致。六张真实截图与原始读取已保存。
 
 **002仍Blocked**：当前没有按指定时间范围分页读取的可执行入口，原pageSize=1/游标主步骤及三cue B0未执行；完整读取、滚动浏览和离线范围参考不替代该功能。按用户口径，不以字段映射或服务端历史实现作为本次阻塞。没有修改工程内容、提交AI任务、写云效或修改产品源码。[执行记录](cases/requirements/ERYE-196/results-002-20261105.md)；本机底稿`reports/erye196-002-20261105-1919/`。001仍Passed，003～005未执行；总计1 Passed/4 Blocked/129 Not Run。
-
-
 
 ## 2026-11-05 ERYE196-001按业务验收口径通过
 
@@ -2224,8 +2599,6 @@ IMG-ANN-UI-009已整理并通过官方OpenAPI新建[FWXC-367](https://devops.ali
 
 这是同批实测证据在用户确认范围后的结论更新，没有新增运行。当前134条：**1 Passed / 4 Blocked / 129 Not Run**；001为人工有头执行、无固定脚本，自动化列恢复PLAN，registry另记Passed。002～005未重跑，原始七张截图及读取响应保留。[最新结果](cases/requirements/ERYE-196/results-001-rerun-20261105.md)。
 
-
-
 ## 2026-11-05 ERYE196-001按用户当前工程复测
 
 文档校验通过：`npm run cases:check`检查543条、0问题；196仍134条（5 BLOCKED/129 PLAN），九列及最新报告链接有效，七张原始PNG清单已核对，目标文档差异空白检查通过。未修改测试框架，未重复全套离线测试。
@@ -2234,8 +2607,6 @@ IMG-ANN-UI-009已整理并通过官方OpenAPI新建[FWXC-367](https://devops.ali
 
 完整001仍BLOCKED：原timelineId/revisionToken字段的正式等价映射及服务端历史证据待确认；已不再以“找不到能力/上下文入口”作为最新阻塞。其他002～005未重跑，134条仍5 BLOCKED/129 PLAN。七张真实截图、前后快照/MCP响应及历史证据已保存，[最新执行记录](cases/requirements/ERYE-196/results-001-rerun-20261105.md)，底稿`reports/erye196-001-rerun-20261105-1829/`。没有AI任务、云效写入、产品源码修改或发布。
 
-
-
 ## 2026-11-05 ERYE196-001～005有头核验
 
 本机Chrome已核验，**0条整例通过、0条确认产品失败、5条Blocked**；其他129条未执行。已新建独立20秒PA并用真实SRT建立C1/C2双语字幕，素材文件显示与可编辑cue分别确认。001移动播放头、缩放、切换面板的子项通过：revision 4→4、内容一致、0保存请求；能力/上下文K及服务端历史仍未确认。002/003缺时间线分页/版本游标契约；004/005可选中视频/C1但未找到Agent对象引用入口，目标改文未发送。完整B0的配音/BGM/水印/独立PB仍未准备，不把前置核验计为完整闭环或产品失败。
@@ -2243,8 +2614,6 @@ IMG-ANN-UI-009已整理并通过官方OpenAPI新建[FWXC-367](https://devops.ali
 [逐例结果、未发送的完整提示词、实际工程ID和截图](cases/requirements/ERYE-196/results-001-005-20261105.md)。底稿`reports/erye196-001-005-headed-20261105/`；目标turn请求0、AI任务0、补槽0（不证明无补槽），没有云效写入、产品代码变更或部署。001～005正文/登记改为BLOCKED，其他需求与既有MW/SSO结果保持。
 
 文档更新后`npm run cases:check`通过（当前正式需求543条、0问题）；196仍134条，5 BLOCKED/129 PLAN与registry一致，执行报告截图链接全部有效；9张原始PNG头部/尺寸/哈希已登记。前后快照内容相同、revision均4。目标文档差异空白检查通过；未修改测试框架，因此未重复全套离线测试。
-
-
 
 ## 2026-11-05 ERYE-237全量重写需求用例
 
@@ -2272,8 +2641,6 @@ IMG-ANN-UI-009已整理并通过官方OpenAPI新建[FWXC-367](https://devops.ali
 
 本节只记录用例设计和静态检查，不代表字幕/配音真实任务通过；原SSO定义、脚本及历史结果保留。`npm run cases:check`通过（正式需求233条、0问题；该命令不扫描本专项）；另做本专项静态核对：6个唯一编号、6条P0/PLAN、9列表格、12份提示词、三类各2条、15处新专项链接/锚点及8个源文件SHA均通过。7份受保护文件（原SSO正文/脚本、登记表、Excel）哈希未变；本轮涉及的受跟踪文档`git diff --check`无空白错误。底稿`reports/editing-sync-design-20261105/validation.json`，业务任务提交0次。
 
-
-
 ## 2026-11-05 SSO-020字幕文字偏差同步云效
 
 SSO-020第2轮字幕首句“or a family”转写为“Our family”已提交[FWXC-284](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#viewIdentifier=1dedc5afd44979211cad516f&openWorkitemIdentifier=5d97cd56033b5f4caee04d8a6c)，优先级中、严重程度3-一般。新建1、旧项更新/评论/重开0、失败0、验证1；1张本次真实成片失败帧上传并嵌入，另附2份SRT、2份音频核验样本和脱敏JSON，共6附件，正文/字段/附件及图片引用回读通过。全状态初查102条，写前复查，最终103条且当前键唯一；截图首次上传超时，经回读确认为未上传后恢复，未重复创建。测试结论保持4例20轮、3例通过/1例未通过，19轮通过/1轮未通过；SSO-019网络取证异常已补证，不提交产品缺陷。
@@ -2299,6 +2666,7 @@ SSO-020第2轮字幕首句“or a family”转写为“Our family”已提交[FW
 按用户本次授权已新建并回读验证2条：
 
 - [FWXC-279](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#viewIdentifier=1dedc5afd44979211cad516f&openWorkitemIdentifier=49b6b410843766dee777c4f8a6)：9次字幕组合计费预冻结失败合并为1条，覆盖015/016各R1/R3/R4/R5、017 R1；9张对应原始失败PNG均已上传并嵌入。
+
 - [FWXC-280](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#viewIdentifier=1dedc5afd44979211cad516f&openWorkitemIdentifier=2a054eeafdcc228eb453d2c94a)：017原会话重开后认证恢复失败，历史视频无法播放、继续发送未创建run，认证重试至429；2张对应原始PNG均已上传并嵌入。定位在R2重开及首次R3尝试，不是重新登录后成功的R3任务。
 
 两条均优先级高、严重程度2-严重；共11PNG＋2份脱敏定位JSON、13附件，正文、字段、附件及图片引用回读通过。全状态初查97条，创建前分别复查97/98条，最终100条且每个缺陷键唯一；另观察到1项非本批新增，未修改。旧FWXC-242是执行链缺凭证，与本次提交前认证恢复失败边界不同，未强行合并或改状态。实际新建2、旧项更新/评论/重开0、失败0、验证2。
@@ -2316,8 +2684,11 @@ SSO-014第3轮由用户人工审核并回复“通过了”，已从待复核改
 实际受理20/20轮，11轮产出MP4、9轮任务失败、0轮前置受阻未执行；整例1通过/3未通过/0受阻。逐轮10轮完成指定检查、1轮媒体完成但原UI恢复受阻；未执行不计通过，不宣称四类恢复全部验收。
 
 - SSO-015：未通过：受理5/5轮，服务端失败4轮，指定操作覆盖1次。
+
 - SSO-016：未通过：受理5/5轮，服务端失败4轮，指定操作覆盖1次。
+
 - SSO-017：未通过：受理5/5轮，任务失败1轮；R2媒体/API下载恢复，重开后UI认证阻塞保留；人工重新登录后续跑已完成。
+
 - SSO-018：5轮指定验收通过。
 
 服务端失败保留原错误`Billing price missing: translate missing_usage; tool was not started`及原run/截图，不重发凑覆盖。原017关闭重开后播放/发送认证阻塞、018初次登记Missing CinLink access token or API key均保留现场；09:08用户重新登录后，先确认原017无已受理R3，再从R3续跑及恢复018。已受理的R1/R2不重发；人工登录不能将017原保留登录态恢复改记通过。
@@ -2369,10 +2740,15 @@ SSO-009～014本批执行因会话回读持续401中断：SSO-009前3轮已完�
 4例20轮已执行，业务3例通过/1例未通过（19轮通过/1轮未通过）。每例同一会话、一个原片F、五轮同工作流；串行、零重试，只发送各轮正文。001～004既有结果保留，专项当前18条/8 AUTO/10 PLAN。下方同日较早记录作为历史，不覆盖本批结论。
 
 | 用例 | 当前业务结论 |
+
 |---|---|
+
 | SSO-005 | 未通过：第4轮法文字幕混入亚美尼亚文；5轮已执行 |
+
 | SSO-006 | 5轮通过 |
+
 | SSO-007 | 5轮通过；第5轮以原run原始计划补齐来源证据 |
+
 | SSO-008 | 5轮通过 |
 
 SSO-005法文SRT第7条27.540～32.240秒及烧录MP4混入`ոստիկան`；任务done、结构检查通过，内容验收未通过。真实失败帧、终态页面、实际字幕和run信息见[执行记录](design-cases/multi-workflow/sso005-008-five-round-results-20261104.md)、[本地缺陷](defects/CINLINK-SUBTITLE-FR-001.md)。006五种配音语言由独立ASR及字幕/画面交叉抽查；ASR日语尾部静音幻觉已排除。
@@ -2388,10 +2764,15 @@ SSO-005法文SRT第7条27.540～32.240秒及烧录MP4混入`ոստիկան`；�
 SSO-015～018已按用户确认在原编号替换为每例5轮，共20轮；四类分别为完成后刷新、执行中刷新、关闭重开、查看历史后处理原片。四例使用同一组5轮组合要求对照恢复/交互方式，每例独立S、只登记一个F；每轮核验来源分支、本轮全部效果、当前交付及历史文件哈希，排除前轮成片/SRT/配音作为输入。
 
 | 用例 | 新版场景 | 状态 |
+
 |---|---|---|
+
 | SSO-015 | 五轮完成后刷新恢复 | 5轮／PLAN／未执行 |
+
 | SSO-016 | 五轮执行中刷新恢复 | 5轮／PLAN／未执行 |
+
 | SSO-017 | 五轮完成后关闭重开恢复 | 5轮／PLAN／未执行 |
+
 | SSO-018 | 五轮查看历史后处理原片 | 5轮／PLAN／未执行 |
 
 [SSO正文](design-cases/multi-workflow/same-session-original-cases.md#三同会话状态恢复与长对话4条)已补齐20段完整提示词、每例前置操作、5轮结果及恢复/历史检查预期，并增加恢复前置/逐轮验收R。每轮组合依次为英文字幕＋REC-R1、20秒高光＋1440p、中文字幕＋REC-R3、完整英文字幕＋1440p、30秒高光＋英文字幕；不@、不恢复统一前缀、不重传F。
@@ -2407,12 +2788,19 @@ SSO-015～018已按用户确认在原编号替换为每例5轮，共20轮；四�
 SSO-009～014已按用户确认在原编号替换为每例5轮多工作流组合，共30轮；每轮处理同一会话最初登记的原片F，排除前轮视频/SRT/配音，所有效果集中在一个最终MP4。5轮逐轮保存来源分支、当前交付、内容/音轨/语言及历史哈希证据，缺证据不得判通过。
 
 | 用例 | 新版场景 | 状态 |
+
 |---|---|---|
+
 | SSO-009 | 五轮不同组合交替 | 5轮／PLAN／未执行 |
+
 | SSO-010 | 五轮组合字幕语言切换 | 5轮／PLAN／未执行 |
+
 | SSO-011 | 五轮高光组合与完整原片组合交替 | 5轮／PLAN／未执行 |
+
 | SSO-012 | 五轮组合效果扩增与缩减 | 5轮／PLAN／未执行 |
+
 | SSO-013 | 五轮相同组合连续及间隔恢复 | 5轮／PLAN／未执行 |
+
 | SSO-014 | 五轮译制组合与原英语组合交替 | 5轮／PLAN／未执行 |
 
 已在[SSO正文](design-cases/multi-workflow/same-session-original-cases.md#二每轮多工作流组合处理原片6条)补齐30段可直接复制的完整提示词、每例前置及5轮预期，并增加组合前置/逐轮验收Q。素材登记不计业务轮，补槽按当轮值填写后继续；不恢复统一提示词前缀，不允许只凭done、助手说明或终态来源字段判通过。允许本轮内部临时文件及有证据的缓存，不能把文件ID相同直接判串用。
@@ -2438,10 +2826,15 @@ SSO-001～004新版14轮已完成，来源/流程/产物结构及指定抽样核
 按用户最新补充，已在原4条用例中补齐五轮正文、前置、逐轮预期与来源/语言/参数隔离；共20轮业务对话，素材登记不计入轮次。各例同会话、只上传一个F，各轮从F开始、不@，不恢复已删除的统一提示词前缀。
 
 | 用例 | 固定业务工作流 | 第1～5轮 |
+
 |---|---|---|
+
 | SSO-005 | 添加字幕，保留原英语音轨 | 简体中文、日文、韩文、法文、西班牙文字幕，逐轮烧录到原视频 |
+
 | SSO-006 | 翻译配音的语音及字幕模式 | 中国普通话、日本日语、韩国韩语、法国法语、西班牙西语配音，各带对应同语字幕 |
+
 | SSO-007 | 文字水印 | R1右上、R2左上、R3右下、R4左下、R5右上；文字各不相同 |
+
 | SSO-008 | 高光剪辑 | 20、30、15、25、20秒；逐轮从完整F剪辑 |
 
 005的转写/字幕翻译/烧录按“添加字幕”同一业务工作流计；006的翻译、配音及对应字幕按产品“翻译配音（语音及字幕）”同一模式计，不算不同工作流穿插。五语种来自当前composer语言选项（zh-Hans/ja/ko/fr/es），执行前核对实际环境，不假定地区口音、声线克隆或口型同步能力；006只按本次用户明确要求纳入。
@@ -2467,10 +2860,15 @@ SSO-005已有脚本的5轮定义已同步为字幕MP4；可核验来源、媒体
 选定4条、8轮已完成，**源视频来源、流程、产物结构及指定抽样核验4通过/0产品失败/0阻塞/0未执行**。每轮均为纯文本明确处理源视频，无@标签；从工具运行中输入快照确认均为最初登记的F，第二轮未消费第一轮成片或SRT。4个独立会话、4个登记run、8个业务处理run；云端原片回读SHA-256均一致，各例UI挂载一次原片、云端去重复用（上传完成请求0次）。0次补槽、3次计划确认，均确认后继续。
 
 | 用例 | 本次结果 |
+
 |---|---|
+
 | SSO-001 | 20秒/30秒高光实际19.066341/29.077秒；均来自F，历史文件哈希不变 |
+
 | SSO-002 | 两轮均60.488005秒、有音轨；首中末帧分别右上SSO-OLD、左上SSO-NEW，第二轮无旧水印 |
+
 | SSO-003 | 中文/日文SRT各15条，第二轮未把第一轮中文SRT当输入 |
+
 | SSO-004 | 英文SRT15条→原片高光19.866341秒；首中末帧未见上一轮新增烧录字幕 |
 
 SSO-002首批因只看终态来源字段而误判：水印工具运行时输入F，完成后该上下文字段已更新为本轮产物。初批原始JUnit **3 passed/1 failed**保留；已修正脚本保存运行中输入快照，并接回原会话、登记run和第一轮run，只读回第一轮、补交第二轮，续接JUnit **1 passed**。没有重复生成第一轮。两张原始失败现场PNG、trace和审计保留，标注为脚本误判，不作为产品缺陷。
@@ -2482,8 +2880,11 @@ SSO-002首批因只看终态来源字段而误判：水印工具运行时输入F
 已在cinlink-WEB新建并回读验证2条缺陷：
 
 | 缺陷 | 覆盖 | 问题 | 本地记录 |
+
 |---|---|---|---|
+
 | [FWXC-274](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#viewIdentifier=1dedc5afd44979211cad516f&openWorkitemIdentifier=b2f6cc9e5a742bb970e0ef9a5a) | LF-01 | 机器人结果混入留声机、飞机片段 | [CINLINK-FINDFOOTAGE-002](defects/CINLINK-FINDFOOTAGE-002.md) |
+
 | [FWXC-275](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#viewIdentifier=1dedc5afd44979211cad516f&openWorkitemIdentifier=1da412ffc6cc76e16f86c97c16) | LF-02/03 | 返回原片0～2秒，未定位仙人掌/蓝衣男孩 | [CINLINK-FINDFOOTAGE-003](defects/CINLINK-FINDFOOTAGE-003.md) |
 
 已上传3张本轮原始失败PNG，逐条嵌入正文末尾，另附2份脱敏JSON；项目/缺陷类型、负责人、迭代、标签、优先级高、严重程度2-严重、正文和全部5份附件ID/名称均回读通过。正文含账号/项目与素材分析前置、完整提示词、步骤、实际源ID/位置和run/会话、预期、影响及待确认边界，不添加“排查信息”节或本机路径/调试流水。
@@ -2527,7 +2928,6 @@ SSO-001～004脚本同步去掉@候选操作，纯文本提交并检查输入区
 创建前核对全部状态73条缺陷，并在写入前重新查询；未发现MW-01或同run记录。FWXC-253/245仅症状相似、交付组合不同，同根因未确认，未合并或修改。实际新建1、旧项更新0、跳过0、失败0、回读验证1。同步底稿`reports/mw01-yunxiao-20261104/`。
 
 本次未重跑CinLink任务、未改变默认启用/FIXME或测试结论；MW-01仍待修复回归，MW-02单次提交仍为通过，MW整体14有通过证据/9未通过/3前置阻塞。
-
 
 ## 2026-11-04 旧快捷入口清理
 
@@ -2580,6 +2980,7 @@ MW-02旧执行：53.532秒，第一条字幕run queued时输入第二条增强�
 已在cinlink-WEB新建并回读验证2条：
 
 - MW-06：[FWXC-253](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#viewIdentifier=1dedc5afd44979211cad516f&openWorkitemIdentifier=2fad2ef9c90b10b44c456b0bf4)，任务done但缺单独英文SRT；[本地记录](defects/CINLINK-MW06-001.md)。
+
 - MW-10：[FWXC-254](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#viewIdentifier=1dedc5afd44979211cad516f&openWorkitemIdentifier=31ee059fefbd6acaa43a3e8dad)，高光Extract audio报source_duration_sec空对象错误、无产物；[本地记录](defects/CINLINK-MW10-001.md)。
 
 每条包含详细前置操作、素材规格、原提示词、逐步复现、实际/预期和回归边界，均按用户模板去掉“排查信息”。每条上传并嵌入提交前及失败终态原始PNG，另附脱敏执行JSON：共4张图、6份附件。项目/类型、负责人、迭代、标签、优先级高、严重程度2-严重、正文、附件ID/名称及嵌图引用均回读通过。
@@ -2587,7 +2988,6 @@ MW-02旧执行：53.532秒，第一条字幕run queued时输入第二条增强�
 创建前对全部状态分页核对，初始71条，未发现两用例或同run记录；FWXC-245仅有相似缺英文SRT症状，交付组合不同、同根因未确认，未合并或修改。每条创建前均重新检索并以更新时间复核详情缓存；最后一次创建前共72条。实际新建2、旧项更新0、跳过0、失败0、回读验证2。同步底稿：`reports/mw06-mw10-yunxiao-20261104/`。
 
 本次只同步证据，没有新增CinLink任务；测试结论仍为8条流程/产物检查通过、2条未通过，默认启用/FIXME数量不变。已注明英文语音素材与中文语音提示词的前置差异，不宣称已覆盖严格中文源语音场景。
-
 
 ## 2026-11-04 10:43 多工作流10条补跑完成
 
@@ -2625,14 +3025,16 @@ MW-02旧执行：53.532秒，第一条字幕run queued时输入第二条增强�
 
 本次只同步已核验结果，没有重跑CinLink任务；MW-16仍为内容核验未通过，保留FIXME，专项统计2通过/2未通过/2前置阻塞不变。
 
-
 ## 2026-11-03 MW-16 内容核验：确认B串用A，非A/B互换
 
 **结论：MW-16 未通过。A英文SRT正确对应A，B日文SRT也对应A；不是两份字幕互换，而是B交付物串用了A的内容。** 原run仍为done、文件级JUnit仍为passed；本次新增内容层判定失败，不改写原始执行记录。
 
 | 产物 | 对照A原片 | 对照B原片 |
+
 |---|---|---|
+
 | A_English.srt.srt | 医疗法/医疗保障演说，对应 | BBC新闻，不对应 |
+
 | B_Japanese.srt.srt | A内容的日文翻译，对应 | BBC新闻，不对应，错源 |
 
 核验方法：使用本次已下载产物及原始视频，源文件SHA-256与实际提交的两个独立file_id逐一匹配；原产物file_id/name与本地文件对应，排除核验时拿反。用本机Whisper large-v3-turbo独立转写A的0–20、30–50秒，B的0–20、30–50、90–110、149–169秒，并与英文/日文SRT交叉核对。没有新增CinLink任务。
@@ -2643,7 +3045,6 @@ MW-02旧执行：53.532秒，第一条字幕run queued时输入第二条增强�
 
 专项最新业务统计更新为：**2条流程/结构通过、2条未通过、2条前置阻塞、0条待核验**。MW-16保留FIXME，默认套件数量不变。本次未向云效写入。核验足以确认错源，不代表整片译文质量已逐字验收；具体发生在规划、工具入参还是缓存环节，尚未定位。
 
-
 ## 2026-11-03 MW-15 云效同步
 
 后续按用户最新要求去掉 FWXC-249 正文的“排查信息”一节，云效与本地报告已同步、回读验证通过；两张截图引用保留，附件未变。后续缺陷模板已同步移除该章节。
@@ -2652,7 +3053,6 @@ MW-02旧执行：53.532秒，第一条字幕run queued时输入第二条增强�
 
 提交前已遍历项目全部状态的67条缺陷，未发现MW-15或同run记录；本次新建1条，不修改旧项。MW-15仍为未通过/待修复回归，不因提交缺陷恢复默认执行；本次没有重跑计费任务。同步底稿在 `reports/mw15-yunxiao-20261103/`。
 
-
 ## 2026-11-03 MW-15/16/17/19/20/22 多素材专项
 
 用户指定恢复执行此前暂缓场景；新增独立命令 `npm run test:multi:materials`，不自动并入默认20条多工作流或46条staging。单worker、零重试，已复用有效会话。用户执行中要求补槽填写后继续，已据此完成MW-20素材选择并跑到终态。
@@ -2660,12 +3060,19 @@ MW-02旧执行：53.532秒，第一条字幕run queued时输入第二条增强�
 内容核验后业务口径：**2 条流程/结构通过、2 未通过、2 前置阻塞、0 内容待核验**。首批JUnit为{"failed":3,"passed":3}；准备复核为{"failed":3}；最终MW-17/20专项为{"failed":1,"passed":1}。按用例采用有效任务证据，保留所有初始/复核记录，不混合成单次全绿结果。
 
 | 用例 | 结果 | 耗时 | 补槽提交次数 | 说明 |
+
 |---|---|---:|---:|---|
+
 | MW-15 | 未通过 | 259.901 秒 | 0 | TimeoutError: 规划模型等待响应超过 60 秒，当前请求已超时 |
+
 | MW-16 | 未通过：内容错源 | 243.133 秒 | 0 | 独立ASR交叉核验确认B日文串用A，不是A/B互换；原文件级断言通过不变 |
+
 | MW-17 | 前置阻塞 | 116.879 秒 | 0 | 前置阻塞：素材候选未命中，目标任务未提交 |
+
 | MW-19 | 流程/结构通过 | 154.686 秒 | 0 | 通过基础结构断言；0次补槽提交，0次计划确认；内容层边界见进度 |
+
 | MW-20 | 流程/结构通过 | 252.611 秒 | 1 | 通过基础结构断言；1次补槽提交，0次计划确认；内容层边界见进度 |
+
 | MW-22 | 前置阻塞 | 8.453 秒 | 0 | 前置阻塞：缺少服务端按B素材/翻译节点的定向故障注入，A/B目标均未提交 |
 
 MW-16保留首批文件级通过证据：两个源文件ID不同，服务端SHA-256与本地源文件一致；后续独立ASR交叉核验确认B日文串用A，内容层未通过。日文B与英文A均只有15条、终点60.46秒，而B源约169秒。补充核验在 `mw16-source-binding.json`、`mw16-subtitle-check.json` 与B源截图。后续非项目云端名称引用复核未进入目标任务，不能用其前置失败覆盖首批交付事实。
@@ -2677,7 +3084,6 @@ MW-20选择第一个视频A，POST /clarifications返回200/user_replied，最�
 证据根目录：`reports/mw15-16-17-19-20-22-20261103/`；首批 `html/index.html`，准备复核 `preparation-and-clarification-recheck/html/index.html`，最终复测 `completion/html/index.html`。各目录含JUnit、audit、提交前/结束/补槽截图和trace；汇总为 `summary.json`。流程通过只覆盖状态、数量、下载、媒体结构/SRT格式，内容层未全量验收。本轮未向云效新增或更新缺陷。
 
 校验：类型检查通过；新会话隔离和补槽处理3条定向单测通过（4.1秒）；可发现6条专项、121条离线。复用前序119条离线基线，没有逐条重复整套离线。
-
 
 ## Codex：2026-11-03 云效缺陷格式精简
 
@@ -2710,10 +3116,15 @@ MW-20选择第一个视频A，POST /clarifications返回200/user_replied，最�
 用户明确要求将本轮未通过场景同步云效，随后要求“本次无需去重”。本次未做云效缺陷搜索；只读取 cinlink-WEB 项目与字段元数据，直接新建 4 条，更新/重开均为 0；不代表历史不存在相似项。
 
 | 用例 | 云效缺陷 | 本地详细记录 | 当前状态 |
+
 |---|---|---|---|
+
 | MW-11 | [FWXC-244](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#viewIdentifier=1dedc5afd44979211cad516f&openWorkitemIdentifier=274ec0171a739fdb11dc7390bc) | [CINLINK-MW11-001](defects/CINLINK-MW11-001.md) | 待修复回归 |
+
 | MW-12 | [FWXC-245](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#viewIdentifier=1dedc5afd44979211cad516f&openWorkitemIdentifier=655f641f1e8c9fd829f6a1502b) | [CINLINK-MW12-001](defects/CINLINK-MW12-001.md) | 待修复回归 |
+
 | MW-14 | [FWXC-246](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#viewIdentifier=1dedc5afd44979211cad516f&openWorkitemIdentifier=514a280c2861b2903950c6783d) | [CINLINK-MW14-001](defects/CINLINK-MW14-001.md) | 待修复回归 |
+
 | MW-21 | [FWXC-247](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#viewIdentifier=1dedc5afd44979211cad516f&openWorkitemIdentifier=e1003a20fa9a2cdff920e271e2) | [CINLINK-MW21-001](defects/CINLINK-MW21-001.md) | 前置阻塞，待定位 |
 
 提交前 DryRun 为 4 create、0 update/reopen，审计校验通过；提交后 4/4 回读验证标题、完整描述、项目/类型、负责人/迭代/标签、优先级/严重程度，8 份脱敏附件均存在。证据保存在 `reports/mw-failures-yunxiao-20261103/` 的 `audit.json`、`create-plan.json`、`write-checkpoint.json`、`result.json`。
@@ -2727,7 +3138,9 @@ MW-20选择第一个视频A，POST /clarifications返回200/user_replied，最�
 默认单条执行命令：
 
 ```powershell
+
 npm run test:multi:compound -- --grep 'MW-18\b'
+
 ```
 
 无需 `CINLINK_INCLUDE_BLOCKED=1`。已同步用例正文与登记表、工作流设计、README、AGENTS、Codex 上下文、测试进度和工作流矩阵；需求目录未新增用例。下方“保留五条 FIXME”是严格复测当时的历史状态。
@@ -2739,18 +3152,29 @@ npm run test:multi:compound -- --grep 'MW-18\b'
 会话探测通过；先通过类型检查与 118 条离线用例，再以 `workers=1`、`retries=0` 执行。严格模式不自动回答缺参补槽，仅允许明确的计划确认；每条保存服务端状态、产物名、源/目标会话引用证据、截图与完整 trace。
 
 ```powershell
+
 $env:CINLINK_INCLUDE_BLOCKED='1'
+
 $env:CINLINK_PROMPT_PROBE='1'
+
 $env:CINLINK_AUDIT_DIR='<本次 reports 目录>/audit'
+
 node node_modules/@playwright/test/cli.js test --project=staging tests/staging/g3-g7-multi-compound.spec.ts --grep 'MW-(11|12|14|18|21)\b' --workers=1 --retries=0 --trace=on
+
 ```
 
 | 用例 | 结果与证据边界 | 补槽 / 计划确认 | 耗时 | 目标 run_id |
+
 |---|---|---|---:|---|
+
 | MW-11 | run done，但仅 `media-info.json`；未交付两份 SRT，断言失败 | 未观察到 / 无 | 190.608 秒 | `run_v2_7a94f4a082e44da7b84624ae997045ee` |
+
 | MW-12 | 仅正常路径探测：中文字幕 + 英文字幕成片，缺少单独英文 SRT；未覆盖故障注入 | 未观察到 / 无 | 281.013 秒 | `run_v2_b35c25803af2438bb0971ee5dae1adb3` |
+
 | MW-14 | 规划模型 60 秒超时，run failed，0 产物 | 未观察到 / 无 | 234.354 秒 | `run_v2_0b3376e0e8b44bccbe731e59c5fe66ca` |
+
 | MW-18 | passed：视频与图片双附件引用后得到水印视频、中文字幕 SRT；内容层未验 | 未观察到 / 无 | 218.691 秒 | `run_v2_58df70a487e74fcb9775ac50aeec28fa` |
+
 | MW-21 | 新会话素材引用前置失败，目标提示词未提交 | 尚未验证 | 93.461 秒 | 无目标 run；源会话登记成功 |
 
 初始批次 **1 passed / 4 failed（17.3 分钟）**，业务分类为 1 通过、3 交付/执行未通过、1 前置阻塞。MW-21 发现服务端去重后的保存名与临时名不同，修正为服务端保存名后单独复核 **1 failed（93.384 秒）**；仍未命中新会话候选，目标指令没有提交。不能据此认定产品不支持跨会话，也不能认定优化指令不会补槽。
@@ -2766,7 +3190,9 @@ node node_modules/@playwright/test/cli.js test --project=staging tests/staging/g
 默认执行命令：
 
 ```powershell
+
 npm run test:multi:compound -- --grep 'MW-(24|25|26)\b'
+
 ```
 
 无需 `CINLINK_INCLUDE_BLOCKED=1`。启用状态检查和离线验证记录在 `reports/mw24-26-default-enable-20261103/`；本次修改不额外创建预发任务。下面的“未修改 FIXME”是当时强制复测的历史状态，已由本节后续启用动作更新。
@@ -2780,14 +3206,21 @@ npm run test:multi:compound -- --grep 'MW-(24|25|26)\b'
 用户指定执行三条用例。迁入的会话已失效，首轮在登录页被拦，尚未提交工作流；停止该轮后，经人工登录保存新会话，再执行以下复测。
 
 ```powershell
+
 $env:CINLINK_INCLUDE_BLOCKED='1'
+
 node node_modules/@playwright/test/cli.js test --project=staging tests/staging/g3-g7-multi-compound.spec.ts --grep 'MW-(24|25|26)\b' --workers=1 --retries=0
+
 ```
 
 | 用例 | 结果 | 耗时 | 本轮 run_id |
+
 |---|---|---|---|
+
 | MW-24 去口癖→中文字幕 | passed | 230.125 秒 | `run_v2_b1b56eb272ab4e20afeccf31505837b1` |
+
 | MW-25 长变短→中文字幕 | passed | 231.181 秒 | `run_v2_08bd3e669626458a8c7738a7556baaef` |
+
 | MW-26 文字水印→英文字幕 | passed | 182.280 秒 | `run_v2_549eafd4d7214aefa8181b81f0a2f73c` |
 
 合计 **3 passed（10.8 分钟），退出码 0**，单 worker、零重试。本轮未复现 `Missing CinLink access token or API key.`；三条均通过现有产物数量和 video 类型断言。此次未新增画面内容或音画同步校验。
@@ -2797,9 +3230,13 @@ node node_modules/@playwright/test/cli.js test --project=staging tests/staging/g
 本机证据（均 gitignore）：
 
 - HTML：`reports/mw24-26-20261103-171012/html/index.html`
+
 - JUnit：`reports/mw24-26-20261103-171012/junit.xml`
+
 - 日志：`reports/mw24-26-20261103-171012/run.log`
+
 - 结果摘要：`reports/mw24-26-20261103-171012/results.json`
+
 - 首轮登录阻塞与登录恢复日志：`reports/mw24-26-20261103-170524/`
 
 ## 零之一、2026-11-03 提测构建复测
@@ -2807,26 +3244,47 @@ node node_modules/@playwright/test/cli.js test --project=staging tests/staging/g
 新构建提测后，重新登录并跑核心验收集（会话需重新登录，之前的状态已过期）：
 
 | 命令 / 用例 | 结果 | 关键数据 |
+
 |---|---|---|
+
 | `npm run test:g1` | 4 passed（3.0 分钟） | 上传接口恢复；multipart 2 分片、S3 字节一致 |
+
 | `npm run test:g3`（subtitle） | 1 passed（2.7 分钟） | 121.3s 收敛，15 条字幕，-31 分 |
+
 | `npm run test:watermark` | 1 passed（2.1 分钟） | 39.9s 收敛，0 分 |
+
 | `npm run test:flows -g translation` | 1 passed（2.5 分钟） | 101.9s 收敛，`subtitles.srt` 15 条，-31 分 |
+
 | `npm run test:flows -g text-watermark` | 1 passed（1.6 分钟） | 50.2s 收敛，0 分 |
+
 | `npm run test:flows -g enhance` | 1 passed（7.5 分钟） | 401.9s 收敛，0 分 |
+
 | `npm run test:multi:base -g MW-04` | 1 passed（2.6 分钟） | 双素材混剪，0 分 |
+
 | `npm run test:flows -g clean-cut` | 1 passed（3.0 分钟） | 充值后复测：计划确认（提取音频→转写→分析→渲染）后自动渲染，成片 59.05s，-31 分 |
+
 | `npm run test:flows -g long-to-short` | 1 passed（4.1 分钟） | 计划确认后自动渲染，成片 19.07s，-11 分 |
+
 | `npm run test:flows -g mix` | 1 passed（2.7 分钟） | 双素材混剪，成片 18.12s，-11 分 |
+
 | `npm run test:g2` | 3 passed（30.8s） | 两条原 fixme 改为：会话内 job_id 唯一、提交最多 1 次计费请求；无按 Job 流水接口，已在用例注明证据边界 |
+
 | `npm run test:multi:base -g "MW-05"` | failed（1.5m） | 取消端点 `/runtime-api/v2/agent/runs/{id}/cancel` 已验证可用（状态变 cancelled）；但同会话重提 done 且 0 产物，助手回复 “workflow’s required tool definitions were not supplied”，属产品问题，MW-05 保持 fixme |
+
 | `npm run test:cards -g "Find Local Footage 模式"` | 1 passed（11.2s） | 零费用冒烟：卡片存在、面板有 Analyze、显示 media files analyzed |
+
 | `npm run test:multi:compound -g "MW-09"` | 1 passed（7.8m） | 6 合 1：澄清水印类型→计划确认→1 个成片（watermarked-video.mp4） |
+
 | `npm run test:multi:compound -g "MW-13"` | 1 passed（2.7m） | 澄清“确认最终时长”提交 30→生成计划→确认计划→1 个成片 |
+
 | `npm run test:multi:compound -g "MW-20"` | 1 passed（2.9m） | 多素材歧义：自动选用第一个素材，1 个成片 |
+
 | `npm run test:multi:compound -g "MW-14"` | failed（4.1m） | 产品规划超时：`TimeoutError: 规划模型等待响应超过 60 秒`，0 产物；保持 fixme |
+
 | `npm run test:flows -g clean-cut` | 1 passed（2.5m） | 计划确认逻辑改动后的回归：requires_user_input → confirmation_approved → done，-31 分 |
+
 | `npm run test:multi:compound -g "MW-23"` | 1 passed（3.1m） | 新增 P0 字幕链：中文→英文→烧录，1 个 video 产物 |
+
 | `npm run test:multi:compound -g "MW-24/25/26"` | 3 failed（2.6/3.8/2.6m） | 产品报 `Missing CinLink access token or API key.`，run failed；三条 P0 暂标 fixme，待产品修复 |
 
 本轮全部通过（含 clean-cut、long-to-short、mix 三条此前 blocked 的工作流）；flows 6 条全部启用。
@@ -2836,23 +3294,37 @@ node node_modules/@playwright/test/cli.js test --project=staging tests/staging/g
 预发前端切到 `/studio/workspace` 新版工作台后，旧锚点与上传/提交链路全部失效。本轮完成适配并实测：
 
 | 命令 / 用例 | 结果 |
+
 |---|---|
+
 | `npm run verify` | 118 passed（含 2 条 `file_cloud_*` ID 契约） |
+
 | `npm run test:g1` | 4 passed；multipart 2 分片、7,815,126 字节、S3 字节一致 |
+
 | `npm run test:g3`（subtitle） | 1 passed；`run_v2_7b279…`，90.6 秒，`subtitles.srt` 15 条 |
+
 | `npm run test:watermark` | 1 passed；`run_v2_e7edc…`，62.1 秒，1280x720/25fps |
+
 | `npm run test:flows -g translation` | 1 passed；`translated.srt` 15 条 |
+
 | `npm run test:flows -g text-watermark` | 1 passed；34.3 秒 |
+
 | `npm run test:flows -g enhance` | 1 passed；389.4 秒，2560x1440 |
+
 | `npm run test:multi -g "MW-04"`（有头） | 1 passed；2.5 分钟，MIX-001 修复复测 |
 
 适配要点：
 
 - 就绪锚点改为 `#workspace-prompt`；新建会话改为 `button[aria-label="New no-project session"]`；
+
 - 附件改为先挂载（`.workspace-media-thumb`）、发送时才上传；G1 拆成“上传合同（API）+ UI 挂载”；
+
 - 提交改为 `POST /runtime-api/v1/conversations/{id}/turns`，返回 `run_v2_*`；
+
 - 状态与产物改为从 `GET /runtime-api/v1/conversations/{id}/messages` 按 `job_id` 读取；
+
 - `result_files` 只有 `file_id` + `facts`，统一归一化并补预签名 URL；
+
 - 澄清/确认态（`waiting_for_clarification` / `waiting_for_confirmation`）归一为 `requires_user_input`，不再空转到超时。
 
 仍阻塞：clean-cut（预发已知问题，研发修复中）、long-to-short（确认菜单续跑未接稳）、MW-01/02 第二次发送、MW-05 取消接口。生成类与快捷卡片仍按旧版上传流程编写，待迁移。
@@ -2864,13 +3336,21 @@ node node_modules/@playwright/test/cli.js test --project=staging tests/staging/g
 目标：把 `test-cinlink-web` 的测试框架整体迁移到本工程，并确认在 DeepSeek 中可直接使用。
 
 | 命令 | 实测结果 |
+
 |---|---|
+
 | `npm ci --no-audit --no-fund` | 成功，6 个包，沿用来源工程的 `package-lock.json` |
+
 | `npm run verify` | 类型检查 0 错误；离线 116 passed / 0 failed（约 3.6 s） |
+
 | `npm run doctor` | 1 passed；修复 `ready` 判定后输出"✓ 已就绪"（会话文件可用，见下） |
+
 | `npm run test:staging` | 两轮均为 5 passed / 2 skipped / 0 failed，各约 1.1 分钟 |
+
 | `npm run test:g3` | 1 passed（1.7 分钟），真实 subtitle 任务，余额 -24 分 |
+
 | `npm run test:watermark` | 首次 1 failed（澄清，composer 丢失指令文本）；修正后 1 passed（1.3 分钟），余额未变 |
+
 | `CINLINK_HEADLESS=0` + `test:watermark` | 有头运行：首次 G7 误报孤儿任务；加 active 回落等待后 1 passed（1.3 分钟） |
 
 ### 文件一致性
@@ -2894,18 +3374,27 @@ node node_modules/@playwright/test/cli.js test --project=staging tests/staging/g
 ### G1（真实预发）
 
 - `cloud_file_id`：`file_d41797f7749f4e0d`。
+
 - 上传名：`7MB-1792391360399.mp4`，源文件 7,815,126 字节，服务端回显大小与 MIME 一致。
+
 - 5 MiB 分片，实际 2 个分片请求，`multipart=true`。
+
 - @ 引用按本次 `cloud_file_id` 命中并插入。
+
 - S3 预签名 URL HTTP 200，下载字节数与源文件一致。
+
 - 三条上传用例均在 `finally` 中删除云文件，删除成功。
 
 ### G2（真实预发）
 
 - 提交返回 `run_62601a316fd2d1d51edcbe82`，初始状态 `queued`。
+
 - 只观察到 1 个创建请求；按 ID 可回读服务端 Run。
+
 - 余额 11,795 → 11,795（分为单位，未变化；该事实不能证明预扣次数正确）。
+
 - 任务在 `finally` 中取消成功。
+
 - 未覆盖（fixme，报告显示 2 skipped）：账户/请求范围新增 Job 恰好为 1；按 Job 关联的预扣流水次数。
 
 ### G3–G7（subtitle 真实任务）
@@ -2913,14 +3402,23 @@ node node_modules/@playwright/test/cli.js test --project=staging tests/staging/g
 2026-10-19 新增 `tests/staging/g3-g7-subtitle.spec.ts`（`npm run test:g3`）：上传 7.8MB 素材 → `@` 引用 → 提交固定提示词「给这个视频生成中文字幕」→ 每 5 秒轮询状态 → 下载并校验产物 → 余额与 worker 池前后快照。
 
 - `run_id`：`run_cb73662564836ef3e16e2120`。
+
 - 状态时间线：`queued ×5 → waiting_for_local → running → waiting_for_local ×6 → done`，无状态倒退。
+
 - 收敛耗时 72.6 秒（轮询上限 15 分钟）。
+
 - 产物 9 个；交付三要素（id / name / url / cloud_file_id）齐全。
+
 - `subtitle.srt` 1,360 字节、15 条字幕；序号连续、时间戳单调、无 U+FFFD。
+
 - `subtitled-video.mp4` 可解码，60.49 秒（源 60.5 秒）、1 条音轨。
+
 - 余额 11,795 → 11,771（-24 分）：真实计费已发生；**扣减次数**仍无法证明（见 G2/G7 待接入项）。
+
 - 任务在 `finally` 中取消（已完成任务取消接口仍返回成功），素材删除成功。
+
 - G6 只做结构层；字幕与语音是否同步属于内容层，按要求留人工复核，产物留在 `reports/artifacts/g3-g7-subtitle/`。
+
 - 仍未覆盖：G6 内容层、G7 的预扣流水次数；其余主干的实测见下文「其余五条主干」。
 
 ### G3–G7（image-watermark 真实任务）
@@ -2928,12 +3426,19 @@ node node_modules/@playwright/test/cli.js test --project=staging tests/staging/g
 2026-10-19 新增 `tests/staging/g3-g7-image-watermark.spec.ts`（`npm run test:watermark`）：上传 `7MB.mp4` 与水印图 `cinlink-smoke-watermark.png`，依次 `@` 引用两个素材，提交固定提示词「给这个视频添加图片水印，水印图片用我引用的这张图片」，轮询状态并校验产物。
 
 - `run_id`：`run_6e0daf7653efa2cd0d94c191`。
+
 - 状态时间线：`queued ×3 → waiting_for_local ×7 → done`，无状态倒退。
+
 - 收敛耗时 53.3 秒（轮询上限 15 分钟）。
+
 - 产物 1 个：`watermarked-video.mp4`，6,449,847 字节。
+
 - ffprobe：60.49 秒（源 60.5 秒）、1280x720、25.00 fps、h264、1 条音轨。
+
 - 余额 11,771 → 11,771（本次未扣减）。余额不变不能证明水印工作流不计费，只能记录事实。
+
 - 水印是否真的叠加：自动断言只覆盖结构层，另抽帧 `reports/artifacts/g3-g7-image-watermark/frame-top-right.png` 人工确认——右上角可见半透明水印图片（四色方块 + CinLink 底纹），说明图片水印确实生效。
+
 - 任务在 `finally` 中取消，两个素材删除成功。
 
 #### 首次失败与修正
@@ -2943,16 +3448,19 @@ node node_modules/@playwright/test/cli.js test --project=staging tests/staging/g
 根因：两个引用 chip 占满一行后，`editor.click()` + `End` 可能把光标落在 chip 上而不是文本末尾，`insertText` 被丢弃。修正分两处：
 
 1. `src/workspace.ts` 的 `referenceAssetInPrompt` 增加 `{ clear: false }`，否则第二次调用会把第一个引用 `fill("")` 掉；
+
 2. 用例中把选区显式折叠到编辑器内容末尾再插入指令，并在提交前断言 composer 文本包含指令——避免只提交引用而浪费一次真实任务。
 
 修正后一次通过。该失败属于用例组装代码问题，不是产品缺陷。
 
 #### 有头运行与 G7 抖动
+
 有头模式（`CINLINK_HEADLESS=0`）可以直接跑同一条工作流，浏览器窗口可见。首次有头运行在 G7 失败：`任务结束后 active 增加了 1，疑似留下孤儿任务`。
 
 原因有两层：
 
 - 任务状态变成 `done` 后，worker 释放 `active` 有几秒延迟，立刻读 `/v1/health` 会看到 +1；
+
 - `active` 是 Runtime 全局指标，共享预发上其他人的任务也会干扰（与 G2 的 `submitted` 同类问题，设计文档已声明这类全局指标只能作证据）。
 
 修正：在 `src/workspace.ts` 新增 `waitForActiveDrain`，done 之后在 45 秒窗口内轮询 health，等 `active` 回落到提交前基线再判定；subtitle 与水印两条用例都改用它。有头重跑通过：`run_f027fe0ab00cf8f82fc42b8a`，时间线相同、53.3 秒收敛、产物 6,449,847 字节、余额未变。
@@ -2964,11 +3472,17 @@ node node_modules/@playwright/test/cli.js test --project=staging tests/staging/g
 2026-10-19 新增 `tests/staging/g3-g7-workflows.spec.ts`（`npm run test:flows`），表驱动覆盖 translation / enhance / text-watermark / long-to-short / mix，每条都是真实任务。
 
 | 工作流 | 结果 | 收敛 | 产物 | 余额 |
+
 |---|---|---|---|---|
+
 | translation | passed（`run_fa92ccc08a22ee5a20f9ab91`） | 29.7 s | 7 个；`subtitle.srt` 1,360 B / 15 条，结构合法 | -20 |
+
 | enhance | passed（`run_94d1357dc97fa4a2a35a5e47`） | 382.0 s | 1 个；`enhanced-video.mp4` 60.50 s / 2560x1440 / 24.96 fps / 1 音轨 | 0 |
+
 | text-watermark | passed（`run_030fc0949fb581accc14a72f`） | 41.5 s | 1 个；`watermarked-video.mp4` 60.49 s / 1280x720 / 25 fps / 1 音轨 | 0 |
+
 | long-to-short | passed（`run_acfa5e9a863c808662878b30`） | 152.0 s | 6 个；`rendered-clips.mp4` 20.00 s / 1280x720 / 30 fps / 1 音轨 | -55 |
+
 | mix | **blocked**（见下） | — | — | — |
 
 #### long-to-short 的两阶段流程
@@ -2982,9 +3496,13 @@ node node_modules/@playwright/test/cli.js test --project=staging tests/staging/g
 双素材混剪共尝试 7 次，均未跑通，归为产品缺陷而非用例问题：
 
 | 现象 | 次数 | 证据 |
+
 |---|---|---|
+
 | `intent_recognition_invalid_output`（云端模型步骤 `__plan_agent_run__` 失败） | 3 | 首轮、第三轮、以及回答澄清后的续跑（prompt 只有 "4"） |
+
 | 停在 max_clips 澄清（「最多用几个高光片段（2～10个）？」） | 2 | 属正常两阶段流程，用例已实现自动回答 |
+
 | done 但 0 产物，助手回复「该请求目前没有可执行的 CinLink 工作流程」 | 2 | 原始提交与回答澄清后的续跑各一次 |
 
 关键证据：回答澄清后，产品用**回答文本本身**作为续跑 Run 的 prompt（截图与 Run 详情都是 `prompt: 4`），原任务上下文没有带上，因此续跑被判成「没有可执行的工作流程」；即使回答改成「最多用 4 个高光片段」也一样。
@@ -2994,9 +3512,13 @@ node node_modules/@playwright/test/cli.js test --project=staging tests/staging/g
 ### 证据位置
 
 - 预发 HTML：`reports/staging-html/index.html`；JUnit：`reports/staging-junit.xml`；运行日志：`reports/staging-run.log`、`reports/staging-run-2.log`。
+
 - G3–G7 运行日志：`reports/g3-g7-run.log`（subtitle）、`reports/g3-g7-watermark-run*.log`（水印）、`reports/flow-*.log`（五条主干）；产物：`reports/artifacts/g3-g7-subtitle/`、`reports/artifacts/g3-g7-image-watermark/`、`reports/artifacts/g3-g7-workflows/`。
+
 - 有头运行日志：`reports/g3-g7-watermark-headed*.log`。
+
 - 离线 HTML：`reports/html/index.html`；JUnit：`reports/junit.xml`。
+
 - 修复前的失败 trace：`test-results/artifact-G6-产物结构与参数-视频时长在容差内且有音轨和哈希时通过-unit/`。
 
 报告、trace、会话均只留本地（见 `.gitignore`）。G3–G7 的断言器均已接入；七条主干中六条有真实用例并通过，mix 被产品缺陷阻塞，不能据此宣称七个工作流已全部验收。
@@ -3008,27 +3530,41 @@ node node_modules/@playwright/test/cli.js test --project=staging tests/staging/g
 目标：复用 `E:\proj\cinlink-web-tests` 的既有实现，在 `test-cinlink-web` 接入 G1/G2。
 
 | 命令 | 实测结果 |
+
 |---|---|
+
 | `npm ci --ignore-scripts --no-audit --no-fund` | 成功，沿用原依赖锁文件 |
+
 | `npm test` | 102 passed（当时代码库的用例数；本工程复制时该目录已有 116 条） |
+
 | `npm run typecheck` | 成功，0 个类型错误，包含 tools |
+
 | `npm run test:staging` | 5 passed / 2 skipped / 0 failed，约 1.2 分钟 |
 
 ### G1
 
 - 源视频实际大小 7,815,126 字节。
+
 - 本轮登记响应返回非空 `cloud_file_id`，名称、大小、MIME 均匹配。
+
 - 按 5,242,880 字节分片，实际观察到 2 个分片请求。
+
 - 上传后可通过 @ 候选按本次 `cloud_file_id` 选中素材并插入引用。
+
 - S3 对象 HTTP 200，下载体大小与源视频一致。
+
 - 本次三个上传用例的云文件均执行清理。
 
 ### G2
 
 - 提交返回 `run_bdd5e20042ff61a1c7c2c8ec`，初始状态 `queued`。
+
 - 观察到 1 个创建请求，响应成功，按 Run ID 可回读服务端对象。
+
 - 取消接口返回成功；清理位于 finally，断言失败也执行。
+
 - 本次余额前后相等。此事实不能证明预扣次数正确。
+
 - 未覆盖：账户/请求范围新增 Job 恰好为 1；按 Job 关联的预扣次数。这两项在用例中标为 fixme，运行报告显示 2 skipped。
 
 ### 调试与修正
@@ -3036,6 +3572,7 @@ node node_modules/@playwright/test/cli.js test --project=staging tests/staging/g
 账户直接读取起初返回 401，但浏览器通过产品自身的 refresh 请求成功恢复会话，因此未要求重新人工登录。
 
 首次 G1 上传及云文件登记成功，但 @ 验收失败。trace 显示助手选择了第一个历史项目，后续项目素材登记返回 409：`project root name does not match the existing library`。
+
 新增隔离回归先复现失败，再将入口改为 `[data-workspace-new-session="non-project"]`；修正后的回归和预发 G1 均通过。没有修改业务代码或历史项目配置。
 
 另外两个回归检查分别验证：零字节/非法源文件大小不能通过分片校验；取消、SSE、GET、查询参数中的路径不能误计为创建 Run。
@@ -3048,124 +3585,83 @@ node node_modules/@playwright/test/cli.js test --project=staging tests/staging/g
 
 本次校验：543条用例、0问题；144条ERYE237中仅022/023/028/031正文变化，四条历史登记字段保持，revision待重跑、PLAN及空脚本路径保持。npm包装命令因本机无python可执行名未启动，已用同一检查器及捆绑Python3执行通过，未修改环境或脚本。
 
-
 2026-11-24T18:02:44.616Z SSO日批20261125执行前Blocked：原TaskSpace38已从只读窗口清单消失，等待允许新建生产测试窗口并恢复旧会话；先回读017 R2原run，禁止重发。最新27例/129轮，本日0提交。报告docs/design-cases/multi-workflow/sso-nightly-prod-results-20261125.md；正文及README只读。
-
 
 2026-11-25T17:13+08:00 FWXC-674生产ego/yabinc18原回归执行通过：真实翻译配音产物对应20秒独立可编辑工程；Welcome13.20～13.36→14.20～14.36，刷新后核实，其他原/译字幕及实际9段配音保护保持。完成后即时视图旧值造成过早Failed记录已按刷新DOM纠正；误发AI未通过PUT被官方400拒绝未改状态，现官方✅AI通过只读回核。扩散待执行。报告docs/defects/FWXC-674-production-20261125-162557.md，固定PLAN。
 
-
 2026-11-25T17:16+08:00 FWXC-674生产扩散一执行通过：自然语言撤销本次成功后移，Welcome回13.20～13.36且刷新保持，原/译字幕及9段配音保护对象与源基线相同。报告docs/defects/FWXC-674-production-20261125-162557.md，固定PLAN。
 
-
 2026-11-25T17:16:31.975469+08:00 FWXC-674生产ego lite/yabinc18本轮结束：原Passed、自然语言撤销E1Passed、绝对时间E2Passed，逐项刷新核保存稿；20秒精确原访谈、实际9段配音/原声/其他字幕保护保持，旧6段布局不计覆盖。1次真实翻译配音准备+3次正式请求共4业务、1上传、0重试，无在途、释放活动锁。云效✅AI通过官方回读；曾因即时视图旧值过早误记Failed，错误AI未通过PUT被400拒绝未改状态，已按刷新真实DOM纠正并保留审计。报告docs/defects/FWXC-674-production-20261125-162557.md，机器final-summary.json；固定PLAN。624预发第二账号等待独立保留，不将本生产登录冒充624验收。
-
-
 2026-11-25T18:02:16.987Z SSO20261126执行前Blocked：恢复窗口60已不在清单，只有59/65用户窗口；0业务提交，27例/129轮未执行。新账号回归缺陷编号未确认；旧017R2不重发。报告docs/design-cases/multi-workflow/sso-nightly-prod-results-20261126.md，正文/README只读。
-
 
 2026-11-27T01:48:31.782Z SSO20261127执行前Blocked：只读窗口59/65、恢复窗口60仍不存在，等待此前恢复/账号确认，阻塞未变不重复提醒。最新27例/129轮、0提交，不借历史结果。报告docs/design-cases/multi-workflow/sso-nightly-prod-results-20261127.md；正文/README只读，0云效/Git写入。
 
-
 2026-11-27T17:57:04.431Z SSO20261128执行前Blocked：只读窗口59/65，恢复窗口60仍不存在，等待此前恢复/账号确认，阻塞未变不重复提醒。最新27例/129轮、0提交，原片完整解码0。报告docs/design-cases/multi-workflow/sso-nightly-prod-results-20261128.md；正文/README只读，0云效/Git写入。
-
 
 2026-11-28T17:59:48.305Z SSO20261129执行前Blocked：窗口清单59/65均用户控制，恢复窗口60仍缺失，既有恢复/账号确认待答。最新27例/129轮、0提交，原片完整解码0。报告docs/design-cases/multi-workflow/sso-nightly-prod-results-20261129.md；正文/README只读，0云效/Git写入，DONT_NOTIFY。
 
-
 2026-11-29T17:57:01.796Z SSO20261130执行前Blocked：窗口59/65均用户控制，恢复窗口60仍缺失，既有恢复/账号确认待答。最新27例/129轮、0提交，原片完整解码0。报告docs/design-cases/multi-workflow/sso-nightly-prod-results-20261130.md；正文/README只读，0云效/Git写入，DONT_NOTIFY。
-
 
 2026-11-30 FWXC-333：生产原回归/E1/E2均Failed；用户授权15秒等效素材，视频误带独立BGM，原UI拖动人声未跟随；Agent扩散仍不能固定BGM。状态❌AI未通过及评论24645835（7图）官方回读通过。[报告](defects/FWXC-333-regression-prod-20261130.md)。当前会话040d6ac7-a5b3-45e4-a733-828bb7780e1e，无在途任务，不重复提交。
 
-
 2026-11-30续跑：用户要求暂跳素材缺失的电商项626/628/630；全用户目录（排除Library等）、/tmp、挂载卷共275885文件，113同大小候选SHA复核仍未补齐，证据preparation/material-availability-expanded.json。FWXC-590双视频实例已成但分离关联原声A/B准备失败，原目标及扩散尚未执行，保持已修复；证据FWXC-590/result.json。下一项579原入口、原20秒视频和完整原提示词已唯一受理，会话12d0be3f-f9a1-4cb6-958b-e50f13cf6a19，待原任务回读，不能重复提交。
-
 
 2026-11-30 FWXC-579：生产原场景及E1/E2执行通过，原附件20秒视频、原入口和完整原提示词；WAV实际音量线50%刷新保持，首句原文重新生成后新声0.16–2.48，扩散首句同义3.11秒、第二句隔离2.46秒，刷新保持，未声称逐字人工听审blob。官方✅AI通过及评论24647892（8图）均回读通过。[报告](defects/FWXC-579-regression-prod-20261130.md)。无在途任务，下一项495已修复门禁通过。
 
-
 2026-11-30 12:30续跑断点：579原回归/E1/E2已通过，✅AI通过及评论24647892(8图)回读。495的125最小分支及两扩散已验UI通过，原实际导出音画裁头核验通过；013原生基线7整句/7声与原49词/6声不同，目标指令未发，待用户确认，不判整单通过；023未执行。[阶段报告](defects/FWXC-495-regression-prod-20261130.md)。246预发登录页阻塞，未提交业务。12:28:27官方全分页查询，原33候选仍精确已修复6条：653/624/590/575/495/246；626/630此时已由外部改状态，非本轮通过。用户要求暂跳缺素材电商项。无在途任务；当前已完成本轮原场景4 Passed(735/602/670/579)、2 Failed(508/333)，另653/590前置阻塞、797仅两扩散通过且原正式轮未发即外部AI通过；未计外部验收为本轮实测。
-
 
 2026-11-30 continuation checkpoint: latest official full pagination13:40:13 has6 exact Fixed creator bugs.495 supplemental original013 prompt on current7sentence fixture failed subtitle source mapping: cue2 expected1.91-5.68, actual2.84-5.68, voice starts1.91; persists after reload. Actual20s artifact full decode passed, video0-18/fixedBGM0-20 correct. Strict49word and023 untested, overall status held; comment24650285 with6images verified.575 original49word fixture and exact6script reconstructed,6real WAVs generated natively,49cues/strike4.64-4.94 and6timeline windows verified. Linked dubbing record consistency synchronization failed; formal original/E1/E2 not sent; status held; comment24649903 with2images verified.624 stillFixed gate passed; logged out18 only to prepare originalU1=92, Google button did not navigate; dedicated tab765054068 now production email login92, OTP not yet sent. Original624 actual switch not tested.246 staging login still blocked. No business in flight; no retries or Git writes.
 
-
 2026-11-30 FWXC-246 production override: original exactprompt plus real@, blank nonproject,415s completed; onpageChinese summary+CN/EN SRT+actual31.49s2560x1440MP4/full decode0,33/33watermark sampledframes. OriginalPassed, official Fixed->AIpassed verified06:22:16Z. SourceactualEnglish and prior approximately30s acceptance retained; original staging notcertified. E1 currentlyrunning4807cb50-ad8a-4e80-a512-93d973e1fff9, E2notrun. [Report](defects/FWXC-246-regression-prod-20261130.md).
-
 
 2026-11-30 FWXC-246 production regression completed: original415s/E1 synonymous631s/E2 native30s shortcut454s allPassed. Three actual31.49s2560x1440 MP4s independently full audio/video decode0;99/99 sampled frames watermark; sixUTF8 SRTs verified (original8cue/highlight time; E1/E2 each15cue/source time). Original exactprompt and actual@ preserved, sourceEnglish historical difference retained, userselected production notstaging. OfficialFixed->AIpassed verified; finalcomment24652590 with9raw evidence images andbodyrefs verified, statusstillAIpassed. Three initial requests/three review confirmations/one read-only reload/zero business retries, no businessinflight; no newconfirmed defect fromthiscase. [Final report](defects/FWXC-246-regression-prod-20261130.md). Other bulk candidates and prior findings remain independently pending; noGit writes.
 
-
 2026-11-30 FWXC-784生产原回归（译文/双语）及E1十秒碰撞/E2换轨后平移均执行通过，真实新音轨身份、保护对象、撤销重做及刷新保存已核；两准备成片20.03秒全解码通过。官方评论24653418及6原始截图回读成功；AI提缺陷→AI通过被工作流HTTP400拒绝，云效保持AI提缺陷。ERYE199-141独立状态登记更新Passed，固定脚本仍PLAN，正文/README不写结果。2准备请求/0业务重试，无在途、无Git写入。[报告](defects/FWXC-784-regression-prod-20261130.md)。
-
 
 2026-11-30 FWXC-783生产点名回归完成：原UI六轨18/18选中Delete报“原声片段的关联视频已变化”，刷新仍18/20秒，Failed；Agent清空扩散终态失败余12；双语实际五轨17/17同错Failed，完整双语六轨未覆盖。原译文独立会话非项目容器差异已明示，E2从今天项目新建，未借旧工程。云效评论24655883及6图回读；AI提缺陷→AI未通过被工作流400拒绝，状态保持。ERYE199-137独立状态登记Failed，固定脚本PLAN，正文/README只读。2准备+1扩散业务/0业务重试，无在途、无新缺陷/Git写入。[报告](defects/FWXC-783-regression-prod-20261130.md)。
 
-
 2026-11-30 FWXC-781生产点名本轮结束：原Blocked（V/B/D的快捷键与Chrome原生剪切菜单均未建立剪切移除，原因未确认，半组/30秒粘贴候选及撤销重做未覆盖）；E1自然语言视频组30秒明确Failed；E2 BGM40秒要求联动其他轨，按原保护条件保持不变Cancelled/Blocked。独立项目会话T1六轨18、T2实际五轨17，完整双语六轨未覆盖；均刷新原位保持。官方评论24656686及6图回读，原验收Blocked保持AI提缺陷，0状态写入/新缺陷/Git；2准备+2扩散初始请求/1合法澄清/0业务重试，无在途。ERYE199-121独立状态Blocked，固定PLAN，正文/README只读。[报告](defects/FWXC-781-regression-prod-20261130.md)。
-
 
 2026-11-30用户确认ERYE199-121移除当前剪切/粘贴步骤，改为拖动移动→撤销按钮→重做→刷新保持；v2定义/旧定义归档及registry已更新。生产复用今天本单工程，6已执行轮次+2扩散，40检查点通过；T1完整六轨Passed，T2已有五轨范围Passed但独立译声保护未覆盖，整例Blocked，不把缺范围算完整通过。官方评论24658366及6图回读，FWXC-781旧剪切历史/AI提缺陷保持；0模型请求/0业务重试/0Git，双语初始D缺失重建及两处加载态补核均留审计。报告 docs/cases/requirements/ERYE-199/results-121-v2-drag-undo-production-20261130.md；证据reports/ERYE199-121-v2-production-20261130。
 
-
 2026-11-30 ERYE199-121 v2新配音项目补测完成：项目a9443d38-2684-4a16-ae5c-175842b8ca88，会话fffd5ab5-29eb-4f8e-a4c6-c741af405fb7，原双语完整提示词200秒真实生成；五段中文配音/英文原声均独立，补D后六轨18。三方向移动/按钮撤销重做/刷新+两扩散25检查点全通过，五中文配音每节点保持。独立译声保护缺口已补齐，结合此前完整译文范围，现行v2状态Passed；旧五轨和Blocked历史保留。官方评论24658719及6图回读，FWXC-781旧剪切缺陷仍AI提缺陷，0状态写入。1新准备请求/0重试/0Agent移动，无在途，无Git。固定单一Chrome3标签页，未再出现原生窗口URL错位。报告 docs/cases/requirements/ERYE-199/results-121-v2-fresh-dubbing-production-20261130.md。
-
 
 2026-11-30 FWXC-774生产有头Chrome回归完成：原画质增强/去口水词成品卡下载均Passed，两条无快捷入口的同义提示词扩散均Passed，4份H264/AAC MP4实际下载并完整解码0。F20原件20秒2560×1440；F60原件缺失经用户明确允许重建替代，Samantha代Zira，审核3口水词+3停顿对原3+6，两个清理成品44.76秒1280×720。4个初始请求/0业务重试，无在途。仅下载缺陷验收，不重判073/074全部功能与原声逐句质量，原状态和现行用例定义保留，新增专项结果指针。官方评论24659446及9图回读通过；AI提缺陷→AI通过仅1次PUT被HTTP400工作流限制，GET仍AI提缺陷，不伪造中间状态。无新缺陷/Git提交推送。报告docs/defects/FWXC-774-regression-prod-20261130.md，证据reports/FWXC-774-production-20261130。
 
-
 2026-11-30 FWXC-772最终本轮记录：用户要求Agent继续，第三次原生拖放仍无可确认解析触发，原路径Blocked，非产品确定失败/通过，不再等待人工。扩散broken卡+明确报错Passed；empty卡+无提示新增空轨Failed，官方回读既有FWXC-591（待设计）确认相同现象，不重复新建；RECOVER053保存刷新Passed，已恢复A/B干净工程。官方评论24661832及5原图回读，原缺陷AI提缺陷保持，0状态写入/新缺陷/Git，无在途。报告docs/defects/FWXC-772-regression-prod-20261130.md，证据reports/FWXC-772-production-20261130。
-
 
 2026-11-30 FWXC-771生产回归完成已执行范围：今天项目新会话7451165c-6e71-4608-93e5-2fb4388459df，工程V10双实例。基线准备分离无音视频和原声、4片段就绪，但明确未建立音画联动关联；严格原前置仍Blocked。3次实际裁剪（无确认选中原词71s、原生确认选中原词36s、选中同义38s）均A/原声0-3、B/原声5-10，2s源2/4s黑场/7s B源2及刷新保持，原音轨类型错误未复现；均在未关联前置下的已覆盖范围Passed，不判完整修复。首轮选择证据不足仅计无选中扩散，后续Undo恢复基线并原生AX确认A1/B0。官方评论24662531及9图回读，原AI提缺陷保持，0状态写入/新缺陷/Git；1准备+3不同条件请求，无业务重试/在途。报告docs/defects/FWXC-771-regression-prod-20261130.md，证据reports/FWXC-771-production-20261130。
 
-
 2026-11-30 18:26已修复回归批次 FWXC-830：Failed；原添加字幕、不翻译/原文、原完整提示词执行55秒。仅字幕和内嵌原声的视频共2轨，无独立原声轨；刷新加载完全后保持。。官方评论24665173及7图回读，云效❌AI未通过。报告docs/defects/fixed-regression-20261130-182645-FWXC-830.md；总进度reports/fixed-regression-20261130-182645/progress.json。
-
 
 2026-11-30 18:26已修复回归批次 FWXC-782：Passed；译文/双语原删除8变体40检查点Passed，原声误删及单边删除未复现；扩散D独立删除5检查Passed，Agent自然语言删除拒绝Failed，独立新偏差待全批查重。。官方评论24665283及9图回读，云效✅AI通过。报告docs/defects/fixed-regression-20261130-182645-FWXC-782.md；总进度reports/fixed-regression-20261130-182645/progress.json。
 
-
 2026-11-30 18:26已修复回归批次 FWXC-694：Blocked；双语T2及两扩散无额外英文轨；原S1仅交付正确中文SRT，缺少本轮工程映射，严格轨道验收Blocked，保持已修复。。官方评论24666174及9图回读，云效已修复。报告docs/defects/fixed-regression-20261130-182645-FWXC-694.md；总进度reports/fixed-regression-20261130-182645/progress.json。
 
-
 2026-11-30 18:26已修复回归批次 FWXC-653：Blocked；原跨文档问答正确，1000×666尺寸检查阻断编辑绑定；支持尺寸两扩散交付冷蓝群鸟通过，严格原路径Blocked。。官方评论24666565及11图回读，云效❌AI未通过。报告docs/defects/fixed-regression-20261130-182645-FWXC-653.md；总进度reports/fixed-regression-20261130-182645/progress.json。
-
 
 2026-11-30 18:26批次收尾：7候选，实际4项1P/1F/2B；590、575、495执行前外部已改状态，3项NotCovered。19:35完整4页656条复查，陈亚宾已修复只余694（本轮原S1编辑轨道验收阻塞）。本轮只写830→AI未通过、782→AI通过。653外部已改AI未通过，本轮未写。4条原评论/36图回读；782E1查重后新提FWXC-844/4图并关联原单。无在途、无Git。报告docs/defects/fixed-regression-20261130-182645.md。
 
 最终状态并发补充：782本轮AI通过后被外部更新为测试完成，最终七条官方GET已保存final-statuses；830未通过、782测试完成、694已修复、653未通过、590通过、575未通过、495通过。本轮不覆盖外部状态。
 
-
 2026-11-30T18:01:02.733Z SSO20261201执行前Blocked：只读窗口59/114均用户控制，恢复窗口60仍缺失，既有恢复/账号确认待答。最新27例/129轮、0提交，原片完整解码0。报告docs/design-cases/multi-workflow/sso-nightly-prod-results-20261201.md；正文/README只读，0云效/Git写入，DONT_NOTIFY。
-
 
 2026-12-01T17:57:13.087Z SSO20261202执行前Blocked：只读窗口59/114/116均用户控制，恢复窗口60仍缺失，既有恢复/账号确认待答。最新27例/129轮、0提交，原片完整解码0。报告docs/design-cases/multi-workflow/sso-nightly-prod-results-20261202.md；正文/README只读，0云效/Git写入，DONT_NOTIFY。
 
-
 2026-12-02T17:56:29.774Z SSO20261203执行前Blocked：只读窗口59/114/116/126均用户控制，恢复窗口60仍缺失，既有恢复/账号确认待答。最新27例/129轮、0提交，原片完整解码0。报告docs/design-cases/multi-workflow/sso-nightly-prod-results-20261203.md；正文/README只读，0云效/Git写入，DONT_NOTIFY。
-
 
 2026-12-03 用户确认SSO按工程状态续编，修订001～027基线口径及脚本误报判据。FWXC-842历史5轮原来源失败撤销，云效不是问题/修正正文及评论24742847已回读；非新执行、不补算完整Passed，020R4历史分支未覆盖保持。报告docs/defects/FWXC-842-project-baseline-reassessment-20261203.md。typecheck通过，cases491/0问题；README只读，无业务/Git写入。
 
-
 2026-12-03T17:57:14.339Z SSO20261204：窗口恢复阻塞未变。计划27例/129轮，本日0业务提交，原片完整解码退出0。已同步2-sso计划的工程状态验收口径。报告 docs/design-cases/multi-workflow/sso-nightly-prod-results-20261204.md。
-
 
 2026-12-04T18:00:31.298Z SSO20261205窗口阻塞未变，27例/129轮未执行，0业务提交，原片完整解码退出0。报告 docs/design-cases/multi-workflow/sso-nightly-prod-results-20261205.md。
 
-
 2026-12-05T18:04:48.828Z SSO20261206：窗口阻塞未变，27例/129轮未执行，0提交。原片1280×720，完整解码退出0。报告 docs/design-cases/multi-workflow/sso-nightly-prod-results-20261206.md。
-
 
 2026-12-06T18:05:35.403Z SSO20261207 窗口阻塞未变，27例/129轮未执行，0提交。原片1280×720，完整解码退出0。报告 docs/design-cases/multi-workflow/sso-nightly-prod-results-20261207.md。
 
-
 2026-12-07T18:04:06.772Z SSO20261208 窗口阻塞未变，27例/129轮未执行，0提交，原片完整解码退出0。报告 docs/design-cases/multi-workflow/sso-nightly-prod-results-20261208.md。
 
-
 2026-12-08T17:57:27.251Z SSO20261209 窗口阻塞未变，27例/129轮未执行，0提交，原片完整解码退出0。报告 docs/design-cases/multi-workflow/sso-nightly-prod-results-20261209.md。
-
 
 2026-12-09T18:04:42.072Z SSO20261210 窗口阻塞未变，27例/129轮未执行，0提交，原片完整解码退出0。报告 docs/design-cases/multi-workflow/sso-nightly-prod-results-20261210.md。

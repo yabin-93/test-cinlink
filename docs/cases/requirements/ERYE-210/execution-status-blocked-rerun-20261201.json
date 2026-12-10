@@ -1,0 +1,703 @@
+{
+  "date": "2026-12-01",
+  "origin": "https://app.cinlink.ai",
+  "browser": "headed Google Chrome / Windows",
+  "result": "Completed",
+  "scope": [
+    "ERYE210-011",
+    "ERYE210-017",
+    "ERYE210-052",
+    "ERYE210-056"
+  ],
+  "executed": 4,
+  "counts": {
+    "Passed": 2,
+    "Failed": 0,
+    "Blocked": 2,
+    "Not Applicable": 0,
+    "Not Run": 0
+  },
+  "currentCounts": {
+    "Passed": 54,
+    "Failed": 0,
+    "Blocked": 2,
+    "Not Applicable": 0,
+    "Not Run": 0
+  },
+  "cases": [
+    {
+      "id": "ERYE210-011",
+      "status": "Passed",
+      "reason": "",
+      "automated": true,
+      "workspaceId": "8c18850f-152e-4aa4-aca9-6ac739db49f4",
+      "caseVersion": "v3-current-entry-20261113",
+      "annotations": [
+        {
+          "type": "case-version",
+          "description": "v3-current-entry-20261113"
+        }
+      ],
+      "projects": {
+        "011-PA": {
+          "cid": "cf3dca87-3565-4792-9fcf-cde581f3b957",
+          "pid": "ea712061-70d2-4e72-94db-68e3cc36dec2",
+          "name": "ERYE210-011-PA-EN-ZH-ea712061"
+        },
+        "011-PB": {
+          "cid": "cf3dca87-3565-4792-9fcf-cde581f3b957",
+          "pid": "0a9f998b-c57c-4403-9336-94006cd5a2d3",
+          "name": "ERYE210-011-PB-CONTROL-0a9f998b"
+        }
+      },
+      "checks": [
+        {
+          "stage": "agent-completed-background",
+          "runIds": [
+            "run_5353d54d-ce37-4fee-9c54-fdce3bbe9573"
+          ],
+          "pa": {
+            "cid": "cf3dca87-3565-4792-9fcf-cde581f3b957",
+            "pid": "ea712061-70d2-4e72-94db-68e3cc36dec2",
+            "name": "ERYE210-011-PA-EN-ZH-ea712061"
+          },
+          "pb": {
+            "cid": "cf3dca87-3565-4792-9fcf-cde581f3b957",
+            "pid": "0a9f998b-c57c-4403-9336-94006cd5a2d3",
+            "name": "ERYE210-011-PB-CONTROL-0a9f998b"
+          },
+          "sourceLanguage": "en",
+          "targetLanguage": "zh",
+          "pbEstablishedAt": 1796109555534,
+          "completed": {
+            "at": 1796110880093,
+            "status": "done"
+          },
+          "violations": [],
+          "pbState": {
+            "name": "ERYE210-011-PB-CONTROL-0a9f998b",
+            "module": [
+              "媒体"
+            ],
+            "playhead": "0",
+            "selected": [],
+            "media": [
+              {
+                "paused": true,
+                "duration": 20
+              }
+            ]
+          }
+        },
+        {
+          "stage": "target-language-content",
+          "pid": "ea712061-70d2-4e72-94db-68e3cc36dec2",
+          "name": "ERYE210-011-PA-EN-ZH-ea712061",
+          "voiceoverTextCount": 5,
+          "chineseSubtitleFiles": [
+            "asset_a26aeb4b-a8f5-4353-b5de-158497fe0bd6"
+          ],
+          "generatedAudioCount": 5,
+          "reachedBy": "explicit-project-picker-and-reopen"
+        },
+        {
+          "stage": "result-entry",
+          "directEntry": false,
+          "artifacts": [
+            {
+              "text": "0:00 / 0:201920 × 1080",
+              "buttons": [
+                {
+                  "label": "下载",
+                  "title": "下载",
+                  "text": ""
+                },
+                {
+                  "label": "进入编辑器",
+                  "title": "进入编辑器",
+                  "text": ""
+                },
+                {
+                  "label": "放大查看",
+                  "title": "放大查看",
+                  "text": ""
+                },
+                {
+                  "label": "播放",
+                  "title": null,
+                  "text": ""
+                }
+              ]
+            }
+          ],
+          "verified": false
+        },
+        {
+          "stage": "v3-explicit-editor-navigation",
+          "passed": true,
+          "entry": "project-picker-then-Voiceover",
+          "directResultShortcutCovered": false,
+          "oldShortcutRequirement": "deferred-not-counted-as-covered"
+        }
+      ],
+      "screenshot": "011\\ERYE210-011-passed.png",
+      "finishedAt": "2026-12-01T07:42:05.700Z",
+      "sourceBatch": "prod-blocked-rerun-20261201-05",
+      "report": "results-blocked-rerun-production-20261201.md",
+      "evidence": "evidence-blocked-rerun-production-20261201/011/result.json",
+      "previousResult": {
+        "status": "Blocked",
+        "report": "results-latest-production-20261130.md"
+      },
+      "actual": "新建原片PA后台翻译配音，PB保持Media且无切换或内容串入；沿同一原任务完成后，经工程选择器打开PA，核验5句中文配音及字幕、声音，并验证刷新与重开。结果卡直接跳转旧测试点仍未覆盖。"
+    },
+    {
+      "id": "ERYE210-017",
+      "status": "Passed",
+      "reason": "",
+      "automated": true,
+      "workspaceId": "db3fa449-1592-4994-81bf-472a7d2ad518",
+      "caseVersion": "v2-client-submit-recovery-20261113",
+      "annotations": [
+        {
+          "type": "case-version",
+          "description": "v2-client-submit-recovery-20261113"
+        }
+      ],
+      "projects": {
+        "017": {
+          "pid": "project_2c245984-a71d-46ea-8933-c83f921e706d",
+          "cid": "805c99a9-58eb-41f0-ba6a-6c2887302a47",
+          "name": "ERYE210-017-阻塞复测译制前置-20261201"
+        }
+      },
+      "checks": [
+        {
+          "stage": "native-translation-prerequisite-ready",
+          "runId": "run_83aa0d85-84d2-47b9-99a0-74aa3cc79a67",
+          "voiceSentences": 5,
+          "realAudioFiles": 5,
+          "mergedNativeVoice": false,
+          "targetLanguage": "简体中文"
+        },
+        {
+          "stage": "client-submit-error",
+          "aborted": 1,
+          "error": "Network request interrupted before submission×",
+          "oldAudioPreserved": true,
+          "serverTaskAccepted": false
+        },
+        {
+          "stage": "draft-save-and-tabs-no-automatic-generation",
+          "firstText": "欢迎回到CinLink，这是第十七条测试。",
+          "automaticGenerationRequests": 0
+        },
+        {
+          "stage": "single-explicit-regeneration",
+          "oldFirst": "asset_12a21847-4799-4890-8a0f-77791cc87e24",
+          "preservedSecond": "asset_12a21847-4799-4890-8a0f-77791cc87e24",
+          "text": "欢迎回到CinLink，这是第十七条测试。",
+          "newFiles": [
+            "asset_802d05a9-4a01-4460-80d9-a7fb39491949"
+          ],
+          "playback": {
+            "firstBefore": {
+              "fileId": "asset_12a21847-4799-4890-8a0f-77791cc87e24",
+              "sourceIn": 0,
+              "sourceOut": 6.1765,
+              "start": 0.14,
+              "rate": 1,
+              "volume": 1,
+              "trackMuted": false,
+              "trackOffset": 0,
+              "trackVolume": 1
+            },
+            "firstAfter": {
+              "fileId": "asset_802d05a9-4a01-4460-80d9-a7fb39491949",
+              "sourceIn": 0,
+              "sourceOut": 3.250793650793651,
+              "start": 0.14,
+              "rate": 1,
+              "volume": 1,
+              "trackMuted": false,
+              "trackOffset": 0,
+              "trackVolume": 1
+            },
+            "otherSentencesPreserved": true,
+            "oldFileSharedBySentences": 5
+          }
+        },
+        {
+          "stage": "actual-bilingual-caption-isolation",
+          "sentences": 7,
+          "englishAndChineseUnchanged": true,
+          "sourceTimingAndVisibilityUnchanged": true
+        },
+        {
+          "stage": "explicit-recovery",
+          "realSentenceCount": 5,
+          "otherSentencesPreserved": true,
+          "remoteExecutionFailureCovered": false
+        }
+      ],
+      "screenshot": "017\\ERYE210-017-passed.png",
+      "finishedAt": "2026-12-01T07:33:25.739Z",
+      "sourceBatch": "prod-blocked-rerun-20261201-03",
+      "report": "results-blocked-rerun-production-20261201.md",
+      "evidence": "evidence-blocked-rerun-production-20261201/017/result.json",
+      "previousResult": {
+        "status": "Blocked",
+        "report": "results-latest-production-20261130.md"
+      },
+      "actual": "在真实提交前中断一次首句配音请求，未新增受理任务，页面显示错误且旧声保留；恢复后明确提交成功，仅首句替换，其余4句稿件及声音、原双语字幕和时间保持。远端执行失败分支未覆盖。"
+    },
+    {
+      "id": "ERYE210-056",
+      "status": "Blocked",
+      "reason": "本次真实导出未出现模块错误，报错后导航前置未形成；保留原导出，不重复提交或伪造错误",
+      "automated": true,
+      "workspaceId": "8c18850f-152e-4aa4-aca9-6ac739db49f4",
+      "caseVersion": "v3-restored-six-and-navigation-20261116",
+      "annotations": [
+        {
+          "type": "case-version",
+          "description": "v3-restored-six-and-navigation-20261116"
+        },
+        {
+          "type": "blocked",
+          "description": "本次真实导出未出现模块错误，报错后导航前置未形成；保留原导出，不重复提交或伪造错误"
+        },
+        {
+          "type": "skip",
+          "description": "本次真实导出未出现模块错误，报错后导航前置未形成；保留原导出，不重复提交或伪造错误",
+          "location": {
+            "file": "C:\\Users\\chen\\Documents\\ChatGPT\\test-cinlink\\tools\\editor\\erye210-runner.ts",
+            "line": 75,
+            "column": 91
+          }
+        }
+      ],
+      "projects": {
+        "056": {
+          "cid": "db2d1463-380f-4bc8-8444-c280a91360bc",
+          "pid": "8e6df5bf-1387-487e-a41f-6509ff0891b7",
+          "name": "ERYE210-056-8e6df5bf"
+        }
+      },
+      "checks": [],
+      "screenshot": "056\\ERYE210-056-blocked.png",
+      "finishedAt": "2026-12-01T07:35:12.215Z",
+      "sourceBatch": "prod-blocked-rerun-20261201-03",
+      "report": "results-blocked-rerun-production-20261201.md",
+      "evidence": "evidence-blocked-rerun-production-20261201/056/result.json",
+      "previousResult": {
+        "status": "Blocked",
+        "report": "results-latest-production-20261130.md"
+      },
+      "actual": "本轮原生导出任务已成功交付视频，没有出现真实模块报错；因此“报错后切换Media/Captions/Watermark”的前置仍未形成，相关导航分支未执行，不记为通过。原导出未重发，也未注入错误。",
+      "originalExportOutcome": {
+        "id": "ERYE210-056",
+        "projectId": "8e6df5bf-1387-487e-a41f-6509ff0891b7",
+        "originalTaskId": "editorTask_73669eb5-9800-4c36-b54f-11cc9943e436",
+        "status": "done",
+        "files": [
+          {
+            "fileId": "asset_64cb9222-3d6d-4055-aba8-64aca1a8c183",
+            "kind": "video",
+            "name": "ERYE210-056-8e6df5bf.mp4"
+          }
+        ],
+        "completedDialogClosed": true,
+        "newSubmission": false,
+        "errorInjected": false
+      }
+    },
+    {
+      "id": "ERYE210-052",
+      "status": "Blocked",
+      "reason": "052清理、首句配音、背景音量、原导出文件及导出完成后的编辑保存均已核验；导出运行中字幕编辑被禁用，无法覆盖受理后并行编辑与快照隔离，仍记Blocked",
+      "automated": true,
+      "workspaceId": "8c18850f-152e-4aa4-aca9-6ac739db49f4",
+      "caseVersion": "v3-analysis-source-level-20261201",
+      "annotations": [
+        {
+          "type": "case-version",
+          "description": "v3-analysis-source-level-20261201"
+        },
+        {
+          "type": "blocked",
+          "description": "052清理、首句配音、背景音量、原导出文件及导出完成后的编辑保存均已核验；导出运行中字幕编辑被禁用，无法覆盖受理后并行编辑与快照隔离，仍记Blocked"
+        },
+        {
+          "type": "skip",
+          "description": "052清理、首句配音、背景音量、原导出文件及导出完成后的编辑保存均已核验；导出运行中字幕编辑被禁用，无法覆盖受理后并行编辑与快照隔离，仍记Blocked",
+          "location": {
+            "file": "C:\\Users\\chen\\Documents\\ChatGPT\\test-cinlink\\tools\\editor\\erye210-runner.ts",
+            "line": 75,
+            "column": 91
+          }
+        }
+      ],
+      "projects": {
+        "052": {
+          "pid": "project_00b2808f-5fcf-4daa-9fee-0edc4b35996b",
+          "cid": "1883c2ba-239d-48c9-9aaa-c23e7cde1496",
+          "name": "ERYE210-052-阻塞复测译制前置-20261201"
+        }
+      },
+      "checks": [
+        {
+          "stage": "052-original-failed-analysis-precondition-recovery",
+          "originalTask": "editorTask_d23a33e5-3425-4233-9ea5-c48058f3b6a7",
+          "newTranslationSubmitted": false,
+          "backgroundUploadRepeated": false
+        },
+        {
+          "stage": "052-original-source-enabled-for-analysis",
+          "original": {
+            "trackId": "source-track_348f167d-b2c6-4bd6-b13e-77dc71e84f34",
+            "muted": false,
+            "volume": 0
+          },
+          "analysisVolume": 1
+        },
+        {
+          "stage": "052-original-source-level-restored",
+          "original": {
+            "trackId": "source-track_348f167d-b2c6-4bd6-b13e-77dc71e84f34",
+            "muted": false,
+            "volume": 0
+          },
+          "analysisVolume": 0
+        },
+        {
+          "stage": "draft-save-and-tabs-no-automatic-generation",
+          "firstText": "Welcome to CinLink.",
+          "automaticGenerationRequests": 0
+        },
+        {
+          "stage": "052-original-cleanup-and-generation-continuation",
+          "sourceBatch": "prod-blocked-rerun-20261201-07",
+          "newAnalysisSubmitted": false,
+          "newGenerationSubmitted": false
+        },
+        {
+          "stage": "single-explicit-regeneration",
+          "oldFirst": "asset_76b1e720-fd37-4cc8-9795-db89d8e013a3",
+          "preservedSecond": "asset_76b1e720-fd37-4cc8-9795-db89d8e013a3",
+          "text": "Welcome to CinLink.",
+          "newFiles": [
+            "asset_f065f50e-28a2-4ce4-938d-7521de981371"
+          ],
+          "playback": {
+            "firstWindow": {
+              "start": 0.14,
+              "end": 7.68
+            },
+            "newFile": "asset_f065f50e-28a2-4ce4-938d-7521de981371",
+            "originalPlaybackOutsideFirstSentencePreserved": true,
+            "oldAudioOverlappingFirstSentence": false
+          }
+        },
+        {
+          "stage": "052-original-accepted-export-continuation",
+          "taskId": "editorTask_3bc34e34-5cc1-4967-a6fa-5eea30a5d284",
+          "newAnalysisSubmitted": false,
+          "newGenerationSubmitted": false,
+          "newExportSubmitted": false
+        },
+        {
+          "stage": "cross-module-export",
+          "cleanup": {
+            "count": 2,
+            "before": [
+              {
+                "type": "video",
+                "role": "",
+                "muted": false,
+                "offset": 0,
+                "clips": [
+                  {
+                    "file": "asset_4d14b77d-eb14-43e4-8488-fd6ed8ce1f6f",
+                    "start": 0,
+                    "in": 0,
+                    "out": 20,
+                    "rate": 1,
+                    "volume": 0
+                  }
+                ]
+              },
+              {
+                "type": "audio",
+                "role": "source",
+                "muted": false,
+                "offset": 0,
+                "clips": [
+                  {
+                    "file": "asset_6aec0fcd-fad2-4ecc-ab60-612cd2508070",
+                    "start": 0,
+                    "in": 0,
+                    "out": 20,
+                    "rate": 1,
+                    "volume": 1
+                  }
+                ]
+              },
+              {
+                "type": "audio",
+                "role": "background",
+                "muted": false,
+                "offset": 0,
+                "clips": [
+                  {
+                    "file": "asset_285da2b9-7e03-4fa3-814e-662aab864ffa",
+                    "start": 0,
+                    "in": 0,
+                    "out": 20,
+                    "rate": 1,
+                    "volume": 1
+                  }
+                ]
+              },
+              {
+                "type": "audio",
+                "role": "narration",
+                "muted": false,
+                "offset": 0,
+                "clips": [
+                  {
+                    "file": "asset_76b1e720-fd37-4cc8-9795-db89d8e013a3",
+                    "start": 0,
+                    "in": 0,
+                    "out": 20.355229166666668,
+                    "rate": 1.0177614583333334,
+                    "volume": 1
+                  }
+                ]
+              },
+              {
+                "type": "audio",
+                "role": "background",
+                "muted": false,
+                "offset": 0,
+                "clips": [
+                  {
+                    "file": "asset_ba8938a7-4adb-4243-9270-85228883a7fe",
+                    "start": 14.066666666666666,
+                    "in": 0,
+                    "out": 1.393197,
+                    "rate": 1,
+                    "volume": 1
+                  }
+                ]
+              }
+            ],
+            "after": [
+              {
+                "type": "video",
+                "role": "",
+                "muted": false,
+                "offset": 0,
+                "clips": [
+                  {
+                    "file": "asset_4d14b77d-eb14-43e4-8488-fd6ed8ce1f6f",
+                    "start": 0,
+                    "in": 0,
+                    "out": 7.8,
+                    "rate": 1,
+                    "volume": 0
+                  },
+                  {
+                    "file": "asset_4d14b77d-eb14-43e4-8488-fd6ed8ce1f6f",
+                    "start": 7.8,
+                    "in": 8.48,
+                    "out": 17.220000000000002,
+                    "rate": 1,
+                    "volume": 0
+                  },
+                  {
+                    "file": "asset_4d14b77d-eb14-43e4-8488-fd6ed8ce1f6f",
+                    "start": 16.540000000000003,
+                    "in": 17.824104166666665,
+                    "out": 20,
+                    "rate": 1,
+                    "volume": 0
+                  }
+                ]
+              },
+              {
+                "type": "audio",
+                "role": "source",
+                "muted": false,
+                "offset": 0,
+                "clips": [
+                  {
+                    "file": "asset_6aec0fcd-fad2-4ecc-ab60-612cd2508070",
+                    "start": 0,
+                    "in": 0,
+                    "out": 7.8,
+                    "rate": 1,
+                    "volume": 1
+                  },
+                  {
+                    "file": "asset_6aec0fcd-fad2-4ecc-ab60-612cd2508070",
+                    "start": 7.8,
+                    "in": 8.48,
+                    "out": 17.220000000000002,
+                    "rate": 1,
+                    "volume": 1
+                  },
+                  {
+                    "file": "asset_6aec0fcd-fad2-4ecc-ab60-612cd2508070",
+                    "start": 16.540000000000003,
+                    "in": 17.824104166666665,
+                    "out": 20,
+                    "rate": 1,
+                    "volume": 1
+                  }
+                ]
+              },
+              {
+                "type": "audio",
+                "role": "background",
+                "muted": false,
+                "offset": 0,
+                "clips": [
+                  {
+                    "file": "asset_285da2b9-7e03-4fa3-814e-662aab864ffa",
+                    "start": 0,
+                    "in": 0,
+                    "out": 7.8,
+                    "rate": 1,
+                    "volume": 1
+                  },
+                  {
+                    "file": "asset_285da2b9-7e03-4fa3-814e-662aab864ffa",
+                    "start": 7.8,
+                    "in": 8.48,
+                    "out": 17.220000000000002,
+                    "rate": 1,
+                    "volume": 1
+                  },
+                  {
+                    "file": "asset_285da2b9-7e03-4fa3-814e-662aab864ffa",
+                    "start": 16.540000000000003,
+                    "in": 17.824104166666665,
+                    "out": 20,
+                    "rate": 1,
+                    "volume": 1
+                  }
+                ]
+              },
+              {
+                "type": "audio",
+                "role": "narration",
+                "muted": false,
+                "offset": 0,
+                "clips": [
+                  {
+                    "file": "asset_76b1e720-fd37-4cc8-9795-db89d8e013a3",
+                    "start": 0,
+                    "in": 0,
+                    "out": 7.938539375,
+                    "rate": 1.0177614583333334,
+                    "volume": 1
+                  },
+                  {
+                    "file": "asset_76b1e720-fd37-4cc8-9795-db89d8e013a3",
+                    "start": 7.8,
+                    "in": 8.630617166666667,
+                    "out": 17.525852312500003,
+                    "rate": 1.0177614583333334,
+                    "volume": 1
+                  },
+                  {
+                    "file": "asset_76b1e720-fd37-4cc8-9795-db89d8e013a3",
+                    "start": 16.540000000000003,
+                    "in": 18.14068625015191,
+                    "out": 20.355229166666668,
+                    "rate": 1.0177614583333334,
+                    "volume": 1
+                  }
+                ]
+              },
+              {
+                "type": "audio",
+                "role": "background",
+                "muted": false,
+                "offset": 0,
+                "clips": [
+                  {
+                    "file": "asset_ba8938a7-4adb-4243-9270-85228883a7fe",
+                    "start": 13.386666666666667,
+                    "in": 0,
+                    "out": 1.393197,
+                    "rate": 1,
+                    "volume": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "fileId": "asset_27efefae-56cd-4b40-a298-03e66fdcd334",
+          "metadata": {
+            "programs": [],
+            "stream_groups": [],
+            "streams": [
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "width": 854,
+                "height": 480
+              },
+              {
+                "codec_name": "aac",
+                "codec_type": "audio"
+              }
+            ],
+            "format": {
+              "duration": "18.730667"
+            }
+          },
+          "markerReviewRequired": true,
+          "currentMarker": "AFTER052",
+          "expectedExportMarker": "BEFORE052"
+        },
+        {
+          "stage": "export-snapshot-visual-review",
+          "frameSha256": "78c3ff9d97783f8f5f3ed9376fc7da1ab6f730947c5b4c2418f91fdb34bd625c",
+          "mp4Sha256": "093b54abafba1b13910db6124e7607894fb428c1d997472049bba45c2e14379a",
+          "marker": "BEFORE052",
+          "afterMarkerAbsent": true,
+          "postEditCaptionAbsent": true,
+          "reviewedBy": "Codex visual inspection of original ffmpeg frame",
+          "scope": "Original exported frame retains pre-export watermark and bilingual captions. Post-completion editing was independently verified; editing during export was disabled, so concurrent snapshot isolation is not covered."
+        },
+        {
+          "stage": "post-export-edit-only",
+          "originalExportTask": "editorTask_3bc34e34-5cc1-4967-a6fa-5eea30a5d284",
+          "editDuringExportUnavailable": {
+            "taskId": "editorTask_3bc34e34-5cc1-4967-a6fa-5eea30a5d284",
+            "status": "running-observed",
+            "disabled": true,
+            "observedAt": "2026-12-01T08:01:38.016Z",
+            "source": "Original batch09 disabled textarea assertion and unmodified failed screenshot; export completed later at 08:03:48Z",
+            "screenshot": "ERYE210-052-failed.png"
+          },
+          "concurrentEditBranchCovered": false
+        }
+      ],
+      "screenshot": "052\\ERYE210-052-blocked.png",
+      "finishedAt": "2026-12-01T08:10:26.408Z",
+      "sourceBatch": "prod-blocked-rerun-20261201-11",
+      "report": "results-blocked-rerun-production-20261201.md",
+      "evidence": "evidence-blocked-rerun-production-20261201/052/result.json",
+      "previousResult": {
+        "status": "Blocked",
+        "report": "results-latest-production-20261130.md"
+      },
+      "actual": "052清理、首句配音、背景音量、原导出文件及导出完成后的编辑保存均已核验；导出运行中字幕编辑被禁用，无法覆盖受理后并行编辑与快照隔离，仍记Blocked"
+    }
+  ],
+  "cloudWrites": 0
+}

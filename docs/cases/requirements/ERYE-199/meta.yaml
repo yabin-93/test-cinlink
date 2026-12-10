@@ -5,18 +5,19 @@ owner: 陈圣融
 status: testing
 automation_tag: "@ERYE-199"
 case_prefix: ERYE199
-updated: "2026-11-26"
-latest_execution_report: "results-012-116-current-production-20261126.md"
-execution_status: "active141;{'Passed': 49, 'Failed': 20, 'Not Applicable': 21, 'Not Run': 51}"
+updated: "2026-12-10"
+latest_execution_report: "results-085-new-conversation-production-20261210-145747.md"
+baseline_execution_report: "results-native-production-20261125.md"
+execution_status: "active141;{'Passed': 119, 'Failed': 22, 'Blocked': 0, 'Not Applicable': 0, 'Not Run': 0}"
 current_execution_status: "execution-status-current.md"
-case_revision_note: "051 v4 passed by reassessment of the existing production evidence under corrected Select Media expectation. 012 and 116 retested for available controls in production."
-latest_defect_sync: "2026-11-19 091–095 -> FWXC-717, FWXC-718, FWXC-719, FWXC-720;36 images/48 attachments verified"
+case_revision_note: "057 and 131 revised and executed in production."
+latest_defect_sync: "2026-12-08 131 -> FWXC-963; 4 screenshots and 7 attachments verified"
 automation_document: "automation.md"
 automation_command: "npm run test:editor:199 -- --base-url https://app.cinlink.ai --cases 011,013,017,020,052-053,055"
 current_version_scope: "069-095 AUTO recorded;096-148 PLAN/Not Run;other136 preserved"
 latest_scope_update_report: "revision-extra-coverage-20261118.md"
 
-latest_case_revision_report: "revision-051-select-media-20261123.md"
+latest_case_revision_report: "execution-status-current.md#erye199-057-131-current-functions-20261208"
 
 latest_current_six_execution_report: "results-current-six-v2-production-20261116.md"
 

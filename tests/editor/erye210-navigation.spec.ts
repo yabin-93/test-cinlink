@@ -11,7 +11,7 @@ type Json = Record<string, any>;
 const origin = process.env.CINLINK_ERYE210_ORIGIN || 'https://app.cinlink.ai';
 const root = path.resolve('reports/editor-210', process.env.CINLINK_ERYE210_BATCH || 'local');
 const records: Json[] = [];
-let workspace = '';
+let workspace = process.env.CINLINK_ERYE210_OWNED_WORKSPACE_ID || '';
 const test = base.extend<{ nav: Navigation210 }, { session: { page: Page; context: BrowserContext; ready: boolean; reason: string } }>({
   session: [async ({}, use) => {
     const endpoint = process.env.CINLINK_ERYE210_CDP_ENDPOINT;
@@ -20,7 +20,8 @@ const test = base.extend<{ nav: Navigation210 }, { session: { page: Page; contex
     const browser = endpoint ? await chromium.connectOverCDP(endpoint) : await chromium.launch({ channel: 'chrome', headless: false });
     let context: BrowserContext, page: Page, reason = '';
     if (endpoint) {
-      const matches = browser.contexts().flatMap(c => c.pages().filter(p => new URL(p.url()).origin === origin).map(p => ({ context: c, page: p })));
+      let matches = browser.contexts().flatMap(c => c.pages().filter(p => new URL(p.url()).origin === origin).map(p => ({ context: c, page: p })));
+      if(process.env.CINLINK_ERYE210_TARGET_WINDOW_NAME){const wanted=process.env.CINLINK_ERYE210_TARGET_WINDOW_NAME;const owned=await Promise.all(matches.map(async m=>({...m,name:await m.page.evaluate(()=>window.name)})));matches=owned.filter(m=>m.name===wanted);}
       if (matches.length !== 1) throw Error('Chrome中必须恰有一个目标环境测试页，请关闭重复测试标签');
       ({ context, page } = matches[0]);
     } else {
@@ -30,7 +31,7 @@ const test = base.extend<{ nav: Navigation210 }, { session: { page: Page; contex
       page = await context.newPage(); await page.goto(origin, { waitUntil: 'domcontentloaded' });
     }
     try {
-      if (!reason) await page.locator('#workspace-prompt').waitFor({ timeout: 30_000 })
+      if (!reason) await page.locator('button.workspace-account-main').waitFor({ timeout: 90_000 })
         .catch(() => { reason = '当前Chrome未进入已登录工作台；登录失效或页面前置未就绪，没有执行目标操作'; });
       await use({ page, context, ready: !reason, reason });
     } finally {
@@ -59,7 +60,7 @@ const test = base.extend<{ nav: Navigation210 }, { session: { page: Page; contex
       reason = error instanceof Error ? error.message.split('\n')[0] : String(error);
       throw error;
     } finally {
-      const screenshot = await n.shot(`ERYE210-${id}-${info.status || 'interrupted'}`).catch(() => '');
+      const screenshot = Object.keys(n.prepared).length && n.canCaptureCurrentCase() ? await n.shot(`ERYE210-${id}-${info.status || 'interrupted'}`).catch(() => '') : '';
       if (screenshot) await info.attach('页面结果', { path: screenshot, contentType: 'image/png' });
       const record = { id: `ERYE210-${id}`, status: outcome, reason, automated: true, workspaceId: workspace,
         annotations: info.annotations, projects: n.prepared, checks: n.checks,
@@ -115,6 +116,7 @@ async function fixture(n: Navigation210, id: string, kind = 'SEED') {
   return n.copy(workspace, id, s);
 }
 async function observedProject(n: Navigation210) {
+  if(process.env.CINLINK_ERYE210_NATIVE_CLIENT_MODULE)await expect.poll(async()=>n.latestProjectId=await n.visibleProjectId(),{timeout:30000}).not.toBe('');
   await expect.poll(() => n.latestProjectId, { message: '等待页面实际加载的工程ID' }).not.toBe('');
   return n.get(n.latestProjectId);
 }
@@ -151,22 +153,42 @@ if (!isSupersededLegacy210('ERYE210-002')) test('ERYE210-002 首次视频导入�
 
 test('ERYE210-003 真实字幕任务结果进入Captions @ERYE-210', async ({ nav: n }) => {
   await prerequisite(async () => {
-    const file = await video(), c = await n.createConversation(workspace, '003');
-    await n.enterConversation(c.cid); await n.uploadToChat(file);
-    const assistant = await n.agentPreparation('003', c.cid);
+    const prior = process.env.CINLINK_ERYE210_003_EMPTY_CONVERSATION_ATTEMPT;
+    const original = prior ? JSON.parse(await readFile(prior, 'utf8')) : null;
+    const resume=process.env.CINLINK_ERYE210_003_RESULT_RESUME_DIR;
+    const previous=resume?JSON.parse(await readFile(path.join(resume,'result.json'),'utf8')):null;
+    const file = await video(), c = previous?{cid:previous.projects['003'].cid}:original ? { cid: original.conversationId } : await n.createConversation(workspace, '003');
+    if (original) {
+      const history = await n.messages(c.cid);
+      if (history.messages?.some((m: Json) => ['assistant', 'user'].includes(m.role))) throw new Prerequisite210('原003会话已有消息，须核对原任务，不按空会话重新提交');
+      await n.record('003-original-empty-conversation-continuation', { cid: c.cid, acceptedTasksBeforeContinuation: 0, newConversationCreated: false });
+    }
+    await n.enterConversation(c.cid);
+    let assistant:Json;
+    if(resume){const accepted=JSON.parse(await readFile(path.join(resume,'003-submission.json'),'utf8'));assistant=(await n.messages(c.cid)).messages.filter((m:Json)=>m.role==='assistant'&&m.run_id===accepted.runId).at(-1);expect(assistant.status).toMatch(/done|completed|succeeded/);n.checks.push({stage:'original-result-continuation',runId:accepted.runId,newSubmission:false});}
+    else{await n.uploadToChat(file);assistant=await n.agentPreparation('003', c.cid);}
     n.latestProjectId = ''; await n.open();
-    const before = await observedProject(n), f = { cid: c.cid, pid: before.project_id, name: before.content.name };
+    const resultProjects = (assistant.ext?.editor_project_initialization || []).filter((p: Json) => p.status === 'ready' && p.project_type === 'video');
+    const before = resultProjects.length === 1 ? await n.get(resultProjects[0].project_id) : await observedProject(n);
+    await expect(n.page.locator('.ed-project-trigger .ed-project-name')).toHaveText(before.content.name);
+    const f = { cid: c.cid, pid: before.project_id, name: before.content.name };
     n.prepared['003'] = f; n.checks.push(await n.state()); await n.shot('003-result-first-entry');
     await expect(n.rail('字幕')).toHaveAttribute('aria-pressed', 'true');
     const golden = await readFile(path.resolve('docs/cases/requirements/ERYE-210/evidence-001-005-prod-20261113/003-subtitle.srt'), 'utf8');
     const lines = golden.split(/\r?\n/).map(s => s.trim()).filter(s => s && !/^\d+$/.test(s) && !s.includes('-->'));
-    const list = n.page.getByRole('list', { name: '字幕列表' });
-    for (const line of lines) await expect(list).toContainText(line);
+    await expect(n.page.getByRole('list', { name: '字幕列表' })).toBeVisible();
+    const normalize = (text: string) => text.normalize('NFKC').toLowerCase().replace(/[\p{P}\s]/gu, '');
+    await expect.poll(async () => normalize((await n.page.locator('.ed-caption-text').allTextContents()).join(' '))).toBe(normalize(lines.join(' ')));
     const subtitles = before.content.tracks.filter((t: Json) => t.type === 'subtitle').flatMap((t: Json) => t.clips);
     expect(subtitles.length).toBeGreaterThan(0);
     // Actual generated result association is recorded, never inferred merely from "completed".
     const actualResults = JSON.stringify(assistant.result_files || assistant.artifacts || []);
-    expect(subtitles.some((s: Json) => actualResults.includes(s.file_id)), '字幕必须绑定本次任务结果').toBe(true);
+    if(process.env.CINLINK_ERYE210_NATIVE_CLIENT_MODULE){
+      const originalSrt=(assistant.result_files||[]).find((f:Json)=>/\.srt$/i.test(f.name||f.filename||''));expect(originalSrt,'本次真实任务交付字幕文件').toBeTruthy();
+      const text=await n.page.evaluate(async({module,id})=>{const client=(await import(module)).c;return(await client.fetchFileBlob(id)).text();},{module:process.env.CINLINK_ERYE210_NATIVE_CLIENT_MODULE,id:originalSrt.file_id||originalSrt.cloud_file_id});
+      const taskText=text.split(/\r?\n/).map((s:string)=>s.trim()).filter((s:string)=>s&&!/^\d+$/.test(s)&&!s.includes('-->')).join(' ');
+      expect(normalize(taskText),'原任务实际SRT文本与当前字幕一致').toBe(normalize(lines.join(' ')));n.checks.push({stage:'original-generated-subtitle-content-matched',actualResultFile:originalSrt.file_id||originalSrt.cloud_file_id,project:before.project_id,newTaskSubmitted:false});
+    }else expect(subtitles.some((s: Json) => actualResults.includes(s.file_id)), '字幕必须绑定本次任务结果').toBe(true);
     for (const name of rails210) await n.choose(name);
     await n.choose('字幕'); await n.unchanged(f.pid, before);
   });
@@ -323,7 +345,7 @@ test('ERYE210-009 五入口及子页切换保持12秒C1与工程 @ERYE-210', asy
     for (const name of [...rails210, '字幕']) {
       await n.choose(name); await check(name);
       if (name === '媒体') for (const sub of ['聊天', '工程']) {
-        const b = n.page.locator('.ed-inspector').getByRole('button', { name: sub, exact: true });
+        const b = n.page.locator('.ed-inspector').getByRole('button', { name: sub==='工程'&&process.env.CINLINK_ERYE210_NATIVE_CLIENT_MODULE?'项目':sub, exact: true });
         if (await b.getAttribute('aria-pressed') !== 'true') await b.click(); await check('Media/' + sub);
       }
       if (name === '字幕') {

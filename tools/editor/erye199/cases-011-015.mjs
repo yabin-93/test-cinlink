@@ -3,6 +3,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { assert, Blocked, clips, range } from './core.mjs';
 import { baseline, fourObjects, twoInstances } from './fixtures.mjs';
+import { verifyPreviewAudio } from './cases.mjs';
 const id = () => crypto.randomUUID();
 const video = '.ed-timeline-clip[aria-label^="视频"]';
 const controls = p => p.evaluate(() => [...document.querySelectorAll('[aria-label="编辑区"] button, .ed-timeline button')].map(e => ({ text: e.textContent.trim(), label: e.getAttribute('aria-label'), pressed: e.getAttribute('aria-pressed'), disabled: e.disabled })));
@@ -132,18 +133,55 @@ export const cases = {
     return '含锁定轨对象的批量移动/删除均整批拒绝且无部分写入';
   },
   async '015'(ctx, a) {
-    await ctx.prepare(baseline(a)); const before = await ctx.read(); await ctx.seek(2); await ctx.frame(); await ctx.shot('visible-audible-baseline');
-    await ctx.page.click('button[aria-label="视频隐藏"]'); const hidden = await ctx.waitSaved(before.revision); await ctx.write('hidden', hidden); await ctx.shot('hidden');
-    assert.equal(hidden.content.tracks.find(t => t.type === 'video').visible, false); assert.deepEqual(clips(hidden), clips(before));
-    await ctx.page.click('button[aria-label="原声静音"]'); const muted = await ctx.waitSaved(hidden.revision); await ctx.write('muted', muted); await ctx.shot('hidden-muted');
-    assert.equal(muted.content.tracks.find(t => t.type === 'audio').muted, true); assert.deepEqual(clips(muted, 'audio'), clips(before, 'audio'));
-    await ctx.open(ctx.fixture, false); const persisted = await ctx.read(); await ctx.write('hidden-muted-refreshed', persisted); await ctx.shot('hidden-muted-refreshed');
-    assert.deepEqual(persisted.content, muted.content);
-    await ctx.page.click('button[aria-label="视频显示"]'); const shown = await ctx.waitSaved(persisted.revision);
-    await ctx.page.click('button[aria-label="原声启用"]'); const restored = await ctx.waitSaved(shown.revision); await ctx.write('restored', restored);
-    assert.deepEqual(restored.content, before.content, '恢复可见/原声后，内容与基线不一致');
-    await ctx.seek(2); await ctx.frame(); await ctx.shot('restored'); await ctx.open(ctx.fixture); await ctx.seek(2); await ctx.frame();
-    const reopened = await ctx.read(); await ctx.write('restored-refreshed', reopened); await ctx.shot('restored-refreshed'); assert.deepEqual(reopened.content, before.content);
-    return '015 v2：轨道图标隐藏/显示、原声静音/启用及两种状态刷新保持通过；片段和源范围未删除或串改';
+    const trackButton = label => '.ed-track-video button[aria-label="' + label + '"]';
+    const assertVideoState = (document, original, {visible, muted}) => {
+      const expected = structuredClone(original.content);
+      expected.tracks[0].visible = visible;
+      expected.tracks[0].muted = muted;
+      assert.deepEqual(document.content, expected, '视频轨开关状态或片段内容与预期不符');
+    };
+    await ctx.prepare(baseline(a, {audio: false}));
+    const before = await ctx.read();
+    assert.equal(before.content.tracks.length, 1, '基线只有带内嵌原声的视频轨');
+    await ctx.seek(2.15);
+    await ctx.frame();
+    await verifyPreviewAudio(ctx, 660, 'visible-audible-audio');
+    await ctx.shot('visible-audible-baseline');
+
+    await ctx.page.click(trackButton('视频隐藏'));
+    const hidden = await ctx.waitSaved(before.revision);
+    await ctx.write('hidden', hidden);
+    await ctx.shot('hidden');
+    assertVideoState(hidden, before, {visible: false, muted: false});
+
+    await ctx.page.click(trackButton('视频原声静音'));
+    const muted = await ctx.waitSaved(hidden.revision);
+    await ctx.write('muted', muted);
+    await ctx.shot('hidden-muted');
+    assertVideoState(muted, before, {visible: false, muted: true});
+    await ctx.open(ctx.fixture, false);
+    const persisted = await ctx.read();
+    await ctx.write('hidden-muted-refreshed', persisted);
+    await ctx.shot('hidden-muted-refreshed');
+    assertVideoState(persisted, before, {visible: false, muted: true});
+
+    await ctx.page.click(trackButton('视频显示'));
+    const shown = await ctx.waitSaved(persisted.revision);
+    assertVideoState(shown, before, {visible: true, muted: true});
+    await ctx.page.click(trackButton('恢复视频原声'));
+    const restored = await ctx.waitSaved(shown.revision);
+    await ctx.write('restored', restored);
+    assertVideoState(restored, before, {visible: true, muted: false});
+    await ctx.shot('restored');
+
+    await ctx.open(ctx.fixture);
+    await ctx.seek(2.15);
+    await ctx.frame();
+    await verifyPreviewAudio(ctx, 660, 'restored-audio');
+    const reopened = await ctx.read();
+    await ctx.write('restored-refreshed', reopened);
+    await ctx.shot('restored-refreshed');
+    assertVideoState(reopened, before, {visible: true, muted: false});
+    return '视频轨的画面与内嵌原声开关各自生效且刷新保持，恢复后可正常预览和播放原声。';
   }
 };

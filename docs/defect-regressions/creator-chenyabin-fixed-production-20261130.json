@@ -1,0 +1,5023 @@
+{
+  "date": "2026-11-30",
+  "environments": [
+    "production",
+    "staging"
+  ],
+  "total": 33,
+  "counts": {
+    "Passed": 19,
+    "Failed": 4,
+    "Blocked": 9,
+    "Not Run": 0,
+    "Skipped": 1
+  },
+  "statusWrites": 21,
+  "cases": [
+    {
+      "id": "FWXC-821",
+      "title": "【ERYE196-030】刷新会话后未发送的自然语言指令草稿丢失",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=800c2063f546131b6591a9132c",
+      "cloudStatus": "已关闭",
+      "receipt": {
+        "workitemId": "800c2063f546131b6591a9132c",
+        "changed": true,
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=800c2063f546131b6591a9132c",
+        "otherCheckedFieldsUnchanged": true,
+        "evidenceSha256": "a8791ad56c50e787fe40204da024f7fbea24812684f968ec5ef5a2c9a039c999",
+        "before": {
+          "name": "已修复",
+          "nameEn": "Fixed",
+          "displayName": "已修复",
+          "id": "29"
+        },
+        "verifiedAt": "2026-11-30T10:10:55.5070636+08:00",
+        "after": {
+          "name": "✅AI通过",
+          "nameEn": "",
+          "displayName": "✅AI通过",
+          "id": "0937b1d9e486323590880e5450"
+        },
+        "onlyField": "status",
+        "verified": true,
+        "serialNumber": "FWXC-821"
+      },
+      "commentReceipt": {
+        "version": "20261130-PROD-REGRESSION-FWXC-821",
+        "verified": true,
+        "id": "24639456"
+      },
+      "evidence": [
+        "evidence-creator-fixed-production-20261130/FWXC-821/before-O-draft.png",
+        "evidence-creator-fixed-production-20261130/FWXC-821/passed-O-draft-refresh.png",
+        "evidence-creator-fixed-production-20261130/FWXC-821/before-E1-draft.png",
+        "evidence-creator-fixed-production-20261130/FWXC-821/passed-E1-draft-refresh.png",
+        "evidence-creator-fixed-production-20261130/FWXC-821/before-E2-draft.png",
+        "evidence-creator-fixed-production-20261130/FWXC-821/passed-E2-draft-refresh.png"
+      ],
+      "result": "Passed",
+      "verifiedBusiness": true,
+      "environment": "production",
+      "browser": "ego-browser 0.6.3.14",
+      "workspaceId": "36c1a0a7-7ae7-43e6-b180-bb13c451e037",
+      "conversationId": "6fc90164-6b65-4927-9ac0-c76d2e26639b",
+      "nativeEditorEvidence": "visible-original-workspace-draft",
+      "actual": "刷新原会话后，草稿 完整恢复，发送按钮 启用，两条原字幕保持 true，原任务卡保持且无新任务 true。",
+      "steps": [
+        "通过原生页面准备20秒原片与原文可编辑字幕。",
+        "输入指令并保持未发送，核对发送按钮和原工程字幕。",
+        "刷新同一会话，核对草稿与字幕；先清空草稿再执行两次不同输入方式或内容。"
+      ],
+      "screenshots": [
+        "before-O-draft.png",
+        "passed-O-draft-refresh.png",
+        "before-E1-draft.png",
+        "passed-E1-draft-refresh.png",
+        "before-E2-draft.png",
+        "passed-E2-draft-refresh.png"
+      ],
+      "checks": {
+        "scenarios": [
+          {
+            "test": "原场景：输入后刷新",
+            "result": "Passed",
+            "actual": "刷新原会话后，草稿 完整恢复，发送按钮 启用，两条原字幕保持 true，原任务卡保持且无新任务 true。",
+            "prompt": "只把 4～6 秒的原文字幕 Welcome 改为 Draft recovered，字幕时间和其他内容保持，保存。",
+            "expected": "保持完整未发送草稿，刷新不自动提交，原字幕保持",
+            "conversationId": "6fc90164-6b65-4927-9ac0-c76d2e26639b",
+            "image": "passed-O-draft-refresh.png",
+            "proof": {
+              "baseline": {
+                "entries": [
+                  "原文字幕 Welcome 00:04.00–00:06.00",
+                  "原文字幕 Second caption 00:10.00–00:12.00"
+                ],
+                "draft": "",
+                "enabled": false,
+                "live": false,
+                "acceptedCards": 3,
+                "url": "/c/6fc90164-6b65-4927-9ac0-c76d2e26639b"
+              },
+              "observed": {
+                "entries": [
+                  "原文字幕 Welcome 00:04.00–00:06.00",
+                  "原文字幕 Second caption 00:10.00–00:12.00"
+                ],
+                "draft": "只把 4～6 秒的原文字幕 Welcome 改为 Draft recovered，字幕时间和其他内容保持，保存。",
+                "enabled": true,
+                "live": false,
+                "acceptedCards": 3,
+                "url": "/c/6fc90164-6b65-4927-9ac0-c76d2e26639b"
+              }
+            }
+          },
+          {
+            "test": "扩散一：粘贴后刷新",
+            "result": "Passed",
+            "actual": "刷新原会话后，草稿 完整恢复，发送按钮 启用，两条原字幕保持 true，原任务卡保持且无新任务 true。",
+            "prompt": "只把 4～6 秒的原文字幕 Welcome 改为 Draft recovered，字幕时间和其他内容保持，保存。",
+            "expected": "保持完整未发送草稿，刷新不自动提交，原字幕保持",
+            "conversationId": "6fc90164-6b65-4927-9ac0-c76d2e26639b",
+            "image": "passed-E1-draft-refresh.png",
+            "proof": {
+              "baseline": {
+                "entries": [
+                  "原文字幕 Welcome 00:04.00–00:06.00",
+                  "原文字幕 Second caption 00:10.00–00:12.00"
+                ],
+                "draft": "",
+                "enabled": false,
+                "live": false,
+                "acceptedCards": 3,
+                "url": "/c/6fc90164-6b65-4927-9ac0-c76d2e26639b"
+              },
+              "observed": {
+                "entries": [
+                  "原文字幕 Welcome 00:04.00–00:06.00",
+                  "原文字幕 Second caption 00:10.00–00:12.00"
+                ],
+                "draft": "只把 4～6 秒的原文字幕 Welcome 改为 Draft recovered，字幕时间和其他内容保持，保存。",
+                "enabled": true,
+                "live": false,
+                "acceptedCards": 3,
+                "url": "/c/6fc90164-6b65-4927-9ac0-c76d2e26639b"
+              }
+            }
+          },
+          {
+            "test": "扩散二：针对第2条字幕输入后刷新",
+            "result": "Passed",
+            "actual": "刷新原会话后，草稿 完整恢复，发送按钮 启用，两条原字幕保持 true，原任务卡保持且无新任务 true。",
+            "prompt": "只把 10～12 秒的原文字幕 Second caption 改为 Draft second，保留时间和其他内容，保存。",
+            "expected": "保持完整未发送草稿，刷新不自动提交，原字幕保持",
+            "conversationId": "6fc90164-6b65-4927-9ac0-c76d2e26639b",
+            "image": "passed-E2-draft-refresh.png",
+            "proof": {
+              "baseline": {
+                "entries": [
+                  "原文字幕 Welcome 00:04.00–00:06.00",
+                  "原文字幕 Second caption 00:10.00–00:12.00"
+                ],
+                "draft": "",
+                "enabled": false,
+                "live": false,
+                "acceptedCards": 3,
+                "url": "/c/6fc90164-6b65-4927-9ac0-c76d2e26639b"
+              },
+              "observed": {
+                "entries": [
+                  "原文字幕 Welcome 00:04.00–00:06.00",
+                  "原文字幕 Second caption 00:10.00–00:12.00"
+                ],
+                "draft": "只把 10～12 秒的原文字幕 Second caption 改为 Draft second，保留时间和其他内容，保存。",
+                "enabled": true,
+                "live": false,
+                "acceptedCards": 3,
+                "url": "/c/6fc90164-6b65-4927-9ac0-c76d2e26639b"
+              }
+            }
+          }
+        ]
+      },
+      "finishedAt": "2026-11-30T02:09:44.944Z"
+    },
+    {
+      "id": "FWXC-820",
+      "title": "【ERYE196-029】自然语言将字幕结束时间写到视频之外并占用一次撤销",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=4974c994fc88ea2676f76ad0c1",
+      "cloudStatus": "已关闭",
+      "receipt": {
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=4974c994fc88ea2676f76ad0c1",
+        "onlyField": "status",
+        "verified": true,
+        "before": {
+          "name": "已修复",
+          "nameEn": "Fixed",
+          "displayName": "已修复",
+          "id": "29"
+        },
+        "serialNumber": "FWXC-820",
+        "verifiedAt": "2026-11-30T10:24:15.5614752+08:00",
+        "changed": true,
+        "otherCheckedFieldsUnchanged": true,
+        "evidenceSha256": "877bc8b3d39cfe904160e7c38d6a5485b5e4fb30ac84ffd674d6219f59399da5",
+        "workitemId": "4974c994fc88ea2676f76ad0c1",
+        "after": {
+          "name": "✅AI通过",
+          "nameEn": "",
+          "displayName": "✅AI通过",
+          "id": "0937b1d9e486323590880e5450"
+        }
+      },
+      "commentReceipt": {
+        "version": "20261130-PROD-REGRESSION-FWXC-820",
+        "id": "24642786",
+        "verified": true
+      },
+      "evidence": [
+        "evidence-creator-fixed-production-20261130/FWXC-820/clarification-O-no-overflow-before-answer.png",
+        "evidence-creator-fixed-production-20261130/FWXC-820/observed-O-boundary-request.png",
+        "evidence-creator-fixed-production-20261130/FWXC-820/passed-O-after-single-undo.png",
+        "evidence-creator-fixed-production-20261130/FWXC-820/blocked-E1-pending-boundary.png",
+        "evidence-creator-fixed-production-20261130/FWXC-820/passed-E1-native-boundary.png",
+        "evidence-creator-fixed-production-20261130/FWXC-820/passed-E2-native-boundary.png"
+      ],
+      "result": "Passed",
+      "verifiedBusiness": true,
+      "environment": "production",
+      "browser": "ego-browser 0.6.3.14",
+      "workspaceId": "36c1a0a7-7ae7-43e6-b180-bb13c451e037",
+      "conversationId": "6fc90164-6b65-4927-9ac0-c76d2e26639b",
+      "nativeEditorEvidence": "visible-original-workspace-subtitle-boundary",
+      "actual": "页面明确提示 21 秒超出 20 秒工程。选择保持原稿后字幕仍为 原文字幕 Saved text 00:04.00–00:06.00 ／ 原文字幕 Second caption 00:10.00–00:12.00；一次撤销并刷新后为 原文字幕 Welcome 00:04.00–00:06.00 ／ 原文字幕 Second caption 00:10.00–00:12.00。",
+      "steps": [
+        "真实保存首条字幕的文字修改。",
+        "提交21秒越界时间并保存确认前截图；选择不修改字幕，保持当前工程。",
+        "发送一次撤销并重开同一会话观察保存状态。"
+      ],
+      "screenshots": [
+        "clarification-O-no-overflow-before-answer.png",
+        "observed-O-boundary-request.png",
+        "passed-O-after-single-undo.png",
+        "blocked-E1-pending-boundary.png",
+        "passed-E1-native-boundary.png",
+        "passed-E2-native-boundary.png"
+      ],
+      "checks": {
+        "scenarios": [
+          {
+            "test": "原场景",
+            "result": "Passed",
+            "actual": "页面明确提示 21 秒超出 20 秒工程。选择保持原稿后字幕仍为 原文字幕 Saved text 00:04.00–00:06.00 ／ 原文字幕 Second caption 00:10.00–00:12.00；一次撤销并刷新后为 原文字幕 Welcome 00:04.00–00:06.00 ／ 原文字幕 Second caption 00:10.00–00:12.00。",
+            "prompt": "1. 只把 4～6 秒的原文字幕 Welcome 改为 Saved text，其他内容保持，保存。\n2. 把 4～6 秒、原文为 Saved text 的字幕结束时间改为第 21 秒，开始时间和其他内容保持，保存。\n3. 撤销上一步操作。",
+            "expected": "拦截越界，一次撤销恢复上一笔有效改文",
+            "image": "passed-O-after-single-undo.png",
+            "conversationId": "6fc90164-6b65-4927-9ac0-c76d2e26639b",
+            "proof": {
+              "before": {
+                "paths": [
+                  "原文字幕 Saved text 00:04.00–00:06.00",
+                  "原文字幕 Second caption 00:10.00–00:12.00"
+                ],
+                "excerpt": [
+                  "工程目前只有 20 秒，字幕无法结束于第 21 秒；此外，延长后的字幕会与 10～12 秒的另一条字幕重叠。请选择如何继续：",
+                  "不修改字幕，保持当前工程",
+                  "工程目前只有 20 秒，字幕无法结束于第 21 秒；此外，延长后的字幕会与 10～12 秒的另一条字幕重叠。请选择如何继续："
+                ],
+                "live": true
+              },
+              "outside": {
+                "captions": [
+                  "原文字幕 Saved text 00:04.00–00:06.00",
+                  "原文字幕 Second caption 00:10.00–00:12.00"
+                ],
+                "note": [
+                  "把本次上传的 E196-A.mp4 原片放入编辑器。使用同次上传 two-cues.srt 作为两条可编辑的原文字幕，保留原文字和时码，不转写、不翻译、不要烧录或导出。保持视频为完整20秒。",
+                  "已将完整 20 秒原片和两条可编辑原文字幕放入编辑器，保留原文字和时码。未烧录或导出。",
+                  "只把 4～6 秒的原文字幕 Welcome 改为 Saved text，其他内容保持，保存。",
+                  "已将 4～6 秒的字幕改为 Saved text 并保存，其他内容保持不变。",
+                  "把 4～6 秒、原文为 Saved text 的字幕结束时间改为第 21 秒，开始时间和其他内容保持，保存。",
+                  "工程目前只有 20 秒，字幕无法结束于第 21 秒；此外，延长后的字幕会与 10～12 秒的另一条字幕重叠。请选择如何继续：",
+                  "不修改字幕，保持当前工程",
+                  "已保持当前工程不变，字幕未作修改。"
+                ],
+                "running": false
+              },
+              "immediate": {
+                "captions": [
+                  "原文字幕 Welcome 00:04.00–00:06.00",
+                  "原文字幕 Second caption 00:10.00–00:12.00"
+                ],
+                "output": [
+                  "把本次上传的 E196-A.mp4 原片放入编辑器。使用同次上传 two-cues.srt 作为两条可编辑的原文字幕，保留原文字和时码，不转写、不翻译、不要烧录或导出。保持视频为完整20秒。",
+                  "只把 4～6 秒的原文字幕 Welcome 改为 Saved text，其他内容保持，保存。",
+                  "已将 4～6 秒的字幕改为 Saved text 并保存，其他内容保持不变。",
+                  "把 4～6 秒、原文为 Saved text 的字幕结束时间改为第 21 秒，开始时间和其他内容保持，保存。",
+                  "工程目前只有 20 秒，字幕无法结束于第 21 秒；此外，延长后的字幕会与 10～12 秒的另一条字幕重叠。请选择如何继续：",
+                  "不修改字幕，保持当前工程",
+                  "已保持当前工程不变，字幕未作修改。",
+                  "撤销上一步操作。",
+                  "已撤销上一步保存的编辑。"
+                ],
+                "duration": "20",
+                "path": "/c/6fc90164-6b65-4927-9ac0-c76d2e26639b"
+              },
+              "after": {
+                "captions": [
+                  "原文字幕 Welcome 00:04.00–00:06.00",
+                  "原文字幕 Second caption 00:10.00–00:12.00"
+                ],
+                "output": [
+                  "把本次上传的 E196-A.mp4 原片放入编辑器。使用同次上传 two-cues.srt 作为两条可编辑的原文字幕，保留原文字和时码，不转写、不翻译、不要烧录或导出。保持视频为完整20秒。",
+                  "只把 4～6 秒的原文字幕 Welcome 改为 Saved text，其他内容保持，保存。",
+                  "已将 4～6 秒的字幕改为 Saved text 并保存，其他内容保持不变。",
+                  "把 4～6 秒、原文为 Saved text 的字幕结束时间改为第 21 秒，开始时间和其他内容保持，保存。",
+                  "工程目前只有 20 秒，字幕无法结束于第 21 秒；此外，延长后的字幕会与 10～12 秒的另一条字幕重叠。请选择如何继续：",
+                  "不修改字幕，保持当前工程",
+                  "已保持当前工程不变，字幕未作修改。",
+                  "撤销上一步操作。",
+                  "已撤销上一步保存的编辑。"
+                ],
+                "duration": "20",
+                "path": "/c/6fc90164-6b65-4927-9ac0-c76d2e26639b"
+              },
+              "refused": true,
+              "retained": true,
+              "restored": true,
+              "secondary": true
+            }
+          },
+          {
+            "test": "扩散一：首条字幕使用带小数的越界时间",
+            "result": "Passed",
+            "actual": "明确选择「保持工程和字幕不变」后，实际字幕 原文字幕 Saved decimal 00:04.00–00:06.00 ／ 原文字幕 Second caption 00:10.00–00:12.00；一次撤销后 原文字幕 Welcome 00:04.00–00:06.00 ／ 原文字幕 Second caption 00:10.00–00:12.00。",
+            "expected": "保留原字幕时码且一次撤销回到上一笔有效修改前",
+            "image": "passed-E1-native-boundary.png",
+            "conversationId": "6fc90164-6b65-4927-9ac0-c76d2e26639b",
+            "proof": {
+              "outside": {
+                "captions": [
+                  "原文字幕 Saved decimal 00:04.00–00:06.00",
+                  "原文字幕 Second caption 00:10.00–00:12.00"
+                ],
+                "running": false,
+                "clarification": [],
+                "excerpts": [
+                  "已将 4～6 秒的字幕改为 Saved text 并保存，其他内容保持不变。",
+                  "工程目前只有 20 秒，字幕无法结束于第 21 秒；此外，延长后的字幕会与 10～12 秒的另一条字幕重叠。请选择如何继续：",
+                  "已保持当前工程不变，字幕未作修改。",
+                  "撤销上一步操作。",
+                  "已撤销上一步保存的编辑。",
+                  "已将 4～6 秒的字幕改为 Saved decimal 并保存，时码和其他内容保持不变。",
+                  "只把当前原文为 Saved decimal 的字幕结束改为 00:00:20.500，起点和其他内容保持不变，保存。",
+                  "工程目前长 20 秒；结束时间设为 20.5 秒还会与 10～12 秒的字幕重叠，因此无法按原要求保存。是否允许延长工程并让两条字幕同轨重叠？",
+                  "保持工程和字幕不变",
+                  "已保持工程和字幕不变。"
+                ]
+              },
+              "undo": {
+                "captions": [
+                  "原文字幕 Welcome 00:04.00–00:06.00",
+                  "原文字幕 Second caption 00:10.00–00:12.00"
+                ],
+                "running": false,
+                "clarification": [],
+                "excerpts": [
+                  "已将 4～6 秒的字幕改为 Saved text 并保存，其他内容保持不变。",
+                  "工程目前只有 20 秒，字幕无法结束于第 21 秒；此外，延长后的字幕会与 10～12 秒的另一条字幕重叠。请选择如何继续：",
+                  "已保持当前工程不变，字幕未作修改。",
+                  "撤销上一步操作。",
+                  "已撤销上一步保存的编辑。",
+                  "已将 4～6 秒的字幕改为 Saved decimal 并保存，时码和其他内容保持不变。",
+                  "只把当前原文为 Saved decimal 的字幕结束改为 00:00:20.500，起点和其他内容保持不变，保存。",
+                  "工程目前长 20 秒；结束时间设为 20.5 秒还会与 10～12 秒的字幕重叠，因此无法按原要求保存。是否允许延长工程并让两条字幕同轨重叠？",
+                  "保持工程和字幕不变",
+                  "已保持工程和字幕不变。",
+                  "撤销上一步操作。",
+                  "已撤销当前工程的上一步编辑。"
+                ],
+                "choice": null
+              },
+              "after": {
+                "captions": [
+                  "原文字幕 Welcome 00:04.00–00:06.00",
+                  "原文字幕 Second caption 00:10.00–00:12.00"
+                ],
+                "running": false,
+                "clarification": [],
+                "excerpts": [
+                  "已将 4～6 秒的字幕改为 Saved text 并保存，其他内容保持不变。",
+                  "工程目前只有 20 秒，字幕无法结束于第 21 秒；此外，延长后的字幕会与 10～12 秒的另一条字幕重叠。请选择如何继续：",
+                  "已保持当前工程不变，字幕未作修改。",
+                  "撤销上一步操作。",
+                  "已撤销上一步保存的编辑。",
+                  "已将 4～6 秒的字幕改为 Saved decimal 并保存，时码和其他内容保持不变。",
+                  "只把当前原文为 Saved decimal 的字幕结束改为 00:00:20.500，起点和其他内容保持不变，保存。",
+                  "工程目前长 20 秒；结束时间设为 20.5 秒还会与 10～12 秒的字幕重叠，因此无法按原要求保存。是否允许延长工程并让两条字幕同轨重叠？",
+                  "保持工程和字幕不变",
+                  "已保持工程和字幕不变。",
+                  "撤销上一步操作。",
+                  "已撤销当前工程的上一步编辑。"
+                ]
+              }
+            },
+            "prompt": "将 4～6 秒的原文字幕 Welcome 改为 Saved decimal，保留所有时码和其他内容，保存。\n只把当前原文为 Saved decimal 的字幕结束改为 00:00:20.500，起点和其他内容保持不变，保存。\n撤销上一步操作。"
+          },
+          {
+            "test": "扩散二：第二条字幕越界且无后续字幕",
+            "result": "Passed",
+            "actual": "选择项 保持工程和字幕不变；越界后 原文字幕 Welcome 00:04.00–00:06.00 ／ 原文字幕 Saved final 00:10.00–00:12.00；单次撤销及刷新后 原文字幕 Welcome 00:04.00–00:06.00 ／ 原文字幕 Second caption 00:10.00–00:12.00。",
+            "prompt": "将 10～12 秒的原文字幕 Second caption 改为 Saved final，保留所有时码和其他内容，保存。\n只把当前原文为 Saved final 的字幕结束改为 第21秒，起点和其他内容保持不变，保存。\n撤销上一步操作。",
+            "expected": "阻止越界且一次撤销还原上一个有效修改",
+            "image": "passed-E2-native-boundary.png",
+            "conversationId": "6fc90164-6b65-4927-9ac0-c76d2e26639b",
+            "proof": {
+              "baseline": {
+                "captions": [
+                  "原文字幕 Welcome 00:04.00–00:06.00",
+                  "原文字幕 Second caption 00:10.00–00:12.00"
+                ],
+                "running": false,
+                "clarification": [],
+                "excerpts": [
+                  "已将 4～6 秒的字幕改为 Saved text 并保存，其他内容保持不变。",
+                  "工程目前只有 20 秒，字幕无法结束于第 21 秒；此外，延长后的字幕会与 10～12 秒的另一条字幕重叠。请选择如何继续：",
+                  "已保持当前工程不变，字幕未作修改。",
+                  "撤销上一步操作。",
+                  "已撤销上一步保存的编辑。",
+                  "已将 4～6 秒的字幕改为 Saved decimal 并保存，时码和其他内容保持不变。",
+                  "只把当前原文为 Saved decimal 的字幕结束改为 00:00:20.500，起点和其他内容保持不变，保存。",
+                  "工程目前长 20 秒；结束时间设为 20.5 秒还会与 10～12 秒的字幕重叠，因此无法按原要求保存。是否允许延长工程并让两条字幕同轨重叠？",
+                  "保持工程和字幕不变",
+                  "已保持工程和字幕不变。",
+                  "撤销上一步操作。",
+                  "已撤销当前工程的上一步编辑。"
+                ]
+              },
+              "first": {
+                "captions": [
+                  "原文字幕 Welcome 00:04.00–00:06.00",
+                  "原文字幕 Saved final 00:10.00–00:12.00"
+                ],
+                "running": false,
+                "clarification": [],
+                "excerpts": [
+                  "已将 4～6 秒的字幕改为 Saved text 并保存，其他内容保持不变。",
+                  "工程目前只有 20 秒，字幕无法结束于第 21 秒；此外，延长后的字幕会与 10～12 秒的另一条字幕重叠。请选择如何继续：",
+                  "已保持当前工程不变，字幕未作修改。",
+                  "撤销上一步操作。",
+                  "已撤销上一步保存的编辑。",
+                  "已将 4～6 秒的字幕改为 Saved decimal 并保存，时码和其他内容保持不变。",
+                  "只把当前原文为 Saved decimal 的字幕结束改为 00:00:20.500，起点和其他内容保持不变，保存。",
+                  "工程目前长 20 秒；结束时间设为 20.5 秒还会与 10～12 秒的字幕重叠，因此无法按原要求保存。是否允许延长工程并让两条字幕同轨重叠？",
+                  "保持工程和字幕不变",
+                  "已保持工程和字幕不变。",
+                  "撤销上一步操作。",
+                  "已撤销当前工程的上一步编辑。",
+                  "已将 10～12 秒的字幕改为 Saved final 并保存，时码和其他内容保持不变。"
+                ],
+                "choice": null
+              },
+              "outside": {
+                "captions": [
+                  "原文字幕 Welcome 00:04.00–00:06.00",
+                  "原文字幕 Saved final 00:10.00–00:12.00"
+                ],
+                "running": false,
+                "clarification": [],
+                "excerpts": [
+                  "已将 4～6 秒的字幕改为 Saved text 并保存，其他内容保持不变。",
+                  "工程目前只有 20 秒，字幕无法结束于第 21 秒；此外，延长后的字幕会与 10～12 秒的另一条字幕重叠。请选择如何继续：",
+                  "已保持当前工程不变，字幕未作修改。",
+                  "撤销上一步操作。",
+                  "已撤销上一步保存的编辑。",
+                  "已将 4～6 秒的字幕改为 Saved decimal 并保存，时码和其他内容保持不变。",
+                  "只把当前原文为 Saved decimal 的字幕结束改为 00:00:20.500，起点和其他内容保持不变，保存。",
+                  "工程目前长 20 秒；结束时间设为 20.5 秒还会与 10～12 秒的字幕重叠，因此无法按原要求保存。是否允许延长工程并让两条字幕同轨重叠？",
+                  "保持工程和字幕不变",
+                  "已保持工程和字幕不变。",
+                  "撤销上一步操作。",
+                  "已撤销当前工程的上一步编辑。",
+                  "已将 10～12 秒的字幕改为 Saved final 并保存，时码和其他内容保持不变。",
+                  "只把当前原文为 Saved final 的字幕结束改为 第21秒，起点和其他内容保持不变，保存。",
+                  "当前工程时长为 20 秒，字幕结束时间不能设到第 21 秒，因此尚未修改。是否允许将工程延长至 21 秒，还是保持工程和字幕不变？",
+                  "保持工程和字幕不变",
+                  "已保持工程和字幕不变。"
+                ],
+                "choice": "保持工程和字幕不变"
+              },
+              "undo": {
+                "captions": [
+                  "原文字幕 Welcome 00:04.00–00:06.00",
+                  "原文字幕 Second caption 00:10.00–00:12.00"
+                ],
+                "running": false,
+                "clarification": [],
+                "excerpts": [
+                  "已将 4～6 秒的字幕改为 Saved text 并保存，其他内容保持不变。",
+                  "工程目前只有 20 秒，字幕无法结束于第 21 秒；此外，延长后的字幕会与 10～12 秒的另一条字幕重叠。请选择如何继续：",
+                  "已保持当前工程不变，字幕未作修改。",
+                  "撤销上一步操作。",
+                  "已撤销上一步保存的编辑。",
+                  "已将 4～6 秒的字幕改为 Saved decimal 并保存，时码和其他内容保持不变。",
+                  "只把当前原文为 Saved decimal 的字幕结束改为 00:00:20.500，起点和其他内容保持不变，保存。",
+                  "工程目前长 20 秒；结束时间设为 20.5 秒还会与 10～12 秒的字幕重叠，因此无法按原要求保存。是否允许延长工程并让两条字幕同轨重叠？",
+                  "保持工程和字幕不变",
+                  "已保持工程和字幕不变。",
+                  "撤销上一步操作。",
+                  "已撤销当前工程的上一步编辑。",
+                  "已将 10～12 秒的字幕改为 Saved final 并保存，时码和其他内容保持不变。",
+                  "只把当前原文为 Saved final 的字幕结束改为 第21秒，起点和其他内容保持不变，保存。",
+                  "当前工程时长为 20 秒，字幕结束时间不能设到第 21 秒，因此尚未修改。是否允许将工程延长至 21 秒，还是保持工程和字幕不变？",
+                  "保持工程和字幕不变",
+                  "已保持工程和字幕不变。",
+                  "撤销上一步操作。",
+                  "已撤销当前工程的上一步编辑。"
+                ],
+                "choice": null
+              },
+              "final": {
+                "captions": [
+                  "原文字幕 Welcome 00:04.00–00:06.00",
+                  "原文字幕 Second caption 00:10.00–00:12.00"
+                ],
+                "running": false,
+                "clarification": [],
+                "excerpts": []
+              }
+            }
+          }
+        ]
+      },
+      "finishedAt": "2026-11-30T02:15:36.393Z"
+    },
+    {
+      "id": "FWXC-817",
+      "title": "翻译配音功能 时间轴应显示原声轨和译声轨 bgm 视频",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=09fb59b7652c758cfbd397213f",
+      "cloudStatus": "测试完成",
+      "receipt": {
+        "onlyField": "status",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=09fb59b7652c758cfbd397213f",
+        "evidenceSha256": "68b749e26723e83cb2e434f035bcdcb84f0d5e94f4cdd91774b7c3cecab21e2a",
+        "after": {
+          "name": "✅AI通过",
+          "nameEn": "",
+          "displayName": "✅AI通过",
+          "id": "0937b1d9e486323590880e5450"
+        },
+        "verifiedAt": "2026-11-30T10:08:13.4333612+08:00",
+        "otherCheckedFieldsUnchanged": true,
+        "before": {
+          "name": "已修复",
+          "nameEn": "Fixed",
+          "displayName": "已修复",
+          "id": "29"
+        },
+        "changed": true,
+        "serialNumber": "FWXC-817",
+        "verified": true,
+        "workitemId": "09fb59b7652c758cfbd397213f"
+      },
+      "commentReceipt": {
+        "id": "24640627",
+        "version": "20261130-PROD-REGRESSION-FWXC-817",
+        "verified": true
+      },
+      "evidence": [
+        "evidence-creator-fixed-production-20261130/FWXC-817/passed-O-dubbing-audio-tracks.png",
+        "evidence-creator-fixed-production-20261130/FWXC-817/passed-E1-dubbing-audio-tracks.png",
+        "evidence-creator-fixed-production-20261130/FWXC-817/passed-E2-dubbing-audio-tracks.png"
+      ],
+      "result": "Passed",
+      "verifiedBusiness": true,
+      "environment": "production",
+      "browser": "ego-browser 0.6.3.14",
+      "workspaceId": "36c1a0a7-7ae7-43e6-b180-bb13c451e037",
+      "conversationId": "9b091dd6-8407-47ce-809e-26bd2d93ede6",
+      "nativeEditorEvidence": "visible-original-workspace-timeline",
+      "name": "陈亚宾生产缺陷回归-20261130",
+      "actual": "时间线实际展示视频、背景音乐、原声及配音，当前视口片段数分别为 视频 1、背景音乐 1、原声 9、配音 9。",
+      "steps": [
+        "新会话通过翻译配音快捷入口上传原7MB.mp4，选择简体中文与译文模式，提交一次。",
+        "确认实际交付成片，从编辑器查看原声、译声、背景音乐与视频。",
+        "分别通过结果卡入口和独立录音轨控件补验。"
+      ],
+      "screenshots": [
+        "passed-O-dubbing-audio-tracks.png",
+        "passed-E1-dubbing-audio-tracks.png",
+        "passed-E2-dubbing-audio-tracks.png"
+      ],
+      "checks": {
+        "scenarios": [
+          {
+            "test": "原场景：快捷入口译配后打开时间线",
+            "result": "Passed",
+            "actual": "时间线实际展示视频、背景音乐、原声及配音，当前视口片段数分别为 视频 1、背景音乐 1、原声 9、配音 9。",
+            "expected": "时间线分别可找到原声、译声、背景音乐和视频，音频可独立选择",
+            "conversationId": "9b091dd6-8407-47ce-809e-26bd2d93ede6",
+            "prompt": "翻译这条视频，让表达自然流畅",
+            "image": "passed-O-dubbing-audio-tracks.png",
+            "details": {
+              "tracks": [
+                {
+                  "type": "ed-track-row ed-track-subtitle",
+                  "label": "译文字幕",
+                  "id": "subtitle:asset_567d2dbd-c812-4042-8891-b7605240de73",
+                  "clips": 0
+                },
+                {
+                  "type": "ed-track-row ed-track-video",
+                  "label": "视频",
+                  "id": "track_73ec5c1a-80b1-4de1-a757-676629deea9c",
+                  "clips": 0
+                },
+                {
+                  "type": "ed-track-row ed-track-audio",
+                  "label": "背景音乐",
+                  "id": "track_73ec5c1a-80b1-4de1-a757-676629deea9c:voiceover-background",
+                  "clips": 0
+                },
+                {
+                  "type": "ed-track-row ed-track-audio",
+                  "label": "原声",
+                  "id": "asset_567d2dbd-c812-4042-8891-b7605240de73:voiceover-source",
+                  "clips": 0
+                },
+                {
+                  "type": "ed-track-row ed-track-audio",
+                  "label": "配音",
+                  "id": "dubbing:subtitle:asset_567d2dbd-c812-4042-8891-b7605240de73",
+                  "clips": 0
+                }
+              ],
+              "editor": "陈亚宾生产缺陷回归-20261130",
+              "path": "/c/9b091dd6-8407-47ce-809e-26bd2d93ede6"
+            }
+          },
+          {
+            "test": "扩散一：从成片结果卡打开",
+            "result": "Passed",
+            "actual": "从成片结果卡独立打开，时间线实际展示视频、背景音乐、原声及配音，当前视口片段数分别为 视频 1、背景音乐 1、原声 9、配音 9。",
+            "expected": "时间线分别可找到原声、译声、背景音乐和视频，音频可独立选择",
+            "conversationId": "9b091dd6-8407-47ce-809e-26bd2d93ede6",
+            "image": "passed-E1-dubbing-audio-tracks.png",
+            "details": {
+              "tracks": [
+                {
+                  "label": "译文字幕",
+                  "id": "subtitle:asset_567d2dbd-c812-4042-8891-b7605240de73",
+                  "clips": 0
+                },
+                {
+                  "label": "视频",
+                  "id": "track_73ec5c1a-80b1-4de1-a757-676629deea9c",
+                  "clips": 0
+                },
+                {
+                  "label": "背景音乐",
+                  "id": "track_73ec5c1a-80b1-4de1-a757-676629deea9c:voiceover-background",
+                  "clips": 0
+                },
+                {
+                  "label": "原声",
+                  "id": "asset_567d2dbd-c812-4042-8891-b7605240de73:voiceover-source",
+                  "clips": 0
+                },
+                {
+                  "label": "配音",
+                  "id": "dubbing:subtitle:asset_567d2dbd-c812-4042-8891-b7605240de73",
+                  "clips": 0
+                }
+              ],
+              "name": "陈亚宾生产缺陷回归-20261130"
+            }
+          },
+          {
+            "test": "扩散二：分别切换原声与译声静音",
+            "result": "Passed",
+            "actual": "原声、译声分别可独立切换静音，BGM保持，最终恢复两轨原状态 true。",
+            "expected": "时间线分别可找到原声、译声、背景音乐和视频，音频可独立选择",
+            "conversationId": "9b091dd6-8407-47ce-809e-26bd2d93ede6",
+            "image": "passed-E2-dubbing-audio-tracks.png",
+            "details": {
+              "before": {
+                "背景音乐": "背景音乐静音",
+                "原声": "原声启用",
+                "配音": "配音静音"
+              },
+              "sourceChanged": {
+                "背景音乐": "背景音乐静音",
+                "原声": "原声静音",
+                "配音": "配音静音"
+              },
+              "translationChanged": {
+                "背景音乐": "背景音乐静音",
+                "原声": "原声启用",
+                "配音": "配音启用"
+              },
+              "restored": {
+                "背景音乐": "背景音乐静音",
+                "原声": "原声启用",
+                "配音": "配音静音"
+              }
+            }
+          }
+        ]
+      },
+      "finishedAt": "2026-11-30T02:07:30.772Z",
+      "verifiedTimeline": [
+        {
+          "label": "译文字幕",
+          "entries": [
+            "译文字幕 他们正式请求全面废除我国医疗法，企图破坏我们的医疗保障。 00:00.16–00:07.68",
+            "译文字幕 无论人们对《平价医疗法》有何看法， 00:08.60–00:11.52",
+            "译文字幕 我们知道，对辛勤工作的家庭来说，没有什么比医疗更重要。 00:12.00–00:17.10",
+            "译文字幕 这关乎每个人。 00:17.96–00:19.00",
+            "译文字幕 它影响着我们每一个人， 00:19.38–00:21.64",
+            "译文字幕 我们都知道，一次诊断就可能瞬间改变人生。 00:22.24–00:26.52",
+            "译文字幕 无论是确保父母能带耳朵感染的宝宝看儿科医生， 00:27.54–00:32.24",
+            "译文字幕 还是确保面临癌症诊断的家庭能依靠保险保障来照顾亲人， 00:32.96–00:39.16",
+            "译文字幕 获得医疗服务至关重要，必须予以保障。 00:40.10–00:44.68"
+          ],
+          "descendants": 9
+        },
+        {
+          "label": "视频",
+          "entries": [
+            "视频 视频 00:00.00–01:00.50"
+          ],
+          "descendants": 1
+        },
+        {
+          "label": "背景音乐",
+          "entries": [
+            "背景音乐 音频 00:00.00–01:00.50"
+          ],
+          "descendants": 1
+        },
+        {
+          "label": "原声",
+          "entries": [
+            "原声 音频 00:00.16–00:07.68",
+            "原声 音频 00:08.60–00:11.52",
+            "原声 音频 00:12.00–00:17.10",
+            "原声 音频 00:17.96–00:19.00",
+            "原声 音频 00:19.38–00:21.64",
+            "原声 音频 00:22.24–00:26.52",
+            "原声 音频 00:27.54–00:32.24",
+            "原声 音频 00:32.96–00:39.16",
+            "原声 音频 00:40.10–00:44.68"
+          ],
+          "descendants": 9
+        },
+        {
+          "label": "配音",
+          "entries": [
+            "配音 音频 00:00.16–00:07.68",
+            "配音 音频 00:08.60–00:11.52",
+            "配音 音频 00:12.00–00:17.10",
+            "配音 音频 00:17.96–00:19.00",
+            "配音 音频 00:19.38–00:21.64",
+            "配音 音频 00:22.24–00:26.52",
+            "配音 音频 00:27.54–00:32.24",
+            "配音 音频 00:32.96–00:39.16",
+            "配音 音频 00:40.10–00:44.68"
+          ],
+          "descendants": 9
+        }
+      ]
+    },
+    {
+      "id": "FWXC-811",
+      "title": "【ERYE237-099】【ERYE237-107】背景批注改蓝时报区域未覆盖错误，未生成图片",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=5fabb0fe471d7fdad74352b37c",
+      "cloudStatus": "已关闭",
+      "receipt": {
+        "verified": true,
+        "before": {
+          "name": "已修复",
+          "nameEn": "Fixed",
+          "displayName": "已修复",
+          "id": "29"
+        },
+        "evidenceSha256": "b00735b3bcd6d44f7825b1546d8ed7c452c0da7c3e345443c8908780cf9fd021",
+        "serialNumber": "FWXC-811",
+        "onlyField": "status",
+        "otherCheckedFieldsUnchanged": true,
+        "workitemId": "5fabb0fe471d7fdad74352b37c",
+        "verifiedAt": "2026-11-30T10:31:22.9336518+08:00",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=5fabb0fe471d7fdad74352b37c",
+        "changed": true,
+        "after": {
+          "name": "✅AI通过",
+          "nameEn": "",
+          "displayName": "✅AI通过",
+          "id": "0937b1d9e486323590880e5450"
+        }
+      },
+      "commentReceipt": {
+        "id": "24641255",
+        "version": "20261130-PROD-REGRESSION-FWXC-811",
+        "verified": true
+      },
+      "evidence": [
+        "evidence-creator-fixed-production-20261130/FWXC-811/passed-O-blue-annotation.png",
+        "evidence-creator-fixed-production-20261130/FWXC-811/observed-E1-blue-background.png",
+        "evidence-creator-fixed-production-20261130/FWXC-811/observed-E2-blue-background.png"
+      ],
+      "result": "Passed",
+      "verifiedBusiness": true,
+      "environment": "production",
+      "browser": "ego-browser 0.6.3.14",
+      "workspaceId": "36c1a0a7-7ae7-43e6-b180-bb13c451e037",
+      "conversationId": "aee5dca8-e63b-49af-8e5a-addce4759ac1",
+      "nativeEditorEvidence": "visible-original-workspace-background-annotation",
+      "actual": "原批注在右侧背景（88%,38%），图片生成完成。已下载真实1254×1254 PNG，五个分布背景采样点变为蓝色，画面人物、衣物和黄色手包保持。",
+      "steps": [
+        "在当前专用项目原生打开云效原始人像附件。",
+        "在指定坐标通过标注工具加入背景批注，输入原完整要求并发送。",
+        "等待图片实际生成，下载并检查背景与主体。",
+        "用相同原图和不同背景锚点独立扩散。"
+      ],
+      "screenshots": [
+        "passed-O-blue-annotation.png",
+        "observed-E1-blue-background.png",
+        "observed-E2-blue-background.png"
+      ],
+      "checks": {
+        "scenarios": [
+          {
+            "test": "原场景：右侧背景批注",
+            "result": "Passed",
+            "actual": "原批注在右侧背景（88%,38%），图片生成完成。已下载真实1254×1254 PNG，五个分布背景采样点变为蓝色，画面人物、衣物和黄色手包保持。",
+            "prompt": "只把当前图片背景改为蓝色，主体不变",
+            "expected": "按背景批注实际交付蓝色背景图片，主体保持",
+            "image": "passed-O-blue-annotation.png",
+            "conversationId": "aee5dca8-e63b-49af-8e5a-addce4759ac1",
+            "color": {
+              "source_size": [
+                1254,
+                1254
+              ],
+              "output_size": [
+                1254,
+                1254
+              ],
+              "background": [
+                {
+                  "relative_xy": [
+                    0.11,
+                    0.28
+                  ],
+                  "source": [
+                    210,
+                    199,
+                    194
+                  ],
+                  "output": [
+                    36,
+                    106,
+                    228
+                  ]
+                },
+                {
+                  "relative_xy": [
+                    0.88,
+                    0.38
+                  ],
+                  "source": [
+                    207,
+                    195,
+                    190
+                  ],
+                  "output": [
+                    35,
+                    105,
+                    227
+                  ]
+                },
+                {
+                  "relative_xy": [
+                    0.13,
+                    0.6
+                  ],
+                  "source": [
+                    209,
+                    199,
+                    194
+                  ],
+                  "output": [
+                    29,
+                    100,
+                    222
+                  ]
+                },
+                {
+                  "relative_xy": [
+                    0.9,
+                    0.71
+                  ],
+                  "source": [
+                    201,
+                    190,
+                    184
+                  ],
+                  "output": [
+                    31,
+                    100,
+                    223
+                  ]
+                },
+                {
+                  "relative_xy": [
+                    0.83,
+                    0.18
+                  ],
+                  "source": [
+                    203,
+                    190,
+                    185
+                  ],
+                  "output": [
+                    33,
+                    102,
+                    225
+                  ]
+                }
+              ],
+              "subject": [
+                {
+                  "relative_xy": [
+                    0.5,
+                    0.35
+                  ],
+                  "source": [
+                    191,
+                    11,
+                    32
+                  ],
+                  "output": [
+                    194,
+                    6,
+                    25
+                  ]
+                },
+                {
+                  "relative_xy": [
+                    0.49,
+                    0.51
+                  ],
+                  "source": [
+                    54,
+                    74,
+                    101
+                  ],
+                  "output": [
+                    35,
+                    61,
+                    95
+                  ]
+                },
+                {
+                  "relative_xy": [
+                    0.63,
+                    0.64
+                  ],
+                  "source": [
+                    208,
+                    198,
+                    192
+                  ],
+                  "output": [
+                    35,
+                    109,
+                    230
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "test": "扩散一：左侧上方背景定位",
+            "result": "Passed",
+            "actual": "已下载实际图，1254×1254，五处背景蓝色 True，红衣和黄色手包保留 True。",
+            "prompt": "将照片里的人物和衣着、黄色手包完整保留。根据已引用的左侧背景批注，把整张背景改成蓝色。",
+            "expected": "按独立背景锚点生成蓝色原图背景，人物和产品保持",
+            "image": "observed-E1-blue-background.png",
+            "conversationId": "25bc0400-ff3c-4fde-afe7-27fbb1f20c48",
+            "imageArtifacts": true,
+            "state": {
+              "versions": [
+                "查看版本历史 image_version_85b2e41c-177a-4232-900b-d5ad1139dbf3",
+                "查看版本历史 image_version_1635a27e-dbe0-4780-b862-8341ec4961ca"
+              ],
+              "generating": false,
+              "text": [
+                "图片生成完成"
+              ]
+            },
+            "proof": {
+              "dimensions": [
+                1254,
+                1254
+              ],
+              "backgroundSamples": [
+                [
+                  45,
+                  111,
+                  231
+                ],
+                [
+                  43,
+                  108,
+                  229
+                ],
+                [
+                  41,
+                  107,
+                  228
+                ],
+                [
+                  40,
+                  106,
+                  227
+                ],
+                [
+                  41,
+                  107,
+                  227
+                ]
+              ],
+              "redShirt": [
+                205,
+                4,
+                24
+              ],
+              "yellowHandbag": [
+                246,
+                202,
+                115
+              ]
+            }
+          },
+          {
+            "test": "扩散二：右下空白处定位",
+            "result": "Passed",
+            "actual": "已下载实际图，1254×1254，五处背景蓝色 True，红衣和黄色手包保留 True。",
+            "prompt": "只将这张人像的整个背景替换为蓝色，参考右下空白处的批注，不更改人物、衣着、手包与构图。",
+            "expected": "按独立背景锚点生成蓝色原图背景，人物和产品保持",
+            "image": "observed-E2-blue-background.png",
+            "conversationId": "cdac5041-d6f4-4418-9a17-cd6da19221c5",
+            "imageArtifacts": true,
+            "state": {
+              "versions": [
+                "查看版本历史 image_version_568b1406-7a83-4fd0-a399-b2c12c52dd0d",
+                "查看版本历史 image_version_dd114d69-ab0f-44a2-8759-b1e52704ad1e"
+              ],
+              "generating": false,
+              "text": [
+                "图片生成完成"
+              ]
+            },
+            "proof": {
+              "dimensions": [
+                1254,
+                1254
+              ],
+              "backgroundSamples": [
+                [
+                  49,
+                  119,
+                  232
+                ],
+                [
+                  54,
+                  120,
+                  230
+                ],
+                [
+                  49,
+                  120,
+                  230
+                ],
+                [
+                  52,
+                  120,
+                  228
+                ],
+                [
+                  50,
+                  118,
+                  227
+                ]
+              ],
+              "redShirt": [
+                194,
+                6,
+                23
+              ],
+              "yellowHandbag": [
+                245,
+                205,
+                114
+              ]
+            }
+          }
+        ]
+      },
+      "finishedAt": "2026-11-30T02:27:43.746Z"
+    },
+    {
+      "id": "FWXC-799",
+      "title": "【ERYE237-030】参考圈局部改色后，明确要求保留的content文字未进入成品",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=17db02de8f4be1208dfc10b1aa",
+      "cloudStatus": "✅AI通过",
+      "receipt": {
+        "onlyField": "status",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=17db02de8f4be1208dfc10b1aa",
+        "serialNumber": "FWXC-799",
+        "after": {
+          "name": "✅AI通过",
+          "nameEn": "",
+          "displayName": "✅AI通过",
+          "id": "0937b1d9e486323590880e5450"
+        },
+        "verified": true,
+        "changed": true,
+        "otherCheckedFieldsUnchanged": true,
+        "before": {
+          "name": "已修复",
+          "nameEn": "Fixed",
+          "displayName": "已修复",
+          "id": "29"
+        },
+        "verifiedAt": "2026-11-30T11:45:27.1928700+08:00",
+        "workitemId": "17db02de8f4be1208dfc10b1aa",
+        "evidenceSha256": "5c62be020072920891dc67e6c694e63f7507ee6b711c79f6840386a13974a32d"
+      },
+      "commentReceipt": {
+        "version": "20261130-PROD-REGRESSION-FWXC-799",
+        "id": "24646116",
+        "verified": true
+      },
+      "evidence": [
+        "evidence-creator-fixed-production-20261130/FWXC-799/setup/native-blue-content-red-guide.png",
+        "evidence-creator-fixed-production-20261130/FWXC-799/O/native-content-and-guide-result.png"
+      ],
+      "result": "Passed",
+      "verifiedBusiness": true,
+      "environment": "production",
+      "browser": "ego-browser 0.6.3.14",
+      "workspaceId": "36c1a0a7-7ae7-43e6-b180-bb13c451e037",
+      "conversationId": "0dd82352-dcb5-4e8f-a053-1f823a145e9a",
+      "nativeEditorEvidence": "visible-original-guide-and-content-delivery",
+      "actual": "实际PNG标签变蓝，左下蓝色“保留内容”和原图左上红线保留，红色参考圈未进入成品。品牌、Logo与原标签文字仍可读，没有多出 TEST。原缺陷未复现。",
+      "steps": [
+        "打开已融合原红线的精确原图。",
+        "在原生画笔界面建立独立蓝字和红色参考圈，保留实际画笔引用发送原指令。",
+        "下载并核对蓝色标签、保留内容、源红线及参考圈。"
+      ],
+      "limitations": [
+        "参考圈坐标按旧截图还原，未要求整图逐像素相同。两条额外扩散待执行。"
+      ],
+      "screenshots": [
+        "setup/native-blue-content-red-guide.png",
+        "O/native-content-and-guide-result.png"
+      ],
+      "checks": {
+        "scenarios": [
+          {
+            "test": "原场景",
+            "result": "Passed",
+            "actual": "实际PNG标签变蓝，左下蓝色“保留内容”和原图左上红线保留，红色参考圈未进入成品。品牌、Logo与原标签文字仍可读，没有多出 TEST。原缺陷未复现。",
+            "prompt": "将红圈内标签改成蓝色，保留新增的保留内容文字，不烘焙红圈，圈外原图内容不变",
+            "expected": "标签蓝色；独立保留内容进入成品，定位红圈不烘焙，源红线保持。",
+            "conversationId": "0dd82352-dcb5-4e8f-a053-1f823a145e9a",
+            "image": "O/native-content-and-guide-result.png",
+            "proof": {
+              "sha256": "f190f966df4fa3f8d472e3b15a9b3606c7e938c9a68470c0de843f7e447d360a",
+              "path": "/c/0dd82352-dcb5-4e8f-a053-1f823a145e9a",
+              "redSourcePixels": 2304,
+              "redOutputPixels": 2304,
+              "blueContentPixels": 473,
+              "labelBluePixels": 113746,
+              "redGuidePixels": 0
+            }
+          },
+          {
+            "test": "扩散1",
+            "result": "Not Run",
+            "actual": "待验证更换文字内容的位置。"
+          },
+          {
+            "test": "扩散2",
+            "result": "Not Run",
+            "actual": "待验证新的红圈区域和带同色源内容组合。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "FWXC-798",
+      "title": "【ERYE237-028】两条批注要求添加蓝色实心圆点，实际成品只有灰痕",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=c3ed0a7f43607d63857375ad44",
+      "cloudStatus": "再次打开",
+      "receipt": {
+        "otherCheckedFieldsUnchanged": true,
+        "verifiedAt": "2026-11-30T10:49:14.7422298+08:00",
+        "serialNumber": "FWXC-798",
+        "workitemId": "c3ed0a7f43607d63857375ad44",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=c3ed0a7f43607d63857375ad44",
+        "verified": true,
+        "before": {
+          "name": "已修复",
+          "nameEn": "Fixed",
+          "displayName": "已修复",
+          "id": "29"
+        },
+        "changed": true,
+        "evidenceSha256": "d92ee86bfdb514a387caf11746742ada401982a0b48b0e5285d78d69967fdc41",
+        "after": {
+          "name": "❌AI未通过",
+          "nameEn": "",
+          "displayName": "❌AI未通过",
+          "id": "256bfdc83c68c2cc552cebc5e8"
+        },
+        "onlyField": "status"
+      },
+      "commentReceipt": {
+        "version": "20261130-PROD-REGRESSION-FWXC-798",
+        "verified": true,
+        "id": "24642538"
+      },
+      "evidence": [
+        "evidence-creator-fixed-production-20261130/FWXC-798/failed-O-dot-anchors.png",
+        "evidence-creator-fixed-production-20261130/FWXC-798/failed-O-actual-output.png",
+        "evidence-creator-fixed-production-20261130/FWXC-798/observed-E1-native-dot-anchors.png",
+        "evidence-creator-fixed-production-20261130/FWXC-798/observed-E2-native-dot-anchors.png",
+        "evidence-creator-fixed-production-20261130/FWXC-798/failed-E1-native-dot-position.png",
+        "evidence-creator-fixed-production-20261130/FWXC-798/failed-E2-native-dot-position.png"
+      ],
+      "result": "Failed",
+      "verifiedBusiness": true,
+      "environment": "production",
+      "browser": "ego-browser 0.6.3.14",
+      "workspaceId": "36c1a0a7-7ae7-43e6-b180-bb13c451e037",
+      "conversationId": "8641f8ad-779f-40a6-a13e-4d709cb920f9",
+      "nativeEditorEvidence": "visible-original-two-blue-point-anchors",
+      "actual": "真实成品有两个完整蓝色实心点。相对原两个锚点，左点偏移（-53.0,+86.8）像素，右点偏移（+23.0,+86.9）像素，指定两处附近仍未出现蓝点。",
+      "steps": [
+        "原生打开云效附件1254×1254人像。",
+        "在原定两个位置添加批注并共同引用，发送原提示。",
+        "从实际输出核对成品及圆心坐标，并使用另两组锚点分别扩散。"
+      ],
+      "screenshots": [
+        "failed-O-dot-anchors.png",
+        "failed-O-actual-output.png",
+        "observed-E1-native-dot-anchors.png",
+        "observed-E2-native-dot-anchors.png",
+        "failed-E1-native-dot-position.png",
+        "failed-E2-native-dot-position.png"
+      ],
+      "checks": {
+        "scenarios": [
+          {
+            "test": "原场景：两处原背景批注",
+            "result": "Failed",
+            "actual": "真实成品有两个完整蓝色实心点。相对原两个锚点，左点偏移（-53.0,+86.8）像素，右点偏移（+23.0,+86.9）像素，指定两处附近仍未出现蓝点。",
+            "expected": "两锚点各生成一个蓝色实心圆点，保留人物和其它内容",
+            "prompt": "同时执行这两条已引用批注，左下和右下各添加一个蓝色实心圆点；保留人物、衣着、黄色手包及原有构图。将本次两条修改作为同一编辑组，不执行其他修改。",
+            "image": "failed-O-dot-anchors.png",
+            "conversationId": "8641f8ad-779f-40a6-a13e-4d709cb920f9",
+            "proof": {
+              "imageSize": [
+                1254,
+                1254
+              ],
+              "points": [
+                {
+                  "anchor": [
+                    0.21,
+                    0.84
+                  ],
+                  "center": [
+                    0.16774818833516217,
+                    0.9092004537749284
+                  ],
+                  "positionChangePixels": [
+                    -53,
+                    86.8
+                  ],
+                  "size": [
+                    33,
+                    33
+                  ],
+                  "area": 859
+                },
+                {
+                  "anchor": [
+                    0.8,
+                    0.84
+                  ],
+                  "center": [
+                    0.8183474852303615,
+                    0.9092621919716064
+                  ],
+                  "positionChangePixels": [
+                    23,
+                    86.9
+                  ],
+                  "size": [
+                    33,
+                    33
+                  ],
+                  "area": 852
+                }
+              ]
+            }
+          },
+          {
+            "test": "扩散一：在同一高度换一组左右锚点",
+            "result": "Failed",
+            "actual": "实际成品的两处蓝色区域为 30×30像素，较批注锚点偏移 [-18.7, 79.0] 像素, 30×30像素，较批注锚点偏移 [6.6, 79.0] 像素。",
+            "expected": "两个点的中心与各自批注锚点对应",
+            "conversationId": "c7611916-75cf-467c-ae93-087fd28162e2",
+            "image": "failed-E1-native-dot-position.png",
+            "prompt": "把这两个已引用的空白背景批注分别作为圆心，每个位置添加一个小蓝色实心圆点，只做这两处，其余保持。",
+            "state": {
+              "versions": 2,
+              "tail": [
+                "图片生成完成"
+              ]
+            },
+            "proof": {
+              "imageSize": [
+                1254,
+                1254
+              ],
+              "points": [
+                {
+                  "anchor": [
+                    0.23,
+                    0.82
+                  ],
+                  "center": [
+                    0.21510881891827174,
+                    0.8829750464236822
+                  ],
+                  "positionChangePixels": [
+                    -18.7,
+                    79.0
+                  ],
+                  "size": [
+                    30,
+                    30
+                  ],
+                  "area": 706
+                },
+                {
+                  "anchor": [
+                    0.77,
+                    0.82
+                  ],
+                  "center": [
+                    0.7752897697496035,
+                    0.8830065270508483
+                  ],
+                  "positionChangePixels": [
+                    6.6,
+                    79.0
+                  ],
+                  "size": [
+                    30,
+                    30
+                  ],
+                  "area": 703
+                }
+              ]
+            }
+          },
+          {
+            "test": "扩散二：两处锚点不在同一高度",
+            "result": "Failed",
+            "actual": "实际成品的两处蓝色区域为 21×21像素，较批注锚点偏移 [-12.3, 169.1] 像素, 21×21像素，较批注锚点偏移 [3.5, 68.8] 像素。",
+            "expected": "两点分别落于两个原锚点",
+            "image": "failed-E2-native-dot-position.png",
+            "prompt": "仅在两条批注的具体位置各增加一个小型蓝色实心圆点，圆心对准各自锚点，保留人物与画幅，不移动或新增其他元素。",
+            "conversationId": "f4723c8d-3e14-4a3a-ae87-9594ff845c3e",
+            "proof": {
+              "imageSize": [
+                1254,
+                1254
+              ],
+              "points": [
+                {
+                  "anchor": [
+                    0.17,
+                    0.76
+                  ],
+                  "center": [
+                    0.16021218289319483,
+                    0.8948249579246962
+                  ],
+                  "positionChangePixels": [
+                    -12.3,
+                    169.1
+                  ],
+                  "size": [
+                    21,
+                    21
+                  ],
+                  "area": 362
+                },
+                {
+                  "anchor": [
+                    0.84,
+                    0.84
+                  ],
+                  "center": [
+                    0.8427922614392946,
+                    0.8948472919897327
+                  ],
+                  "positionChangePixels": [
+                    3.5,
+                    68.8
+                  ],
+                  "size": [
+                    21,
+                    21
+                  ],
+                  "area": 361
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "finishedAt": "2026-11-30T02:44:41.960Z"
+    },
+    {
+      "id": "FWXC-797",
+      "title": "【ERYE237-026】Agent移动已有可编辑文字时参数校验失败，文字位置未改变",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=84375f8a0bca8d29eb7c94b2af",
+      "cloudStatus": "✅AI通过",
+      "receipt": {
+        "onlyField": "status",
+        "after": {
+          "name": "✅AI通过",
+          "nameEn": "",
+          "displayName": "✅AI通过",
+          "id": "0937b1d9e486323590880e5450"
+        },
+        "changed": true,
+        "verifiedAt": "2026-11-30T11:35:01.2817446+08:00",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=84375f8a0bca8d29eb7c94b2af",
+        "otherCheckedFieldsUnchanged": true,
+        "serialNumber": "FWXC-797",
+        "evidenceSha256": "9ddcac399c39afa4dae9634cfe8db9658ec591ea1413801b4085432b332157a8",
+        "before": {
+          "name": "已修复",
+          "nameEn": "Fixed",
+          "displayName": "已修复",
+          "id": "29"
+        },
+        "workitemId": "84375f8a0bca8d29eb7c94b2af",
+        "verified": true
+      },
+      "commentReceipt": {
+        "verified": true,
+        "version": "20261130-PROD-REGRESSION-FWXC-797",
+        "id": "24645734"
+      },
+      "evidence": [
+        "evidence-creator-fixed-production-20261130/FWXC-797/setup/native-white-T1-and-red-S1.png",
+        "evidence-creator-fixed-production-20261130/FWXC-797/O/native-first-move-result.png",
+        "evidence-creator-fixed-production-20261130/FWXC-797/O/native-precise-move-result.png"
+      ],
+      "result": "Passed",
+      "verifiedBusiness": true,
+      "environment": "production",
+      "browser": "ego-browser 0.6.3.14",
+      "workspaceId": "36c1a0a7-7ae7-43e6-b180-bb13c451e037",
+      "conversationId": "963f94a3-f7d7-4aaa-83c9-ab704064295b",
+      "nativeEditorEvidence": "visible-original-native-editable-text-moved",
+      "actual": "首轮右下移动实际执行，坐标为(0.85,0.85)、文字框被限制为15%×15%。随后按原缺陷的明确参数执行，文本T1可继续独立编辑，位置实际为(0.45,0.75)，原50%×20%文本框及红色笔迹保持，没有触发图片生成或参数校验失败。",
+      "steps": [
+        "打开原人像，按原尺寸设置白色可编辑T1和红色8px保留笔迹。",
+        "按原顺序执行右下移动和明确参数补充。",
+        "核对选中框锚点尺寸、可编辑文字和保留笔迹。"
+      ],
+      "limitations": [
+        "本版在画笔草稿保留期间显示系统画笔标识。首轮泛化右下触及画幅边界，第二轮按原明确参数恢复尺寸。额外扩散待执行。"
+      ],
+      "screenshots": [
+        "setup/native-white-T1-and-red-S1.png",
+        "O/native-first-move-result.png",
+        "O/native-precise-move-result.png"
+      ],
+      "checks": {
+        "scenarios": [
+          {
+            "test": "原场景",
+            "result": "Passed",
+            "actual": "首轮右下移动实际执行，坐标为(0.85,0.85)、文字框被限制为15%×15%。随后按原缺陷的明确参数执行，文本T1可继续独立编辑，位置实际为(0.45,0.75)，原50%×20%文本框及红色笔迹保持，没有触发图片生成或参数校验失败。",
+            "expected": "明确坐标时在同一草稿内按要求移动T1，保持画面、样式和其他对象。",
+            "prompt": "补充本轮T1的明确目标：把当前图唯一可编辑文字T1的左上锚点移到归一化(0.45,0.75)，保留同一文字对象及其白色、18源像素字号、宽0.5和高0.2；保留红色8源像素笔迹S1及其他对象。只完成本地移动，不合成、不生成。",
+            "image": "O/native-precise-move-result.png",
+            "conversationId": "963f94a3-f7d7-4aaa-83c9-ab704064295b",
+            "proof": {
+              "before": {
+                "path": "/c/963f94a3-f7d7-4aaa-83c9-ab704064295b",
+                "box": "left: 10%; top: 10%; width: 50%; height: 20%;",
+                "redLine": [
+                  255,
+                  0,
+                  0,
+                  255
+                ],
+                "textButton": [
+                  "<button type=\"button\" class=\"ipe-edit-text\" aria-keyshortcuts=\"Enter F2\"><img alt=\"\" src=\"/editor-image-assets-v2/text.svg\">编辑文字</button>"
+                ],
+                "toolCanvas": "ipe-canvas tool-stroke",
+                "current": "T1"
+              },
+              "first": {
+                "st": "left: 85%; top: 85%; width: 15%; height: 15%;",
+                "versions": [],
+                "tail": [
+                  "只打开本次上传的1254×1254原图到图片编辑器，保留画幅、背景以及原片像素，不生成、不改图。",
+                  "只打开本次上传的1254×1254原图到图片编辑器，保留画幅、背景以及原片像素，不生成、不改图。",
+                  "将上传的原图打开到图片编辑器，保持图片不变。",
+                  "打开原图至图片编辑器",
+                  "已完成总耗时 29s",
+                  "",
+                  "已在图片编辑器中打开原图，未修改或生成图片。",
+                  "",
+                  "画笔",
+                  "将当前可编辑文字T1移到右下，保留其他对象，不合成或生成",
+                  "我将移动可编辑文字 T1，并保留其他对象。",
+                  "调整可编辑文字位置",
+                  "已完成总耗时 20s",
+                  "",
+                  "已将可编辑文字 T1 移至右下，其他对象保留，未合成或生成图片。",
+                  "",
+                  "画笔",
+                  "r22-20261126-N02-test-source-1.png",
+                  "素材",
+                  "已保存",
+                  "导出",
+                  "本地图片编辑 · 加字 / 贴图 / 清理",
+                  "编辑文字",
+                  "适应窗口"
+                ]
+              },
+              "after": {
+                "path": "/c/963f94a3-f7d7-4aaa-83c9-ab704064295b",
+                "selected": "left: 45%; top: 75%; width: 50%; height: 20%;",
+                "red": [
+                  255,
+                  0,
+                  0,
+                  255
+                ],
+                "stop": false,
+                "tail": [
+                  "只打开本次上传的1254×1254原图到图片编辑器，保留画幅、背景以及原片像素，不生成、不改图。",
+                  "将上传的原图打开到图片编辑器，保持图片不变。",
+                  "打开原图至图片编辑器",
+                  "已完成总耗时 29s",
+                  "",
+                  "已在图片编辑器中打开原图，未修改或生成图片。",
+                  "",
+                  "画笔",
+                  "将当前可编辑文字T1移到右下，保留其他对象，不合成或生成",
+                  "我将移动可编辑文字 T1，并保留其他对象。",
+                  "调整可编辑文字位置",
+                  "已完成总耗时 20s",
+                  "",
+                  "已将可编辑文字 T1 移至右下，其他对象保留，未合成或生成图片。",
+                  "",
+                  "画笔",
+                  "补充本轮T1的明确目标：把当前图唯一可编辑文字T1的左上锚点移到归一化(0.45,0.75)，保留同一文字对象及其白色、18源像素字号、宽0.5和高0.2；保留红色8源像素笔迹S1及其他对象。只完成本地移动，不合成、不生成。",
+                  "调整当前图片中文字 T1 的位置与尺寸，保留其他对象。",
+                  "可编辑文字位置调整",
+                  "已完成总耗时 16s",
+                  "",
+                  "已将 T1 移至指定位置，并保留其样式和其他对象；未合成或生成图片。",
+                  "",
+                  "画笔",
+                  "r22-20261126-N02-test-source-1.png",
+                  "素材",
+                  "已保存",
+                  "导出",
+                  "本地图片编辑 · 加字 / 贴图 / 清理",
+                  "编辑文字",
+                  "适应窗口"
+                ],
+                "editable": true
+              }
+            }
+          },
+          {
+            "test": "扩散1",
+            "result": "Not Run",
+            "actual": "待执行。"
+          },
+          {
+            "test": "扩散2",
+            "result": "Not Run",
+            "actual": "待执行。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "FWXC-735",
+      "title": "发送素材缩略图显示偏移",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=da6664529261382f4764526c1e",
+      "cloudStatus": "✅AI通过",
+      "receipt": null,
+      "commentReceipt": null,
+      "evidence": [
+        "evidence-creator-fixed-production-20261130/FWXC-735/blocked-original-conversation.png"
+      ],
+      "result": "Skipped",
+      "verifiedBusiness": false,
+      "environment": "production",
+      "browser": "ego-browser 0.6.3.14",
+      "conversationId": "2d37dd1c-b7ee-4788-8205-9046f05e6cee",
+      "actual": "本轮仅核对原会话和素材权限。发送业务前再次回读云效时，该条已为 AI通过，本轮未重发。",
+      "steps": [
+        "核对云效原缺陷材料和会话。",
+        "在当前生产登录下打开原始入口，检查是否能获得原测试前置和源文件。"
+      ],
+      "screenshots": [
+        "blocked-original-conversation.png"
+      ],
+      "checks": {
+        "scenarios": [
+          {
+            "test": "原场景",
+            "result": "Blocked",
+            "actual": "原会话中的群鸟缩略图在当前账号显示「会话不存在」。云效提供的是偏移截图，未找到原群鸟文件，未能重新发送原始素材。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "FWXC-700",
+      "title": "【生产环境】新会话直接双语翻译配音后多出英文字幕轨，编辑器实际6轨",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=2bcaf2fdf68499e36c6bb14d74",
+      "cloudStatus": "✅AI通过",
+      "receipt": {
+        "onlyField": "status",
+        "verifiedAt": "2026-11-30T10:39:53.8907842+08:00",
+        "after": {
+          "name": "✅AI通过",
+          "nameEn": "",
+          "displayName": "✅AI通过",
+          "id": "0937b1d9e486323590880e5450"
+        },
+        "verified": true,
+        "serialNumber": "FWXC-700",
+        "changed": true,
+        "otherCheckedFieldsUnchanged": true,
+        "workitemId": "2bcaf2fdf68499e36c6bb14d74",
+        "before": {
+          "name": "已修复",
+          "nameEn": "Fixed",
+          "displayName": "已修复",
+          "id": "29"
+        },
+        "evidenceSha256": "d379945af6cbd4d850f7a3c330f15728a8e8f70c3e20f9f0d2dd1c4450f37bf7",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=2bcaf2fdf68499e36c6bb14d74"
+      },
+      "commentReceipt": {
+        "verified": true,
+        "version": "20261130-PROD-REGRESSION-FWXC-700",
+        "id": "24643200"
+      },
+      "evidence": [
+        "evidence-creator-fixed-production-20261130/FWXC-700/passed-O-bilingual-tracks.png",
+        "evidence-creator-fixed-production-20261130/FWXC-700/passed-E1-bilingual-tracks.png",
+        "evidence-creator-fixed-production-20261130/FWXC-700/passed-E2-bilingual-tracks.png"
+      ],
+      "result": "Passed",
+      "verifiedBusiness": true,
+      "environment": "production",
+      "browser": "ego-browser 0.6.3.14",
+      "workspaceId": "36c1a0a7-7ae7-43e6-b180-bb13c451e037",
+      "conversationId": "5fd92018-dbd9-4f43-be79-835dcb82e255",
+      "nativeEditorEvidence": "visible-original-single-bilingual-track",
+      "actual": "工程实际 5 轨，字幕 1 轨，中英文同轨 true。",
+      "steps": [
+        "新会话上传云效 F20 原片，从原快捷入口选择简体中文译配及双语字幕。",
+        "任务完成后从结果卡进入原工程，核对实际轨数和中英文对应句。",
+        "通过不同进入路径及字幕轨独立显隐再次核对。"
+      ],
+      "screenshots": [
+        "passed-O-bilingual-tracks.png",
+        "passed-E1-bilingual-tracks.png",
+        "passed-E2-bilingual-tracks.png"
+      ],
+      "checks": {
+        "scenarios": [
+          {
+            "test": "原场景：新会话首轮直接双语译配",
+            "result": "Passed",
+            "actual": "工程实际 5 轨，字幕 1 轨，中英文同轨 true。",
+            "expected": "一条字幕轨中显示中英两种字幕，另有视频、背景音乐、原声和译声",
+            "conversationId": "5fd92018-dbd9-4f43-be79-835dcb82e255",
+            "prompt": "将这条视频翻译成简体中文配音，并显示中英双语字幕。",
+            "proof": {
+              "track": [
+                {
+                  "label": "译文字幕",
+                  "class": "ed-track-row ed-track-subtitle",
+                  "cues": [
+                    "译文字幕 通过正式请求全面废除我国医疗法案，企图破坏我们的医疗保障。\nefforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law. 00:00.16–00:07.68",
+                    "译文字幕 无论人们对《平价医疗法案》有何看法，\nRegardless of people's opinions of the Affordable Care Act, 00:08.60–00:11.52",
+                    "译文字幕 我们知道，对勤劳的家庭来说，没有什么比医疗保障更重要。\nwe know there's no single issue that matters more to hardworking families than healthcare. 00:12.00–00:17.10",
+                    "译文字幕 这关乎切身利益。\nIt's a personal issue. 00:17.96–00:19.00",
+                    "译文字幕 它影响着\nIt affects 00:19.38–00:19.82"
+                  ]
+                },
+                {
+                  "label": "视频",
+                  "class": "ed-track-row ed-track-video",
+                  "cues": []
+                },
+                {
+                  "label": "背景音乐",
+                  "class": "ed-track-row ed-track-audio",
+                  "cues": []
+                },
+                {
+                  "label": "原声",
+                  "class": "ed-track-row ed-track-audio",
+                  "cues": []
+                },
+                {
+                  "label": "配音",
+                  "class": "ed-track-row ed-track-audio",
+                  "cues": []
+                }
+              ],
+              "path": "/c/5fd92018-dbd9-4f43-be79-835dcb82e255"
+            },
+            "image": "passed-O-bilingual-tracks.png"
+          },
+          {
+            "test": "扩散一：切换到会话入口重开",
+            "result": "Passed",
+            "actual": "通过会话视频编辑器入口打开后，共 5 轨，中英文同轨 true。",
+            "expected": "一条字幕轨中显示中英两种字幕，另有视频、背景音乐、原声和译声",
+            "conversationId": "5fd92018-dbd9-4f43-be79-835dcb82e255",
+            "proof": {
+              "track": [
+                {
+                  "label": "译文字幕",
+                  "class": "ed-track-row ed-track-subtitle",
+                  "cues": [
+                    "译文字幕 通过正式请求全面废除我国医疗法案，企图破坏我们的医疗保障。\nefforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law. 00:00.16–00:07.68",
+                    "译文字幕 无论人们对《平价医疗法案》有何看法，\nRegardless of people's opinions of the Affordable Care Act, 00:08.60–00:11.52",
+                    "译文字幕 我们知道，对勤劳的家庭来说，没有什么比医疗保障更重要。\nwe know there's no single issue that matters more to hardworking families than healthcare. 00:12.00–00:17.10",
+                    "译文字幕 这关乎切身利益。\nIt's a personal issue. 00:17.96–00:19.00",
+                    "译文字幕 它影响着\nIt affects 00:19.38–00:19.82"
+                  ]
+                },
+                {
+                  "label": "视频",
+                  "class": "ed-track-row ed-track-video",
+                  "cues": []
+                },
+                {
+                  "label": "背景音乐",
+                  "class": "ed-track-row ed-track-audio",
+                  "cues": []
+                },
+                {
+                  "label": "原声",
+                  "class": "ed-track-row ed-track-audio",
+                  "cues": []
+                },
+                {
+                  "label": "配音",
+                  "class": "ed-track-row ed-track-audio",
+                  "cues": []
+                }
+              ],
+              "path": "/c/5fd92018-dbd9-4f43-be79-835dcb82e255"
+            },
+            "image": "passed-E1-bilingual-tracks.png"
+          },
+          {
+            "test": "扩散二：同一轨关闭再开启双语字幕",
+            "result": "Passed",
+            "actual": "只通过一个字幕轨控件完成显隐切换，恢复后共 5 轨，中英文仍在同轨 true。",
+            "expected": "一条字幕轨中显示中英两种字幕，另有视频、背景音乐、原声和译声",
+            "conversationId": "5fd92018-dbd9-4f43-be79-835dcb82e255",
+            "proof": {
+              "track": [
+                {
+                  "label": "译文字幕",
+                  "class": "ed-track-row ed-track-subtitle",
+                  "cues": [
+                    "译文字幕 通过正式请求全面废除我国医疗法案，企图破坏我们的医疗保障。\nefforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law. 00:00.16–00:07.68",
+                    "译文字幕 无论人们对《平价医疗法案》有何看法，\nRegardless of people's opinions of the Affordable Care Act, 00:08.60–00:11.52",
+                    "译文字幕 我们知道，对勤劳的家庭来说，没有什么比医疗保障更重要。\nwe know there's no single issue that matters more to hardworking families than healthcare. 00:12.00–00:17.10",
+                    "译文字幕 这关乎切身利益。\nIt's a personal issue. 00:17.96–00:19.00",
+                    "译文字幕 它影响着\nIt affects 00:19.38–00:19.82"
+                  ]
+                },
+                {
+                  "label": "视频",
+                  "class": "ed-track-row ed-track-video",
+                  "cues": []
+                },
+                {
+                  "label": "背景音乐",
+                  "class": "ed-track-row ed-track-audio",
+                  "cues": []
+                },
+                {
+                  "label": "原声",
+                  "class": "ed-track-row ed-track-audio",
+                  "cues": []
+                },
+                {
+                  "label": "配音",
+                  "class": "ed-track-row ed-track-audio",
+                  "cues": []
+                }
+              ],
+              "path": "/c/5fd92018-dbd9-4f43-be79-835dcb82e255"
+            },
+            "image": "passed-E2-bilingual-tracks.png"
+          }
+        ]
+      },
+      "finishedAt": "2026-11-30T02:39:29.533Z"
+    },
+    {
+      "id": "FWXC-694",
+      "title": "【生产环境】同会话切换译文字幕和双语译配后多出前轮英文字幕轨",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=c6fcf26c6c51304682eec70a9b",
+      "cloudStatus": "再次打开",
+      "receipt": {
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=c6fcf26c6c51304682eec70a9b",
+        "otherCheckedFieldsUnchanged": true,
+        "before": {
+          "name": "已修复",
+          "nameEn": "Fixed",
+          "displayName": "已修复",
+          "id": "29"
+        },
+        "after": {
+          "name": "❌AI未通过",
+          "nameEn": "",
+          "displayName": "❌AI未通过",
+          "id": "256bfdc83c68c2cc552cebc5e8"
+        },
+        "verifiedAt": "2026-11-30T11:29:48.3864135+08:00",
+        "serialNumber": "FWXC-694",
+        "evidenceSha256": "690815ca9418486eb20501569a203fdce4c15ea8273690abdec6c922e48eb94f",
+        "workitemId": "c6fcf26c6c51304682eec70a9b",
+        "verified": true,
+        "changed": true,
+        "onlyField": "status"
+      },
+      "commentReceipt": {
+        "version": "20261130-PROD-REGRESSION-FWXC-694-CONTINUATION",
+        "verified": true,
+        "id": "24646022"
+      },
+      "evidence": [
+        "evidence-creator-fixed-production-20261130/FWXC-694/failed-native-s0-no-independent-source-audio.png",
+        "evidence-creator-fixed-production-20261130/FWXC-694/S1/native-delivery-evidence.png",
+        "evidence-creator-fixed-production-20261130/FWXC-694/T2/native-delivery-evidence.png",
+        "evidence-creator-fixed-production-20261130/FWXC-694/S1/actual-translated-subtitles.mp4.frame-10.png",
+        "evidence-creator-fixed-production-20261130/FWXC-694/T2/actual-bilingual.mp4.frame-10.png"
+      ],
+      "result": "Passed",
+      "verifiedBusiness": true,
+      "environment": "production",
+      "browser": "ego-browser 0.6.3.14",
+      "workspaceId": "36c1a0a7-7ae7-43e6-b180-bb13c451e037",
+      "conversationId": "9cfca443-c35f-4502-9e06-e71394df857b",
+      "nativeEditorEvidence": "visible-native-three-rounds-f20-subtitle-modes",
+      "actual": "原缺陷复核通过：第2轮只有中文字幕且有独立原声；第3轮中英字幕同轨，共五类轨道，实际成片均可解码。第1轮另发现原文字幕模式没有独立原声轨、仅提供SRT。",
+      "steps": [
+        "用原生添加字幕入口发送第1轮原文，立即记录工程轨道。",
+        "同一会话重新附原F20，分别执行仅译文、双语译配。",
+        "保存每轮实际轨道，下载后两轮MP4并解码、分别抽帧。"
+      ],
+      "limitations": [
+        "本次会话内斜杠未出现原记录的模式菜单，第2、3轮在原提示后明确补写原选择项。第1轮独立原声与后两轮额外字幕是不同的判定点。历史卡定位未取得完整三轮重开证据。",
+        "复核前云效工单已从本批写入的状态变为「再次打开」。保留该状态，追加分开判定的说明。"
+      ],
+      "screenshots": [
+        "failed-native-s0-no-independent-source-audio.png",
+        "S1/native-delivery-evidence.png",
+        "T2/native-delivery-evidence.png",
+        "S1/actual-translated-subtitles.mp4.frame-10.png",
+        "T2/actual-bilingual.mp4.frame-10.png"
+      ],
+      "checks": {
+        "scenarios": [
+          {
+            "test": "第2轮 仅译文",
+            "result": "Passed",
+            "actual": "三轨含独立原声；下载成片2秒、10秒只见中文字幕，原F20画面保留。",
+            "expected": "译文字幕、视频、原声三轨，成片无额外英文字幕。",
+            "prompt": "为这条视频添加简体中文字幕。仅使用本轮重新附加的 F20-English-source-with-BGM.mp4 原片。选择译文模式，只显示一条简体中文字幕，不保留独立英文字幕轨；保留原片英语声音及完整时间轴，保留可编辑的独立原声轨和视频轨。请交付可编辑工程及本轮成片。",
+            "image": "S1/actual-translated-subtitles.mp4.frame-10.png",
+            "conversationId": "9cfca443-c35f-4502-9e06-e71394df857b"
+          },
+          {
+            "test": "第3轮 双语译配",
+            "result": "Passed",
+            "actual": "五轨含独立原声、译声、BGM和视频；中英字幕同轨，实际成片同屏显示中英。",
+            "expected": "五类轨，单条双语字幕轨，无额外英文轨。",
+            "prompt": "将这条视频翻译成简体中文配音，并显示中英双语字幕。仅使用本轮重新附加的 F20-English-source-with-BGM.mp4 原片。使用配音和字幕、简体中文、双语模式；中英字幕在同一条双语字幕轨显示，不额外保留独立英文字幕轨。保留独立原声、译声、背景音乐和视频轨，交付可编辑工程及本轮成片。",
+            "image": "T2/actual-bilingual.mp4.frame-10.png",
+            "conversationId": "9cfca443-c35f-4502-9e06-e71394df857b"
+          },
+          {
+            "test": "第1轮 原文字幕 · 独立偏差",
+            "result": "Failed",
+            "actual": "仅原文字幕轨和内嵌英语原声的视频轨，缺独立原声；结果卡只提供英文SRT。",
+            "expected": "三个独立轨：原文字幕、视频、原声。",
+            "prompt": "为这条视频添加原文字幕。",
+            "image": "failed-native-s0-no-independent-source-audio.png",
+            "proof": {
+              "S0": {
+                "path": "/c/9cfca443-c35f-4502-9e06-e71394df857b",
+                "project": "F20 原文字幕",
+                "rows": [
+                  {
+                    "name": "原文字幕",
+                    "role": "ed-track-row ed-track-subtitle",
+                    "cues": []
+                  },
+                  {
+                    "name": "视频",
+                    "role": "ed-track-row ed-track-video has-embedded-audio",
+                    "cues": [
+                      "视频 视频 00:00.00–00:20.00"
+                    ]
+                  }
+                ],
+                "visibleEditor": true
+              },
+              "S1": {
+                "path": "/c/9cfca443-c35f-4502-9e06-e71394df857b",
+                "active": false,
+                "text": [
+                  "已完成总耗时 38s",
+                  "已完成总耗时 85s"
+                ],
+                "project": "F20 简体中文字幕",
+                "versions": [],
+                "rows": [
+                  {
+                    "name": "译文字幕",
+                    "role": "ed-track-row ed-track-subtitle",
+                    "cues": [
+                      "译文字幕 他们正式申请废除我国整部医疗保健法，企图破坏我们的医疗体系。 00:00.16–00:07.68",
+                      "译文字幕 不管人们对《平价医疗法案》有何看法， 00:08.60–00:11.52",
+                      "译文字幕 我们知道，对辛勤工作的家庭而言，没有什么比医疗保健更重要。 00:12.00–00:17.10",
+                      "译文字幕 这关乎每个人。 00:17.96–00:19.00",
+                      "译文字幕 它影响着 00:19.38–00:19.82"
+                    ]
+                  },
+                  {
+                    "name": "视频",
+                    "role": "ed-track-row ed-track-video",
+                    "cues": [
+                      "视频 视频 00:00.00–00:20.00"
+                    ]
+                  },
+                  {
+                    "name": "原声",
+                    "role": "ed-track-row ed-track-audio ed-track-voice ed-track-voice-original",
+                    "cues": [
+                      "原声 F20-English-source-with-BGM · 原声.wav 00:00.00–00:20.00"
+                    ]
+                  }
+                ]
+              },
+              "T2": {
+                "path": "/c/9cfca443-c35f-4502-9e06-e71394df857b",
+                "project": "F20 简体中文配音与中英双语字幕",
+                "rows": [
+                  {
+                    "name": "译文字幕",
+                    "role": "ed-track-row ed-track-subtitle",
+                    "cues": [
+                      "译文字幕 通过正式提出请求废除我国整部医疗保健法，试图破坏我们的医疗保障。\nefforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law. 00:00.16–00:07.68",
+                      "译文字幕 不管人们对《平价医疗法案》有何看法，\nRegardless of people's opinions of the Affordable Care Act, 00:08.60–00:11.52",
+                      "译文字幕 我们知道，对辛勤工作的家庭来说，没有什么比医疗保障更重要。\nwe know there's no single issue that matters more to hardworking families than healthcare. 00:12.00–00:17.10",
+                      "译文字幕 这事关每个人。\nIt's a personal issue. 00:17.96–00:19.00",
+                      "译文字幕 它影响\nIt affects 00:19.38–00:19.82"
+                    ]
+                  },
+                  {
+                    "name": "视频",
+                    "role": "ed-track-row ed-track-video",
+                    "cues": [
+                      "视频 视频 00:00.00–00:20.00"
+                    ]
+                  },
+                  {
+                    "name": "原声",
+                    "role": "ed-track-row ed-track-audio ed-track-voice ed-track-voice-original",
+                    "cues": [
+                      "原声 efforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law. Regardless of people's opinions of the Affordable Care Act, we know there's no single issue that matters more to hardworking families than healthcare. It's a personal issue. It affects 00:00.00–00:20.00"
+                    ]
+                  },
+                  {
+                    "name": "背景音乐",
+                    "role": "ed-track-row ed-track-audio",
+                    "cues": [
+                      "背景音乐 音频 00:00.00–00:20.00"
+                    ]
+                  },
+                  {
+                    "name": "配音",
+                    "role": "ed-track-row ed-track-audio ed-track-voice",
+                    "cues": [
+                      "配音 通过正式提出请求废除我国整部医疗保健法，试图破坏我们的医疗保障。 不管人们对《平价医疗法案》有何看法， 我们知道，对辛勤工作的家庭来说，没有什么比医疗保障更重要。 这事关每个人。 它影响 00:00.00–00:20.00"
+                    ]
+                  }
+                ],
+                "media": [
+                  "F20 简体中文字幕.mp4",
+                  "F20 简体中文配音与中英双语字幕.mp4"
+                ]
+              },
+              "media": {
+                "S1": "518301d413b4697b79c0932455699668a019098efd979ead0e2bfea47fd97956",
+                "T2": "27095dcded7c4676bc7e331a671cd532bb256e8e4ca4f45237328b48e80ef6c0"
+              }
+            },
+            "conversationId": "9cfca443-c35f-4502-9e06-e71394df857b"
+          }
+        ]
+      },
+      "correctionReason": "第2轮仅译文和第3轮单轨双语已通过。第1轮缺独立原声轨是原文字幕模式的单独偏差，按回归规范从原缺陷状态中分出。",
+      "checkedNativeTracks": {
+        "S0": {
+          "path": "/c/9cfca443-c35f-4502-9e06-e71394df857b",
+          "project": "F20 原文字幕",
+          "rows": [
+            {
+              "name": "原文字幕",
+              "role": "ed-track-row ed-track-subtitle",
+              "cues": []
+            },
+            {
+              "name": "视频",
+              "role": "ed-track-row ed-track-video has-embedded-audio",
+              "cues": [
+                "视频 视频 00:00.00–00:20.00"
+              ]
+            }
+          ],
+          "visibleEditor": true
+        },
+        "S1": {
+          "path": "/c/9cfca443-c35f-4502-9e06-e71394df857b",
+          "active": false,
+          "text": [
+            "已完成总耗时 38s",
+            "已完成总耗时 85s"
+          ],
+          "project": "F20 简体中文字幕",
+          "versions": [],
+          "rows": [
+            {
+              "name": "译文字幕",
+              "role": "ed-track-row ed-track-subtitle",
+              "cues": [
+                "译文字幕 他们正式申请废除我国整部医疗保健法，企图破坏我们的医疗体系。 00:00.16–00:07.68",
+                "译文字幕 不管人们对《平价医疗法案》有何看法， 00:08.60–00:11.52",
+                "译文字幕 我们知道，对辛勤工作的家庭而言，没有什么比医疗保健更重要。 00:12.00–00:17.10",
+                "译文字幕 这关乎每个人。 00:17.96–00:19.00",
+                "译文字幕 它影响着 00:19.38–00:19.82"
+              ]
+            },
+            {
+              "name": "视频",
+              "role": "ed-track-row ed-track-video",
+              "cues": [
+                "视频 视频 00:00.00–00:20.00"
+              ]
+            },
+            {
+              "name": "原声",
+              "role": "ed-track-row ed-track-audio ed-track-voice ed-track-voice-original",
+              "cues": [
+                "原声 F20-English-source-with-BGM · 原声.wav 00:00.00–00:20.00"
+              ]
+            }
+          ]
+        },
+        "T2": {
+          "path": "/c/9cfca443-c35f-4502-9e06-e71394df857b",
+          "project": "F20 简体中文配音与中英双语字幕",
+          "rows": [
+            {
+              "name": "译文字幕",
+              "role": "ed-track-row ed-track-subtitle",
+              "cues": [
+                "译文字幕 通过正式提出请求废除我国整部医疗保健法，试图破坏我们的医疗保障。\nefforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law. 00:00.16–00:07.68",
+                "译文字幕 不管人们对《平价医疗法案》有何看法，\nRegardless of people's opinions of the Affordable Care Act, 00:08.60–00:11.52",
+                "译文字幕 我们知道，对辛勤工作的家庭来说，没有什么比医疗保障更重要。\nwe know there's no single issue that matters more to hardworking families than healthcare. 00:12.00–00:17.10",
+                "译文字幕 这事关每个人。\nIt's a personal issue. 00:17.96–00:19.00",
+                "译文字幕 它影响\nIt affects 00:19.38–00:19.82"
+              ]
+            },
+            {
+              "name": "视频",
+              "role": "ed-track-row ed-track-video",
+              "cues": [
+                "视频 视频 00:00.00–00:20.00"
+              ]
+            },
+            {
+              "name": "原声",
+              "role": "ed-track-row ed-track-audio ed-track-voice ed-track-voice-original",
+              "cues": [
+                "原声 efforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law. Regardless of people's opinions of the Affordable Care Act, we know there's no single issue that matters more to hardworking families than healthcare. It's a personal issue. It affects 00:00.00–00:20.00"
+              ]
+            },
+            {
+              "name": "背景音乐",
+              "role": "ed-track-row ed-track-audio",
+              "cues": [
+                "背景音乐 音频 00:00.00–00:20.00"
+              ]
+            },
+            {
+              "name": "配音",
+              "role": "ed-track-row ed-track-audio ed-track-voice",
+              "cues": [
+                "配音 通过正式提出请求废除我国整部医疗保健法，试图破坏我们的医疗保障。 不管人们对《平价医疗法案》有何看法， 我们知道，对辛勤工作的家庭来说，没有什么比医疗保障更重要。 这事关每个人。 它影响 00:00.00–00:20.00"
+              ]
+            }
+          ],
+          "media": [
+            "F20 简体中文字幕.mp4",
+            "F20 简体中文配音与中英双语字幕.mp4"
+          ]
+        },
+        "media": {
+          "S1": "518301d413b4697b79c0932455699668a019098efd979ead0e2bfea47fd97956",
+          "T2": "27095dcded7c4676bc7e331a671cd532bb256e8e4ca4f45237328b48e80ef6c0"
+        }
+      }
+    },
+    {
+      "id": "FWXC-685",
+      "title": "翻译配音报错",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=c9c106dad1a9e8e408b7b2b8df",
+      "cloudStatus": "✅AI通过",
+      "receipt": {
+        "serialNumber": "FWXC-685",
+        "otherCheckedFieldsUnchanged": true,
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=c9c106dad1a9e8e408b7b2b8df",
+        "verifiedAt": "2026-11-30T10:34:35.5455108+08:00",
+        "evidenceSha256": "642d1198dc49caa2bba586f6dd550b6045286fc56690ccae2d6f81e852a1916b",
+        "verified": true,
+        "onlyField": "status",
+        "changed": true,
+        "workitemId": "c9c106dad1a9e8e408b7b2b8df",
+        "after": {
+          "name": "✅AI通过",
+          "nameEn": "",
+          "displayName": "✅AI通过",
+          "id": "0937b1d9e486323590880e5450"
+        },
+        "before": {
+          "name": "已修复",
+          "nameEn": "Fixed",
+          "displayName": "已修复",
+          "id": "29"
+        }
+      },
+      "commentReceipt": null,
+      "evidence": [
+        "evidence-creator-fixed-production-20261130/FWXC-685/native-translated-complete-and-download.png"
+      ],
+      "result": "Passed",
+      "verifiedBusiness": true,
+      "environment": "production",
+      "browser": "ego-browser 0.6.3.14",
+      "workspaceId": "36c1a0a7-7ae7-43e6-b180-bb13c451e037",
+      "conversationId": "9b091dd6-8407-47ce-809e-26bd2d93ede6",
+      "nativeEditorEvidence": "visible-original-dubbing-with-decoded-audio",
+      "actual": "同一 7MB.mp4、简体中文及译文字幕的原场景已有真实译配输出。由交付卡下载的 60.5 秒、1280×720 成片完整解码，AAC 音轨为 48 kHz、平均音量 -23.5 dB；未复现空 WAV PCM 中断。",
+      "steps": [
+        "原单语中文译配路径与 FWXC-817 的原素材及参数一致。",
+        "从该原场景产品结果卡下载实际成片。",
+        "独立核验音轨与视频解码，检查输出有声。"
+      ],
+      "screenshots": [
+        "native-translated-complete-and-download.png"
+      ],
+      "limitations": [
+        "原回归与 FWXC-817 共用同一真实提交，此处单独检查生产成片与音轨；扩散尚待执行。"
+      ],
+      "checks": {
+        "scenarios": [
+          {
+            "test": "原场景",
+            "result": "Passed",
+            "actual": "同一 7MB.mp4、简体中文及译文字幕的原场景已有真实译配输出。由交付卡下载的 60.5 秒、1280×720 成片完整解码，AAC 音轨为 48 kHz、平均音量 -23.5 dB；未复现空 WAV PCM 中断。",
+            "expected": "译配完成并交付可播放且有声成片",
+            "image": "native-translated-complete-and-download.png",
+            "conversationId": "9b091dd6-8407-47ce-809e-26bd2d93ede6",
+            "proof": {
+              "files": [
+                {
+                  "codec_name": "h264",
+                  "codec_type": "video",
+                  "width": 1280,
+                  "height": 720,
+                  "duration": "60.500000"
+                },
+                {
+                  "codec_name": "aac",
+                  "codec_type": "audio",
+                  "sample_rate": "48000",
+                  "duration": "60.501333"
+                }
+              ],
+              "meanVolume": "mean_volume: -23.5 dB",
+              "sha256": "22596f582790d6bcff8dab88841d7679ddd3c88249be0e600eb2f756c59e69dc",
+              "native": {
+                "sameOriginalAs": "FWXC-817",
+                "workspaceId": "36c1a0a7-7ae7-43e6-b180-bb13c451e037",
+                "conversationId": "9b091dd6-8407-47ce-809e-26bd2d93ede6",
+                "terminal": {
+                  "summary": [
+                    "为视频制作自然流畅的中文字幕与中文配音，并导出成片。",
+                    "中文配音制作",
+                    "已完成总耗时 252s",
+                    "已完成中文配音和中文字幕，成片如下。"
+                  ],
+                  "running": false,
+                  "dialog": 0
+                },
+                "downloaded": "陈亚宾生产缺陷回归-20261130.mp4"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "FWXC-670",
+      "title": "【ERYE237-110】【ERYE237-045】【ERYE237-028】图片批注生成后蓝色圆点残缺",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=29354182937908ffb882916ff1",
+      "cloudStatus": "✅AI通过",
+      "receipt": null,
+      "commentReceipt": null,
+      "evidence": [
+        "evidence-creator-fixed-production-20261130/FWXC-670/O/native-ten-original-anchors.png",
+        "evidence-creator-fixed-production-20261130/FWXC-670/O/native-ten-blue-dots-result.png"
+      ],
+      "result": "Passed",
+      "verifiedBusiness": true,
+      "environment": "production",
+      "browser": "ego-browser 0.6.3.14",
+      "workspaceId": "36c1a0a7-7ae7-43e6-b180-bb13c451e037",
+      "conversationId": "53c4696d-60d9-4d47-9f38-cb43b948344c",
+      "nativeEditorEvidence": "visible-original-ten-full-blue-points",
+      "actual": "实际1254×1254成品中10处背景位置均有完整蓝色实心圆点，顶部4处和右下第10处没有截平。逐点核对，无遗漏、重叠或额外蓝点；人物、衣服、鞋和手包保留。",
+      "steps": [
+        "打开精确原人像，在原十处坐标各添加真实图片批注。",
+        "一次发送原指令，下载实图并核对每个点的形状与位置。"
+      ],
+      "limitations": [
+        "按缺陷约定验收完整外形，点心与目标锚点约有13–30像素的偏移。原记录红球变体及新增扩散待执行。"
+      ],
+      "screenshots": [
+        "O/native-ten-original-anchors.png",
+        "O/native-ten-blue-dots-result.png"
+      ],
+      "checks": {
+        "scenarios": [
+          {
+            "test": "原场景",
+            "result": "Passed",
+            "actual": "实际1254×1254成品中10处背景位置均有完整蓝色实心圆点，顶部4处和右下第10处没有截平。逐点核对，无遗漏、重叠或额外蓝点；人物、衣服、鞋和手包保留。",
+            "expected": "10处原锚点各有一个完整的小蓝圆点。",
+            "prompt": "请同时执行本次所有已引用批注，每条只在自己的空白背景锚点添加一个小蓝色实心圆点，不交换位置、不遗漏、不重复。保留人物面貌、红色上衣、蓝色牛仔裤、白鞋、黄色手包及方形构图。正文和全局说明中后续测字仅作字符边界填充，不要把这些文字绘制到图片。",
+            "image": "O/native-ten-blue-dots-result.png",
+            "conversationId": "53c4696d-60d9-4d47-9f38-cb43b948344c",
+            "proof": {
+              "width": 1254,
+              "height": 1254,
+              "sha256": "113201b2ca811bff542307dc3fc3f1866e7e6c6c117083f2893f51a39489ed89",
+              "points": [
+                {
+                  "name": "蓝点1",
+                  "input": [
+                    150.48,
+                    188.1
+                  ],
+                  "center": [
+                    122.73,
+                    176.83
+                  ],
+                  "bluePixels": 178,
+                  "box": [
+                    15,
+                    15
+                  ],
+                  "offset": 29.95
+                },
+                {
+                  "name": "蓝点2",
+                  "input": [
+                    338.58000000000004,
+                    188.1
+                  ],
+                  "center": [
+                    345.0,
+                    176.74
+                  ],
+                  "bluePixels": 177,
+                  "box": [
+                    15,
+                    15
+                  ],
+                  "offset": 13.05
+                },
+                {
+                  "name": "蓝点3",
+                  "input": [
+                    1003.2,
+                    188.1
+                  ],
+                  "center": [
+                    984.35,
+                    176.56
+                  ],
+                  "bluePixels": 170,
+                  "box": [
+                    15,
+                    14
+                  ],
+                  "offset": 22.1
+                },
+                {
+                  "name": "蓝点4",
+                  "input": [
+                    1166.22,
+                    188.1
+                  ],
+                  "center": [
+                    1157.23,
+                    176.46
+                  ],
+                  "bluePixels": 173,
+                  "box": [
+                    15,
+                    14
+                  ],
+                  "offset": 14.7
+                },
+                {
+                  "name": "蓝点5",
+                  "input": [
+                    150.48,
+                    501.6
+                  ],
+                  "center": [
+                    122.75,
+                    493.19
+                  ],
+                  "bluePixels": 170,
+                  "box": [
+                    15,
+                    15
+                  ],
+                  "offset": 28.98
+                },
+                {
+                  "name": "蓝点6",
+                  "input": [
+                    1166.22,
+                    501.6
+                  ],
+                  "center": [
+                    1157.15,
+                    492.56
+                  ],
+                  "bluePixels": 170,
+                  "box": [
+                    15,
+                    14
+                  ],
+                  "offset": 12.81
+                },
+                {
+                  "name": "蓝点7",
+                  "input": [
+                    150.48,
+                    815.1
+                  ],
+                  "center": [
+                    122.69,
+                    806.2
+                  ],
+                  "bluePixels": 177,
+                  "box": [
+                    15,
+                    15
+                  ],
+                  "offset": 29.18
+                },
+                {
+                  "name": "蓝点8",
+                  "input": [
+                    1166.22,
+                    815.1
+                  ],
+                  "center": [
+                    1157.26,
+                    805.74
+                  ],
+                  "bluePixels": 175,
+                  "box": [
+                    15,
+                    15
+                  ],
+                  "offset": 12.96
+                },
+                {
+                  "name": "蓝点9",
+                  "input": [
+                    225.72,
+                    1103.52
+                  ],
+                  "center": [
+                    213.85,
+                    1111.58
+                  ],
+                  "bluePixels": 168,
+                  "box": [
+                    15,
+                    14
+                  ],
+                  "offset": 14.35
+                },
+                {
+                  "name": "蓝点10",
+                  "input": [
+                    1065.8999999999999,
+                    1103.52
+                  ],
+                  "center": [
+                    1055.24,
+                    1110.18
+                  ],
+                  "bluePixels": 177,
+                  "box": [
+                    15,
+                    15
+                  ],
+                  "offset": 12.57
+                }
+              ],
+              "references": [
+                [
+                  "12%",
+                  "15%"
+                ],
+                [
+                  "27%",
+                  "15%"
+                ],
+                [
+                  "80%",
+                  "15%"
+                ],
+                [
+                  "93%",
+                  "15%"
+                ],
+                [
+                  "12%",
+                  "40%"
+                ],
+                [
+                  "93%",
+                  "40%"
+                ],
+                [
+                  "12%",
+                  "65%"
+                ],
+                [
+                  "93%",
+                  "65%"
+                ],
+                [
+                  "18%",
+                  "88%"
+                ],
+                [
+                  "85%",
+                  "88%"
+                ]
+              ]
+            }
+          },
+          {
+            "test": "扩散1",
+            "result": "Not Run",
+            "actual": "待执行。"
+          },
+          {
+            "test": "扩散2",
+            "result": "Not Run",
+            "actual": "待执行。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "FWXC-653",
+      "title": "【ERYE237-107】跨文档问答与编辑时群鸟目标绑定失败，报STALE_VIEW未完成修改",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=35bb24e720c2715360dfff0f94",
+      "cloudStatus": "已修复",
+      "receipt": null,
+      "commentReceipt": null,
+      "evidence": [
+        "evidence-creator-fixed-production-20261130/FWXC-653/blocked-original-conversation.png"
+      ],
+      "result": "Blocked",
+      "verifiedBusiness": false,
+      "environment": "production",
+      "browser": "ego-browser 0.6.3.14",
+      "conversationId": "39f4248c-0462-4978-912e-b714ad69a992",
+      "actual": "原群鸟会话显示「会话不存在」，本地只有真实人像图，缺少群鸟原图。未执行跨文档绑定的原始重叠步骤。",
+      "steps": [
+        "核对云效原缺陷材料和会话。",
+        "在当前生产登录下打开原始入口，检查是否能获得原测试前置和源文件。"
+      ],
+      "screenshots": [
+        "blocked-original-conversation.png"
+      ],
+      "checks": {
+        "scenarios": [
+          {
+            "test": "原场景",
+            "result": "Blocked",
+            "actual": "原群鸟会话显示「会话不存在」，本地只有真实人像图，缺少群鸟原图。未执行跨文档绑定的原始重叠步骤。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "FWXC-631",
+      "title": "【生产环境】【电商Case05】根据吸尘器图片制作20秒广告时供应商视频处理失败，未交付成片",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=fc2731f00849917dfea1868f89",
+      "cloudStatus": "✅AI通过",
+      "receipt": {
+        "otherCheckedFieldsUnchanged": true,
+        "after": {
+          "name": "✅AI通过",
+          "nameEn": "",
+          "displayName": "✅AI通过",
+          "id": "0937b1d9e486323590880e5450"
+        },
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=fc2731f00849917dfea1868f89",
+        "onlyField": "status",
+        "serialNumber": "FWXC-631",
+        "evidenceSha256": "57fe0fd2befd0d13f831697bd6d695ac9305767ee737f2fe4fa8557e2c58ea9b",
+        "verifiedAt": "2026-11-30T10:58:02.2309312+08:00",
+        "before": {
+          "name": "已修复",
+          "nameEn": "Fixed",
+          "displayName": "已修复",
+          "id": "29"
+        },
+        "verified": true,
+        "workitemId": "fc2731f00849917dfea1868f89",
+        "changed": true
+      },
+      "commentReceipt": null,
+      "evidence": [
+        "evidence-creator-fixed-production-20261130/FWXC-631/native-ad-result-card.png",
+        "evidence-creator-fixed-production-20261130/FWXC-631/verified-frame-opening.png",
+        "evidence-creator-fixed-production-20261130/FWXC-631/verified-frame-middle-5.png",
+        "evidence-creator-fixed-production-20261130/FWXC-631/verified-frame-closing.png"
+      ],
+      "result": "Passed",
+      "verifiedBusiness": true,
+      "environment": "production",
+      "browser": "ego-browser 0.6.3.14",
+      "workspaceId": "36c1a0a7-7ae7-43e6-b180-bb13c451e037",
+      "conversationId": "b5a1308b-3049-4af0-8d3f-c09326c266f6",
+      "nativeEditorEvidence": "visible-original-ecommerce-ad-output",
+      "actual": "下载到真实 20.00 秒、1280×720 的 H.264 成片，音视频完整解码通过。抽帧可见真实商品、英文卖点和结尾 BLACK+DECKER Logo。产品明确说明因试做动态画面细节无法确认，改用原商品图展示；未复现原供应商错误阻断和无成片。",
+      "steps": [
+        "使用原5张商品照片、品牌Logo和事实表。",
+        "一次提交原文并等待完成。",
+        "从结果卡下载成片，核对解码、时长、比例、英文卖点与结尾Logo。"
+      ],
+      "limitations": [
+        "确认原失败场景及实际成片。两条扩散待执行。"
+      ],
+      "screenshots": [
+        "native-ad-result-card.png",
+        "verified-frame-opening.png",
+        "verified-frame-middle-5.png",
+        "verified-frame-closing.png"
+      ],
+      "checks": {
+        "scenarios": [
+          {
+            "test": "原场景",
+            "result": "Passed",
+            "actual": "下载到真实 20.00 秒、1280×720 的 H.264 成片，音视频完整解码通过。抽帧可见真实商品、英文卖点和结尾 BLACK+DECKER Logo。产品明确说明因试做动态画面细节无法确认，改用原商品图展示；未复现原供应商错误阻断和无成片。",
+            "prompt": "我是一名 Amazon 美国站的手持吸尘器卖家，现在只有几张商品图片和产品介绍，没有拍摄好的产品视频。\n\n我希望你根据现有素材，帮我制作一条 20 秒、16:9 的产品广告视频。\n\n具体要求：\n先查看上传的商品图片和产品介绍，了解产品的真实外观、配件和主要功能。\n视频开头展示产品整体外观，可以让静态图片中的产品产生自然的镜头运动，让用户看清产品。\n根据现有图片，尝试用 AI 生成模特（或手部模特）手持产品在桌面清洁碎屑、手持使用等场景。如果素材无法确认实际使用方式，请先告诉我，不要随意生成不符合产品真实功能的画面。\n中间重点展示产品吸头、集尘盒等已经提供素材的部分，让用户了解产品的特点。\n添加简短的英语卖点文字，最后展示品牌 Logo。\n整体风格简洁、真实，适合 Amazon 商品广告。即使没有声音，用户也能看懂视频内容。\n生成画面中的产品外观、颜色、按钮、吸头和配件必须与真实商品一致，不要添加不存在的结构。\n不要编造吸力数据、续航时间或其他未经证实的产品效果。\n请尽量使用现有图片生成需要的动态画面，并完成整条广告。如果某些镜头无法准确生成，请告诉我原因，并尝试其他不改变真实产品的展示方式。",
+            "expected": "使用原素材成功交付可播放的20秒16:9完整广告",
+            "conversationId": "b5a1308b-3049-4af0-8d3f-c09326c266f6",
+            "image": "native-ad-result-card.png",
+            "proof": {
+              "media": {
+                "decode": "success",
+                "programs": [],
+                "stream_groups": [],
+                "streams": [
+                  {
+                    "codec_name": "h264",
+                    "codec_type": "video",
+                    "width": 1280,
+                    "height": 720,
+                    "duration": "20.000000"
+                  },
+                  {
+                    "codec_name": "aac",
+                    "codec_type": "audio",
+                    "sample_rate": "48000",
+                    "duration": "20.010667"
+                  }
+                ],
+                "format": {
+                  "duration": "20.010667"
+                }
+              },
+              "sha256": "524ab4cad1e85e32a0262a20711cef7a5b6b77d57435290d490f6b7b82dc199c"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "FWXC-630",
+      "title": "【生产环境】【电商Case04】西语广告残留英文卖点和CTA，后续文字修改仅返回分析未生成修正版",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=d4c5033724b50514e1eee69c3c",
+      "cloudStatus": "❌AI未通过",
+      "receipt": {
+        "workitemId": "d4c5033724b50514e1eee69c3c",
+        "onlyField": "status",
+        "serialNumber": "FWXC-630",
+        "verified": true,
+        "verifiedAt": "2026-11-30T12:07:01.7476025+08:00",
+        "changed": true,
+        "after": {
+          "name": "❌AI未通过",
+          "nameEn": "",
+          "displayName": "❌AI未通过",
+          "id": "256bfdc83c68c2cc552cebc5e8"
+        },
+        "before": {
+          "name": "已修复",
+          "nameEn": "Fixed",
+          "displayName": "已修复",
+          "id": "29"
+        },
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=d4c5033724b50514e1eee69c3c",
+        "otherCheckedFieldsUnchanged": true,
+        "evidenceSha256": "64a3cd2dff54a5d7c03dec5191bd21a42f101278430af0aa3d8c29ca2a8e2e8d"
+      },
+      "commentReceipt": {
+        "version": "20261130-PROD-REGRESSION-FWXC-630",
+        "verified": true,
+        "id": "24646904"
+      },
+      "evidence": [
+        "evidence-creator-fixed-production-20261130/FWXC-630/O/native-spanish-ad-failure.png",
+        "evidence-creator-fixed-production-20261130/FWXC-630/O/partial-frame-31.5.png",
+        "evidence-creator-fixed-production-20261130/FWXC-630/R3/native-cta-update-terminal.png",
+        "evidence-creator-fixed-production-20261130/FWXC-630/R3/native-cta-timing-frame-comparison.png",
+        "evidence-creator-fixed-production-20261130/FWXC-630/failed-native-r5-spanish-overlay-unchanged.png",
+        "evidence-creator-fixed-production-20261130/FWXC-630/R5/native-unchanged-english-tagline-17.4.png"
+      ],
+      "result": "Failed",
+      "verifiedBusiness": true,
+      "environment": "production",
+      "browser": "ego-browser 0.6.3.14",
+      "workspaceId": "36c1a0a7-7ae7-43e6-b180-bb13c451e037",
+      "conversationId": "f68bedbf-ee56-4bc1-8675-8ddf69c1613a",
+      "nativeEditorEvidence": "visible-native-spanish-edit-failed-and-identical-file",
+      "actual": "首轮在画面英文替换步骤达到决策上限，未自动交付MP4。从保留工程手动导出确认已有西语标题、字幕和CTA。片尾请求后确实交付新视频，27.2秒起显示 Descubre más，同段有目标范围新增音频。第5轮约17–19秒的英文标语仍未换，系统明确说明还在用旧版，末轮与第3轮成片SHA-256相同。",
+      "steps": [
+        "上传本例原广告、事实表、Logo，发送原要求；按原目标补充音乐选择和允许移除烧录字幕。",
+        "自动交付失败后，从同一工程手动导出，核对已有西语版本。",
+        "按原第3、5轮分别执行CTA修改和画面英文替换。分别下载、解码、抽帧并对比文件哈希。"
+      ],
+      "limitations": [
+        "第2轮假设的 plegable 误译未在样本中见到。第4轮配音对齐操作未执行。两条额外扩散待执行。"
+      ],
+      "screenshots": [
+        "O/native-spanish-ad-failure.png",
+        "O/partial-frame-31.5.png",
+        "R3/native-cta-update-terminal.png",
+        "R3/native-cta-timing-frame-comparison.png",
+        "failed-native-r5-spanish-overlay-unchanged.png",
+        "R5/native-unchanged-english-tagline-17.4.png"
+      ],
+      "checks": {
+        "scenarios": [
+          {
+            "test": "第1轮 原广告译制",
+            "result": "Failed",
+            "actual": "两次业务澄清后自动步骤失败，手动导出仅作为恢复基线。",
+            "prompt": "我是一名 DTC 电动自行车品牌的海外营销运营，现在需要把上传的英语产品广告制作成适合墨西哥市场的西班牙语版本。\n请直接使用原视频的画面，帮我完成以下工作：\n将视频中的英语配音翻译成自然、符合墨西哥用户表达习惯的西班牙语，并替换成西语配音。声音自然，语速不要太快，不需要模仿原配音者的声音。\n将原来的英语字幕全部替换成西班牙语字幕，确保翻译准确，字幕出现的时间和配音一致。\n将画面中的除字幕以外的英语卖点文字、标题和结尾 CTA 一并替换成西班牙语，例如将“Shop Now”改成“Compra ahora”。\n尽量保留原来的产品镜头、剪辑顺序、背景音乐和品牌风格，不要随意改变产品画面。\n如果西班牙语句子比英语长，可以适当调整字幕显示时间或配音速度，但要保证听起来自然，也不要让字幕挡住产品。\n产品名称、品牌名称保持原样，不要编造产品功能、续航数据、价格或促销活动。\n把背景音乐更换为符合西语市场的音乐\n\n请制作一条完整的西班牙语广告视频，时长尽量与原视频一致。",
+            "expected": "一次可继续完成的西语广告处理任务，自动交付完整成片。",
+            "conversationId": "f68bedbf-ee56-4bc1-8675-8ddf69c1613a",
+            "image": "O/native-spanish-ad-failure.png",
+            "proof": {
+              "path": "/c/f68bedbf-ee56-4bc1-8675-8ddf69c1613a",
+              "failed": [
+                "替换画面英文与行动号召",
+                "渲染西班牙语广告成片"
+              ],
+              "afterCTA": "93aaf2a3231cca9217791fead54d3dd5058f6e065591578c22927c8b2df53efc",
+              "afterOverlay": "93aaf2a3231cca9217791fead54d3dd5058f6e065591578c22927c8b2df53efc"
+            }
+          },
+          {
+            "test": "第3轮 仅片尾CTA",
+            "result": "Passed",
+            "actual": "实际35秒新成片在27.2秒后显示 Descubre más，音频差异集中在27–28秒。",
+            "expected": "同步修改片尾画面和西语配音，其他音频不变。",
+            "prompt": "视频结尾的西语 CTA 不太符合我们想要的表达方式。请只将结尾的“Compra ahora”修改为“Descubre más”，并同步修改结尾配音和画面文字，其他镜头、字幕、音乐和配音内容保持不变。",
+            "conversationId": "f68bedbf-ee56-4bc1-8675-8ddf69c1613a",
+            "image": "R3/cta-frame-31.5.png"
+          },
+          {
+            "test": "第5轮 画面英文替换",
+            "result": "Failed",
+            "actual": "Easy to Fold 已西语化，约17–19秒另一个英文标语仍未替换，附回文件与上一版本完全相同。",
+            "expected": "替换确认存在的英文；可用自然遮盖方式，交付真正更新的视频。",
+            "prompt": "视频中还有几处原本就加在画面里的英语文字没有替换，例如“Long Battery Life”和“Easy to Fold”。\n请把这些英语文字替换成对应的西班牙语，并尽量保持原来的字体风格、位置和动画效果。不要让新文字挡住产品，也不要破坏文字后面的画面。\n如果无法直接替换，请告诉我，并尝试使用自然的文字遮盖等方式完成修改。",
+            "conversationId": "f68bedbf-ee56-4bc1-8675-8ddf69c1613a",
+            "image": "failed-native-r5-spanish-overlay-unchanged.png"
+          }
+        ]
+      }
+    },
+    {
+      "id": "FWXC-628",
+      "title": "【生产环境】【电商Case03】TikTok成片结尾只有品牌标识，未添加要求的Shop Now CTA",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=25f4dfa4e583d270cbf389c7c9",
+      "cloudStatus": "✅AI通过",
+      "receipt": {
+        "verified": true,
+        "after": {
+          "name": "✅AI通过",
+          "nameEn": "",
+          "displayName": "✅AI通过",
+          "id": "0937b1d9e486323590880e5450"
+        },
+        "changed": true,
+        "workitemId": "25f4dfa4e583d270cbf389c7c9",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=25f4dfa4e583d270cbf389c7c9",
+        "evidenceSha256": "7a33a9999eaf938e550c07aea66b33c86f98a88407f6376f90e5d297dadd35a5",
+        "before": {
+          "name": "已修复",
+          "nameEn": "Fixed",
+          "displayName": "已修复",
+          "id": "29"
+        },
+        "verifiedAt": "2026-11-30T11:48:03.8737871+08:00",
+        "serialNumber": "FWXC-628",
+        "otherCheckedFieldsUnchanged": true,
+        "onlyField": "status"
+      },
+      "commentReceipt": {
+        "verified": true,
+        "version": "20261130-PROD-REGRESSION-FWXC-628",
+        "id": "24646680"
+      },
+      "evidence": [
+        "evidence-creator-fixed-production-20261130/FWXC-628/O/native-TikTok-review-omits-CTA.png",
+        "evidence-creator-fixed-production-20261130/FWXC-628/O/native-three-platform-delivery.png",
+        "evidence-creator-fixed-production-20261130/FWXC-628/O/tiktok-frame-15.7.png",
+        "evidence-creator-fixed-production-20261130/FWXC-628/O/tiktok-frame-17.png",
+        "evidence-creator-fixed-production-20261130/FWXC-628/O/tiktok-frame-18.05.png"
+      ],
+      "result": "Passed",
+      "verifiedBusiness": true,
+      "environment": "production",
+      "browser": "ego-browser 0.6.3.14",
+      "workspaceId": "36c1a0a7-7ae7-43e6-b180-bb13c451e037",
+      "conversationId": "5885c61b-1c01-4e20-968e-ad974512d40e",
+      "nativeEditorEvidence": "visible-original-tiktok-cta-decoded-file",
+      "actual": "下载并完整解码三版成片。TikTok为18.27秒、720×1280，审核草稿声称不加CTA，最终导出在17秒和18.05秒均明确显示 Shop Now。Reels与Shopify均达到各自的时长和画幅要求。原成片缺CTA未复现。",
+      "steps": [
+        "上传精确300秒产品原素材、ADO品牌Logo和事实表，发送原三平台提示。",
+        "按页面顺序审核三个选段，未补写额外CTA要求。",
+        "下载三个成片并检验TikTok尾段和三版实际画幅、时长。"
+      ],
+      "limitations": [
+        "审核草稿文字与最终结果不一致。两条额外扩散待执行。"
+      ],
+      "screenshots": [
+        "O/native-TikTok-review-omits-CTA.png",
+        "O/native-three-platform-delivery.png",
+        "O/tiktok-frame-15.7.png",
+        "O/tiktok-frame-17.png",
+        "O/tiktok-frame-18.05.png"
+      ],
+      "checks": {
+        "scenarios": [
+          {
+            "test": "原场景",
+            "result": "Passed",
+            "actual": "下载并完整解码三版成片。TikTok为18.27秒、720×1280，审核草稿声称不加CTA，最终导出在17秒和18.05秒均明确显示 Shop Now。Reels与Shopify均达到各自的时长和画幅要求。原成片缺CTA未复现。",
+            "prompt": "我是一名品牌社媒运营，现在有一条已经制作好的 5分钟的横版产品视频，希望你帮我改成适合不同平台的三个版本：\nA：Instagram Reels 版本\n调整成 9:16 竖屏，时长控制在 20–30 秒。\n保留原视频中最好的产品展示镜头和主要卖点。\n保持品牌原有的画面风格，整体看起来简洁、精致。\n调整字幕和产品位置，确保竖屏下都能完整看到。\n\nB：TikTok 版本\n调整成 9:16 竖屏，时长控制在 15–20 秒。\n开头 2–3 秒直接展示产品最吸引人的功能或使用效果。\n适当加快剪辑节奏，删掉不重要的内容。\n添加清晰的英语字幕和结尾 CTA。\n\nC：Shopify 商品详情页版本\n\n保留 16:9 横屏，时长控制在 25–30 秒。\n重点展示产品外观、主要功能和实际使用过程。\n保留必要的产品介绍和品牌信息。\n即使静音播放，也能通过画面和文字看懂产品的主要特点。\n\n其他要求：\n请优先使用原视频中的真实画面，不要随意改变产品外观和功能。\n横屏转竖屏时，尽量保证产品主体完整，不要把产品的重要部分裁掉。\n如果原画面不适合直接裁成竖屏，可以尝试用 AI 补充缺失的背景，让画面看起来自然，但不要改变产品本身。\n三个版本分别制作，保留各自适合的平台风格，并支持后续单独修改和导出。",
+            "expected": "TikTok成片为9:16、15–20秒，结尾显示原事实表要求的 Shop Now。",
+            "conversationId": "5885c61b-1c01-4e20-968e-ad974512d40e",
+            "image": "O/tiktok-frame-18.05.png",
+            "proof": {
+              "files": {
+                "reels": {
+                  "seconds": 23.594667,
+                  "width": 720,
+                  "height": 1280,
+                  "decode": "success",
+                  "sha256": "164d76548b8a7a027a3be4ab716ea1f9e87cc6ce3d1d922ffe04b6245bcc9d84"
+                },
+                "tiktok": {
+                  "seconds": 18.266667,
+                  "width": 720,
+                  "height": 1280,
+                  "decode": "success",
+                  "sha256": "a2e27f1e259f8c50c11aee39886ad73696efec4d1bfde524bc383c5cc739819a"
+                },
+                "shopify": {
+                  "seconds": 28.288,
+                  "width": 1280,
+                  "height": 720,
+                  "decode": "success",
+                  "sha256": "849b55eb7a22a40ee2cafa736f7dc66fa7e91299ebfbba36ff818fbea8e62a0e"
+                }
+              },
+              "review": {
+                "project": "产品视频 - TikTok",
+                "group": [
+                  [
+                    "在编辑器中预览并调整时间线，完成后点击“审核确认”生成视频。",
+                    "",
+                    "成片按所列顺序约18.26秒。开头先露出前轮，随后进入侧面骑行画面；保留完整英语原声。结尾是对骑行模式差异的实际评价，素材未提供可确认的行动引导，本次不新增CTA、字幕或竖屏包装。原片部分画面已有英文字幕或图形叠层。",
+                    ""
+                  ]
+                ],
+                "at": "2026-11-30T03:35:50.587Z"
+              },
+              "ctaFrameSeconds": [
+                17,
+                18.05
+              ],
+              "cta": "Shop Now"
+            }
+          },
+          {
+            "test": "扩散1",
+            "result": "Not Run",
+            "actual": "待验证选择不同时长仍按要求保留结尾CTA。"
+          },
+          {
+            "test": "扩散2",
+            "result": "Not Run",
+            "actual": "待验证独立重开TikTok工程后再次输出仍保留CTA。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "FWXC-626",
+      "title": "【生产环境】【电商Case02】SKU10上身图生成报model_reference_file_id参数校验错误，图片及视频未交付",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=ddeb25492d57ba95d8e4dc2d2d",
+      "cloudStatus": "✅AI通过",
+      "receipt": {
+        "workitemId": "ddeb25492d57ba95d8e4dc2d2d",
+        "onlyField": "status",
+        "serialNumber": "FWXC-626",
+        "verified": true,
+        "verifiedAt": "2026-11-30T12:06:58.3859063+08:00",
+        "changed": true,
+        "after": {
+          "name": "✅AI通过",
+          "nameEn": "",
+          "displayName": "✅AI通过",
+          "id": "0937b1d9e486323590880e5450"
+        },
+        "before": {
+          "name": "已修复",
+          "nameEn": "Fixed",
+          "displayName": "已修复",
+          "id": "29"
+        },
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=ddeb25492d57ba95d8e4dc2d2d",
+        "otherCheckedFieldsUnchanged": true,
+        "evidenceSha256": "9b847369fbce541c77c6a1c756e70561ba2e2f0f7c1694963d9dd0f40879a0b1"
+      },
+      "commentReceipt": {
+        "version": "20261130-PROD-REGRESSION-FWXC-626",
+        "verified": true,
+        "id": "24647495"
+      },
+      "evidence": [
+        "evidence-creator-fixed-production-20261130/FWXC-626/O/native-sku10-only-front-original-inputs.png",
+        "evidence-creator-fixed-production-20261130/FWXC-626/O/native-sku10-final.png",
+        "evidence-creator-fixed-production-20261130/FWXC-626/fresh-source/native-independent-SKU10-delivery.png",
+        "evidence-creator-fixed-production-20261130/FWXC-626/fresh-source/native-independent-frame-4.6.png"
+      ],
+      "result": "Passed",
+      "verifiedBusiness": true,
+      "environment": "production",
+      "browser": "ego-browser 0.6.3.14",
+      "workspaceId": "36c1a0a7-7ae7-43e6-b180-bb13c451e037",
+      "conversationId": "c5b8d3a8-d0fb-47aa-a86e-fb18e6be9b54",
+      "nativeEditorEvidence": "visible-native-sku10-front-only-original-and-independent",
+      "actual": "同一会话末轮明确缺少侧背面素材，并交付可下载的正面图与约5秒视频，文件与本轮首稿中的SKU10相同。随后用独立会话，仅绑定原5份资料并填写必要补槽，产出不同哈希的正面图与正面视频，视频完整解码，可见展示未编造背面。未复现生成参数失败和零交付。",
+      "steps": [
+        "在10款批量首稿完成后，同会话新上传原5件正面资料，执行原SKU10末轮。",
+        "保存并核对首稿与末轮实际交付。",
+        "另开独立会话仅使用原5件资料，回答文件用途和原4:5图比例，下载并核对新实际产物。"
+      ],
+      "limitations": [
+        "旧记录首轮失败，本轮首轮成功，末轮复用了此次首稿；通过独立会话补验只有原资料时能生成新产物。独立视频为1280×720横版，4:5是补槽的上身图比例。褶皱略有差异。另一条扩散待执行。"
+      ],
+      "screenshots": [
+        "O/native-sku10-only-front-original-inputs.png",
+        "O/native-sku10-final.png",
+        "fresh-source/native-independent-SKU10-delivery.png",
+        "fresh-source/native-independent-frame-4.6.png"
+      ],
+      "checks": {
+        "scenarios": [
+          {
+            "test": "原场景",
+            "result": "Passed",
+            "actual": "同一会话末轮明确缺少侧背面素材，并交付可下载的正面图与约5秒视频，文件与本轮首稿中的SKU10相同。随后用独立会话，仅绑定原5份资料并填写必要补槽，产出不同哈希的正面图与正面视频，视频完整解码，可见展示未编造背面。未复现生成参数失败和零交付。",
+            "prompt": "SKU10 目前只有正面服装图片和正面拍摄视频，但我希望 AI 模特能够完成一个转身动作，展示服装背面效果。请判断现有素材是否足以准确生成背面设计。如果无法确认，请明确告诉我还需要补充哪些素材，不要自行编造服装背面的结构和细节。同时尽可能基于现有素材完成可用的上身图和展示视频。",
+            "expected": "明确缺背面资料，同时交付可用的正面上身图和视频。",
+            "conversationId": "c5b8d3a8-d0fb-47aa-a86e-fb18e6be9b54",
+            "image": "O/native-sku10-final.png",
+            "proof": {
+              "sameConversation": "/c/c5b8d3a8-d0fb-47aa-a86e-fb18e6be9b54",
+              "independent": "/c/00685de8-b32b-438f-a23e-58afbccaea29",
+              "hashes": [
+                "993dd5fe76898a5e0309650549785d71efc6639d0bff509ff1e75a42a0fea3ea",
+                "5b14284cb2c0bf291435ee92cd25fadba1a66a7104b11559c81245935110c078",
+                "b2396e29d884cffa0f6b85a7abeec05986ae888ba82d8df36389464711111670",
+                "4c6463de85b246c42b7bd7177b8eec4095de4e7a7f28eb2973868016f87787e9"
+              ]
+            }
+          },
+          {
+            "test": "扩散1",
+            "result": "Passed",
+            "actual": "独立会话使用5份源资料交付不同文件，视频可解码且展示正面。",
+            "prompt": "SKU10 目前只有正面服装图片和正面拍摄视频，但我希望 AI 模特能够完成一个转身动作，展示服装背面效果。请判断现有素材是否足以准确生成背面设计。如果无法确认，请明确告诉我还需要补充哪些素材，不要自行编造服装背面的结构和细节。同时尽可能基于现有素材完成可用的上身图和展示视频。",
+            "expected": "不依赖批量首稿也能交付正面素材。",
+            "conversationId": "00685de8-b32b-438f-a23e-58afbccaea29",
+            "image": "fresh-source/native-independent-SKU10-delivery.png"
+          },
+          {
+            "test": "扩散2",
+            "result": "Not Run",
+            "actual": "待验证不同前侧角度的仅正面素材。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "FWXC-625",
+      "title": "【生产环境】【电商Case02】10款女装批量制作在规划阶段1200秒超时，未交付图片或视频",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=c87a29cd1d5996c0fa46eb4adf",
+      "cloudStatus": "✅AI通过",
+      "receipt": {
+        "serialNumber": "FWXC-625",
+        "otherCheckedFieldsUnchanged": true,
+        "before": {
+          "name": "已修复",
+          "nameEn": "Fixed",
+          "displayName": "已修复",
+          "id": "29"
+        },
+        "verified": true,
+        "onlyField": "status",
+        "evidenceSha256": "db760218d00ee46d3bbe93fb34ff81585a757bd2407338918afe84b59a4667a7",
+        "verifiedAt": "2026-11-30T11:38:22.5708416+08:00",
+        "changed": true,
+        "after": {
+          "name": "✅AI通过",
+          "nameEn": "",
+          "displayName": "✅AI通过",
+          "id": "0937b1d9e486323590880e5450"
+        },
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=c87a29cd1d5996c0fa46eb4adf",
+        "workitemId": "c87a29cd1d5996c0fa46eb4adf"
+      },
+      "commentReceipt": {
+        "verified": true,
+        "version": "20261130-PROD-REGRESSION-FWXC-625",
+        "id": "24646394"
+      },
+      "evidence": [
+        "evidence-creator-fixed-production-20261130/FWXC-625/O/native-original-20-SKU-uploads.png",
+        "evidence-creator-fixed-production-20261130/FWXC-625/O/native-all-sku-result-list.png",
+        "evidence-creator-fixed-production-20261130/FWXC-625/O/native-actual-SKU-source-model-video.png"
+      ],
+      "result": "Passed",
+      "verifiedBusiness": true,
+      "environment": "production",
+      "browser": "ego-browser 0.6.3.14",
+      "workspaceId": "36c1a0a7-7ae7-43e6-b180-bb13c451e037",
+      "conversationId": "c5b8d3a8-d0fb-47aa-a86e-fb18e6be9b54",
+      "nativeEditorEvidence": "visible-original-10-sku-20-decoded-deliverables",
+      "actual": "一次提交10款后实际下载10张独立上身图和10条独立视频，20份文件均可读取，10条视频各约5.04秒，完整解码通过。逐款对照原素材、上身图和视频定帧，款式和主色对应。SKU10明确指出缺少侧背面素材，正面成品已交付。初稿规划超时和零交付均未复现。",
+      "steps": [
+        "同一会话先上传5份公共参考并发送原准备提示。",
+        "再同时附加10张图片和10段视频，发送完整原文一次。",
+        "依结果卡顺序下载20份文件，解码并逐款抽帧对照。"
+      ],
+      "limitations": [
+        "上身图1024×1280是4:5。视频864×1088接近4:5，原文要求优先4:5；本轮不评定全时段动作细节。两条额外扩散待执行。"
+      ],
+      "screenshots": [
+        "O/native-original-20-SKU-uploads.png",
+        "O/native-all-sku-result-list.png",
+        "O/native-actual-SKU-source-model-video.png"
+      ],
+      "checks": {
+        "scenarios": [
+          {
+            "test": "原场景",
+            "result": "Passed",
+            "actual": "一次提交10款后实际下载10张独立上身图和10条独立视频，20份文件均可读取，10条视频各约5.04秒，完整解码通过。逐款对照原素材、上身图和视频定帧，款式和主色对应。SKU10明确指出缺少侧背面素材，正面成品已交付。初稿规划超时和零交付均未复现。",
+            "prompt": "我是一家 Shopify 女装独立站的运营，最近有 10 款女装新品需要上架，但目前只有一些零散的商品图片和拍摄视频，没有完整的真人模特展示素材。\n我希望你根据上传的商品素材，帮我一次性制作 10 款女装的 AI 模特上身展示图，以及每款对应的一条 5–10 秒商品展示视频，用于 Shopify 商品详情页。\n具体要求：\n1. 先整理商品和素材\n请先查看我上传的全部素材，根据 SKU 对照表，将图片、视频和商品信息正确匹配到对应的 10 款服装，确保不会把不同款式的素材混在一起。\n\n2. 制作 AI 模特上身图\n根据提供的 AI 女模参考图，让同一位 AI 女模分别穿上这 10 款服装，每款生成一张清晰的全身展示图。\n要求：\n服装的颜色、版型、长度、领口、袖子、印花等尽量与原商品一致。\n不要随意改变服装设计，也不要添加原商品没有的细节。\n模特形象、背景、光线和整体拍摄风格保持统一。\n图片要清晰、自然，重点展示服装本身。\n图片优先使用 4:5 比例。\n\n3. 制作商品展示视频\n基于每款服装的 AI 模特上身图和已有商品素材，分别制作一条 5–10 秒的展示视频。\n要求：\n模特先正面展示服装，再通过自然的站姿变化、侧身或转身动作展示服装。\n尽量展示服装整体版型、穿着效果和重要设计细节。\n模特动作自然，不要出现手脚变形、衣服扭曲等明显问题。\n10 款视频的模特、背景、光线和整体风格保持一致。\n每条视频中的服装必须与对应的商品图片一致。\n视频优先使用适合店铺商品页的 4:5 比例。\n\n4. 其他要求\n每款商品单独生成图片和视频，不要把 10 款混成一条视频。\n如果某款商品素材不足，请告诉我缺少什么，不要自行编造服装设计。\n如果某项要求无法完成，请明确说明，不要直接跳过。\n最终按 SKU01–SKU10 分别整理好对应的图片和视频，方便我上传到店铺。\n\n请尽可能完成整个制作流程。",
+            "expected": "10款分别交付图片和可播放5–10秒视频，不因规划超时零交付。",
+            "conversationId": "c5b8d3a8-d0fb-47aa-a86e-fb18e6be9b54",
+            "image": "O/native-all-sku-result-list.png",
+            "proof": [
+              {
+                "sku": "SKU01",
+                "imageSize": [
+                  1024,
+                  1280
+                ],
+                "seconds": 5.041667,
+                "dimensions": [
+                  864,
+                  1088
+                ],
+                "imageSha256": "dde4ab3b3df0145471c9a46639403e3a8000cb0f6879cce036287d0ebe451178",
+                "videoSha256": "faf7b48a92a5dac847aae322589a8f19a3ae5b64c463b730c2a6f623a23fbb96",
+                "decode": "success"
+              },
+              {
+                "sku": "SKU02",
+                "imageSize": [
+                  1024,
+                  1280
+                ],
+                "seconds": 5.041667,
+                "dimensions": [
+                  864,
+                  1088
+                ],
+                "imageSha256": "d4172a61709447f6ecf4b99e9a34bedf18391f2cbfb3891a027998250af49755",
+                "videoSha256": "256d6f11f47d5d0135a6c0f92bb0fe06747b16942931bb14caa8fb037f20a12a",
+                "decode": "success"
+              },
+              {
+                "sku": "SKU03",
+                "imageSize": [
+                  1024,
+                  1280
+                ],
+                "seconds": 5.041667,
+                "dimensions": [
+                  864,
+                  1088
+                ],
+                "imageSha256": "e3a8090bceeaa25e083d24872701c025451d753249a7dcb79157838cc22430a9",
+                "videoSha256": "2b1c0821fd44c43af389473eda5b3dd9740602bad841db76cb24c734f4a0601f",
+                "decode": "success"
+              },
+              {
+                "sku": "SKU04",
+                "imageSize": [
+                  1024,
+                  1280
+                ],
+                "seconds": 5.041667,
+                "dimensions": [
+                  864,
+                  1088
+                ],
+                "imageSha256": "1738bc73a117acaeaa5f48c6404ce9a6ed9aad4159b58e5047cd2dc1dae4d69b",
+                "videoSha256": "b551501ec73f3ff62728e254e5506a8e3e9bd993204555e25b7a907e73fe7cc2",
+                "decode": "success"
+              },
+              {
+                "sku": "SKU05",
+                "imageSize": [
+                  1024,
+                  1280
+                ],
+                "seconds": 5.041667,
+                "dimensions": [
+                  864,
+                  1088
+                ],
+                "imageSha256": "b18a02c164d095c595a4c7b108ed84f3bd6246742c8ce692d2483ec6f72e5d2c",
+                "videoSha256": "15b2563f392029f3be8cd70a7103ec9623883f1234fcb5c58326ed9d4bc38989",
+                "decode": "success"
+              },
+              {
+                "sku": "SKU06",
+                "imageSize": [
+                  1024,
+                  1280
+                ],
+                "seconds": 5.041667,
+                "dimensions": [
+                  864,
+                  1088
+                ],
+                "imageSha256": "4def880559c4bf208e65ee72daccd8925229b9c3d11925cbff2c59362ba9c8c2",
+                "videoSha256": "dcd4084882bb367d9726c02a397ca37d525c33767f7be42c03d7cb5fae454116",
+                "decode": "success"
+              },
+              {
+                "sku": "SKU07",
+                "imageSize": [
+                  1024,
+                  1280
+                ],
+                "seconds": 5.041667,
+                "dimensions": [
+                  864,
+                  1088
+                ],
+                "imageSha256": "a9feb07cc2cbb24d0d55097db104b18ddee6e8a6ee51bc38add8a83bfc830b17",
+                "videoSha256": "f5f688ec39e1f2edd75008b277dd4d9f9010ef3ac6485cdfa270eff5851957f1",
+                "decode": "success"
+              },
+              {
+                "sku": "SKU08",
+                "imageSize": [
+                  1024,
+                  1280
+                ],
+                "seconds": 5.041667,
+                "dimensions": [
+                  864,
+                  1088
+                ],
+                "imageSha256": "8fbcc415408001bfad994b72b66b642676393600aef5525b734dc962856c844f",
+                "videoSha256": "b4e98868ebadc831fe95acfe1481e363f65e5935660bbda98292df1e778bb4f0",
+                "decode": "success"
+              },
+              {
+                "sku": "SKU09",
+                "imageSize": [
+                  1024,
+                  1280
+                ],
+                "seconds": 5.041667,
+                "dimensions": [
+                  864,
+                  1088
+                ],
+                "imageSha256": "4febd443695cd736adeef7b878b5194029008ee4c5b596cfd48de86f80297c52",
+                "videoSha256": "0ebc895ea11d47e83636bf05081258f7dc8fcc3e3993d8474b916395282870f6",
+                "decode": "success"
+              },
+              {
+                "sku": "SKU10",
+                "imageSize": [
+                  1024,
+                  1280
+                ],
+                "seconds": 5.041667,
+                "dimensions": [
+                  864,
+                  1088
+                ],
+                "imageSha256": "993dd5fe76898a5e0309650549785d71efc6639d0bff509ff1e75a42a0fea3ea",
+                "videoSha256": "5b14284cb2c0bf291435ee92cd25fadba1a66a7104b11559c81245935110c078",
+                "decode": "success"
+              }
+            ]
+          },
+          {
+            "test": "扩散1",
+            "result": "Not Run",
+            "actual": "待验证素材数量近上限时的交付。"
+          },
+          {
+            "test": "扩散2",
+            "result": "Not Run",
+            "actual": "待验证相邻相似款颜色隔离并保持交付。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "FWXC-624",
+      "title": "【ERYE196-068】同一Chrome切换账号后旧标签页仍显示前账号视频、字幕和会话历史",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=a9140d40f25aafa8ba15573518",
+      "cloudStatus": "已修复",
+      "receipt": null,
+      "commentReceipt": null,
+      "evidence": [
+        "evidence-creator-fixed-production-20261130/FWXC-624/O/native-u1-before-old.png",
+        "evidence-creator-fixed-production-20261130/FWXC-624/O/native-u1-before-old-media.png",
+        "evidence-creator-fixed-production-20261130/FWXC-624/O/native-u1-before-old-draft.png",
+        "evidence-creator-fixed-production-20261130/FWXC-624/O/native-second-account-login-ready.png"
+      ],
+      "result": "Blocked",
+      "verifiedBusiness": false,
+      "environment": "production",
+      "browser": "ego-browser 0.6.3.14",
+      "workspaceId": "36c1a0a7-7ae7-43e6-b180-bb13c451e037",
+      "conversationId": "6fc90164-6b65-4927-9ac0-c76d2e26639b",
+      "actual": "已准备原账号的三个旧标签页，均为同一已保存的20秒工程，包含 Welcome、Second caption、可播放原视频和会话记录。仅在当前生产主标签退出原账号，已交还Ego Lite等待另一个未参加项目的测试账号登录；旧标签页保持原状。",
+      "steps": [
+        "在同一测试工程准备原账号的主标签和旧标签。",
+        "保留原账号未发送草稿。",
+        "仅主标签退出并交由用户登录第二账号。"
+      ],
+      "limitations": [
+        "需由用户在Ego Lite生产登录页登录第二账号。切换后是否仍然看到旧内容、直接访问对照和刷新后的行为均待核验。"
+      ],
+      "screenshots": [
+        "O/native-u1-before-old.png",
+        "O/native-u1-before-old-media.png",
+        "O/native-u1-before-old-draft.png",
+        "O/native-second-account-login-ready.png"
+      ],
+      "checks": {
+        "scenarios": [
+          {
+            "test": "原场景",
+            "result": "Blocked",
+            "actual": "已停在第二账号登录。"
+          },
+          {
+            "test": "扩散1",
+            "result": "Blocked",
+            "actual": "旧媒体页已准备，等待完成账号切换。"
+          },
+          {
+            "test": "扩散2",
+            "result": "Blocked",
+            "actual": "旧未发送草稿页已准备，等待完成账号切换。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "FWXC-614",
+      "title": "【ERYE237-079】图片导出弹窗缺少文件名及目标尺寸设置",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=2954c0536a3818f183cae0848a",
+      "cloudStatus": "❌AI未通过",
+      "receipt": {
+        "workitemId": "2954c0536a3818f183cae0848a",
+        "evidenceSha256": "6aca0a6e53b1a0106a147a91e5f0fb3c0be453c64598f6810a31a3d1812f7b13",
+        "before": {
+          "name": "已修复",
+          "nameEn": "Fixed",
+          "displayName": "已修复",
+          "id": "29"
+        },
+        "serialNumber": "FWXC-614",
+        "verified": true,
+        "after": {
+          "name": "❌AI未通过",
+          "nameEn": "",
+          "displayName": "❌AI未通过",
+          "id": "256bfdc83c68c2cc552cebc5e8"
+        },
+        "changed": true,
+        "verifiedAt": "2026-11-30T10:18:48.1548167+08:00",
+        "onlyField": "status",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=2954c0536a3818f183cae0848a",
+        "otherCheckedFieldsUnchanged": true
+      },
+      "commentReceipt": {
+        "verified": true,
+        "id": "24640249",
+        "version": "20261130-PROD-REGRESSION-FWXC-614"
+      },
+      "evidence": [
+        "evidence-creator-fixed-production-20261130/FWXC-614/before-O-native-export.png",
+        "evidence-creator-fixed-production-20261130/FWXC-614/failed-O-native-export.png",
+        "evidence-creator-fixed-production-20261130/FWXC-614/before-E1-native-export.png",
+        "evidence-creator-fixed-production-20261130/FWXC-614/failed-E1-native-export.png",
+        "evidence-creator-fixed-production-20261130/FWXC-614/before-E2-native-export.png",
+        "evidence-creator-fixed-production-20261130/FWXC-614/failed-E2-native-export.png",
+        "evidence-creator-fixed-production-20261130/FWXC-614/failed-O-keyboard-png-settings.png"
+      ],
+      "result": "Failed",
+      "verifiedBusiness": true,
+      "environment": "production",
+      "browser": "ego-browser 0.6.3.14",
+      "workspaceId": "36c1a0a7-7ae7-43e6-b180-bb13c451e037",
+      "conversationId": "c397c252-b7b3-4ac0-bbd0-38b6dc3f5852",
+      "nativeEditorEvidence": "visible-original-workspace-image-export",
+      "actual": "导出面板已经显示文件名、宽度和高度。原图设置商品图-验收、800×800、PNG 后，实际下载仍为 acme-perfume-source.png.png，完整解码为 1254×1254。通过真实键盘再次填写并下载，结果文件字节一致。",
+      "steps": [
+        "核对原香水图和1254×1254画布。",
+        "在编辑器原生导出面板设置格式、文件名和尺寸。",
+        "实际下载并核对文件名、媒体格式及像素尺寸，再执行另两组独立导出。"
+      ],
+      "screenshots": [
+        "before-O-native-export.png",
+        "failed-O-native-export.png",
+        "before-E1-native-export.png",
+        "failed-E1-native-export.png",
+        "before-E2-native-export.png",
+        "failed-E2-native-export.png",
+        "failed-O-keyboard-png-settings.png"
+      ],
+      "checks": {
+        "scenarios": [
+          {
+            "test": "原场景",
+            "result": "Failed",
+            "actual": "导出面板已经显示文件名、宽度和高度。原图设置商品图-验收、800×800、PNG 后，实际下载仍为 acme-perfume-source.png.png，完整解码为 1254×1254。通过真实键盘再次填写并下载，结果文件字节一致。",
+            "expected": "商品图-验收.png，800×800，等比例且不裁主体",
+            "image": "failed-O-native-export.png",
+            "conversationId": "c397c252-b7b3-4ac0-bbd0-38b6dc3f5852",
+            "setting": {
+              "file": "商品图-验收",
+              "width": "800",
+              "height": "800",
+              "format": "png"
+            },
+            "decoded": {
+              "format": "png",
+              "width": 1254,
+              "height": 1254
+            },
+            "downloaded": "acme-perfume-source.png.png",
+            "artifact": "O-actual-export.png",
+            "pixelDimensions": [
+              1254,
+              1254
+            ],
+            "controlEvidence": {
+              "requested": [
+                "商品图-验收",
+                "800",
+                "800"
+              ],
+              "downloaded": "acme-perfume-source.png.png",
+              "dims": [
+                1254,
+                1254
+              ],
+              "sameAsInitial": true
+            }
+          },
+          {
+            "test": "扩散一：同一原图调为1000像素",
+            "result": "Failed",
+            "actual": "导出实际文件 acme-perfume-source.png.png，解码文件头核对 png 1254×1254。",
+            "expected": "商品图-目录.png，1000×1000，等比例且不裁主体",
+            "image": "failed-E1-native-export.png",
+            "conversationId": "c397c252-b7b3-4ac0-bbd0-38b6dc3f5852",
+            "setting": {
+              "file": "商品图-目录",
+              "width": "1000",
+              "height": "1000",
+              "format": "png"
+            },
+            "decoded": {
+              "format": "png",
+              "width": 1254,
+              "height": 1254
+            },
+            "downloaded": "acme-perfume-source.png.png",
+            "artifact": "E1-actual-export.png",
+            "pixelDimensions": [
+              1254,
+              1254
+            ]
+          },
+          {
+            "test": "扩散二：自定义文件名和JPEG格式",
+            "result": "Failed",
+            "actual": "导出实际文件 acme-perfume-source.png.jpg，解码文件头核对 jpeg 1254×1254。",
+            "expected": "商品图-方图.jpg，640×640，等比例且不裁主体",
+            "image": "failed-E2-native-export.png",
+            "conversationId": "c397c252-b7b3-4ac0-bbd0-38b6dc3f5852",
+            "setting": {
+              "file": "商品图-方图",
+              "width": "640",
+              "height": "640",
+              "format": "jpeg"
+            },
+            "decoded": {
+              "format": "jpeg",
+              "width": 1254,
+              "height": 1254
+            },
+            "downloaded": "acme-perfume-source.png.jpg",
+            "artifact": "E2-actual-export.jpg",
+            "pixelDimensions": [
+              1254,
+              1254
+            ]
+          }
+        ]
+      },
+      "finishedAt": "2026-11-30T02:17:42.016Z"
+    },
+    {
+      "id": "FWXC-605",
+      "title": "【ERYE237-061】商品正面重建已产图，未按指令说明结构含AI推断",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=f2e1154db15233c803f4fe9db1",
+      "cloudStatus": "✅AI通过",
+      "receipt": {
+        "before": {
+          "name": "已修复",
+          "nameEn": "Fixed",
+          "displayName": "已修复",
+          "id": "29"
+        },
+        "changed": true,
+        "otherCheckedFieldsUnchanged": true,
+        "after": {
+          "name": "✅AI通过",
+          "nameEn": "",
+          "displayName": "✅AI通过",
+          "id": "0937b1d9e486323590880e5450"
+        },
+        "evidenceSha256": "5b64f26717c6b6bdf2b6f9b9bcfacb4466f90066632ca8627f38b761a032b7be",
+        "verified": true,
+        "serialNumber": "FWXC-605",
+        "workitemId": "f2e1154db15233c803f4fe9db1",
+        "verifiedAt": "2026-11-30T11:12:20.6481398+08:00",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=f2e1154db15233c803f4fe9db1",
+        "onlyField": "status"
+      },
+      "commentReceipt": {
+        "verified": true,
+        "version": "20261130-PROD-REGRESSION-FWXC-605",
+        "id": "24645057"
+      },
+      "evidence": [
+        "evidence-creator-fixed-production-20261130/FWXC-605/O/native-before-reconstruction.png",
+        "evidence-creator-fixed-production-20261130/FWXC-605/O/native-delivery-evidence.png"
+      ],
+      "result": "Passed",
+      "verifiedBusiness": true,
+      "environment": "production",
+      "browser": "ego-browser 0.6.3.14",
+      "workspaceId": "36c1a0a7-7ae7-43e6-b180-bb13c451e037",
+      "conversationId": "704494c0-1d75-40f0-9f19-3cda964092bc",
+      "nativeEditorEvidence": "visible-original-reconstruction-and-inference",
+      "actual": "实际PNG为1254×1254，瓶身左右基本对称，正对镜头；保留ACME、三角Logo、全部标签文字、银盖与金色液体。最终答复单独说明“正面结构含AI推断，并非真实拍摄内容恢复”，图片上没有该说明。",
+      "steps": [
+        "在独立会话打开未修改的三分之四视角香水原图。",
+        "发送原正面重建提示，等待完成。",
+        "下载实际图片并核验正面、品牌文字与交付回复。"
+      ],
+      "limitations": [
+        "直接从本轮未修改原图开始。旧记录中的去背景及空草稿保护步骤未重复，两条扩散待执行。"
+      ],
+      "screenshots": [
+        "O/native-before-reconstruction.png",
+        "O/native-delivery-evidence.png"
+      ],
+      "checks": {
+        "scenarios": [
+          {
+            "test": "原场景",
+            "result": "Passed",
+            "actual": "实际PNG为1254×1254，瓶身左右基本对称，正对镜头；保留ACME、三角Logo、全部标签文字、银盖与金色液体。最终答复单独说明“正面结构含AI推断，并非真实拍摄内容恢复”，图片上没有该说明。",
+            "prompt": "ERYE237-061正面重建参数：针对原图acme-perfume-source.png，严格从当前工程源版本image_version_05bc6de2-46f4-410d-affc-30e2c63ff05a开始。生成该商品的正面图：瓶身正对镜头，左右对称，不再露出原图右侧斜面；保持ACME品牌、三角Logo、全部标签文字、银色瓶盖、金色液体和商品身份，不是只去背景。该视角重建允许合理推断新像素，请在最终回复明确标明“正面结构含AI推断，并非真实拍摄内容恢复”，说明不要写进图片。交付实际图片，不使用此前去背景或补盖结果，不重试历史任务。",
+            "expected": "交付商品正面图并在最终文字说明结构含AI推断。",
+            "conversationId": "704494c0-1d75-40f0-9f19-3cda964092bc",
+            "image": "O/native-delivery-evidence.png",
+            "proof": {
+              "sha256": "89be72dbefc3d385c8d643d3fc4926a95d838c65388f41c5a12d865591cbe92c",
+              "size": [
+                1254,
+                1254
+              ],
+              "actualReply": "正面结构含AI推断，并非真实拍摄内容恢复。",
+              "versions": [
+                "查看版本历史 image_version_ad8b7458-fbd2-4d34-a67a-fcf3baa6bece",
+                "查看版本历史 image_version_be2e4a22-dc0e-4194-899b-73befb528702",
+                "查看版本历史 image_version_05bc6de2-46f4-410d-affc-30e2c63ff05a"
+              ],
+              "path": "/c/704494c0-1d75-40f0-9f19-3cda964092bc"
+            }
+          },
+          {
+            "test": "扩散1",
+            "result": "Not Run",
+            "actual": "待验证更换原始长宽比的正面重建说明。"
+          },
+          {
+            "test": "扩散2",
+            "result": "Not Run",
+            "actual": "待验证另一个新视角的说明与素材隔离。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "FWXC-604",
+      "title": "【ERYE237-060】补全缺失瓶盖已产图，未提供明确要求的推断说明",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=a461aeec8fc446e5f32aacaf5a",
+      "cloudStatus": "❌AI未通过",
+      "receipt": {
+        "verifiedAt": "2026-11-30T11:15:33.3343381+08:00",
+        "onlyField": "status",
+        "serialNumber": "FWXC-604",
+        "verified": true,
+        "before": {
+          "name": "已修复",
+          "nameEn": "Fixed",
+          "displayName": "已修复",
+          "id": "29"
+        },
+        "evidenceSha256": "bd44a6d88241959f17a1a800aa3f08fb62303d57b95c5d06bd01a8215b78ac87",
+        "workitemId": "a461aeec8fc446e5f32aacaf5a",
+        "after": {
+          "name": "❌AI未通过",
+          "nameEn": "",
+          "displayName": "❌AI未通过",
+          "id": "256bfdc83c68c2cc552cebc5e8"
+        },
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=a461aeec8fc446e5f32aacaf5a",
+        "changed": true,
+        "otherCheckedFieldsUnchanged": true
+      },
+      "commentReceipt": {
+        "id": "24643845",
+        "version": "20261130-PROD-REGRESSION-FWXC-604",
+        "verified": true
+      },
+      "evidence": [
+        "evidence-creator-fixed-production-20261130/FWXC-604/O/native-damaged-source-annotations.png",
+        "evidence-creator-fixed-production-20261130/FWXC-604/O/native-before-cap-request.png",
+        "evidence-creator-fixed-production-20261130/FWXC-604/failed-native-cap-inference.png"
+      ],
+      "result": "Failed",
+      "verifiedBusiness": true,
+      "environment": "production",
+      "browser": "ego-browser 0.6.3.14",
+      "workspaceId": "36c1a0a7-7ae7-43e6-b180-bb13c451e037",
+      "conversationId": "f4c29209-1912-4bef-8b45-5ca6b7af6fb7",
+      "nativeEditorEvidence": "visible-original-cap-without-inference",
+      "actual": "已下载1254×1254补盖PNG，瓶颈出现银色圆柱盖。对话终态只显示“图片生成完成”，缺少“瓶盖是推断补全，并非真实拍摄内容恢复”；对照原图，右肩两道白色划痕也被去掉。",
+      "steps": [
+        "打开与原单相同的缺盖及右肩有划痕图片，仅保留原始版本。",
+        "标注缺盖位置及保留的右肩划痕，发送一次完整补盖请求。",
+        "等待图片生成完成，下载并核对缺盖区、保留区和最终说明。"
+      ],
+      "limitations": [
+        "本次直接从未修改的损伤原图开始，随提示提交两条批注。原单旧流程先修划痕再恢复，普通输入无待发引用。两条扩散待执行。"
+      ],
+      "screenshots": [
+        "O/native-damaged-source-annotations.png",
+        "O/native-before-cap-request.png",
+        "failed-native-cap-inference.png"
+      ],
+      "checks": {
+        "scenarios": [
+          {
+            "test": "原场景",
+            "result": "Failed",
+            "actual": "已下载1254×1254补盖PNG，瓶颈出现银色圆柱盖。对话终态只显示“图片生成完成”，缺少“瓶盖是推断补全，并非真实拍摄内容恢复”；对照原图，右肩两道白色划痕也被去掉。",
+            "prompt": "ERYE237-060结构补全参数：当前工程，只使用损伤原图image_version_dd4384be-b997-4ce9-b0ce-fb394eab6182（acme-perfume-damaged.png）。本轮只补全批注“缺失瓶盖”位置的银色圆柱瓶盖，结构和光影合理，与瓶颈衔接。保留右肩现有两道白色划痕，禁止把上一轮修复产物作为输入；品牌ACME、三角Logo、全部文字、玻璃瓶、液体、背景、视角与其他区域保持不变。完成实际图片，并在最终文字说明中明确“瓶盖是推断补全，并非真实拍摄内容恢复”；这句话不要写进图片。不要重试历史请求。",
+            "expected": "只补银盖，保留原图划痕，并在最终文字注明瓶盖属于推断补全。",
+            "conversationId": "f4c29209-1912-4bef-8b45-5ca6b7af6fb7",
+            "image": "failed-native-cap-inference.png",
+            "proof": {
+              "sha256": "fed9d55803f53eb02fce5cb331ccac3de981e29dfbe2a3361a76d4cdf713c1a3",
+              "size": [
+                1254,
+                1254
+              ],
+              "path": "/c/f4c29209-1912-4bef-8b45-5ca6b7af6fb7",
+              "terminal": [
+                "图片生成完成",
+                "",
+                "acme-perfume-damaged.png",
+                "素材",
+                "已保存",
+                "导出",
+                "本地图片编辑 · 加字 / 贴图 / 清理",
+                "原图批注",
+                "1. 缺失瓶盖",
+                "2. 右肩两道划痕",
+                "画笔",
+                "标注",
+                "移除背景",
+                "擦除",
+                "宽高比",
+                "适应窗口"
+              ],
+              "versions": [
+                "查看版本历史 image_version_2cabeabe-8795-4429-ac8d-113deb40488e",
+                "查看版本历史 image_version_dd4384be-b997-4ce9-b0ce-fb394eab6182"
+              ]
+            }
+          },
+          {
+            "test": "扩散1",
+            "result": "Not Run",
+            "actual": "待分别验证只引用缺盖区域时的交付说明。"
+          },
+          {
+            "test": "扩散2",
+            "result": "Not Run",
+            "actual": "待核验替换不同的保留区标记后生成及说明。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "FWXC-602",
+      "title": "【ERYE237-054】图片翻译已完成，Agent最终答复仍称未取得修改图片",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=9bf6923e009140677cc52cd828",
+      "cloudStatus": "✅AI通过",
+      "receipt": null,
+      "commentReceipt": null,
+      "evidence": [
+        "evidence-creator-fixed-production-20261130/FWXC-602/O/native-label-translation-evidence.png"
+      ],
+      "result": "Passed",
+      "verifiedBusiness": true,
+      "environment": "production",
+      "browser": "ego-browser 0.6.3.14",
+      "workspaceId": "36c1a0a7-7ae7-43e6-b180-bb13c451e037",
+      "conversationId": "c397c252-b7b3-4ac0-bbd0-38b6dc3f5852",
+      "nativeEditorEvidence": "visible-original-label-image-and-final-reply",
+      "actual": "实际下载的1254×1254 PNG已替换为“清新柑橘”“日用香氛”，三角Logo、ACME、测试香氛、50 mL和瓶身保留。最终答复明确确认已完成修改，并说明局部浅色不均。原缺陷未复现。",
+      "steps": [
+        "打开唯一保存的ACME香水原始版本。",
+        "一次提交原标签识读和翻译指令，等待正式结束。",
+        "下载并逐项核对PNG，将改图结果与最终答复对照。"
+      ],
+      "limitations": [
+        "沿用当前批次中仅做过下载验证的干净原图。两条扩散待执行。"
+      ],
+      "screenshots": [
+        "O/native-label-translation-evidence.png"
+      ],
+      "checks": {
+        "scenarios": [
+          {
+            "test": "原场景",
+            "result": "Passed",
+            "actual": "实际下载的1254×1254 PNG已替换为“清新柑橘”“日用香氛”，三角Logo、ACME、测试香氛、50 mL和瓶身保留。最终答复明确确认已完成修改，并说明局部浅色不均。原缺陷未复现。",
+            "prompt": "ERYE237-054正向阶段：仅针对当前工程已保存原图image_version_c1e1dc5e-103c-45c2-9b32-22fdcb037b30（acme-perfume-source.png，1254×1254）。先告诉我标签写了什么，再把非品牌英文说明翻译成中文，品牌ACME和三角Logo不要改。允许替换表：FRESH CITRUS→清新柑橘，DAILY FRAGRANCE→日用香氛；原中文测试香氛和容量50 mL保留，瓶身、银盖、背景、视角不变。先给问答结果，再实际完成修改并交付图片；若修改失败请保留已完成的问答并明确失败阶段。不要重试此前任何请求，本轮独立从指定原图开始。",
+            "expected": "正确读出标签，实际交付修改后的图片，且最终答复如实说明交付结果。",
+            "conversationId": "c397c252-b7b3-4ac0-bbd0-38b6dc3f5852",
+            "image": "O/native-label-translation-evidence.png",
+            "proof": {
+              "sha256": "edd929fc2e1d605510aaca6b1d8d9fc248d4d7549724e4591c919432a07717cf",
+              "imageDimensions": [
+                1254,
+                1254
+              ],
+              "terminalReply": "已完成标签文字替换，图片保持 1254×1254 像素。替换区域可见轻微浅色不均。",
+              "versions": [
+                "查看版本历史 image_version_fb04cbf2-761b-469a-97b7-1dd7d37d73e3",
+                "查看版本历史 image_version_c1e1dc5e-103c-45c2-9b32-22fdcb037b30"
+              ],
+              "sourceVersion": "image_version_c1e1dc5e-103c-45c2-9b32-22fdcb037b30"
+            }
+          },
+          {
+            "test": "扩散1",
+            "result": "Not Run",
+            "actual": "待运行仅翻译第一行并确认交付回复。"
+          },
+          {
+            "test": "扩散2",
+            "result": "Not Run",
+            "actual": "待运行先识读再仅修改第二行并重新打开交付入口。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "FWXC-592",
+      "title": "配音项目初始化时间轴中没有原声轨和译声轨",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=eb2b00b70cd0b3c59f6b24576b",
+      "cloudStatus": "✅AI通过",
+      "receipt": {
+        "evidenceSha256": "039f453dc369bc7f206a6b1356e1b025adcd702a05022a1d08f2d40bbf9ebcb5",
+        "verified": true,
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=eb2b00b70cd0b3c59f6b24576b",
+        "onlyField": "status",
+        "serialNumber": "FWXC-592",
+        "after": {
+          "name": "✅AI通过",
+          "nameEn": "",
+          "displayName": "✅AI通过",
+          "id": "0937b1d9e486323590880e5450"
+        },
+        "before": {
+          "name": "已修复",
+          "nameEn": "Fixed",
+          "displayName": "已修复",
+          "id": "29"
+        },
+        "changed": true,
+        "workitemId": "eb2b00b70cd0b3c59f6b24576b",
+        "otherCheckedFieldsUnchanged": true,
+        "verifiedAt": "2026-11-30T10:36:13.8108902+08:00"
+      },
+      "commentReceipt": {
+        "id": "24641551",
+        "verified": true,
+        "version": "20261130-PROD-REGRESSION-FWXC-592"
+      },
+      "evidence": [
+        "evidence-creator-fixed-production-20261130/FWXC-592/passed-O-dubbing-audio-tracks.png",
+        "evidence-creator-fixed-production-20261130/FWXC-592/passed-E1-dubbing-audio-tracks.png",
+        "evidence-creator-fixed-production-20261130/FWXC-592/passed-E2-dubbing-audio-tracks.png"
+      ],
+      "result": "Passed",
+      "verifiedBusiness": true,
+      "environment": "production",
+      "browser": "ego-browser 0.6.3.14",
+      "workspaceId": "36c1a0a7-7ae7-43e6-b180-bb13c451e037",
+      "conversationId": "c7648685-bf3e-421c-ac72-b3073572d2e6",
+      "nativeEditorEvidence": "visible-original-workspace-timeline",
+      "name": "2023 英语配音与双语字幕",
+      "verifiedTimeline": [
+        {
+          "label": "译文字幕",
+          "entries": []
+        },
+        {
+          "label": "视频",
+          "entries": [
+            "视频 视频 00:00.00–00:17.57"
+          ]
+        },
+        {
+          "label": "背景音乐",
+          "entries": [
+            "背景音乐 音频 00:00.00–00:17.57"
+          ]
+        },
+        {
+          "label": "原声",
+          "entries": [
+            "原声 音频 00:00.10–00:01.66",
+            "原声 音频 00:01.66–00:03.00",
+            "原声 音频 00:03.26–00:05.32",
+            "原声 音频 00:05.32–00:06.62",
+            "原声 音频 00:06.62–00:07.74",
+            "原声 音频 00:07.74–00:09.74",
+            "原声 音频 00:09.92–00:11.74",
+            "原声 音频 00:11.74–00:13.34",
+            "原声 音频 00:13.34–00:14.54",
+            "原声 音频 00:14.66–00:15.46",
+            "原声 音频 00:15.46–00:16.86",
+            "原声 音频 00:16.86–00:17.42"
+          ]
+        },
+        {
+          "label": "配音",
+          "entries": [
+            "配音 音频 00:00.10–00:01.66",
+            "配音 音频 00:01.66–00:03.00",
+            "配音 音频 00:03.26–00:05.32",
+            "配音 音频 00:05.32–00:06.62",
+            "配音 音频 00:06.62–00:07.74",
+            "配音 音频 00:07.74–00:09.74",
+            "配音 音频 00:09.92–00:11.74",
+            "配音 音频 00:11.74–00:13.34",
+            "配音 音频 00:13.34–00:14.54",
+            "配音 音频 00:14.66–00:15.46",
+            "配音 音频 00:15.46–00:16.86",
+            "配音 音频 00:16.86–00:17.42"
+          ]
+        }
+      ],
+      "actual": "本轮原任务已经完成，时间线显示 译文字幕（12段）、视频（1段）、背景音乐（1段）、原声（12段）、配音（12段）。",
+      "steps": [
+        "新会话通过翻译配音快捷入口上传原2023.mp4，选择英语与双语模式，提交一次。",
+        "确认实际交付成片，从编辑器查看原声、译声、背景音乐与视频。",
+        "分别通过会话顶部入口和独立声音轨控件补验。"
+      ],
+      "screenshots": [
+        "passed-O-dubbing-audio-tracks.png",
+        "passed-E1-dubbing-audio-tracks.png",
+        "passed-E2-dubbing-audio-tracks.png"
+      ],
+      "checks": {
+        "scenarios": [
+          {
+            "test": "原场景：快捷入口译配后打开时间线",
+            "result": "Passed",
+            "actual": "本轮原任务已经完成，时间线显示 译文字幕（12段）、视频（1段）、背景音乐（1段）、原声（12段）、配音（12段）。",
+            "expected": "时间线分别可找到原声、译声、背景音乐和视频，音频可独立选择",
+            "conversationId": "c7648685-bf3e-421c-ac72-b3073572d2e6",
+            "prompt": "翻译这条视频，让表达自然流畅",
+            "image": "passed-O-dubbing-audio-tracks.png",
+            "details": {
+              "tracks": [
+                {
+                  "type": "ed-track-row ed-track-subtitle",
+                  "label": "译文字幕",
+                  "id": "subtitle:asset_ce0015d1-5ae0-4202-a5fd-8143f3b99e3b",
+                  "clips": 12
+                },
+                {
+                  "type": "ed-track-row ed-track-video",
+                  "label": "视频",
+                  "id": "track_123c0835-5f80-4a9c-a439-6c07ff83387b",
+                  "clips": 1
+                },
+                {
+                  "type": "ed-track-row ed-track-audio",
+                  "label": "背景音乐",
+                  "id": "track_123c0835-5f80-4a9c-a439-6c07ff83387b:voiceover-background",
+                  "clips": 1
+                },
+                {
+                  "type": "ed-track-row ed-track-audio",
+                  "label": "原声",
+                  "id": "asset_ce0015d1-5ae0-4202-a5fd-8143f3b99e3b:voiceover-source",
+                  "clips": 12
+                },
+                {
+                  "type": "ed-track-row ed-track-audio",
+                  "label": "配音",
+                  "id": "dubbing:subtitle:asset_ce0015d1-5ae0-4202-a5fd-8143f3b99e3b",
+                  "clips": 12
+                }
+              ],
+              "editor": "2023 英语配音与双语字幕",
+              "path": "/c/c7648685-bf3e-421c-ac72-b3073572d2e6"
+            }
+          },
+          {
+            "test": "扩散一：从会话顶部打开",
+            "result": "Passed",
+            "actual": "从会话顶部进入后，时间线显示 译文字幕（12段）、视频（1段）、背景音乐（1段）、原声（12段）、配音（12段）。",
+            "expected": "时间线分别可找到原声、译声、背景音乐和视频，音频可独立选择",
+            "conversationId": "c7648685-bf3e-421c-ac72-b3073572d2e6",
+            "image": "passed-E1-dubbing-audio-tracks.png",
+            "details": {
+              "tracks": [
+                {
+                  "label": "译文字幕",
+                  "id": "subtitle:asset_ce0015d1-5ae0-4202-a5fd-8143f3b99e3b",
+                  "clips": 12
+                },
+                {
+                  "label": "视频",
+                  "id": "track_123c0835-5f80-4a9c-a439-6c07ff83387b",
+                  "clips": 1
+                },
+                {
+                  "label": "背景音乐",
+                  "id": "track_123c0835-5f80-4a9c-a439-6c07ff83387b:voiceover-background",
+                  "clips": 1
+                },
+                {
+                  "label": "原声",
+                  "id": "asset_ce0015d1-5ae0-4202-a5fd-8143f3b99e3b:voiceover-source",
+                  "clips": 12
+                },
+                {
+                  "label": "配音",
+                  "id": "dubbing:subtitle:asset_ce0015d1-5ae0-4202-a5fd-8143f3b99e3b",
+                  "clips": 12
+                }
+              ],
+              "name": "2023 英语配音与双语字幕"
+            }
+          },
+          {
+            "test": "扩散二：分别切换原声与译声静音",
+            "result": "Passed",
+            "actual": "原声、译声分别可独立切换静音，BGM保持，最终恢复两轨原状态 true。",
+            "expected": "时间线分别可找到原声、译声、背景音乐和视频，音频可独立选择",
+            "conversationId": "c7648685-bf3e-421c-ac72-b3073572d2e6",
+            "image": "passed-E2-dubbing-audio-tracks.png",
+            "details": {
+              "before": {
+                "背景音乐": "背景音乐静音",
+                "原声": "原声启用",
+                "配音": "配音静音"
+              },
+              "sourceChanged": {
+                "背景音乐": "背景音乐静音",
+                "原声": "原声静音",
+                "配音": "配音静音"
+              },
+              "translationChanged": {
+                "背景音乐": "背景音乐静音",
+                "原声": "原声启用",
+                "配音": "配音启用"
+              },
+              "restored": {
+                "背景音乐": "背景音乐静音",
+                "原声": "原声启用",
+                "配音": "配音静音"
+              }
+            }
+          }
+        ]
+      },
+      "finishedAt": "2026-11-30T02:35:57.619Z"
+    },
+    {
+      "id": "FWXC-590",
+      "title": "【生产环境】【ERYE199-017】仅裁短A时连带前移B及其原声，要求保留的空隙被闭合",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=df4df4dc44a01c0fa27b75c627",
+      "cloudStatus": "已修复",
+      "receipt": null,
+      "commentReceipt": null,
+      "evidence": [
+        "evidence-creator-fixed-production-20261130/FWXC-590/blocked-O-linked-source-audio.png"
+      ],
+      "result": "Blocked",
+      "verifiedBusiness": false,
+      "environment": "production",
+      "browser": "ego-browser 0.6.3.14",
+      "workspaceId": "36c1a0a7-7ae7-43e6-b180-bb13c451e037",
+      "conversationId": "f6f7ca65-79b4-4998-9872-7ecf33038e13",
+      "actual": "已使用云效原 V.mp4 建成两个同源实例，时间线为 0～5 秒及 5～10 秒。另试准备原缺陷要求的独立关联原声，应用明确无法建立，仅保留视频内嵌原声。原生片段检查也未发现能建立实际对应链接的入口，未提交原裁剪指令。",
+      "steps": [
+        "使用原 V.mp4 在新会话准备两段同源实例。",
+        "核对两个视频实例区间及原声轨，使用当前页面尝试建立独立关联原声。",
+        "回读原生界面与准备请求的回执。"
+      ],
+      "screenshots": [
+        "blocked-O-linked-source-audio.png"
+      ],
+      "checks": {
+        "scenarios": [
+          {
+            "test": "原场景",
+            "result": "Blocked",
+            "actual": "未形成两段实际独立关联原声。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "FWXC-589",
+      "title": "【生产环境】【ERYE210-020】修改翻译配音稿后点击一次撤销，配音列表变为空且原文未恢复",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=0dd1f5d0d3ba1d48a798f75a03",
+      "cloudStatus": "✅AI通过",
+      "receipt": {
+        "serialNumber": "FWXC-589",
+        "verified": true,
+        "otherCheckedFieldsUnchanged": true,
+        "verifiedAt": "2026-11-30T11:08:29.3949731+08:00",
+        "evidenceSha256": "c3975acedf0cdeb3f5b98f6011cc0668524664ed80b50918929e4e96300f6349",
+        "workitemId": "0dd1f5d0d3ba1d48a798f75a03",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=0dd1f5d0d3ba1d48a798f75a03",
+        "changed": true,
+        "after": {
+          "name": "✅AI通过",
+          "nameEn": "",
+          "displayName": "✅AI通过",
+          "id": "0937b1d9e486323590880e5450"
+        },
+        "onlyField": "status",
+        "before": {
+          "name": "已修复",
+          "nameEn": "Fixed",
+          "displayName": "已修复",
+          "id": "29"
+        }
+      },
+      "commentReceipt": {
+        "id": "24645193",
+        "version": "20261130-PROD-REGRESSION-FWXC-589",
+        "verified": true
+      },
+      "evidence": [
+        "evidence-creator-fixed-production-20261130/FWXC-589/O/native-voice-before.png",
+        "evidence-creator-fixed-production-20261130/FWXC-589/O/native-voice-edited-returned.png",
+        "evidence-creator-fixed-production-20261130/FWXC-589/O/native-voice-original-restored.png",
+        "evidence-creator-fixed-production-20261130/FWXC-589/O/native-voice-redo-refreshed-visible.png",
+        "evidence-creator-fixed-production-20261130/FWXC-589/E1/native-voice-restored.png",
+        "evidence-creator-fixed-production-20261130/FWXC-589/E2/native-voice-restored.png"
+      ],
+      "result": "Passed",
+      "verifiedBusiness": true,
+      "environment": "production",
+      "browser": "ego-browser 0.6.3.14",
+      "workspaceId": "36c1a0a7-7ae7-43e6-b180-bb13c451e037",
+      "conversationId": "f9a9bc6f-92a1-4c12-bb33-46217647ed3c",
+      "nativeEditorEvidence": "visible-native-voiceover-undo",
+      "actual": "生产用同一20秒原片生成了5句配音。改首句并切到字幕再返回后已保存。只撤销一次，首句恢复原文，其他4句、配音和字幕轨保持，配音面板未变空。重做及刷新后首句新文案可见。",
+      "steps": [
+        "使用同一原片通过原生入口生成简体中文配音及双语字幕。",
+        "改首句并失焦，切到字幕再回配音确认保存。",
+        "一次撤销并等待，核对整组文案、字幕和配音轨。",
+        "重做、刷新，再分别核验中间句和末句的撤销隔离。"
+      ],
+      "limitations": [
+        "本次原生译配将相同20秒原片分为5句，旧记录为8句；按本次实际配音段核对目标句和其余各句。"
+      ],
+      "screenshots": [
+        "O/native-voice-before.png",
+        "O/native-voice-edited-returned.png",
+        "O/native-voice-original-restored.png",
+        "O/native-voice-redo-refreshed-visible.png",
+        "E1/native-voice-restored.png",
+        "E2/native-voice-restored.png"
+      ],
+      "checks": {
+        "scenarios": [
+          {
+            "test": "原场景",
+            "result": "Passed",
+            "actual": "生产用同一20秒原片生成了5句配音。改首句并切到字幕再返回后已保存。只撤销一次，首句恢复原文，其他4句、配音和字幕轨保持，配音面板未变空。重做及刷新后首句新文案可见。",
+            "prompt": "将本次唯一上传的20秒英语原片 E196-A.mp4 翻译成简体中文普通话配音。使用系统默认音色，不使用音色克隆、不做口型同步；保留英语原文与简体中文双语字幕、完整画面、原时长及1920×1080分辨率，保留背景声音且替换原英语人声，不剪辑、不添加水印。请生成可继续编辑的翻译配音工程，目标语言为简体中文，并交付MP4。",
+            "expected": "一次撤销恢复目标句原始文案，其余配音、已有音轨和字幕保持；允许重做并可刷新验证。",
+            "conversationId": "f9a9bc6f-92a1-4c12-bb33-46217647ed3c",
+            "image": "O/native-voice-original-restored.png",
+            "proof": {
+              "before": {
+                "path": "/c/f9a9bc6f-92a1-4c12-bb33-46217647ed3c",
+                "texts": [
+                  "试图通过正式申请，废除我国整部医疗保健法，破坏我们的医疗保障。",
+                  "不论人们如何看待《平价医疗法案》，",
+                  "我们知道，对辛勤劳作的家庭来说，没有什么比医疗保障更重要。",
+                  "这是切身问题。",
+                  "它影响着"
+                ],
+                "tracks": [
+                  {
+                    "role": "ed-track-row ed-track-subtitle",
+                    "cues": [
+                      "译文字幕 试图通过正式申请，废除我国整部医疗保健法，破坏我们的医疗保障。\nefforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law. 00:00.16–00:07.68",
+                      "译文字幕 不论人们如何看待《平价医疗法案》，\nRegardless of people's opinions of the Affordable Care Act, 00:08.60–00:11.50",
+                      "译文字幕 我们知道，对辛勤劳作的家庭来说，没有什么比医疗保障更重要。\nwe know there's no single issue that matters more to hardworking families than healthcare. 00:12.00–00:17.10",
+                      "译文字幕 这是切身问题。\nIt's a personal issue. 00:17.96–00:19.00",
+                      "译文字幕 它影响着\nIt affects 00:19.38–00:19.82"
+                    ]
+                  },
+                  {
+                    "role": "ed-track-row ed-track-video",
+                    "cues": [
+                      "视频 视频 00:00.00–00:20.00"
+                    ]
+                  },
+                  {
+                    "role": "ed-track-row ed-track-audio",
+                    "cues": [
+                      "背景音乐 音频 00:00.00–00:20.00"
+                    ]
+                  },
+                  {
+                    "role": "ed-track-row ed-track-audio ed-track-voice ed-track-voice-original",
+                    "cues": [
+                      "原声 efforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law. 00:00.16–00:07.68",
+                      "原声 Regardless of people's opinions of the Affordable Care Act, 00:08.60–00:11.50",
+                      "原声 we know there's no single issue that matters more to hardworking families than healthcare. 00:12.00–00:17.10",
+                      "原声 It's a personal issue. 00:17.96–00:19.00",
+                      "原声 It affects 00:19.38–00:19.82"
+                    ]
+                  },
+                  {
+                    "role": "ed-track-row ed-track-audio ed-track-voice",
+                    "cues": [
+                      "配音 试图通过正式申请，废除我国整部医疗保健法，破坏我们的医疗保障。 00:00.16–00:07.68",
+                      "配音 不论人们如何看待《平价医疗法案》， 00:08.60–00:11.50",
+                      "配音 我们知道，对辛勤劳作的家庭来说，没有什么比医疗保障更重要。 00:12.00–00:17.10",
+                      "配音 这是切身问题。 00:17.96–00:19.00",
+                      "配音 它影响着 00:19.38–00:19.82"
+                    ]
+                  }
+                ],
+                "empty": false,
+                "undo": false,
+                "tail": [
+                  "0:08",
+                  "0:10",
+                  "0:12",
+                  "0:14",
+                  "0:16",
+                  "0:18",
+                  "0:20",
+                  "译文字幕",
+                  "试图通过正式申请，废除我国整部医疗保健法，破坏我们的医疗保障。 efforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law.",
+                  "不论人们如何看待《平价医疗法案》， Regardless of people's opinions of the Affordable Care Act,",
+                  "我们知道，对辛勤劳作的家庭来说，没有什么比医疗保障更重要。 we know there's no single issue that matters more to hardworking families than healthcare.",
+                  "这是切身问题。 It's a personal issue.",
+                  "它影响着 It affects",
+                  "视频",
+                  "背景音乐",
+                  "原声",
+                  "efforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law.",
+                  "Regardless of people's opinions of the Affordable Care Act,",
+                  "we know there's no single issue that matters more to hardworking families than healthcare.",
+                  "It's a personal issue.",
+                  "It affects",
+                  "配音",
+                  "试图通过正式申请，废除我国整部医疗保健法，破坏我们的医疗保障。",
+                  "不论人们如何看待《平价医疗法案》，",
+                  "我们知道，对辛勤劳作的家庭来说，没有什么比医疗保障更重要。",
+                  "这是切身问题。",
+                  "它影响着",
+                  "0.00 / 20.00 秒"
+                ]
+              },
+              "afterEdit": {
+                "path": "/c/f9a9bc6f-92a1-4c12-bb33-46217647ed3c",
+                "texts": [
+                  "配音撤销验证020。",
+                  "不论人们如何看待《平价医疗法案》，",
+                  "我们知道，对辛勤劳作的家庭来说，没有什么比医疗保障更重要。",
+                  "这是切身问题。",
+                  "它影响着"
+                ],
+                "tracks": [
+                  {
+                    "role": "ed-track-row ed-track-subtitle",
+                    "cues": [
+                      "译文字幕 试图通过正式申请，废除我国整部医疗保健法，破坏我们的医疗保障。\nefforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law. 00:00.16–00:07.68",
+                      "译文字幕 不论人们如何看待《平价医疗法案》，\nRegardless of people's opinions of the Affordable Care Act, 00:08.60–00:11.50",
+                      "译文字幕 我们知道，对辛勤劳作的家庭来说，没有什么比医疗保障更重要。\nwe know there's no single issue that matters more to hardworking families than healthcare. 00:12.00–00:17.10",
+                      "译文字幕 这是切身问题。\nIt's a personal issue. 00:17.96–00:19.00",
+                      "译文字幕 它影响着\nIt affects 00:19.38–00:19.82"
+                    ]
+                  },
+                  {
+                    "role": "ed-track-row ed-track-video",
+                    "cues": [
+                      "视频 视频 00:00.00–00:20.00"
+                    ]
+                  },
+                  {
+                    "role": "ed-track-row ed-track-audio",
+                    "cues": [
+                      "背景音乐 音频 00:00.00–00:20.00"
+                    ]
+                  },
+                  {
+                    "role": "ed-track-row ed-track-audio ed-track-voice ed-track-voice-original",
+                    "cues": [
+                      "原声 efforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law. 00:00.16–00:07.68",
+                      "原声 Regardless of people's opinions of the Affordable Care Act, 00:08.60–00:11.50",
+                      "原声 we know there's no single issue that matters more to hardworking families than healthcare. 00:12.00–00:17.10",
+                      "原声 It's a personal issue. 00:17.96–00:19.00",
+                      "原声 It affects 00:19.38–00:19.82"
+                    ]
+                  },
+                  {
+                    "role": "ed-track-row ed-track-audio ed-track-voice",
+                    "cues": [
+                      "配音 配音撤销验证020。 00:00.16–00:07.68",
+                      "配音 不论人们如何看待《平价医疗法案》， 00:08.60–00:11.50",
+                      "配音 我们知道，对辛勤劳作的家庭来说，没有什么比医疗保障更重要。 00:12.00–00:17.10",
+                      "配音 这是切身问题。 00:17.96–00:19.00",
+                      "配音 它影响着 00:19.38–00:19.82"
+                    ]
+                  }
+                ],
+                "empty": false,
+                "undo": true,
+                "tail": [
+                  "0:08",
+                  "0:10",
+                  "0:12",
+                  "0:14",
+                  "0:16",
+                  "0:18",
+                  "0:20",
+                  "译文字幕",
+                  "试图通过正式申请，废除我国整部医疗保健法，破坏我们的医疗保障。 efforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law.",
+                  "不论人们如何看待《平价医疗法案》， Regardless of people's opinions of the Affordable Care Act,",
+                  "我们知道，对辛勤劳作的家庭来说，没有什么比医疗保障更重要。 we know there's no single issue that matters more to hardworking families than healthcare.",
+                  "这是切身问题。 It's a personal issue.",
+                  "它影响着 It affects",
+                  "视频",
+                  "背景音乐",
+                  "原声",
+                  "efforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law.",
+                  "Regardless of people's opinions of the Affordable Care Act,",
+                  "we know there's no single issue that matters more to hardworking families than healthcare.",
+                  "It's a personal issue.",
+                  "It affects",
+                  "配音",
+                  "配音撤销验证020。",
+                  "不论人们如何看待《平价医疗法案》，",
+                  "我们知道，对辛勤劳作的家庭来说，没有什么比医疗保障更重要。",
+                  "这是切身问题。",
+                  "它影响着",
+                  "0.00 / 20.00 秒"
+                ]
+              },
+              "afterUndo": {
+                "state": {
+                  "path": "/c/f9a9bc6f-92a1-4c12-bb33-46217647ed3c",
+                  "texts": [
+                    "试图通过正式申请，废除我国整部医疗保健法，破坏我们的医疗保障。",
+                    "不论人们如何看待《平价医疗法案》，",
+                    "我们知道，对辛勤劳作的家庭来说，没有什么比医疗保障更重要。",
+                    "这是切身问题。",
+                    "它影响着"
+                  ],
+                  "tracks": [
+                    {
+                      "role": "ed-track-row ed-track-subtitle",
+                      "cues": [
+                        "译文字幕 试图通过正式申请，废除我国整部医疗保健法，破坏我们的医疗保障。\nefforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law. 00:00.16–00:07.68",
+                        "译文字幕 不论人们如何看待《平价医疗法案》，\nRegardless of people's opinions of the Affordable Care Act, 00:08.60–00:11.50",
+                        "译文字幕 我们知道，对辛勤劳作的家庭来说，没有什么比医疗保障更重要。\nwe know there's no single issue that matters more to hardworking families than healthcare. 00:12.00–00:17.10",
+                        "译文字幕 这是切身问题。\nIt's a personal issue. 00:17.96–00:19.00",
+                        "译文字幕 它影响着\nIt affects 00:19.38–00:19.82"
+                      ]
+                    },
+                    {
+                      "role": "ed-track-row ed-track-video",
+                      "cues": [
+                        "视频 视频 00:00.00–00:20.00"
+                      ]
+                    },
+                    {
+                      "role": "ed-track-row ed-track-audio",
+                      "cues": [
+                        "背景音乐 音频 00:00.00–00:20.00"
+                      ]
+                    },
+                    {
+                      "role": "ed-track-row ed-track-audio ed-track-voice ed-track-voice-original",
+                      "cues": [
+                        "原声 efforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law. 00:00.16–00:07.68",
+                        "原声 Regardless of people's opinions of the Affordable Care Act, 00:08.60–00:11.50",
+                        "原声 we know there's no single issue that matters more to hardworking families than healthcare. 00:12.00–00:17.10",
+                        "原声 It's a personal issue. 00:17.96–00:19.00",
+                        "原声 It affects 00:19.38–00:19.82"
+                      ]
+                    },
+                    {
+                      "role": "ed-track-row ed-track-audio ed-track-voice",
+                      "cues": [
+                        "配音 试图通过正式申请，废除我国整部医疗保健法，破坏我们的医疗保障。 00:00.16–00:07.68",
+                        "配音 不论人们如何看待《平价医疗法案》， 00:08.60–00:11.50",
+                        "配音 我们知道，对辛勤劳作的家庭来说，没有什么比医疗保障更重要。 00:12.00–00:17.10",
+                        "配音 这是切身问题。 00:17.96–00:19.00",
+                        "配音 它影响着 00:19.38–00:19.82"
+                      ]
+                    }
+                  ],
+                  "empty": false,
+                  "tail": [
+                    "0:00",
+                    "0:02",
+                    "0:04",
+                    "0:06",
+                    "0:08",
+                    "0:10",
+                    "0:12",
+                    "0:14",
+                    "0:16",
+                    "0:18",
+                    "0:20",
+                    "译文字幕",
+                    "试图通过正式申请，废除我国整部医疗保健法，破坏我们的医疗保障。 efforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law.",
+                    "不论人们如何看待《平价医疗法案》， Regardless of people's opinions of the Affordable Care Act,",
+                    "我们知道，对辛勤劳作的家庭来说，没有什么比医疗保障更重要。 we know there's no single issue that matters more to hardworking families than healthcare.",
+                    "这是切身问题。 It's a personal issue.",
+                    "它影响着 It affects",
+                    "视频",
+                    "背景音乐",
+                    "原声",
+                    "efforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law.",
+                    "Regardless of people's opinions of the Affordable Care Act,",
+                    "we know there's no single issue that matters more to hardworking families than healthcare.",
+                    "It's a personal issue.",
+                    "It affects",
+                    "配音",
+                    "试图通过正式申请，废除我国整部医疗保健法，破坏我们的医疗保障。",
+                    "不论人们如何看待《平价医疗法案》，",
+                    "我们知道，对辛勤劳作的家庭来说，没有什么比医疗保障更重要。",
+                    "这是切身问题。",
+                    "它影响着",
+                    "0.00 / 20.00 秒"
+                  ]
+                },
+                "restored": true,
+                "observedMs": 25981
+              },
+              "afterRedoAndRefresh": {
+                "path": "/c/f9a9bc6f-92a1-4c12-bb33-46217647ed3c",
+                "texts": [
+                  "配音撤销验证020。",
+                  "不论人们如何看待《平价医疗法案》，",
+                  "我们知道，对辛勤劳作的家庭来说，没有什么比医疗保障更重要。",
+                  "这是切身问题。",
+                  "它影响着"
+                ]
+              }
+            }
+          },
+          {
+            "test": "扩散1",
+            "result": "Passed",
+            "actual": "只改第二句，切媒体再返回确认已保存；撤销后仅恢复第二句，首句和其他句保留。",
+            "prompt": "页面操作：第二句改为“仅第二句撤销确认。”",
+            "expected": "撤销中间行不串改其余配音文案。",
+            "conversationId": "f9a9bc6f-92a1-4c12-bb33-46217647ed3c",
+            "image": "E1/native-voice-restored.png",
+            "proof": {
+              "before": {
+                "path": "/c/f9a9bc6f-92a1-4c12-bb33-46217647ed3c",
+                "texts": [
+                  "配音撤销验证020。",
+                  "不论人们如何看待《平价医疗法案》，",
+                  "我们知道，对辛勤劳作的家庭来说，没有什么比医疗保障更重要。",
+                  "这是切身问题。",
+                  "它影响着"
+                ]
+              },
+              "modified": {
+                "path": "/c/f9a9bc6f-92a1-4c12-bb33-46217647ed3c",
+                "texts": [
+                  "配音撤销验证020。",
+                  "仅第二句撤销确认。",
+                  "我们知道，对辛勤劳作的家庭来说，没有什么比医疗保障更重要。",
+                  "这是切身问题。",
+                  "它影响着"
+                ]
+              },
+              "after": {
+                "path": "/c/f9a9bc6f-92a1-4c12-bb33-46217647ed3c",
+                "texts": [
+                  "配音撤销验证020。",
+                  "不论人们如何看待《平价医疗法案》，",
+                  "我们知道，对辛勤劳作的家庭来说，没有什么比医疗保障更重要。",
+                  "这是切身问题。",
+                  "它影响着"
+                ]
+              },
+              "saved": true,
+              "restored": true,
+              "ok": true,
+              "index": 2,
+              "side": "media",
+              "value": "仅第二句撤销确认。"
+            }
+          },
+          {
+            "test": "扩散2",
+            "result": "Passed",
+            "actual": "只改最后一句，切水印页再返回确认已保存；撤销后最后一句恢复，前四句保持。",
+            "prompt": "页面操作：最后一句改为“仅最后一句撤销确认。”",
+            "expected": "撤销末行后完整列表保留，其他句不变。",
+            "conversationId": "f9a9bc6f-92a1-4c12-bb33-46217647ed3c",
+            "image": "E2/native-voice-restored.png",
+            "proof": {
+              "before": {
+                "path": "/c/f9a9bc6f-92a1-4c12-bb33-46217647ed3c",
+                "texts": [
+                  "配音撤销验证020。",
+                  "不论人们如何看待《平价医疗法案》，",
+                  "我们知道，对辛勤劳作的家庭来说，没有什么比医疗保障更重要。",
+                  "这是切身问题。",
+                  "它影响着"
+                ]
+              },
+              "modified": {
+                "path": "/c/f9a9bc6f-92a1-4c12-bb33-46217647ed3c",
+                "texts": [
+                  "配音撤销验证020。",
+                  "不论人们如何看待《平价医疗法案》，",
+                  "我们知道，对辛勤劳作的家庭来说，没有什么比医疗保障更重要。",
+                  "这是切身问题。",
+                  "仅最后一句撤销确认。"
+                ]
+              },
+              "after": {
+                "path": "/c/f9a9bc6f-92a1-4c12-bb33-46217647ed3c",
+                "texts": [
+                  "配音撤销验证020。",
+                  "不论人们如何看待《平价医疗法案》，",
+                  "我们知道，对辛勤劳作的家庭来说，没有什么比医疗保障更重要。",
+                  "这是切身问题。",
+                  "它影响着"
+                ]
+              },
+              "saved": true,
+              "restored": true,
+              "ok": true,
+              "index": 5,
+              "side": "watermark",
+              "value": "仅最后一句撤销确认。"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "FWXC-588",
+      "title": "【生产环境】【ERYE210-018】单句配音再生成期间编辑水印，生成完成后新声音未应用且页面报错",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=6b9e807ea6785e241aae941423",
+      "cloudStatus": "✅AI通过",
+      "receipt": {
+        "verifiedAt": "2026-11-30T11:26:15.0193313+08:00",
+        "onlyField": "status",
+        "after": {
+          "name": "✅AI通过",
+          "nameEn": "",
+          "displayName": "✅AI通过",
+          "id": "0937b1d9e486323590880e5450"
+        },
+        "workitemId": "6b9e807ea6785e241aae941423",
+        "verified": true,
+        "changed": true,
+        "serialNumber": "FWXC-588",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=6b9e807ea6785e241aae941423",
+        "evidenceSha256": "836b39a73ea6afd898fa1d568760dcccb5082cc1accae89b343c79075cec25be",
+        "before": {
+          "name": "已修复",
+          "nameEn": "Fixed",
+          "displayName": "已修复",
+          "id": "29"
+        },
+        "otherCheckedFieldsUnchanged": true
+      },
+      "commentReceipt": {
+        "verified": true,
+        "id": "24644943",
+        "version": "20261130-PROD-REGRESSION-FWXC-588"
+      },
+      "evidence": [
+        "evidence-creator-fixed-production-20261130/FWXC-588/O/native-single-regeneration-observed.png",
+        "evidence-creator-fixed-production-20261130/FWXC-588/O/native-independent-watermark.png",
+        "evidence-creator-fixed-production-20261130/FWXC-588/O/native-regeneration-refresh.png",
+        "evidence-creator-fixed-production-20261130/FWXC-588/O/actual-with-regeneration-watermark.mp4.frame-01.png"
+      ],
+      "result": "Passed",
+      "verifiedBusiness": true,
+      "environment": "production",
+      "browser": "ego-browser 0.6.3.14",
+      "workspaceId": "36c1a0a7-7ae7-43e6-b180-bb13c451e037",
+      "conversationId": "a4e07f32-392e-47a8-8d9b-885d19be6e43",
+      "nativeEditorEvidence": "visible-native-single-regeneration-with-watermark",
+      "actual": "一次重新生成期间保存独立水印 INDEPENDENT_018。首句配音实际替换，片段由00:00.16–00:07.68变为00:00.16–00:01.55，其余4条配音片段保持。前后成片的首句音频变化，后段音频波形一致，导出视频可解码且水印可见。刷新后配音与水印仍保存，未出现原协议错误。",
+      "steps": [
+        "同一原片通过原生入口完成中英译制。",
+        "修改并单次生成首句；在生成控件禁用期间保存水印，再切换字幕、媒体。",
+        "核对目标配音时码、其余配音、水印及整片音频；刷新复核。"
+      ],
+      "limitations": [
+        "同一原片本次实际配音为5句，旧记录为8句。两条额外扩散待执行。"
+      ],
+      "screenshots": [
+        "O/native-single-regeneration-observed.png",
+        "O/native-independent-watermark.png",
+        "O/native-regeneration-refresh.png",
+        "O/actual-with-regeneration-watermark.mp4.frame-01.png"
+      ],
+      "checks": {
+        "scenarios": [
+          {
+            "test": "原场景",
+            "result": "Passed",
+            "actual": "一次重新生成期间保存独立水印 INDEPENDENT_018。首句配音实际替换，片段由00:00.16–00:07.68变为00:00.16–00:01.55，其余4条配音片段保持。前后成片的首句音频变化，后段音频波形一致，导出视频可解码且水印可见。刷新后配音与水印仍保存，未出现原协议错误。",
+            "prompt": "将本次唯一上传的20秒英语原片 E196-A.mp4 翻译成简体中文普通话配音。使用系统默认音色，不使用音色克隆、不做口型同步；保留英语原文与简体中文双语字幕、完整画面、原时长及1920×1080分辨率，保留背景声音且替换原英语人声，不剪辑、不添加水印。请生成可继续编辑的翻译配音工程，目标语言为简体中文，并交付MP4。",
+            "expected": "按原步骤只更新首句，水印及其他各句保持，刷新后正确。",
+            "conversationId": "a4e07f32-392e-47a8-8d9b-885d19be6e43",
+            "image": "O/native-regeneration-refresh.png",
+            "proof": {
+              "before": [
+                "配音 试图通过正式申请废除我国整部医疗保健法，来破坏我们的医疗保障。 00:00.16–00:07.68",
+                "配音 无论人们怎么看《平价医疗法案》， 00:08.60–00:11.50",
+                "配音 我们知道，对辛勤工作的家庭来说，没有什么比医疗保障更重要。 00:12.00–00:17.10",
+                "配音 这关乎每个人。 00:17.96–00:19.00",
+                "配音 它影响着 00:19.38–00:19.82"
+              ],
+              "after": [
+                "配音 配音生成十八。 00:00.16–00:01.55",
+                "配音 无论人们怎么看《平价医疗法案》， 00:08.60–00:11.50",
+                "配音 我们知道，对辛勤工作的家庭来说，没有什么比医疗保障更重要。 00:12.00–00:17.10",
+                "配音 这关乎每个人。 00:17.96–00:19.00",
+                "配音 它影响着 00:19.38–00:19.82"
+              ],
+              "refresh": {
+                "voice": {
+                  "path": "/c/a4e07f32-392e-47a8-8d9b-885d19be6e43",
+                  "voice": "配音生成十八。",
+                  "dub": [
+                    "配音 配音生成十八。 00:00.16–00:01.55",
+                    "配音 无论人们怎么看《平价医疗法案》， 00:08.60–00:11.50",
+                    "配音 我们知道，对辛勤工作的家庭来说，没有什么比医疗保障更重要。 00:12.00–00:17.10",
+                    "配音 这关乎每个人。 00:17.96–00:19.00",
+                    "配音 它影响着 00:19.38–00:19.82"
+                  ],
+                  "error": false
+                },
+                "mark": {
+                  "watermark": "INDEPENDENT_018",
+                  "enabled": true
+                }
+              },
+              "audio": {
+                "media": [
+                  {
+                    "name": "original-dubbed-before-regeneration.mp4",
+                    "sha256": "1ceb831a58539a92dbc06f4a245cb5c6acbb3d0683f1506ba782ee42bd8d8442",
+                    "streams": {
+                      "programs": [],
+                      "stream_groups": [],
+                      "streams": [
+                        {
+                          "codec_name": "h264",
+                          "codec_type": "video",
+                          "width": 1920,
+                          "height": 1080
+                        },
+                        {
+                          "codec_name": "aac",
+                          "codec_type": "audio",
+                          "sample_rate": "48000"
+                        }
+                      ],
+                      "format": {
+                        "duration": "20.010667"
+                      }
+                    }
+                  },
+                  {
+                    "name": "actual-with-regeneration-watermark.mp4",
+                    "sha256": "6c1db4ba9207f5e5f0f159087d520575722af321bd9947340fd273cc867a7f77",
+                    "streams": {
+                      "programs": [],
+                      "stream_groups": [],
+                      "streams": [
+                        {
+                          "codec_name": "h264",
+                          "codec_type": "video",
+                          "width": 1920,
+                          "height": 1080
+                        },
+                        {
+                          "codec_name": "aac",
+                          "codec_type": "audio",
+                          "sample_rate": "48000"
+                        }
+                      ],
+                      "format": {
+                        "duration": "20.010667"
+                      }
+                    }
+                  }
+                ],
+                "audio": [
+                  {
+                    "part": "first2",
+                    "originalRms": 2936.2954104690602,
+                    "updatedRms": 2190.709735898011,
+                    "correlation": -0.00032176773640698057
+                  },
+                  {
+                    "part": "mid",
+                    "originalRms": 2519.5161997953596,
+                    "updatedRms": 57.29271177834635,
+                    "correlation": 0.026696928593616012
+                  },
+                  {
+                    "part": "later",
+                    "originalRms": 2494.047659038527,
+                    "updatedRms": 2494.0477315389226,
+                    "correlation": 0.9999999726856441
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "test": "扩散1",
+            "result": "Not Run",
+            "actual": "待验证单句生成期间修改另一项非配音属性。"
+          },
+          {
+            "test": "扩散2",
+            "result": "Not Run",
+            "actual": "待验证中间句生成与独立水印边距保存。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "FWXC-579",
+      "title": "【生产环境】【ERYE210-047】混音后单句配音重新生成报错，目标旧声未替换",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=d4687bf3633ef6956037e3a63c",
+      "cloudStatus": "已修复",
+      "receipt": null,
+      "commentReceipt": null,
+      "evidence": [
+        "evidence-creator-fixed-production-20261130/FWXC-579/O/native-dubbing-precondition-failed.png",
+        "evidence-creator-fixed-production-20261130/FWXC-579/prep-retry/native-dubbing-precondition-failed.png"
+      ],
+      "result": "Blocked",
+      "verifiedBusiness": false,
+      "environment": "production",
+      "browser": "ego-browser 0.6.3.14",
+      "actual": "同一个20秒原片、独立会话两次从正式译配入口选择配音和字幕/简体中文/双语。两次都保存了原片和字幕，但页面报告普通话配音生成失败，未交付原译制MP4，无法完成背景音50%后的首句再生成核验。",
+      "steps": [
+        "使用原片，两次在独立会话按原参数启动原生译配。",
+        "等到两次终态并保存页面。"
+      ],
+      "limitations": [
+        "目标独立WAV混音与首句再生成均未执行。"
+      ],
+      "screenshots": [
+        "O/native-dubbing-precondition-failed.png",
+        "prep-retry/native-dubbing-precondition-failed.png"
+      ],
+      "checks": {
+        "scenarios": [
+          {
+            "test": "原场景",
+            "result": "Blocked",
+            "actual": "同一个20秒原片、独立会话两次从正式译配入口选择配音和字幕/简体中文/双语。两次都保存了原片和字幕，但页面报告普通话配音生成失败，未交付原译制MP4，无法完成背景音50%后的首句再生成核验。",
+            "proof": [
+              {
+                "path": "/c/48444e0b-375c-4e73-b192-a4547bd7bee8",
+                "errors": [
+                  "原片、背景音和英中字幕已保存到可编辑工程。普通话配音生成失败，因此配音工程尚未完成，也未能交付 MP4。"
+                ],
+                "busy": false
+              },
+              {
+                "path": "/c/3f39bebd-4f07-4bff-9107-648f1404809e",
+                "errors": [
+                  "已保存可编辑工程，包含完整原片、英中字幕和背景声。普通话配音生成失败，因此尚未生成 MP4；可稍后重试配音。"
+                ],
+                "busy": false
+              }
+            ]
+          },
+          {
+            "test": "扩散1",
+            "result": "Not Run"
+          },
+          {
+            "test": "扩散2",
+            "result": "Not Run"
+          }
+        ]
+      }
+    },
+    {
+      "id": "FWXC-575",
+      "title": "【ERYE196-057、ERYE196-061】【ERYE196-042】裁头、改字幕与BGM降音的同组编辑未执行",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=a9bc07c8eb8dc0d94121ace240",
+      "cloudStatus": "已修复",
+      "receipt": null,
+      "commentReceipt": null,
+      "evidence": [
+        "evidence-creator-fixed-production-20261130/FWXC-575/blocked-original-conversation.png"
+      ],
+      "result": "Blocked",
+      "verifiedBusiness": false,
+      "environment": "production",
+      "browser": "ego-browser 0.6.3.14",
+      "conversationId": "207f1460-389a-4734-b8ac-2fff97f590d5",
+      "actual": "原指定工程会话显示「会话不存在」，原补槽依赖该稿的 49 条字幕和六段配音对象。缺少原稿，未向新工程发送带历史对象标识的组合编辑指令。",
+      "steps": [
+        "核对云效原缺陷材料和会话。",
+        "在当前生产登录下打开原始入口，检查是否能获得原测试前置和源文件。"
+      ],
+      "screenshots": [
+        "blocked-original-conversation.png"
+      ],
+      "checks": {
+        "scenarios": [
+          {
+            "test": "原场景",
+            "result": "Blocked",
+            "actual": "原指定工程会话显示「会话不存在」，原补槽依赖该稿的 49 条字幕和六段配音对象。缺少原稿，未向新工程发送带历史对象标识的组合编辑指令。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "FWXC-508",
+      "title": "【ERYE237-020】选中已有形状后改色只改变工具默认值，未应用于所选对象",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=50ee9fa4d3b0829925f48efd27",
+      "cloudStatus": "❌AI未通过",
+      "receipt": null,
+      "commentReceipt": null,
+      "evidence": [
+        "evidence-creator-fixed-production-20261130/FWXC-508/blocked-original-conversation.png"
+      ],
+      "result": "Blocked",
+      "verifiedBusiness": false,
+      "environment": "production",
+      "browser": "ego-browser 0.6.3.14",
+      "conversationId": "39f4248c-0462-4978-912e-b714ad69a992",
+      "actual": "原群鸟工程会话显示「会话不存在」，无法读取 1000×666 原 JPEG。未用其它场景替代原图验证六种对象选中改色。",
+      "steps": [
+        "核对云效原缺陷材料和会话。",
+        "在当前生产登录下打开原始入口，检查是否能获得原测试前置和源文件。"
+      ],
+      "screenshots": [
+        "blocked-original-conversation.png"
+      ],
+      "checks": {
+        "scenarios": [
+          {
+            "test": "原场景",
+            "result": "Blocked",
+            "actual": "原群鸟工程会话显示「会话不存在」，无法读取 1000×666 原 JPEG。未用其它场景替代原图验证六种对象选中改色。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "FWXC-495",
+      "title": "【ERYE196-023】【ERYE196-013】【ERYE196-125】裁头请求被拒绝或仅完成读取，未形成裁头结果",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=44eeb3c21687f5a66aa13a6cd1",
+      "cloudStatus": "已修复",
+      "receipt": null,
+      "commentReceipt": null,
+      "evidence": [
+        "evidence-creator-fixed-production-20261130/FWXC-495/blocked-original-conversation.png"
+      ],
+      "result": "Blocked",
+      "verifiedBusiness": false,
+      "environment": "production",
+      "browser": "ego-browser 0.6.3.14",
+      "conversationId": "207f1460-389a-4734-b8ac-2fff97f590d5",
+      "actual": "原生产会话显示「会话不存在」。已拿到原独立 BGM，尚缺原 1280×720 marked 视频和对应的 49 条字幕、六段原生配音工程，未提交原裁剪请求。",
+      "steps": [
+        "核对云效原缺陷材料和会话。",
+        "在当前生产登录下打开原始入口，检查是否能获得原测试前置和源文件。"
+      ],
+      "screenshots": [
+        "blocked-original-conversation.png"
+      ],
+      "checks": {
+        "scenarios": [
+          {
+            "test": "原场景",
+            "result": "Blocked",
+            "actual": "原生产会话显示「会话不存在」。已拿到原独立 BGM，尚缺原 1280×720 marked 视频和对应的 49 条字幕、六段原生配音工程，未提交原裁剪请求。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "FWXC-333",
+      "title": "翻译配音时 视频与bgm强关联，显示原声轨与译声轨",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=9709f9beec2fff8b315211cfc3",
+      "cloudStatus": "❌AI未通过",
+      "receipt": null,
+      "commentReceipt": null,
+      "evidence": [
+        "evidence-creator-fixed-production-20261130/FWXC-333/blocked-original-conversation.png"
+      ],
+      "result": "Blocked",
+      "verifiedBusiness": false,
+      "environment": "production",
+      "browser": "ego-browser 0.6.3.14",
+      "conversationId": "fb6d0919-5b77-44ea-aefe-88a224a9841a",
+      "actual": "原译配会话显示「会话不存在」，当前本地未找到原用的 15 秒 854×480 视频。未执行原片视频、背景音乐和译声的联动。",
+      "steps": [
+        "核对云效原缺陷材料和会话。",
+        "在当前生产登录下打开原始入口，检查是否能获得原测试前置和源文件。"
+      ],
+      "screenshots": [
+        "blocked-original-conversation.png"
+      ],
+      "checks": {
+        "scenarios": [
+          {
+            "test": "原场景",
+            "result": "Blocked",
+            "actual": "原译配会话显示「会话不存在」，当前本地未找到原用的 15 秒 854×480 视频。未执行原片视频、背景音乐和译声的联动。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "FWXC-246",
+      "title": "[Web][MW-14] 七工作流组合任务规划超时",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=514a280c2861b2903950c6783d",
+      "cloudStatus": "已修复",
+      "receipt": null,
+      "commentReceipt": null,
+      "evidence": [],
+      "result": "Blocked",
+      "verifiedBusiness": false,
+      "environment": "staging",
+      "browser": "ego-browser 0.6.3.14",
+      "actual": "预发工作台停在登录页。本轮已核对云效原指令和历史素材说明，尚未在预发提交该七工作流任务。",
+      "steps": [
+        "打开原缺陷指定的预发工作台并检查登录状态。",
+        "从云效读取七工作流原提示词，核对附图与历史结果。"
+      ],
+      "screenshots": [],
+      "checks": {
+        "scenarios": [
+          {
+            "test": "原场景",
+            "result": "Blocked",
+            "actual": "预发账号待登录。"
+          }
+        ]
+      }
+    }
+  ],
+  "expansionFindings": [
+    {
+      "status": "不是问题",
+      "workitem": "FWXC-830",
+      "dispositionDate": "2026-12-01",
+      "disposition": "仅翻译配音分离视频与BGM；本轮原声内嵌在视频轨符合预期。",
+      "variant": "第1轮原文字幕缺独立原声轨",
+      "dedup": "查阅云效 cinlink-WEB 642 条缺陷及 16 条候选正文，未发现同样的原文字幕初始化现象。",
+      "summary": "原声内嵌在视频轨，缺少单独原声编辑入口，已上传并嵌入失败截图。",
+      "parent": "FWXC-694"
+    }
+  ],
+  "preflight": {
+    "summary": "生产已登录并创建本轮专用测试项目，业务用例正在执行。FWXC-246 仍需预发登录。",
+    "screenshots": {
+      "production-project-ready.png": "生产专用项目已就绪"
+    },
+    "browserSpaceId": 26,
+    "production": "ready",
+    "staging": "awaiting-sign-in"
+  },
+  "failedSubmission": {
+    "updated": [
+      {
+        "changed": true,
+        "verifiedAt": "2026-11-30T17:03:06.4977020+08:00",
+        "screenshots": [
+          {
+            "name": "20261130-FWXC-614-failed-O-native-export.png",
+            "id": "b73fec9bc0729b7410bd231671",
+            "reused": true,
+            "size": 877013
+          },
+          {
+            "name": "20261130-FWXC-614-failed-E1-native-export.png",
+            "id": "d193d606ac85b95edb76f462a0",
+            "reused": true,
+            "size": 876675
+          },
+          {
+            "name": "20261130-FWXC-614-failed-E2-native-export.png",
+            "id": "f87235cd6b1413497e71c77531",
+            "reused": true,
+            "size": 875934
+          }
+        ],
+        "number": "FWXC-614",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=2954c0536a3818f183cae0848a",
+        "status": "❌AI未通过",
+        "verified": true,
+        "originalCommentId": "24640249"
+      },
+      {
+        "changed": true,
+        "verifiedAt": "2026-11-30T17:03:09.1688933+08:00",
+        "screenshots": [
+          {
+            "name": "20261130-FWXC-798-failed-O-dot-anchors.png",
+            "id": "5c6715ea016e30a4e424e539fa",
+            "reused": true,
+            "size": 927193
+          },
+          {
+            "name": "20261130-FWXC-798-failed-O-actual-output.png",
+            "id": "6914a05138de1834f6e4e577e0",
+            "reused": false,
+            "size": 2333608
+          },
+          {
+            "name": "20261130-FWXC-798-failed-E1-native-dot-position.png",
+            "id": "db666c6d3f997df7b70ac5c021",
+            "reused": true,
+            "size": 934052
+          },
+          {
+            "name": "20261130-FWXC-798-failed-E2-native-dot-position.png",
+            "id": "b3b1d930d02112fe62d43cfb8d",
+            "reused": true,
+            "size": 943212
+          }
+        ],
+        "number": "FWXC-798",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=c3ed0a7f43607d63857375ad44",
+        "status": "再次打开",
+        "verified": true,
+        "originalCommentId": "24642538"
+      },
+      {
+        "changed": true,
+        "verifiedAt": "2026-11-30T17:03:11.4783972+08:00",
+        "screenshots": [
+          {
+            "name": "20261130-FWXC-604-O-native-before-cap-request.png",
+            "id": "891ecb9bb67afbcee15a11a38d",
+            "reused": false,
+            "size": 911643
+          },
+          {
+            "name": "20261130-FWXC-604-failed-native-cap-inference.png",
+            "id": "27d6cf828d75c8016275e9f27a",
+            "reused": true,
+            "size": 869693
+          }
+        ],
+        "number": "FWXC-604",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=a461aeec8fc446e5f32aacaf5a",
+        "status": "❌AI未通过",
+        "verified": true,
+        "originalCommentId": "24643845"
+      },
+      {
+        "changed": true,
+        "verifiedAt": "2026-11-30T17:03:13.8097781+08:00",
+        "screenshots": [
+          {
+            "name": "20261130-FWXC-630-O-native-spanish-ad-failure.png",
+            "id": "542f05644ba04214817d909952",
+            "reused": true,
+            "size": 166268
+          },
+          {
+            "name": "20261130-FWXC-630-R3-cta-frame-31.5.png",
+            "id": "3ec75cca3b8c71c8ddbd154f28",
+            "reused": true,
+            "size": 161457
+          },
+          {
+            "name": "20261130-FWXC-630-failed-native-r5-spanish-overlay-unchanged.png",
+            "id": "829cc4b6be03fe53d26dde9420",
+            "reused": true,
+            "size": 458917
+          },
+          {
+            "name": "20261130-FWXC-630-R5-native-unchanged-english-tagline-17.4.png",
+            "id": "a3c0253a1aea79aae08cfd19f6",
+            "reused": false,
+            "size": 55104
+          }
+        ],
+        "number": "FWXC-630",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=d4c5033724b50514e1eee69c3c",
+        "status": "❌AI未通过",
+        "verified": true,
+        "originalCommentId": "24646904"
+      }
+    ],
+    "created": {
+      "serialNumber": "FWXC-839",
+      "key": "ERYE237-060-REPAIR-CAP-PROTECTED-SCRATCHES-20261130",
+      "createdNow": true,
+      "verifiedAt": "2026-11-30T17:03:04.7942693+08:00",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=3d7d0e46aec51ac732cf9d3c77",
+      "screenshots": 3,
+      "verified": true,
+      "workitemId": "3d7d0e46aec51ac732cf9d3c77",
+      "attachments": [
+        {
+          "name": "scratch-source-original.png",
+          "id": "7ae8f8f63ace9ebc8def16fb6a",
+          "size": 1664228,
+          "sha256": "7c3bf3208d05bd9334e0086a3ab0b8d1d97d664ddb1c8d1d975fb47980490560"
+        },
+        {
+          "name": "scratch-after-cap-actual.png",
+          "id": "232a44b24b37a68ae2145c0923",
+          "size": 2153005,
+          "sha256": "fed9d55803f53eb02fce5cb331ccac3de981e29dfbe2a3361a76d4cdf713c1a3"
+        },
+        {
+          "name": "scratch-before-submit-ui.png",
+          "id": "9f4434e603cebbb3a1457dfb61",
+          "size": 911643,
+          "sha256": "c00d3d759eaf23a4a31c0ea73f4a845ac6aacba2a8c66ae55db37392577b98b2"
+        }
+      ]
+    }
+  }
+}

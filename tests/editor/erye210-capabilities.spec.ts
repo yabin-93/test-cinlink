@@ -1,9 +1,13 @@
+import {voicePreparation,markNativeTargetStarted210} from '../../tools/editor/erye210-restored-five.js';
+import {native036,native038} from '../../tools/editor/erye210-native-caption-cases.js';
+import {native037} from '../../tools/editor/erye210-native-voice-cases.js';
 import { isSupersededLegacy210 } from '../../tools/editor/erye210-retired.js';
 import { randomUUID } from 'node:crypto';
 import { readFile, copyFile } from 'node:fs/promises';
 import path from 'node:path';
 import { expect, type Request } from '@playwright/test';
 import { Navigation210 } from '../../tools/editor/erye210.js';
+import { audioPlaybackFacts210, subtitleBusinessFacts210, verify036OriginalSavedResult, verify038OriginalSavedResult, captionSourceFacts210, verify034SavedResult, verify043OriginalLayout } from '../../tools/editor/erye210-continuations.js';
 import { test210 as test, guarded210, block210, coverage210, fixture210, seed210, workspace210, reopen210 } from '../../tools/editor/erye210-runner.js';
 type Json = Record<string, any>;
 const tracks = (p: Json) => structuredClone(p.content.tracks).sort((a: Json,b: Json) => a.track_id.localeCompare(b.track_id));
@@ -11,7 +15,7 @@ const taskWatch = (n: Navigation210) => {
   const submitted: Json[] = [];
   const listener = (r: Request) => { if(r.method() !== 'POST' || !new URL(r.url()).pathname.includes('/cloud-tool-api/mcp')) return;
     let b: Json = {}; try { b=r.postDataJSON() || {}; } catch {}
-    if(b.method === 'editor.task.submit') submitted.push({method:b.method, type:b.params?.task_type || '', at:Date.now()}); };
+    const modern=b.method==='tools/call'&&b.params?.name==='editor_task_submit';if(b.method==='editor.task.submit'||modern)submitted.push({method:b.method,type:(modern?b.params?.arguments?.task_type:b.params?.task_type)||'',at:Date.now()}); };
   n.page.on('request',listener); return {submitted, stop:()=>n.page.off('request',listener)};
 };
 async function scripts(n: Navigation210) {
@@ -23,7 +27,9 @@ async function analyze(n: Navigation210, f: Json) {
   try {
     const start=panel.getByRole('button',{name:/^(重新分析|去除口水词|Remove filler words)$/});
     if(await start.count() !== 1) block210('文稿中没有唯一可用的真实分析入口，未提交任务');
-    await expect(start).toBeEnabled(); await start.click(); // One real submission; never retry.
+    const originalAnalysis=(process.env.CINLINK_ERYE210_ANALYSIS_CONTINUATION_IDS||'').split(',').includes(path.basename(n.out));
+    if(originalAnalysis)n.checks.push({stage:'continue-original-analysis',newAnalysisSubmitted:false});
+    else{await expect(start).toBeEnabled(); await start.click();} // One real submission; never retry.
     const end=Date.now()+240000;
     while(Date.now()<end) {
       const errors=await panel.getByRole('alert').allTextContents();
@@ -133,6 +139,7 @@ test('ERYE210-033 v2 停顿阈值非法输入不改候选和内容 @ERYE-210',as
 }));
 
 test('ERYE210-034 v2 清理后继续改字幕不再裁剪音视频 @ERYE-210',async({nav210:n})=>guarded210(async()=>{
+  if (process.env.CINLINK_ERYE210_034_VERIFY_DIR) return verify034SavedResult(n, process.env.CINLINK_ERYE210_034_VERIFY_DIR);
   const f=await freshCleanup(n,'034');const {after}=await applyPauseGroup(n,f);const lines=await captions(n);if(!lines.length)block210('清理结果没有可编辑的保留字幕');
   // The existing caption button is the edit entry; no direct script or project mutation.
   const target=n.page.locator('.ed-caption-text').filter({hasText:lines[0].text});await expect(target).toHaveCount(1);await target.click();
@@ -172,71 +179,31 @@ async function sourceCaption(n:Navigation210,f:Json) {
   await target.click(); return n.page.getByRole('textbox',{name:'字幕文本',exact:true});
 }
 
-test('ERYE210-036 字幕改文及样式不串译文配音 @ERYE-210',async({nav210:n})=>guarded210(async()=>{
-  const f=await fixture210(n,'036','VOICE'); const vin=await voice(n); const oldVoice=await vin.inputValue();
+test('ERYE210-036 字幕改文及样式不串译文配音 @ERYE-210',async({nav210:n})=>guarded210(async()=>{test.setTimeout(1200000);
+  if(process.env.CINLINK_ERYE210_036_VERIFY_DIR)return verify036OriginalSavedResult(n,process.env.CINLINK_ERYE210_036_VERIFY_DIR);
+  const prepared=await voicePreparation(n,'036');await markNativeTargetStarted210(n,prepared);if(process.env.CINLINK_ERYE210_NATIVE_CLIENT_MODULE)return native036(n,prepared);const f=prepared.f; const vin=await voice(n); const oldVoice=await vin.inputValue();
   const before=await n.get(f.pid); const watch=taskWatch(n);
   try {const input=await sourceCaption(n,f); await input.fill('字幕测试'); await input.blur();
     await n.page.locator('.ed-inspector').getByRole('button',{name:'样式',exact:true}).click();
     const size=n.page.locator('.ed-inspector').getByRole('spinbutton',{name:'字号',exact:true}); await size.fill('80'); await size.press('Enter'); await size.blur();
     await n.shot('036-style'); await voice(n); await expect(vin).toHaveValue(oldVoice);
-    const after=await n.get(f.pid); expect(after.content.dubbing).toEqual(before.content.dubbing); expect(watch.submitted).toEqual([]);
-    const translations=(p:Json)=>p.content.tracks.filter((t:Json)=>t.type==='subtitle').flatMap((t:Json)=>t.clips).filter((c:Json)=>c.role==='translation');
+    const after=await n.get(f.pid); expect(after.content.dubbing).toEqual(before.content.dubbing); expect(audioPlaybackFacts210(after)).toEqual(audioPlaybackFacts210(before)); expect(watch.submitted).toEqual([]);
+    const translations=(p:Json)=>subtitleBusinessFacts210(p).flatMap((t:Json)=>t.clips).filter((c:Json)=>c.role==='translation');
     expect(translations(after)).toEqual(translations(before));
     await reopen210(n,f,'字幕'); await expect(n.page.locator('.ed-inspector')).toContainText('字幕测试');
+    await n.page.locator('.ed-caption-text').filter({hasText:'字幕测试'}).click();
+    await n.page.locator('.ed-inspector').getByRole('button',{name:'样式',exact:true}).click();
+    await expect(n.page.locator('.ed-inspector').getByRole('spinbutton',{name:'字号',exact:true})).toHaveValue('80');
     n.checks.push({stage:'saved-reopened',oldVoice,dubbingUnchanged:true,translationUnchanged:true,tasks:structuredClone(watch.submitted)});
   } finally {watch.stop();}
 }));
 
-test('ERYE210-037 配音改稿待生成及明确生成替换 @ERYE-210',async({nav210:n})=>guarded210(async()=>{
-  const resume=process.env.CINLINK_ERYE210_037_VERIFY_DIR;
-  if(resume) {
-    const f=JSON.parse(await readFile(path.join(resume,'037-location.json'),'utf8'));n.prepared['037']=f;
-    const before=JSON.parse(await readFile(path.join(resume,'037-ready-before.json'),'utf8'));
-    await n.enterConversation(f.cid);await n.open(f.name);const input=await voice(n);
-    await expect(input).toHaveValue('欢迎回到 CinLink，这是第三十七条测试。');
-    await expect(n.page.getByRole('textbox',{name:'第 2 句配音文案',exact:true})).toHaveValue('这是导航测试。');
-    const after=await n.get(f.pid);const old=before.content.dubbing.find((d:Json)=>d.translation_text==='欢迎使用 CinLink。');
-    expect(after.content.dubbing).toHaveLength(2);
-    expect(after.content.tracks.filter((t:Json)=>t.type==='audio').flatMap((t:Json)=>t.clips).some((c:Json)=>c.file_id===old.audio_file_id)).toBe(false);
-    expect(after.content.dubbing.some((d:Json)=>d.translation_text==='欢迎回到 CinLink，这是第三十七条测试。'&&d.audio_state==='ready'&&d.audio_file_id!==old.audio_file_id)).toBe(true);
-    expect(tracks(after).filter((t:Json)=>t.type==='subtitle')).toEqual(tracks(before).filter((t:Json)=>t.type==='subtitle'));
-    expect(after.content.dubbing.some((d:Json)=>d.audio_file_id===before.content.dubbing.find((d:Json)=>d.translation_text==='这是导航测试。').audio_file_id)).toBe(true);
-    n.checks.push({stage:'original-native-task-verified',sourceBatch:path.basename(path.dirname(resume)),beforeDubbing:before.content.dubbing,afterDubbing:after.content.dubbing,oldSoundRemoved:true,otherSentencePreserved:true,newGenerationSubmitted:false});
-    await n.record('037-ready-before',before);await n.record('037-after-regenerate',after);await n.shot('037-verified-after-reopen');
-    await copyFile(path.join(resume,'037-pending-old-audio.png'),path.join(n.out,'037-pending-old-audio.png'));return;
-  }
-  // Establish old ready audio in this new project's own saved script. A copied legacy
-  // script can be materialized with new identities and is not a qualified replacement fixture.
-  const s=structuredClone(await seed210(n,'VOICE'));delete s.content.voiceover_sources;s.content.dubbing=[];
-  s.content.tracks=s.content.tracks.filter((t:Json)=>!(t.type==='audio'&&t.role==='dubbing'));
-  const f=await n.copy(workspace210(),'037',s);await n.choose('配音');
-  await n.page.getByRole('button',{name:'创建配音',exact:true}).click();
-  await expect.poll(async()=>(await n.get(f.pid)).content.dubbing.filter((d:Json)=>d.audio_state==='ready'&&d.audio_file_id).length,{timeout:180000}).toBe(2);
-  await reopen210(n,f,'配音');const input=await voice(n);const before=await n.get(f.pid);await n.record('037-ready-before',before);
-  const original=await input.inputValue();const oldTarget=before.content.dubbing.filter((d:Json)=>d.translation_text===original&&d.audio_state==='ready');
-  if(oldTarget.length!==1) block210('本工程真实生成后无法唯一匹配第一句旧配音，未执行改稿生成');
-  const watch=taskWatch(n);
-  try {await input.fill('欢迎回到 CinLink，这是第三十七条测试。'); await input.blur(); await n.choose('字幕'); await voice(n);
-    const pending=await n.get(f.pid); expect(pending.content.dubbing.map((d:Json)=>d.audio_file_id)).toEqual(before.content.dubbing.map((d:Json)=>d.audio_file_id)); expect(watch.submitted).toEqual([]);
-    await n.shot('037-pending-old-audio');
-    const controls=n.page.locator('.ed-voice-panel').getByRole('button',{name:/重新生成|生成配音|Regenerate|Generate voice/});
-    n.checks.push({stage:'pending',oldAudioPreserved:true,buttons:await n.page.locator('.ed-voice-panel button').evaluateAll(es=>es.map(e=>({label:e.getAttribute('aria-label'),title:e.getAttribute('title'),text:e.textContent}))),tasks:structuredClone(watch.submitted)});
-    if(await controls.count()!==1 || !await controls.isEnabled()) block210('改稿后旧音频保留且未自动生成；当前没有唯一可用的明确重新生成入口，生成成功替换分支未执行');
-    await controls.click();
-    await expect.poll(async()=>{const p=await n.get(f.pid);return p.content.dubbing.some((d:Json)=>d.audio_state==='ready'&&d.audio_file_id&&!before.content.dubbing.some((x:Json)=>x.audio_file_id===d.audio_file_id));},{timeout:180000}).toBe(true);
-    const after=await n.get(f.pid);await n.record('037-after-regenerate',after);await n.shot('037-after-regenerate');
-    n.checks.push({stage:'regenerated',dubbing:after.content.dubbing,tasks:structuredClone(watch.submitted)});
-    expect(after.content.dubbing).toHaveLength(before.content.dubbing.length);
-    expect(after.content.tracks.filter((t:Json)=>t.type==='audio').flatMap((t:Json)=>t.clips).some((c:Json)=>c.file_id===oldTarget[0].audio_file_id),'成功后须替换目标旧声，不保留同位置叠音').toBe(false);
-    const untouched=before.content.dubbing.filter((d:Json)=>d!==oldTarget[0]);
-    for(const d of untouched) expect(after.content.dubbing.some((x:Json)=>x.audio_file_id===d.audio_file_id)).toBe(true);
-    expect(tracks(after).filter((t:Json)=>t.type==='subtitle')).toEqual(tracks(before).filter((t:Json)=>t.type==='subtitle'));
-  } finally {watch.stop();}
-}));
+test('ERYE210-037 配音改稿待生成及明确生成替换 @ERYE-210',async({nav210:n})=>guarded210(async()=>{test.setTimeout(1200000);await native037(n);}));
 
-test('ERYE210-038 字幕稿与配音稿分别保存无默认同步 @ERYE-210',async({nav210:n})=>guarded210(async()=>{
-  const f=await nativeVoice(n,'038'); const vin=await voice(n); const c2=n.page.getByRole('textbox',{name:'第 2 句配音文案',exact:true}); const oldC2=await c2.inputValue();
-  const watch=taskWatch(n);
+test('ERYE210-038 字幕稿与配音稿分别保存无默认同步 @ERYE-210',async({nav210:n})=>guarded210(async()=>{test.setTimeout(1200000);
+  if(process.env.CINLINK_ERYE210_038_VERIFY_DIR)return verify038OriginalSavedResult(n,process.env.CINLINK_ERYE210_038_VERIFY_DIR);
+  const prepared=await voicePreparation(n,'038');await markNativeTargetStarted210(n,prepared);if(process.env.CINLINK_ERYE210_NATIVE_CLIENT_MODULE)return native038(n,prepared);const f=prepared.f; const vin=await voice(n); const c2=n.page.getByRole('textbox',{name:'第 2 句配音文案',exact:true}); const oldC2=await c2.inputValue();
+  const before=await n.get(f.pid);const watch=taskWatch(n);
   try {const input=await sourceCaption(n,f); await input.fill('字幕独立稿038');
     n.checks.push({stage:'typed-caption',value:await input.inputValue(),target:await input.evaluate(e=>({file:e.getAttribute('data-file-id'),block:e.getAttribute('data-block-id')}))});await n.shot('038-caption-typed');
     await input.press('Enter');
@@ -247,7 +214,7 @@ test('ERYE210-038 字幕稿与配音稿分别保存无默认同步 @ERYE-210',as
     await expect.poll(async()=>(await n.get(f.pid)).revision).toBeGreaterThan(rev);
     await n.record('038-both-saved',await n.get(f.pid));
     await n.choose('字幕'); await expect(n.page.locator('.ed-inspector')).toContainText('字幕独立稿038');
-    await voice(n); await expect(vin).toHaveValue('配音独立稿038'); await expect(c2).toHaveValue(oldC2); expect(watch.submitted).toEqual([]);
+    await voice(n); await expect(vin).toHaveValue('配音独立稿038'); await expect(c2).toHaveValue(oldC2);expect(audioPlaybackFacts210(await n.get(f.pid))).toEqual(audioPlaybackFacts210(before)); expect(watch.submitted).toEqual([]);
     const sync=n.page.locator('.ed-inspector').getByRole('button',{name:/同步/}); n.checks.push({stage:'independent-scripts',syncEntries:await sync.allTextContents(),oldC2,tasks:structuredClone(watch.submitted)});
     if(await sync.count()) block210('独立保存已验证；存在同步相关入口但方向/范围尚未确认，未任意点击');
     await reopen210(n,f,'配音'); await expect(vin).toHaveValue('配音独立稿038');
@@ -257,7 +224,9 @@ test('ERYE210-038 字幕稿与配音稿分别保存无默认同步 @ERYE-210',as
 
 async function independent(n:Navigation210,id:string) {
   const s=structuredClone(await seed210(n,'VOICE'));
-  const audio=s.content.tracks.filter((t:Json)=>t.type==='audio'&&t.role==='dubbing').flatMap((t:Json)=>t.clips).find((c:Json)=>c.file_id==='file_cloud_b42mih23tjwh7thdqiyjjhohca');
+  const pid=process.env.CINLINK_ERYE210_INDEPENDENT_AUDIO_PROJECT_ID;const fid=process.env.CINLINK_ERYE210_INDEPENDENT_AUDIO_FILE_ID;
+  const source=pid?await n.get(pid):s;
+  const audio=source.content.tracks.filter((t:Json)=>t.type==='audio').flatMap((t:Json)=>t.clips).find((c:Json)=>c.file_id===(fid||'file_cloud_b42mih23tjwh7thdqiyjjhohca'));
   if(!audio) block210('缺少已核验真实WAV A1素材，未创建假音轨');
   const clip={...structuredClone(audio),clip_id:randomUUID(),timeline_start_sec:14,volume:1}; delete clip.speech_source;
   const track={track_id:randomUUID(),type:'audio',role:'background',muted:false,offset_sec:0,linked_video_track_id:null,clips:[clip]};s.content.tracks.push(track);
@@ -284,7 +253,7 @@ test('ERYE210-039 独立BGM音量静音偏移不改视频字幕 @ERYE-210',async
   if(!await volume.isVisible()) block210('BGM已定位，当前没有实际可见的音量入口，未用接口代替目标混音操作');
   await volume.focus();for(let i=0;i<10;i++) await volume.press('ArrowDown');
   await expect(volume).toHaveAttribute('aria-valuenow','50');
-  const mute=n.page.getByRole('button',{name:/^背景音乐\s*静音$/});if(await mute.count()!==1) block210('音量已改50%，静音入口不能唯一定位');await mute.click();
+  const mute=n.page.locator(`.ed-track-row[data-track-id="${track.track_id}"]`).getByRole('button',{name:/^背景音乐\s*静音$/});if(await mute.count()!==1) block210('音量已改50%，静音入口不能唯一定位');await mute.click();
   await expect.poll(async()=>(await n.get(f.pid)).content.tracks.find((t:Json)=>t.track_id===track.track_id).muted).toBe(true);
   await expect.poll(async()=>(await n.get(f.pid)).content.tracks.find((t:Json)=>t.track_id===track.track_id).clips[0].volume).toBe(.5);
   const afterVolume=await n.get(f.pid);const other=(p:Json)=>tracks(p).filter((t:Json)=>!t.clips.some((c:Json)=>c.clip_id===clip.clip_id));expect(other(afterVolume)).toEqual(other(before));await n.shot('039-volume-mute');await n.record('039-before-offset',afterVolume);
@@ -328,12 +297,13 @@ test('ERYE210-042 清理搜索及阈值只改变候选不应用 @ERYE-210',async
 }));
 
 test('ERYE210-043 每条字幕字符数保存重开与一次撤销 @ERYE-210',async({nav210:n})=>guarded210(async()=>{
+  if (process.env.CINLINK_ERYE210_043_VERIFY_DIR) return verify043OriginalLayout(n, process.env.CINLINK_ERYE210_043_VERIFY_DIR);
   const f=await fixture210(n,'043');await n.choose('字幕');const before=await n.get(f.pid);const slider=n.page.getByRole('slider',{name:'每条字幕字符数',exact:true});const old=await slider.inputValue();
   expect(Number(await slider.getAttribute('min'))).toBeLessThanOrEqual(30);expect(Number(await slider.getAttribute('max'))).toBeGreaterThanOrEqual(30);const sb=await slider.boundingBox();if(!sb) block210('字符数滑杆不可见');const sx=sb.x+8+(sb.width-16)*(30-6)/(100-6);await n.page.mouse.click(sx,sb.y+sb.height/2);
   const changed=await slider.inputValue();expect(Number(changed)).toBeGreaterThanOrEqual(20);expect(Number(changed)).toBeLessThanOrEqual(40);expect(changed).not.toBe(old);
   await n.choose('水印');await n.choose('字幕');await expect(slider).toHaveValue(changed);await n.shot('043-changed-chars');
   const after=await n.get(f.pid);expect(after.content.dubbing).toEqual(before.content.dubbing);
-  const files=(p:Json)=>p.content.tracks.flatMap((t:Json)=>t.clips).map((c:Json)=>[c.file_id,c.source_in_sec,c.source_out_sec,c.timeline_start_sec,c.bindings?.map((b:Json)=>[b.block_id,b.original_start_sec,b.original_end_sec]),c.diff]);expect(files(after)).toEqual(files(before));
+  expect(captionSourceFacts210(after)).toEqual(captionSourceFacts210(before));
   await n.page.getByRole('button',{name:'收起编辑区',exact:true}).click();await n.open(f.name);await n.choose('字幕');await expect(slider).toHaveValue(changed);await expect(n.page.locator('.ed-inspector')).toContainText('Efforts to sabotage');
   const undo=n.page.getByRole('button',{name:'撤销',exact:true});await expect(undo).toBeEnabled();
   await undo.click();await expect(slider).toHaveValue(old);n.checks.push({stage:'restored',old,changed:Number(changed),wordsAndTimingUnchanged:true});
@@ -342,8 +312,12 @@ test('ERYE210-043 每条字幕字符数保存重开与一次撤销 @ERYE-210',as
 }));
 
 test('ERYE210-044 图片水印替换移除不串文字及源素材 @ERYE-210',async({nav210:n})=>guarded210(async()=>{
-  const f=await fixture210(n,'044','WATERMARK');await n.choose('水印');await n.sub('文字水印');const before=await n.get(f.pid);const text=await n.page.locator('.ed-watermark-panel textarea').inputValue();await n.sub('图片水印');
-  const panel=n.page.locator('.ed-watermark-panel');await n.shot('044-image-before');const chooserPromise=n.page.waitForEvent('filechooser');await panel.getByRole('button',{name:'替换',exact:true}).click();const chooser=await chooserPromise;await chooser.setFiles(path.resolve('assets/cinlink-smoke-watermark.png'));
+  const resume044=process.env.CINLINK_ERYE210_044_VERIFY_DIR;
+  const f=resume044?JSON.parse(await readFile(path.join(resume044,'044-location.json'),'utf8')):await fixture210(n,'044','WATERMARK');
+  if(resume044){n.prepared['044']=f;await n.enterConversation(f.cid);await n.open(f.name);n.checks.push({stage:'044-original-preparation-continuation',sourceBatch:path.basename(path.dirname(resume044)),previousReplacementInputWasSameImage:true,newProjectCreated:false});}
+  await n.choose('水印');await n.sub('文字水印');const before=await n.get(f.pid);const text=await n.page.locator('.ed-watermark-panel textarea').inputValue();await n.sub('图片水印');
+  const replacement=process.env.CINLINK_ERYE210_REPLACEMENT_IMAGE||path.resolve('assets/cinlink-smoke-watermark-alt.png');
+  const panel=n.page.locator('.ed-watermark-panel');await n.shot('044-image-before');const chooserPromise=n.page.waitForEvent('filechooser');await panel.getByRole('button',{name:'替换',exact:true}).click();const chooser=await chooserPromise;await chooser.setFiles(replacement);
   await expect.poll(async()=>(await n.get(f.pid)).content.watermarks.image?.file_id,{timeout:45000}).not.toBe(before.content.watermarks.image.file_id);
   const replaced=await n.get(f.pid);await n.shot('044-replaced');expect(replaced.content.watermarks.text).toEqual(before.content.watermarks.text);expect(tracks(replaced)).toEqual(tracks(before));
   await panel.getByRole('button',{name:'移除图片水印',exact:true}).click();await expect.poll(async()=>(await n.get(f.pid)).content.watermarks.image).toBeNull();

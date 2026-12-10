@@ -3,7 +3,21 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import os from 'node:os';
-import {workflowContext,cardDefinitions}from'./workflow-cards.mjs';
+import {
+ workflowContext, cardDefinitions, hasEmbeddedVideoAudio, hasSeparateNativeAudio,
+} from './workflow-cards.mjs';
+
+test('caption workflows keep original audio in the video track while dubbing uses five rows', () => {
+ assert.deepEqual(['069', '070', '071', '072'].map(id => cardDefinitions[id].expectedRows), [2, 2, 5, 5]);
+ const subtitle = {classes: 'ed-track-row ed-track-subtitle', clips: [{}], controls: []};
+ const video = {classes: 'ed-track-row ed-track-video has-embedded-audio', clips: [{}], controls: []};
+ const silentVideo = {...video, classes: 'ed-track-row ed-track-video'};
+ const audio = {...subtitle, classes: 'ed-track-row ed-track-audio'};
+ assert.equal(hasEmbeddedVideoAudio([subtitle, video]), true);
+ assert.equal(hasSeparateNativeAudio([subtitle, video]), false);
+ assert.equal(hasEmbeddedVideoAudio([subtitle, silentVideo, audio]), false);
+ assert.equal(hasSeparateNativeAudio([subtitle, silentVideo, audio]), true);
+});
 async function fixture(cases,overrides={}){
  const outDir=await fs.mkdtemp(path.join(os.tmpdir(),'cinlink-card-safety-'));
  await fs.writeFile(path.join(outDir,'media.json'),JSON.stringify({F20:{name:'F20.mp4',path:'F20.mp4',sha256:'A'},F60:{name:'F60.mp4',path:'F60.mp4',sha256:'B'}}));

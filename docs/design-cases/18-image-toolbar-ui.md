@@ -30,7 +30,7 @@
 | IMG-TB-UI-001 | P0 | 进入画笔、空草稿与退出 | §3.2；ERYE237-014/015 | Passed（共享会话补跑） |
 | IMG-TB-UI-002 | P0 | 连续笔迹及纯绘制合成 | §3.2/A02；ERYE237-016/029 | 2026-11-12 R2尺寸保持Failed（1254²→1264²；连续线未覆盖；[最新专项](../defects/FWXC-369-retest-prod-20261112-r2.md)；[FWXC-369](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=e6d492be908d55a9d0b86124e6)） |
 | IMG-TB-UI-003 | P1 | 笔宽、颜色默认值与旧笔迹隔离 | §3.2；ERYE237-011/023 | Passed（UI业务范围） |
-| IMG-TB-UI-004 | P0 | 六类形状创建与保存 | §3.2/D05；ERYE237-020 | Passed（6/6保存重开可选） |
+| IMG-TB-UI-004 | P0 | 六类形状创建与保存 | §3.2/D05 | Passed（6/6保存重开可选） |
 | IMG-TB-UI-005 | P0 | 中文混排文字编辑与合成 | §3.2；ERYE237-018 | 2026-11-12 R2合成Failed（文字准确，1254²→1264²且位置移动；[最新专项](../defects/FWXC-369-retest-prod-20261112-r2.md)）；[FWXC-369](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=e6d492be908d55a9d0b86124e6)；2026-11-17 Chrome预发[FWXC463最新](../defects/FWXC-463-retest-20261116-2200-monitor.md)原36px字号前置Blocked、实际字号/多文字位置变体Failed、独立单蓝字本地入口合成Passed；不覆盖原完整48蓝→36流程或FWXC369尺寸问题，固定脚本PLAN |
 | IMG-TB-UI-006 | P0 | 选择、移动、调整边界、删除 | §3.2/A03；ERYE237-017 | Passed（选择/移动/边界/删除） |
 | IMG-TB-UI-007 | P1 | 色板、RGB与吸管 | §3.2；ERYE237-021/022 | Passed（色板/RGB/吸管/隔离） |

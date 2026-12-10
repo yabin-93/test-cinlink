@@ -1,3 +1,7 @@
+<a id="lf-testhub-plan-to-plan-20261204"></a>
+
+2026-12-04，按「用例批量回归」源计划的执行状态同步到「重构-2:112-1」的本地素材查找测试用例目录。LF-01～62 全部更新并逐条回读一致，50 已通过、9 未通过、3 暂缓。 [源计划](https://devops.aliyun.com/testhub/plan/da591274a8987f63baa23a9100/case#selectedTreeIdentifier=6c55dbaab748aefe6d1a26f8bc) · [目标计划](https://devops.aliyun.com/testhub/plan/6ff4a9994fb67dedd3477f4f2c/case#selectedTreeIdentifier=6c55dbaab748aefe6d1a26f8bc) · [回读记录](../../../reports/yunxiao/LF-TESTHUB-PLAN-TO-PLAN-20261204-174040/verified.json)
+
 <!-- FWXC-756-20261127-PROD -->
 2026-11-27，FWXC-756（LF-61）生产原验收未通过。已分析批次刷新后保持 1/1，完整文件名返回可播且字节一致的 39 分钟原片，但页面报告项目归属不一致。云效「❌AI未通过」已回读，PLAN。 [回归报告](../../defects/FWXC-756-production-retest-20261127.md)
 <!-- /FWXC-756-20261127-PROD -->

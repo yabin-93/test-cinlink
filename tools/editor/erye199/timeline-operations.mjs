@@ -1,7 +1,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import assert from 'node:assert/strict';
-import {workflowContext,cardDefinitions} from './workflow-cards.mjs';
+import {workflowContext,cardDefinitions,hasEmbeddedVideoAudio,hasSeparateNativeAudio} from './workflow-cards.mjs';
 const profiles={S0:cardDefinitions['069'],S1:cardDefinitions['070'],T1:cardDefinitions['071'],T2:cardDefinitions['072'],E:cardDefinitions['073'],C:cardDefinitions['074'],H:cardDefinitions['075'],G:{card:'AI 生视频',prompt:'固定镜头拍摄一只红色杯子放在木桌上，背景为浅灰色墙面。',media:null}};
 export const timelinePlan=Object.freeze([
  {key:'081-T1',caseId:'081',profile:'T1',operation:'music-identity'},
@@ -10,7 +10,27 @@ export const timelinePlan=Object.freeze([
  ...['083','084','085'].flatMap(caseId=>Object.keys(profiles).flatMap(profile=>(caseId==='085'?['trim-head','trim-tail']:[caseId==='083'?'split':'move']).map(operation=>({key:caseId+'-'+profile+'-'+operation,caseId,profile,operation})))),
 ]);
 const done=s=>['done','failed','cancelled','canceled','terminated'].includes(s);
-export function businessTracks(document){const tracks=structuredClone(document.content.tracks);for(const t of tracks)for(const c of t.clips||[])delete c.speech_source;return tracks;}
+export function highlightReviewTimes(text) {
+ const ranges = text.matchAll(/\((\d{2}:\d{2}(?:\.\d{1,3})?)\s*[–-]\s*(\d{2}:\d{2}(?:\.\d{1,3})?)\)/g);
+ return Array.from(ranges).flatMap(([, start, end]) => [start, end].map(value => {
+  const [minutes, seconds] = value.split(':').map(Number);
+  return minutes * 60 + seconds;
+ }));
+}
+export function businessTracks(document) {
+ const tracks = structuredClone(document.content.tracks);
+ const separateSources = new Set(tracks.filter(track=>track.type==='audio'&&track.role==='source').flatMap(track=>(track.clips??[]).map(clip=>clip.file_id)));
+ for (const track of tracks) {
+  // Original speech remains independent when the editor clears its previous video link.
+  if (track.type === 'audio' && track.role === 'source') delete track.linked_video_track_id;
+  for (const clip of track.clips || []) {
+   delete clip.speech_source;
+   // A separate source track already supplies the sound for this muted video.
+   if(track.type==='video'&&track.muted&&clip.source_audio===false&&separateSources.has(clip.file_id))delete clip.source_audio;
+  }
+ }
+ return tracks;
+}
 export function unchangedTracks(before,after,excluded=[]){const actual=businessTracks(after);return businessTracks(before).filter(t=>!excluded.includes(t.track_id)).every(t=>JSON.stringify(t)===JSON.stringify(actual.find(x=>x.track_id===t.track_id)));}
 function changedTrackRanges(before,after,excluded=[]){const actual=businessTracks(after);return businessTracks(before).filter(t=>!excluded.includes(t.track_id)).filter(t=>JSON.stringify(t)!==JSON.stringify(actual.find(x=>x.track_id===t.track_id))).map(t=>({trackId:t.track_id,type:t.type,role:t.role,before:t.clips.map(c=>({start:c.timeline_start_sec,in:c.source_in_sec,out:c.source_out_sec})),after:actual.find(x=>x.track_id===t.track_id)?.clips.map(c=>({start:c.timeline_start_sec,in:c.source_in_sec,out:c.source_out_sec}))}));}
 export async function timelineContext(page,config){
@@ -67,7 +87,22 @@ export async function timelineContext(page,config){
    assert.ok(await page.evaluate(name=>Boolean(document.querySelector('button[aria-label="移除 '+name+'"]')),e.source.name));await shot(key,'before-submit');e.submittedAt=new Date().toISOString();await save();await page.click('button[aria-label="发送"]',{label:'同会话提交第二轮完整提示词'});return{key,conversationId:e.conversationId};
   },
   async inspect(key){
-   const e=state.cases[key];assert.equal(e.runStatus,'done');await current(key);const selector='[data-agent-run-id="'+e.runId+'"] button[aria-label="进入编辑器"]';await page.waitForSelector(selector,{state:'attached',timeout:30000});
+   const e=state.cases[key];assert.equal(e.runStatus,'done');await current(key);
+   let selector='[data-agent-run-id="'+e.runId+'"] button[aria-label="进入编辑器"]';
+   const entries=await page.evaluate(runEntry=>({
+    run: Boolean(document.querySelector(runEntry)),
+    results: document.querySelectorAll('button[aria-label="进入编辑器"]').length,
+    header: Boolean(document.querySelector('button[aria-label="视频编辑器"]')),
+   }),selector);
+   const outputProjectIds=[...new Set((e.resultFiles||[]).map(file=>file.project_id).filter(Boolean))];
+   if(!entries.run&&!entries.results&&entries.header&&outputProjectIds.length===1&&!key.startsWith('082-')){
+    const saved=await api('/cloud-tool-api/v1/editor/projects?conversation_id='+e.conversationId+'&limit=100');
+    if(saved.items?.length===1&&saved.items[0].project_id===outputProjectIds[0]&&(!e.editorId||e.editorId===outputProjectIds[0])){
+     selector='button[aria-label="视频编辑器"]';
+     await write(key,'editor-header-entry',{runId:e.runId,conversationId:e.conversationId,projectId:outputProjectIds[0]});
+    }
+   }
+   await page.waitForSelector(selector,{state:'attached',timeout:30000});
    if(!e.editorId&&await page.evaluate(()=>Boolean(document.querySelector('button[aria-label="收起编辑区"]')))){await page.click('button[aria-label="收起编辑区"]',{label:'离开审核面板打开最终产物工程'});await page.waitForSelector('[aria-label="编辑区"]',{state:'hidden',timeout:10000});}
    if(!await page.evaluate(()=>Boolean(document.querySelector('[aria-label="编辑区"]'))))await page.click(selector,{label:'进入本次原生结果工程'});
    try{await page.waitForFunction(()=>document.querySelectorAll('.ed-track-row').length>0,undefined,{timeout:10000});}
@@ -76,14 +111,21 @@ export async function timelineContext(page,config){
     if(stateNow.editor||!stateNow.button||stateNow.busy==='true')throw error;
     await page.click(selector,{label:'按当前收起状态重新打开本轮工程'});await page.waitForFunction(()=>document.querySelectorAll('.ed-track-row').length>0,undefined,{timeout:20000});
    }
-   if(!e.editorId){const ids=[...new Set((e.resultFiles||[]).map(f=>f.project_id).filter(Boolean))];if(ids.length===1)e.editorId=ids[0];else{const list=await api('/cloud-tool-api/v1/editor/projects?conversation_id='+e.conversationId+'&limit=100');assert.equal(list.items.length,1);e.editorId=list.items[0].project_id;}await save();}
+   if(!e.editorId){if(outputProjectIds.length===1)e.editorId=outputProjectIds[0];else{const list=await api('/cloud-tool-api/v1/editor/projects?conversation_id='+e.conversationId+'&limit=100');assert.equal(list.items.length,1);e.editorId=list.items[0].project_id;}await save();}
    const doc=await project(key);await write(key,'native-project',doc);await expanded();const view=await base.inspect(key);return{view,doc};
   },
   async baseline(key){
+   await page.cdp('Page.bringToFront',{});
    const e=state.cases[key],{view,doc}=await this.inspect(key);e.baseline=doc;e.initialShape=view.rows.map(r=>({name:r.name,clips:r.clips.map(c=>c.label)}));e.videoTrackId=doc.content.tracks.find(t=>t.type==='video'&&t.clips.length)?.track_id;assert.ok(e.videoTrackId,'原生交付没有可编辑视频');
-   if(e.definition.expectedRows)check(key,'原生轨道组合',view.rows.length===e.definition.expectedRows,view.rows.map(x=>x.name));
+   const profile=e.profile||definition(key).profile,{expectedRows,card}=profiles[profile];
+   const names=view.rows.map(row=>row.name);
+   if(expectedRows)check(key,'原生轨道组合',view.rows.length===expectedRows,names);
+   if(card!=='翻译配音'){
+    check(key,'未自动分离音频轨',!hasSeparateNativeAudio(view.rows),names);
+    if(profile!=='G')check(key,'有声视频保留内嵌原声',hasEmbeddedVideoAudio(view.rows),names);
+   }
    const video=doc.content.tracks.find(t=>t.track_id===e.videoTrackId);e.nativeBgmTrackId=doc.content.tracks.find(t=>t.type==='audio'&&t.role==='background')?.track_id||null;
-   const profile=e.profile||definition(key).profile,input=e.uploadedFiles?.find(f=>f.name===e.source.name),resultVideo=e.resultFiles?.find(f=>f.kind==='video');
+   const input=e.uploadedFiles?.find(f=>f.name===e.source.name),resultVideo=e.resultFiles?.find(f=>f.kind==='video');
    const expectedSource=profile==='G'?resultVideo?.file_id:input?.file_id;
    check(key,'编辑对象为本例原片或明确生成结果',!!expectedSource&&video.clips.every(c=>c.file_id===expectedSource),{expectedSource,actual:video.clips.map(c=>c.file_id)});
    if(profile==='E')check(key,'画质增强编辑页显示原片单轨并保留内嵌原声',view.rows.length===1&&view.rows[0].classes.includes('ed-track-video')&&view.rows[0].classes.includes('has-embedded-audio'),view.rows.map(r=>r.classes));
@@ -100,8 +142,20 @@ export async function timelineContext(page,config){
    assert.ok(['D','B'].includes(kind));const e=state.cases[key];assert.ok(e.runStatus==='done'&&e.baseline);e.audio??={};assert.ok(!e.audio[kind],'不能重复导入同一操作');await current(key);const before=await project(key);
    const panel='[aria-label="编辑器功能"] button[data-tab="media"]';if(!await page.evaluate(s=>document.querySelector(s)?.getAttribute('aria-expanded')==='true',panel))await page.click(panel,{label:'打开媒体导入独立声音'});
    e.audio[kind]={importIntent:new Date().toISOString(),name:media[kind].name};await save();const pending=page.waitForFileChooser({timeout:10000});await page.click('button[aria-label="导入素材"]',{label:'登记本例独立声音素材'});await(await pending).setFiles(media[kind].path);
-   if(await page.evaluate(()=>Boolean(document.querySelector('input[aria-label="搜索素材"]')))){await page.fill('input[aria-label="搜索素材"]',media[kind].name);await page.click('button[aria-label="搜索"]',{label:'搜索本例刚登记的独立声音'});}
-   await page.waitForSelector('.ed-media-card[title="'+media[kind].name+'"]',{state:'visible',timeout:60000});const after=await project(key);await write(key,kind+'-registration-before',before);await write(key,kind+'-registration-after',after);check(key,kind+'登记不改变时间轴',JSON.stringify(businessTracks(before))===JSON.stringify(businessTracks(after)),after.content.tracks.length);e.audio[kind].registered=true;await save();await shot(key,kind+'-registered');return{key,kind,registered:true};
+   const card='.ed-media-card[title="'+media[kind].name+'"]';
+   if(await page.evaluate(()=>Boolean(document.querySelector('input[aria-label="搜索素材"]')))){
+    await page.fill('input[aria-label="搜索素材"]',media[kind].name);
+    if(!await page.evaluate(selector=>Boolean(document.querySelector(selector)?.getClientRects().length),card)){
+     const search='button[aria-label="搜索"]';
+     try{
+      await page.click(search,{label:'搜索本例刚登记的独立声音'});
+     }catch(error){
+      if(!await page.evaluate(selector=>Boolean(document.querySelector(selector)),search))throw error;
+      await page.press(search,'Enter');
+     }
+    }
+   }
+   await page.waitForSelector(card,{state:'visible',timeout:60000});const after=await project(key);await write(key,kind+'-registration-before',before);await write(key,kind+'-registration-after',after);check(key,kind+'登记不改变时间轴',JSON.stringify(businessTracks(before))===JSON.stringify(businessTracks(after)),after.content.tracks.length);e.audio[kind].registered=true;await save();await shot(key,kind+'-registered');return{key,kind,registered:true};
   },
   async placeAudio(key,kind){
    const e=state.cases[key],a=e.audio?.[kind];assert.ok(a?.registered&&!a.placementIntent,'已有放入意图或尚未登记');await current(key);const before=await project(key),ids=new Set(before.content.tracks.map(t=>t.track_id)),at=kind==='D'?6:2;
@@ -128,7 +182,7 @@ export async function timelineContext(page,config){
    return after;
   },
   async persist(key,expected,tag){
-   const e=state.cases[key];await page.reload();await page.waitForSelector('[data-agent-run-id="'+e.runId+'"] button[aria-label="进入编辑器"]',{state:'visible',timeout:30000});await this.inspect(key);const after=await project(key);check(key,tag,JSON.stringify(businessTracks(after))===JSON.stringify(businessTracks(expected)),null);await this.verifyUIRanges(key,expected);await shot(key,tag);return after;
+   await page.reload();await page.waitForSelector('[contenteditable="true"]',{state:'visible',timeout:30000});await this.inspect(key);const after=await project(key);check(key,tag,JSON.stringify(businessTracks(after))===JSON.stringify(businessTracks(expected)),null);await this.verifyUIRanges(key,expected);await shot(key,tag);return after;
   },
   async verifyUIRanges(key,expected){
    const e=state.cases[key],end=Math.max(...expected.content.tracks.filter(t=>['video','audio'].includes(t.type)).flatMap(t=>t.clips.map(c=>c.timeline_start_sec+(c.source_out_sec-c.source_in_sec)/(c.playback_rate||1))));
@@ -207,7 +261,15 @@ export async function timelineContext(page,config){
    e.status=e.failures.length?'Failed':'Passed';e.stage='Executed';await save();await shot(key,e.failures.length?'failure-after-reopen':'verified');return{key,status:e.status,failures:e.failures};
   },
   async playWindow(key,start,end){
-   await base.seek(key,start);await page.click('button[aria-label="预览播放"]',{label:'连续播放跨越分割点前后各一秒'});await page.waitForFunction(t=>Number(document.querySelector('input[aria-label="预览播放进度"]')?.value)>=t,end,{timeout:30000});
+   await page.cdp('Page.bringToFront',{});
+   await base.seek(key,start);await page.click('button[aria-label="预览播放"]',{label:'连续播放核对目标时间区间'});
+   const deadline=Date.now()+30000;
+   let playhead=start;
+   while(playhead<end&&Date.now()<deadline){
+    playhead=await page.evaluate(()=>Number(document.querySelector('input[aria-label="预览播放进度"]')?.value||0));
+    if(playhead<end)await new Promise(resolve=>setTimeout(resolve,180));
+   }
+   assert.ok(playhead>=end,'预览未推进到指定时间，实际停止于 '+playhead);
    if(state.cases[key].operation==='trim-tail'){
     await page.waitForFunction(()=>Boolean(document.querySelector('button[aria-label="预览播放"]')),undefined,{timeout:30000});
    }else if(await page.evaluate(()=>Boolean(document.querySelector('button[aria-label="预览暂停"]')))){
@@ -250,8 +312,8 @@ export async function timelineContext(page,config){
   async review(key){
    const e=state.cases[key],spec=definition(key);assert.ok(['C','H'].includes(spec.profile)&&e.runStatus==='waiting_for_confirmation'&&!e.reviewConfirmedAt);await current(key);const snapshot=await page.snapshot({scope:'full_page'});await shot(key,'review-before-confirmation');
    if(spec.profile==='H'){
-    await page.waitForFunction(()=>{const t=document.querySelector('[aria-label="确认方案"]')?.innerText;return t&&/\d{2}:\d{2}\.\d{3}/.test(t)},undefined,{timeout:30000});
-    const text=await page.evaluate(()=>document.querySelector('[aria-label="确认方案"]')?.innerText||'');const times=[...text.matchAll(/(\d{2}):(\d{2})\.(\d{3})/g)].map(x=>60*Number(x[1])+Number(x[2])+Number(x[3])/1000);assert.ok(times.length>=2&&times.length%2===0,'没有可核验高光区间');let duration=0;for(let i=0;i<times.length;i+=2){assert.ok(times[i]>=0&&times[i+1]<=60&&times[i+1]>times[i]);duration+=times[i+1]-times[i];}await write(key,'review-selection',{text,times,duration});
+    await page.waitForFunction(()=>{const t=document.querySelector('[aria-label="确认方案"]')?.innerText;return t&&/\(\d{2}:\d{2}/.test(t)},undefined,{timeout:30000});
+    const text=await page.evaluate(()=>document.querySelector('[aria-label="确认方案"]')?.innerText||'');const times=highlightReviewTimes(text);assert.ok(times.length>=2&&times.length%2===0,'没有可核验高光区间');let duration=0;for(let i=0;i<times.length;i+=2){assert.ok(times[i]>=0&&times[i+1]<=60&&times[i+1]>times[i]);duration+=times[i+1]-times[i];}await write(key,'review-selection',{text,times,duration});
     if(Math.abs(duration-30)>1/30){
      const list=await api('/cloud-tool-api/v1/editor/projects?conversation_id='+e.conversationId+'&limit=100');assert.equal(list.items.length,1,'审核工程不唯一，不能调整');const pid=list.items[0].project_id,read=()=>api('/cloud-tool-api/v1/editor/projects/'+pid),before=await read(),track=before.content.tracks.find(t=>t.type==='video');assert.ok(track);let index=0;for(let i=1;i<track.clips.length;i++)if(track.clips[i].timeline_start_sec>track.clips[index].timeline_start_sec)index=i;const clip=track.clips[index],rate=clip.playback_rate||1,d=(clip.source_out_sec-clip.source_in_sec)/rate,end=clip.timeline_start_sec+d,delta=30-end;assert.ok(!e.reviewAdjustmentIntent,'已有审核调整意图，先观察现状不能重复拖动');assert.ok(clip.source_out_sec+delta*rate<=60&&clip.source_out_sec+delta*rate>clip.source_in_sec+1,'原片余量不足以安全调整至30秒');
      await base.seek(key,end-.5);await expanded();const reviewClip=await clipSelector(track.track_id,clip),geometry=await page.evaluate(sel=>{const clip=document.querySelector(sel),r=clip.getBoundingClientRect(),h=clip.querySelector('.ed-trim-handle.is-end').getBoundingClientRect();return{width:r.width,x:h.x+h.width/2,y:h.y+h.height/2}},reviewClip);

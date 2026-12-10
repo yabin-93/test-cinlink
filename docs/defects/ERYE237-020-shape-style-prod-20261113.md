@@ -1,5 +1,7 @@
 # 【ERYE237-020】选中已有形状后改色只改变工具默认值，未应用于所选对象
 
+2026-11-30，用户确认当前版本暂不支持已选形状改色。FWXC-508 已关闭并回读确认，ERYE237-020 已从现行清单移除。以下为历史提交记录。 [用例退役归档](../cases/requirements/ERYE-237/retired-case-020-20261130.json)
+
 状态：已提交[FWXC-508](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=50ee9fa4d3b0829925f48efd27)（2026-11-13），🤔AI提缺陷，牛诗晴，重构10-29，生产环境。3张真实截图及1份审计JSON、正文/附件和业务字段均已回读核验。原生产ego-browser有头主UI分支Failed，固定自动化PLAN未接入。
 
 **现象**

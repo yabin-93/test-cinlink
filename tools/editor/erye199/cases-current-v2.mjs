@@ -2,7 +2,8 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { assert, Blocked, clips, range, json } from './core.mjs';
-import { baseline } from './fixtures.mjs';
+import { baseline, twoInstances } from './fixtures.mjs';
+import { verifyPreviewAudio } from './cases.mjs';
 import { transformFixture } from './cases-016-020.mjs';
 
 const videoSelector='.ed-timeline-clip[aria-label^="视频"]';
@@ -13,19 +14,14 @@ export function musicTrack(asset,{start=0,end=10,at=0,volume=1,role='background'
     clips:[{clip_id:uuid(),file_id:asset.fileId,timeline_start_sec:at,source_in_sec:start,source_out_sec:end,playback_rate:1,volume}]};
 }
 export function currentFixture(id,a){
-  let c=baseline(a);
+  if(id==='017') return twoInstances(a);
+  let c=baseline(a,{audio:id!=='011'});
   if(id==='011') c.tracks.push(musicTrack(a.music,{end:2,at:8,volume:.3}));
   if(id==='013'||id==='053'){
     const track=uuid();
     c.tracks.unshift({type:'subtitle',track_id:track,clips:[{track_id:track,clip_id:uuid(),file_id:a.fixed.fileId,
       role:'source',language:'en',content_sha256:a.fixed.sha256,visible:true,characters_per_cue:60,segmenter_version:'parent-layout-v2',diff:[],
       bindings:[[1,3],[6,8]].map(([s,e],i)=>({block_id:uuid(),source_ordinal:i+1,original_start_sec:s,original_end_sec:e,speaker_id:null}))}]});
-  }
-  if(id==='017'){
-    c=baseline(a,{duration:5});
-    for(const track of c.tracks){
-      const second=structuredClone(track.clips[0]);second.clip_id=uuid();second.timeline_start_sec=5;track.clips.push(second);
-    }
   }
   if(id==='020')c=transformFixture(a);
   if(id==='052'){
@@ -47,8 +43,9 @@ export async function prepareCurrent(ctx,id,a){
   const metaFile=path.join(ctx.config.outDir,id,'case-meta.json');
   if(await fs.stat(metaFile).catch(()=>null))throw new Blocked('本例准备已开始但尚无完成检查点；核对原现场，不重复新建');
   ctx.workspaceId=uuid();
-  await json(metaFile,{workspace_id:ctx.workspaceId,id:'ERYE199-'+id,definition_revision:2,started:new Date().toISOString()});
-  await ctx.api('/runtime-api/v1/projects/'+ctx.workspaceId,{project_id:ctx.workspaceId,display_name:'ERYE199-'+id+'-v2-'+ctx.config.batch},'PUT');
+  const revision = ['011','017'].includes(id) ? 3 : 2;
+  await json(metaFile,{workspace_id:ctx.workspaceId,id:'ERYE199-'+id,definition_revision:revision,started:new Date().toISOString()});
+  await ctx.api('/runtime-api/v1/projects/'+ctx.workspaceId,{project_id:ctx.workspaceId,display_name:'ERYE199-'+id+'-v'+revision+'-'+ctx.config.batch},'PUT');
   await ctx.prepare(currentFixture(id,a));
   await ctx.seek(id==='020'?5:2);
   if(id==='013'||id==='053')await ctx.page.waitForFunction(()=>document.querySelector('.ed-preview-canvas')?.textContent.includes('Fixed A'),undefined,{timeout:30000});
@@ -121,16 +118,39 @@ export async function importMediaUI(ctx,file){
 }
 export const cases={
   async '011'(ctx,a){
-    await prepareCurrent(ctx,'011',a);const before=await initial(ctx),v=before.content.tracks[0],s=before.content.tracks[1],m=before.content.tracks[2];
+    await prepareCurrent(ctx,'011',a);
+    const before=await initial(ctx),[video,music]=before.content.tracks;
+    if(before.content.tracks.length!==2||video?.type!=='video'||music?.clips[0]?.file_id!==a.music.fileId||music.linked_video_track_id){
+      throw new Blocked('前置需一条有内嵌原声的视频轨和一条独立配乐轨，请核对本批工程');
+    }
+    await ctx.page.waitForSelector('.ed-track-video button[aria-label="视频原声静音"]',{state:'visible'});
+    await ctx.seek(1);
+    await verifyPreviewAudio(ctx,440,'before-move-audio');
     await ctx.page.click(videoSelector);
-    await once(ctx,`在当前工程，将视频A（轨道${v.track_id}、片段${v.clips[0].clip_id}）和关联原声（轨道${s.track_id}、片段${s.clips[0].clip_id}）从0～10秒整体移到2～12秒，保留原文件、源0～10秒和1倍速。独立音乐M（轨道${m.track_id}、片段${m.clips[0].clip_id}）保持时间线8～10秒、源0～2秒、音量30%。保持同步锁状态，不增删片段。`);
-    const after=await ctx.read();await ctx.write('v2-after',after);
-    for(const track of [v,s]){const target=find(after,track.clips[0].clip_id);range(target,0,10,2);assert.equal(target.file_id,track.clips[0].file_id);assert.equal(target.playback_rate,1);}
-    assert.deepEqual(after.content.tracks.find(t=>t.track_id===m.track_id),m,'独立音乐随关联视频串移');
-    assert.equal(after.content.tracks.length,3);
-    await gap(ctx,1,'gap-at-1');await present(ctx,3,1,'source-at-3');await present(ctx,9,7,'source-at-9');await play(ctx,2.5,3.5,'linked-playback');
-    await reopened(ctx,after);await present(ctx,3,1,'reopened-source-at-3');
-    return 'A及已有关联原声从0～10移至2～12秒；M源0～2秒/时间线8～10秒/30%不变，空档与原片映射、实际播放和刷新正确。';
+    await once(ctx,'将当前工程选中的视频从0～10秒整体右移2秒，保留原素材、源0～10秒和1倍速。保留视频内嵌原声，独立配乐保持8～10秒、源0～2秒和30%音量。');
+
+    const after=await ctx.read();
+    await ctx.write('v2-after',after);
+    const moved=after.content.tracks.find(track=>track.track_id===video.track_id);
+    assert.equal(after.content.tracks.length,2,'移动后轨道由视频和独立配乐组成');
+    assert.equal(moved?.clips.length,1);
+    const target=moved.clips[0];
+    assert.equal(target.clip_id,video.clips[0].clip_id);
+    range(target,0,10,2);
+    assert.equal(target.file_id,video.clips[0].file_id);
+    assert.equal(target.playback_rate,1);
+    assert.equal(moved.muted,video.muted);
+    assert.notEqual(target.source_audio,false,'视频内嵌原声被禁用');
+    assert.deepEqual(after.content.tracks.find(track=>track.track_id===music.track_id),music,'独立配乐发生变化');
+
+    await gap(ctx,1,'gap-at-1');
+    await present(ctx,3,1,'source-at-3');
+    await verifyPreviewAudio(ctx,440,'moved-audio');
+    await present(ctx,9,7,'source-at-9');
+    await reopened(ctx,after);
+    await present(ctx,3,1,'reopened-source-at-3');
+    await verifyPreviewAudio(ctx,440,'reopened-moved-audio');
+    return '视频及内嵌原声移至2～12秒，独立配乐仍为8～10秒、30%音量，原片映射及重开结果一致。';
   },
   async '013'(ctx,a){
     await prepareCurrent(ctx,'013',a);const before=await initial(ctx),v=before.content.tracks.find(t=>t.type==='video'),s=before.content.tracks.find(t=>t.type==='audio'),captions=before.content.tracks.find(t=>t.type==='subtitle');
@@ -150,19 +170,42 @@ export const cases={
     return '视频/关联原声0.5倍速20秒，Fixed A1～3秒和Fixed B6～8秒未拉伸；2/7秒字幕及源画面正确、4/14秒空字幕，刷新保持。';
   },
   async '017'(ctx,a){
-    await prepareCurrent(ctx,'017',a);const before=await initial(ctx),[v,s]=before.content.tracks,[A,B]=v.clips,[SA,SB]=s.clips;
+    await prepareCurrent(ctx,'017',a);
+    const before=await initial(ctx),[video]=before.content.tracks;
+    if(before.content.tracks.length!==1||video?.type!=='video'||video.clips.length!==2){
+      throw new Blocked('前置需同一视频轨上的两个有声片段，请核对本批工程');
+    }
+    const [first,second]=video.clips;
+    await ctx.page.waitForSelector('.ed-track-video button[aria-label="视频原声静音"]',{state:'visible'});
     await ctx.page.click(videoSelector+' >> nth=0');
-    await once(ctx,`把当前工程的视频A（轨道${v.track_id}、片段${A.clip_id}）及关联原声A（片段${SA.clip_id}）的源出点从5秒裁到3秒，源入点和时间线起点仍为0秒。B（片段${B.clip_id}）及其原声（片段${SB.clip_id}）保留源0～5秒、时间线5～10秒、1倍速，并保留3～5秒空隙。保持原文件，不新建子序列或生成视频。`);
-    const after=await ctx.read();await ctx.write('v2-after',after);
-    for(const target of [A,SA]){const actual=find(after,target.clip_id);range(actual,0,3,0);assert.equal(actual.file_id,target.file_id);assert.equal(actual.playback_rate,1);}
-    for(const target of [B,SB])assert.deepEqual(find(after,target.clip_id),target,'同源独立B被裁剪A串改');
-    assert.equal(clips(after).length,2);assert.equal(clips(after,'audio').length,2);
+    await once(ctx,'只把当前工程选中的首段视频尾端从5秒裁到3秒，保留片头、原素材和内嵌原声。第二段保持源0～5秒、时间线5～10秒及1倍速，保留3～5秒空隙。');
+
+    const after=await ctx.read();
+    await ctx.write('v2-after',after);
+    assert.equal(after.content.tracks.length,1,'裁尾后仍只有视频轨');
+    const [trimmed]=after.content.tracks;
+    assert.equal(trimmed.track_id,video.track_id);
+    assert.equal(trimmed.clips.length,2);
+    assert.equal(trimmed.muted,video.muted);
+    const target=trimmed.clips.find(clip=>clip.clip_id===first.clip_id);
+    assert.ok(target,'裁尾后首段仍是原片段');
+    range(target,0,3,0);
+    assert.equal(target.file_id,first.file_id);
+    assert.equal(target.playback_rate,1);
+    assert.notEqual(target.source_audio,false,'首段内嵌原声被禁用');
+    assert.deepEqual(trimmed.clips.find(clip=>clip.clip_id===second.clip_id),second,'裁剪A改变了同源独立片段B');
+
     for(const stage of ['initial','reopened']){
       if(stage==='reopened')await reopened(ctx,after);
-      await present(ctx,2,2,stage+'-A');await gap(ctx,4,stage+'-gap');await present(ctx,7,2,stage+'-B');
+      await present(ctx,2,2,stage+'-A');
+      await ctx.seek(2.15);
+      await verifyPreviewAudio(ctx,660,stage+'-A-audio');
+      await gap(ctx,4,stage+'-gap');
+      await present(ctx,7,2,stage+'-B');
+      await ctx.seek(7.15);
+      await verifyPreviewAudio(ctx,660,stage+'-B-audio');
     }
-    await play(ctx,5.5,6.5,'B-playback');
-    return '仅A及关联原声裁为0～3秒，同源B/原声B仍源0～5秒、时间线5～10秒；3～5秒间隙、两实例源画面/播放及刷新保持。';
+    return 'A裁至3秒且内嵌原声仍可播放，B及其原声保持5～10秒，3～5秒空隙和原文件引用在重开后保持。';
   },
   async '020'(ctx,a){
     await prepareCurrent(ctx,'020',a);const before=await initial(ctx),[front,back]=before.content.tracks.filter(t=>t.type==='video');

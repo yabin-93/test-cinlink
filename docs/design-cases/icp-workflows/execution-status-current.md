@@ -1,5 +1,23 @@
 # ICP 电商场景测试进度
 
+<a id="icp-testhub-plan-to-plan-20261204"></a>
+
+2026-12-04，按「用例批量回归」源计划的执行状态同步到「重构-2:112-1」的 ICP 电商工作流目录。ICP-EC-01～05 均由待测试更新为未通过，5 条逐条回读一致。 [源计划](https://devops.aliyun.com/testhub/plan/da591274a8987f63baa23a9100/case#selectedTreeIdentifier=4224cb475132416adf879b8456) · [目标计划](https://devops.aliyun.com/testhub/plan/6ff4a9994fb67dedd3477f4f2c/case#selectedTreeIdentifier=4224cb475132416adf879b8456) · [回读记录](../../../reports/yunxiao/ICP-TESTHUB-PLAN-TO-PLAN-20261204-173343/verified.json)
+
+<a id="icp-ecommerce-rerun-20261203-144235"></a>
+
+2026-12-03，生产环境按原文执行 ICP-EC-01～05。5 失败。确认受理 25/25 轮，逐轮结果为 12 失败、11 通过、1 阻塞、1 不适用。 [本轮逐项结果与截图](results-ecommerce-production-20261203-144235.md)
+
+| 用例 | 最新结果 | 主要观察 |
+|---|---|---|
+| [ICP-EC-01](results-ecommerce-production-20261203-144235.md#icp-ec-01) | 失败 | 三条初稿均已交付。A 版折叠动作真实性未验收，B 版只改 CTA 时移除了产品名，C 版修改后片尾缺一段配乐。 |
+| [ICP-EC-02](results-ecommerce-production-20261203-144235.md#icp-ec-02) | 失败 | 首轮 10 套齐全，SKU05 的 8 秒修改通过。风格统一后，SKU03 仍沿用暖色背景和原模特，且应用报告图片工程版本保存失败。独立 SKU10 轮虽没有编造背面，但视频中模特外观发生变化。 |
+| [ICP-EC-03](results-ecommerce-production-20261203-144235.md#icp-ec-03) | 失败 | 三个平台初稿均交付，竖版存在双层字幕。TikTok 约 15 秒改版及两版安全区调整已实际导出。 |
+| [ICP-EC-04](results-ecommerce-production-20261203-144235.md#icp-ec-04) | 失败 | 首稿已完成西语配音和文案本地化，仍有字幕遮挡和动画英文露边。词句、CTA、配音时序修改已验证。动画英文露边在页面重试后导出修复版，并通过抽帧核对。 |
+| [ICP-EC-05](results-ecommerce-production-20261203-144235.md#icp-ec-05) | 失败 | 已交付约 20 秒初稿，AI 镜头中的刷头外观有偏差。后续用真实产品图修正并交付，背面和底部按素材不足处理。 |
+
+## 此前测试记录 · 2026-11-16
+
 生产环境，2026-11-16；仅电商Case 01～05。原始钉钉文档未修改。每例使用本批独立会话，素材来自公开商品页或真实测评；本地预制输入不计为CinLink产物。
 
 当前批次：`icp-ecommerce-original-20261116-1818`。

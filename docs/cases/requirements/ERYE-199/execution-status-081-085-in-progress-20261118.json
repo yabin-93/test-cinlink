@@ -1,0 +1,611 @@
+{
+  "stage": "Historical interim snapshot; batch completed",
+  "recorded": 34,
+  "completed": 34,
+  "blocked": 0,
+  "not_started": 1,
+  "cases": [
+    {
+      "key": "081-T1",
+      "status": "Failed",
+      "stage": "Executed",
+      "run_id": "run_v2_5a4e46f61f4240328db6a6c47515a41a",
+      "conversation_id": "5ed5a636-4765-4e56-90ea-27decdb584fc",
+      "attempt": 1,
+      "failures": [
+        "原生BGM移动不改变字幕原声译声独立B和D"
+      ],
+      "verification_pending": [
+        "重开界面时码补核待做"
+      ],
+      "screenshots": [
+        "evidence-081-085-production-20261118/081-T1/failure-after-reopen.png",
+        "evidence-081-085-production-20261118/081-T1/failure.png",
+        "evidence-081-085-production-20261118/081-T1/before-submit.png"
+      ]
+    },
+    {
+      "key": "082-S1",
+      "status": "Passed",
+      "stage": "Executed",
+      "run_id": "run_v2_155d2fdd49c144e78c7969582d358eec",
+      "conversation_id": "f71a84d0-2b17-471b-897b-bfb6208eb517",
+      "attempt": 1,
+      "failures": [],
+      "verification_pending": [],
+      "screenshots": [
+        "evidence-081-085-production-20261118/082-S1/history-refreshed-verified.png",
+        "evidence-081-085-production-20261118/082-S1/before-submit.png"
+      ]
+    },
+    {
+      "key": "082-T1",
+      "status": "Passed",
+      "stage": "Executed",
+      "run_id": "run_v2_00574655a8c3444dad2b9d4fe377db54",
+      "conversation_id": "f71a84d0-2b17-471b-897b-bfb6208eb517",
+      "attempt": 1,
+      "failures": [],
+      "verification_pending": [],
+      "screenshots": [
+        "evidence-081-085-production-20261118/082-T1/history-refreshed-verified.png",
+        "evidence-081-085-production-20261118/082-T1/before-submit.png"
+      ]
+    },
+    {
+      "key": "083-S0-split",
+      "status": "Passed",
+      "stage": "Executed",
+      "run_id": "run_v2_39081b63c66d4a01bc22bbb8558c41de",
+      "conversation_id": "fee71865-515b-42e9-8407-4871cfd2c01d",
+      "attempt": 1,
+      "failures": [],
+      "verification_pending": [
+        "重开界面时码补核待做",
+        "完整跨切点播放补核待做"
+      ],
+      "screenshots": [
+        "evidence-081-085-production-20261118/083-S0-split/verified.png",
+        "evidence-081-085-production-20261118/083-S0-split/before-submit.png"
+      ]
+    },
+    {
+      "key": "083-S1-split",
+      "status": "Passed",
+      "stage": "Executed",
+      "run_id": "run_v2_230f405d6df74e52a0191de4cbd07b24",
+      "conversation_id": "b154ade0-e687-4451-9222-bb55883a7b9e",
+      "attempt": 1,
+      "failures": [],
+      "verification_pending": [
+        "重开界面时码补核待做",
+        "完整跨切点播放补核待做"
+      ],
+      "screenshots": [
+        "evidence-081-085-production-20261118/083-S1-split/verified.png",
+        "evidence-081-085-production-20261118/083-S1-split/before-submit.png"
+      ]
+    },
+    {
+      "key": "083-T1-split",
+      "status": "Failed",
+      "stage": "Executed",
+      "run_id": "run_v2_7c67c077e64747fc9a8304aa723f4e62",
+      "conversation_id": "2c506859-9f1a-4e9f-b4d6-3e3580c4c19d",
+      "attempt": 1,
+      "failures": [
+        "字幕原声译声和同轨非目标保持"
+      ],
+      "verification_pending": [
+        "重开界面时码补核待做",
+        "完整跨切点播放补核待做"
+      ],
+      "screenshots": [
+        "evidence-081-085-production-20261118/083-T1-split/failure-after-reopen.png",
+        "evidence-081-085-production-20261118/083-T1-split/failure.png",
+        "evidence-081-085-production-20261118/083-T1-split/before-submit.png"
+      ]
+    },
+    {
+      "key": "083-T2-split",
+      "status": "Failed",
+      "stage": "Prerequisite failed",
+      "run_id": "run_v2_3cc38f28ffc2476892bad9c0a9938af0",
+      "conversation_id": "071705da-953d-4dc4-b175-ebf0a5b2098a",
+      "attempt": 1,
+      "failures": [
+        "原生轨道组合"
+      ],
+      "verification_pending": [],
+      "screenshots": [
+        "evidence-081-085-production-20261118/083-T2-split/failure.png",
+        "evidence-081-085-production-20261118/083-T2-split/before-submit.png"
+      ]
+    },
+    {
+      "key": "083-E-split",
+      "status": "Failed",
+      "stage": "Executed",
+      "run_id": "run_v2_a80a6b803f294d1fb21c88a2f33a438e",
+      "conversation_id": "563c8583-7104-4cb7-b31c-1cba46191a15",
+      "attempt": 1,
+      "failures": [
+        "字幕原声译声和同轨非目标保持"
+      ],
+      "verification_pending": [
+        "重开界面时码补核待做"
+      ],
+      "screenshots": [
+        "evidence-081-085-production-20261118/083-E-split/failure-after-reopen.png",
+        "evidence-081-085-production-20261118/083-E-split/failure.png",
+        "evidence-081-085-production-20261118/083-E-split/before-submit.png"
+      ]
+    },
+    {
+      "key": "083-C-split",
+      "status": "Failed",
+      "stage": "Executed",
+      "run_id": "run_v2_40a7329390dd4b41bc6d441e53f2fd96",
+      "conversation_id": "12bbe620-0fc4-42ff-aaf8-2735a5d20fe1",
+      "attempt": 1,
+      "failures": [
+        "字幕原声译声和同轨非目标保持"
+      ],
+      "verification_pending": [
+        "重开界面时码补核待做"
+      ],
+      "screenshots": [
+        "evidence-081-085-production-20261118/083-C-split/failure-after-reopen.png",
+        "evidence-081-085-production-20261118/083-C-split/failure.png",
+        "evidence-081-085-production-20261118/083-C-split/before-submit.png"
+      ]
+    },
+    {
+      "key": "083-H-split",
+      "status": "Failed",
+      "stage": "Executed",
+      "run_id": "run_v2_07de30d7c5a944db9346c4a2528d1307",
+      "conversation_id": "78a2203a-5076-40d0-bdd9-6518d81ca380",
+      "attempt": 1,
+      "failures": [
+        "字幕原声译声和同轨非目标保持"
+      ],
+      "verification_pending": [
+        "重开界面时码补核待做"
+      ],
+      "screenshots": [
+        "evidence-081-085-production-20261118/083-H-split/failure-after-reopen.png",
+        "evidence-081-085-production-20261118/083-H-split/failure.png",
+        "evidence-081-085-production-20261118/083-H-split/before-submit.png"
+      ]
+    },
+    {
+      "key": "083-G-split",
+      "status": "Failed",
+      "stage": "Executed",
+      "run_id": "run_v2_b2b1b73c726b4647b813b88a0c98f327",
+      "conversation_id": "e70d1cb5-defa-4005-80ce-28c091b00b7a",
+      "attempt": 1,
+      "failures": [
+        "字幕原声译声和同轨非目标保持"
+      ],
+      "verification_pending": [
+        "重开界面时码补核待做"
+      ],
+      "screenshots": [
+        "evidence-081-085-production-20261118/083-G-split/failure-after-reopen.png",
+        "evidence-081-085-production-20261118/083-G-split/failure.png",
+        "evidence-081-085-production-20261118/083-G-split/before-submit.png"
+      ]
+    },
+    {
+      "key": "084-S0-move",
+      "status": "Passed",
+      "stage": "Executed",
+      "run_id": "run_v2_22b157c31d84498a998d3e547018241f",
+      "conversation_id": "afc0f9b4-3ba4-48a5-ac03-372d5c84b92e",
+      "attempt": 1,
+      "failures": [],
+      "verification_pending": [
+        "重开界面时码补核待做"
+      ],
+      "screenshots": [
+        "evidence-081-085-production-20261118/084-S0-move/verified.png",
+        "evidence-081-085-production-20261118/084-S0-move/before-submit.png"
+      ]
+    },
+    {
+      "key": "084-S1-move",
+      "status": "Passed",
+      "stage": "Executed",
+      "run_id": "run_v2_582de47e004a46bdb9c904ae159718a9",
+      "conversation_id": "902402ee-80e2-4a88-b121-f75e4d8ee374",
+      "attempt": 1,
+      "failures": [],
+      "verification_pending": [
+        "重开界面时码补核待做"
+      ],
+      "screenshots": [
+        "evidence-081-085-production-20261118/084-S1-move/verified.png",
+        "evidence-081-085-production-20261118/084-S1-move/before-submit.png"
+      ]
+    },
+    {
+      "key": "084-T1-move",
+      "status": "Failed",
+      "stage": "Executed",
+      "run_id": "run_v2_fc6838e13203449ea1369850e36c5e38",
+      "conversation_id": "1d686ed8-5404-442f-bcc2-ba02dc848275",
+      "attempt": 1,
+      "failures": [
+        "字幕原声译声和同轨非目标保持"
+      ],
+      "verification_pending": [
+        "重开界面时码补核待做"
+      ],
+      "screenshots": [
+        "evidence-081-085-production-20261118/084-T1-move/failure-after-reopen.png",
+        "evidence-081-085-production-20261118/084-T1-move/failure.png",
+        "evidence-081-085-production-20261118/084-T1-move/before-submit.png"
+      ]
+    },
+    {
+      "key": "084-T2-move",
+      "status": "Failed",
+      "stage": "Executed",
+      "run_id": "run_v2_d7bdc68ebf9a457995fbeba6ea5a8743",
+      "conversation_id": "c4bfff30-ac7e-44c3-a4ed-1538e2e5f80e",
+      "attempt": 1,
+      "failures": [
+        "字幕原声译声和同轨非目标保持"
+      ],
+      "verification_pending": [
+        "重开界面时码补核待做"
+      ],
+      "screenshots": [
+        "evidence-081-085-production-20261118/084-T2-move/failure-after-reopen.png",
+        "evidence-081-085-production-20261118/084-T2-move/failure.png",
+        "evidence-081-085-production-20261118/084-T2-move/before-submit.png"
+      ]
+    },
+    {
+      "key": "084-E-move",
+      "status": "Failed",
+      "stage": "Executed",
+      "run_id": "run_v2_34f3b576ddaa41efb0c564a49bf560a4",
+      "conversation_id": "3a16ba60-8126-417e-8f71-13963b147aff",
+      "attempt": 1,
+      "failures": [
+        "字幕原声译声和同轨非目标保持"
+      ],
+      "verification_pending": [
+        "重开界面时码补核待做"
+      ],
+      "screenshots": [
+        "evidence-081-085-production-20261118/084-E-move/failure-after-reopen.png",
+        "evidence-081-085-production-20261118/084-E-move/failure.png",
+        "evidence-081-085-production-20261118/084-E-move/before-submit.png"
+      ]
+    },
+    {
+      "key": "084-C-move",
+      "status": "Failed",
+      "stage": "Executed",
+      "run_id": "run_v2_33f55750014f4caba6cdf1430f5c3472",
+      "conversation_id": "ddacefe8-7d37-478b-9d29-8e3d78abd5bd",
+      "attempt": 1,
+      "failures": [
+        "字幕原声译声和同轨非目标保持"
+      ],
+      "verification_pending": [
+        "重开界面时码补核待做"
+      ],
+      "screenshots": [
+        "evidence-081-085-production-20261118/084-C-move/failure-after-reopen.png",
+        "evidence-081-085-production-20261118/084-C-move/failure.png",
+        "evidence-081-085-production-20261118/084-C-move/before-submit.png"
+      ]
+    },
+    {
+      "key": "084-H-move",
+      "status": "Failed",
+      "stage": "Executed",
+      "run_id": "run_v2_631a74e450ec4d47bf8fd5454771022a",
+      "conversation_id": "ef9ead03-d6ae-4a3e-bd15-9025ce44f8c9",
+      "attempt": 1,
+      "failures": [
+        "字幕原声译声和同轨非目标保持"
+      ],
+      "verification_pending": [
+        "重开界面时码补核待做"
+      ],
+      "screenshots": [
+        "evidence-081-085-production-20261118/084-H-move/failure-after-reopen.png",
+        "evidence-081-085-production-20261118/084-H-move/failure.png",
+        "evidence-081-085-production-20261118/084-H-move/before-submit.png"
+      ]
+    },
+    {
+      "key": "084-G-move",
+      "status": "Failed",
+      "stage": "Executed",
+      "run_id": "run_v2_229dc669038b4724b6012c2576f36b7e",
+      "conversation_id": "9bf2fb28-56b1-4f21-8d44-57d556c67311",
+      "attempt": 1,
+      "failures": [
+        "字幕原声译声和同轨非目标保持"
+      ],
+      "verification_pending": [
+        "重开界面时码补核待做"
+      ],
+      "screenshots": [
+        "evidence-081-085-production-20261118/084-G-move/failure-after-reopen.png",
+        "evidence-081-085-production-20261118/084-G-move/failure.png",
+        "evidence-081-085-production-20261118/084-G-move/before-submit.png"
+      ]
+    },
+    {
+      "key": "085-S0-trim-head",
+      "status": "Passed",
+      "stage": "Executed",
+      "run_id": "run_v2_4f6c973814a545db847fd9d1558ebfc4",
+      "conversation_id": "67c7852b-467f-4ae4-acac-dbdf8119e565",
+      "attempt": 1,
+      "failures": [],
+      "verification_pending": [
+        "重开界面时码补核待做"
+      ],
+      "screenshots": [
+        "evidence-081-085-production-20261118/085-S0-trim-head/verified.png",
+        "evidence-081-085-production-20261118/085-S0-trim-head/before-submit.png"
+      ]
+    },
+    {
+      "key": "085-S0-trim-tail",
+      "status": "Passed",
+      "stage": "Executed",
+      "run_id": "run_v2_f88b55878a6c4e50b96080e5942e450a",
+      "conversation_id": "656b0853-91f8-4634-9f2f-97df422bdd54",
+      "attempt": 1,
+      "failures": [],
+      "verification_pending": [
+        "重开界面时码补核待做"
+      ],
+      "screenshots": [
+        "evidence-081-085-production-20261118/085-S0-trim-tail/verified.png",
+        "evidence-081-085-production-20261118/085-S0-trim-tail/before-submit.png"
+      ]
+    },
+    {
+      "key": "085-S1-trim-head",
+      "status": "Passed",
+      "stage": "Executed",
+      "run_id": "run_v2_96a2c33fab8d4b13b2b46f0f465b648a",
+      "conversation_id": "63c694d9-2836-42ef-a5b1-281fcda1d12d",
+      "attempt": 1,
+      "failures": [],
+      "verification_pending": [
+        "重开界面时码补核待做"
+      ],
+      "screenshots": [
+        "evidence-081-085-production-20261118/085-S1-trim-head/verified.png",
+        "evidence-081-085-production-20261118/085-S1-trim-head/before-submit.png"
+      ]
+    },
+    {
+      "key": "085-S1-trim-tail",
+      "status": "Passed",
+      "stage": "Executed",
+      "run_id": "run_v2_a4e82332382c40318602adc7dd9fcc75",
+      "conversation_id": "83659ea3-08a1-4ea7-beab-580752dee7e2",
+      "attempt": 1,
+      "failures": [],
+      "verification_pending": [],
+      "screenshots": [
+        "evidence-081-085-production-20261118/085-S1-trim-tail/verified.png",
+        "evidence-081-085-production-20261118/085-S1-trim-tail/before-submit.png"
+      ]
+    },
+    {
+      "key": "085-T1-trim-head",
+      "status": "Failed",
+      "stage": "Executed",
+      "run_id": "run_v2_e90780a420c84b18bbff5401d83370f8",
+      "conversation_id": "63b9a2bd-5e84-49ff-97df-3a847ac480cd",
+      "attempt": 1,
+      "failures": [
+        "字幕原声译声和同轨非目标保持"
+      ],
+      "verification_pending": [],
+      "screenshots": [
+        "evidence-081-085-production-20261118/085-T1-trim-head/failure-after-reopen.png",
+        "evidence-081-085-production-20261118/085-T1-trim-head/failure.png",
+        "evidence-081-085-production-20261118/085-T1-trim-head/before-submit.png"
+      ]
+    },
+    {
+      "key": "085-T1-trim-tail",
+      "status": "Failed",
+      "stage": "Executed",
+      "run_id": "run_v2_8995ac76fc98432fb53b5ca60367605b",
+      "conversation_id": "3031d0d5-b987-463d-85d4-1f619ae14e43",
+      "attempt": 1,
+      "failures": [
+        "字幕原声译声和同轨非目标保持"
+      ],
+      "verification_pending": [],
+      "screenshots": [
+        "evidence-081-085-production-20261118/085-T1-trim-tail/failure-after-reopen.png",
+        "evidence-081-085-production-20261118/085-T1-trim-tail/failure.png",
+        "evidence-081-085-production-20261118/085-T1-trim-tail/before-submit.png"
+      ]
+    },
+    {
+      "key": "085-T2-trim-head",
+      "status": "Failed",
+      "stage": "Executed",
+      "run_id": "run_v2_d630d24dbe6246608c95026c09b7efd2",
+      "conversation_id": "6c5d0d56-2556-42a1-8f83-4949bfce415f",
+      "attempt": 1,
+      "failures": [
+        "字幕原声译声和同轨非目标保持"
+      ],
+      "verification_pending": [],
+      "screenshots": [
+        "evidence-081-085-production-20261118/085-T2-trim-head/failure-after-reopen.png",
+        "evidence-081-085-production-20261118/085-T2-trim-head/failure.png",
+        "evidence-081-085-production-20261118/085-T2-trim-head/before-submit.png"
+      ]
+    },
+    {
+      "key": "085-T2-trim-tail",
+      "status": "Failed",
+      "stage": "Executed",
+      "run_id": "run_v2_61c91ff7e60f406980dd727acd7f2754",
+      "conversation_id": "82ae3f65-321d-4d44-a791-de4dd2458b79",
+      "attempt": 2,
+      "failures": [
+        "字幕原声译声和同轨非目标保持"
+      ],
+      "verification_pending": [],
+      "screenshots": [
+        "evidence-081-085-production-20261118/085-T2-trim-tail/failure-after-reopen.png",
+        "evidence-081-085-production-20261118/085-T2-trim-tail/failure.png",
+        "evidence-081-085-production-20261118/085-T2-trim-tail/before-submit.png"
+      ]
+    },
+    {
+      "key": "085-E-trim-head",
+      "status": "Failed",
+      "stage": "Executed",
+      "run_id": "run_v2_970db993ff3e41fa981f27f2f1f1993b",
+      "conversation_id": "d09e1f11-8faa-4cfb-aadc-158a46d72120",
+      "attempt": 1,
+      "failures": [
+        "字幕原声译声和同轨非目标保持"
+      ],
+      "verification_pending": [],
+      "screenshots": [
+        "evidence-081-085-production-20261118/085-E-trim-head/failure-after-reopen.png",
+        "evidence-081-085-production-20261118/085-E-trim-head/failure.png",
+        "evidence-081-085-production-20261118/085-E-trim-head/before-submit.png"
+      ]
+    },
+    {
+      "key": "085-E-trim-tail",
+      "status": "Failed",
+      "stage": "Executed",
+      "run_id": "run_v2_8078328eb9eb43ee81b938fc4196a2ae",
+      "conversation_id": "e0480ce8-53b9-429e-80a1-a2d0717096c5",
+      "attempt": 1,
+      "failures": [
+        "字幕原声译声和同轨非目标保持"
+      ],
+      "verification_pending": [],
+      "screenshots": [
+        "evidence-081-085-production-20261118/085-E-trim-tail/failure-after-reopen.png",
+        "evidence-081-085-production-20261118/085-E-trim-tail/failure.png",
+        "evidence-081-085-production-20261118/085-E-trim-tail/before-submit.png"
+      ]
+    },
+    {
+      "key": "085-C-trim-head",
+      "status": "Failed",
+      "stage": "Executed",
+      "run_id": "run_v2_2572b6f02c1f4ca49e9362778e010b6d",
+      "conversation_id": "362ec70d-f222-415b-85dc-ba02584fa539",
+      "attempt": 1,
+      "failures": [
+        "字幕原声译声和同轨非目标保持"
+      ],
+      "verification_pending": [],
+      "screenshots": [
+        "evidence-081-085-production-20261118/085-C-trim-head/failure-after-reopen.png",
+        "evidence-081-085-production-20261118/085-C-trim-head/failure.png",
+        "evidence-081-085-production-20261118/085-C-trim-head/before-submit.png"
+      ]
+    },
+    {
+      "key": "085-C-trim-tail",
+      "status": "Failed",
+      "stage": "Executed",
+      "run_id": "run_v2_6c4a0a506b3b40d5bcb67b33e7a916f9",
+      "conversation_id": "644ce9e9-9e5a-473a-b2ef-f4456ba8d9ad",
+      "attempt": 1,
+      "failures": [
+        "字幕原声译声和同轨非目标保持"
+      ],
+      "verification_pending": [],
+      "screenshots": [
+        "evidence-081-085-production-20261118/085-C-trim-tail/failure-after-reopen.png",
+        "evidence-081-085-production-20261118/085-C-trim-tail/failure.png",
+        "evidence-081-085-production-20261118/085-C-trim-tail/before-submit.png"
+      ]
+    },
+    {
+      "key": "085-H-trim-head",
+      "status": "Failed",
+      "stage": "Executed",
+      "run_id": "run_v2_b22441c941b74b4ea82fc81dc6634cf2",
+      "conversation_id": "13ebda00-3082-4d60-8bce-7e0a2caf80ef",
+      "attempt": 1,
+      "failures": [
+        "字幕原声译声和同轨非目标保持"
+      ],
+      "verification_pending": [],
+      "screenshots": [
+        "evidence-081-085-production-20261118/085-H-trim-head/failure-after-reopen.png",
+        "evidence-081-085-production-20261118/085-H-trim-head/failure.png",
+        "evidence-081-085-production-20261118/085-H-trim-head/before-submit.png"
+      ]
+    },
+    {
+      "key": "085-H-trim-tail",
+      "status": "Failed",
+      "stage": "Executed",
+      "run_id": "run_v2_6731c188ce654bb3b1caf2a9502523fa",
+      "conversation_id": "0d05c057-33b9-4af3-bb02-4c61c92130be",
+      "attempt": 1,
+      "failures": [
+        "字幕原声译声和同轨非目标保持"
+      ],
+      "verification_pending": [],
+      "screenshots": [
+        "evidence-081-085-production-20261118/085-H-trim-tail/failure-after-reopen.png",
+        "evidence-081-085-production-20261118/085-H-trim-tail/failure.png",
+        "evidence-081-085-production-20261118/085-H-trim-tail/before-submit.png"
+      ]
+    },
+    {
+      "key": "085-G-trim-head",
+      "status": "Failed",
+      "stage": "Executed",
+      "run_id": "run_v2_125bfeb7e57f44a0b8643477de0d0c61",
+      "conversation_id": "eafa351c-9e46-4d1e-b261-152a67477ddf",
+      "attempt": 1,
+      "failures": [
+        "字幕原声译声和同轨非目标保持"
+      ],
+      "verification_pending": [],
+      "screenshots": [
+        "evidence-081-085-production-20261118/085-G-trim-head/failure-after-reopen.png",
+        "evidence-081-085-production-20261118/085-G-trim-head/failure.png",
+        "evidence-081-085-production-20261118/085-G-trim-head/before-submit.png"
+      ]
+    },
+    {
+      "key": "085-G-trim-tail",
+      "status": "In Progress",
+      "stage": "running",
+      "run_id": "run_v2_e9770c8723cd4e788b3aa089c81c8de0",
+      "conversation_id": "7110e9ee-da33-47dc-96e9-b711af03f12d",
+      "attempt": 1,
+      "failures": [],
+      "verification_pending": [],
+      "screenshots": [
+        "evidence-081-085-production-20261118/085-G-trim-tail/before-submit.png"
+      ]
+    }
+  ],
+  "superseded_by": "execution-status-081-085-production-20261118.json"
+}

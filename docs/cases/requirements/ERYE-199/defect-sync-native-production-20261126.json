@@ -1,0 +1,1352 @@
+{
+  "summary": {
+    "date": "2026-11-26",
+    "updated_at": "2026-11-26 10:03",
+    "created": 15,
+    "existing_supplemented": 5,
+    "screenshots_uploaded": 41,
+    "attachments_verified": 41,
+    "case_ids": [
+      "ERYE199-006",
+      "ERYE199-009",
+      "ERYE199-017",
+      "ERYE199-019",
+      "ERYE199-049",
+      "ERYE199-053",
+      "ERYE199-054",
+      "ERYE199-068",
+      "ERYE199-073",
+      "ERYE199-074",
+      "ERYE199-075",
+      "ERYE199-076",
+      "ERYE199-078",
+      "ERYE199-085",
+      "ERYE199-091",
+      "ERYE199-096",
+      "ERYE199-097",
+      "ERYE199-098",
+      "ERYE199-108",
+      "ERYE199-117",
+      "ERYE199-119",
+      "ERYE199-120",
+      "ERYE199-121",
+      "ERYE199-122",
+      "ERYE199-133",
+      "ERYE199-134",
+      "ERYE199-135",
+      "ERYE199-136",
+      "ERYE199-137",
+      "ERYE199-141"
+    ],
+    "defects": [
+      "FWXC-770",
+      "FWXC-347",
+      "FWXC-771",
+      "FWXC-657",
+      "FWXC-591",
+      "FWXC-772",
+      "FWXC-773",
+      "FWXC-774",
+      "FWXC-775",
+      "FWXC-776",
+      "FWXC-694",
+      "FWXC-777",
+      "FWXC-700",
+      "FWXC-778",
+      "FWXC-779",
+      "FWXC-780",
+      "FWXC-781",
+      "FWXC-782",
+      "FWXC-783",
+      "FWXC-784"
+    ],
+    "verified": true,
+    "report": "defects-native-production-20261126.md"
+  },
+  "dedup": {
+    "scope": "ERYE-199 生产本轮失败用例",
+    "failures": 30,
+    "issueGroups": 20,
+    "primaryCoverage": [
+      "006",
+      "009",
+      "017",
+      "019",
+      "049",
+      "053",
+      "054",
+      "068",
+      "073",
+      "074",
+      "075",
+      "076",
+      "078",
+      "085",
+      "091",
+      "096",
+      "097",
+      "098",
+      "108",
+      "117",
+      "119",
+      "120",
+      "121",
+      "122",
+      "133",
+      "134",
+      "135",
+      "136",
+      "137",
+      "141"
+    ],
+    "screenshotCount": 41,
+    "cloudBaseline": {
+      "total": 582,
+      "pages": [
+        {
+          "headers": {
+            "X-Per-Page": "200",
+            "X-Total-Pages": "3",
+            "X-Page": "1",
+            "X-Next-Page": "2",
+            "X-Total": "582"
+          },
+          "page": 1,
+          "count": 200
+        },
+        {
+          "headers": {
+            "X-Per-Page": "200",
+            "X-Total-Pages": "3",
+            "X-Page": "2",
+            "X-Next-Page": "3",
+            "X-Total": "582"
+          },
+          "page": 2,
+          "count": 200
+        },
+        {
+          "headers": {
+            "X-Per-Page": "200",
+            "X-Total-Pages": "3",
+            "X-Page": "3",
+            "X-Next-Page": "4",
+            "X-Total": "582"
+          },
+          "page": 3,
+          "count": 182
+        }
+      ],
+      "details": 582
+    },
+    "actions": {
+      "create": [
+        "ERYE199-20261126-PROD-STATIC-TRANSFORM",
+        "ERYE199-20261126-PROD-TRIM-VIDEO-ROUTED-AS-AUDIO",
+        "ERYE199-20261126-PROD-MALFORMED-SRT-NO-FEEDBACK",
+        "ERYE199-20261126-PROD-EMPTY-PROJECT-GUIDANCE",
+        "ERYE199-20261126-PROD-RESULT-DOWNLOAD-FETCH",
+        "ERYE199-20261126-PROD-HIGHLIGHT-PREVIEW-SHORT",
+        "ERYE199-20261126-PROD-GENERATE-INIT-FILE",
+        "ERYE199-20261126-PROD-ENHANCED-TRIM-PREVIEW-STALLED",
+        "ERYE199-20261126-PROD-ORIGINAL-AUDIO-HANDLES",
+        "ERYE199-20261126-PROD-BLANK-CLICK-SELECTION",
+        "ERYE199-20261126-PROD-LINKED-COPY-MISSING-MEMBER",
+        "ERYE199-20261126-PROD-LINKED-CUT-INCOMPLETE",
+        "ERYE199-20261126-PROD-LINKED-DELETE-INCOMPLETE",
+        "ERYE199-20261126-PROD-SELECT-ALL-SOURCE-CAPTION-REMAINS",
+        "ERYE199-20261126-PROD-BGM-OCCUPIED-TRACK"
+      ],
+      "supplement": [
+        "ERYE199-20261126-PROD-SELECTED-TARGET",
+        "ERYE199-20261126-PROD-REPEATED-EXPORT-LINK",
+        "ERYE199-20261126-PROD-EMPTY-SRT",
+        "ERYE199-20261126-PROD-SAME-SESSION-CAPTION",
+        "ERYE199-20261126-PROD-DUAL-DUBBING-CAPTION"
+      ],
+      "statusChanges": []
+    },
+    "secondaryCase": "053损坏时码另有独立反馈问题"
+  },
+  "issues": [
+    {
+      "id": "FWXC-770",
+      "workitem_id": "0ede8170c6085da3b22f34a833",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=0ede8170c6085da3b22f34a833",
+      "title": "【生产环境】【ERYE199-006/019/054】自然语言静态变换校验失败，位置、缩放、旋转或透明度未保存",
+      "action": "create",
+      "status": "🤔AI提缺陷",
+      "verified": true,
+      "screenshots": 3,
+      "attachments": 3,
+      "synced_at": "2026-11-26T10:01:14.8237779+08:00",
+      "key": "ERYE199-20261126-PROD-STATIC-TRANSFORM",
+      "cases": [
+        "ERYE199-006",
+        "ERYE199-019",
+        "ERYE199-054"
+      ],
+      "screenshot_receipts": [
+        {
+          "path": "erye199-20261125-006-01-evidence.png",
+          "caption": "ERYE199-006 已选唯一视频，静态变换任务失败",
+          "sha256": "1b78a87a95588c2b9e7b93825398a6e8985e2dbdc64e47a2cf9ea36ecc68feef",
+          "source": "006/failure.png",
+          "originalSha256": "61e26b8552acf2f754a98da17f421f960fa30bf1789eeed03a062f1e4141176c",
+          "attachmentId": "78cde1468c3b08681668682ae6",
+          "size": 410722
+        },
+        {
+          "path": "erye199-20261125-019-02-evidence.png",
+          "caption": "ERYE199-019 选中前景A后，四项静态变换任务失败",
+          "sha256": "e4de991daaab12b1f4b6d87f081682e63cbed48fb4bd774307e2e0661627e9b8",
+          "source": "019/failure.png",
+          "originalSha256": "72980932510467acd366cfbca0de6277d2a7e4b1e2ab6e8aab58e952f6979b52",
+          "attachmentId": "67e83a926c9522484559b98e7b",
+          "size": 671572
+        },
+        {
+          "path": "erye199-20261125-054-03-evidence.png",
+          "caption": "ERYE199-054 合法位置与不透明度组合未生效",
+          "sha256": "867cdc87656df3f59938396b47a9e2cbc9f3aaeb9679859d503084974481d99c",
+          "source": "054/valid-result.png",
+          "originalSha256": "9d76948e8dc1fc6cbd83fcc3de261b75470d14978d7f6f5e049e0b3f52754de9",
+          "attachmentId": "6554b317009d8400f1301d2343",
+          "size": 683369
+        }
+      ]
+    },
+    {
+      "id": "FWXC-347",
+      "workitem_id": "83eea6f9c327d3ab2a909205f7",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=83eea6f9c327d3ab2a909205f7",
+      "title": "【正式环境】Agent单独裁视频片头失败，提示缺少track_id、clip_id",
+      "action": "supplement",
+      "status": "待确认",
+      "verified": true,
+      "screenshots": 1,
+      "attachments": 1,
+      "synced_at": "2026-11-26T10:01:17.0383805+08:00",
+      "key": "ERYE199-20261126-PROD-SELECTED-TARGET",
+      "cases": [
+        "ERYE199-009"
+      ],
+      "screenshot_receipts": [
+        {
+          "path": "erye199-20261125-009-01-evidence.png",
+          "caption": "ERYE199-009 选中第一个同源实例后，设置不透明度返回目标字段缺失",
+          "sha256": "6de40c5d0501e1c599a1cc4068086086d087e731c7e035017d62325e26a47ffb",
+          "source": "009/failure.png",
+          "originalSha256": "4643ac6cd6c2dfcc10141f40531595ac4e0382fa091082c90f26a59bc41d0164",
+          "attachmentId": "2d42d86fb4ef82a62cea2fe8e3",
+          "size": 699668
+        }
+      ],
+      "comment_id": "24563867"
+    },
+    {
+      "id": "FWXC-771",
+      "workitem_id": "b079d9cc1e96dce64dafa61112",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=b079d9cc1e96dce64dafa61112",
+      "title": "【生产环境】【ERYE199-017】同源双实例裁尾把选中视频识别为音轨，前段裁剪失败",
+      "action": "create",
+      "status": "🤔AI提缺陷",
+      "verified": true,
+      "screenshots": 1,
+      "attachments": 1,
+      "synced_at": "2026-11-26T10:01:40.0870467+08:00",
+      "key": "ERYE199-20261126-PROD-TRIM-VIDEO-ROUTED-AS-AUDIO",
+      "cases": [
+        "ERYE199-017"
+      ],
+      "screenshot_receipts": [
+        {
+          "path": "erye199-20261125-017-01-evidence.png",
+          "caption": "ERYE199-017 选中视频A要求裁尾，任务错误地将目标识别为音轨",
+          "sha256": "5ce148bcd12a7630e33d4c2a105bba831e05a2acbbcd140a46f5e885a3a47bf2",
+          "source": "017/failure.png",
+          "originalSha256": "f4db9854d1b00e9546398240a8d6984caa8cd60ad4f73c4fe0d6f3f7546d9430",
+          "attachmentId": "ec353ce170b46c561d7a140469",
+          "size": 760403
+        }
+      ]
+    },
+    {
+      "id": "FWXC-657",
+      "workitem_id": "f569c3849d62bbe138e442fc8e",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=f569c3849d62bbe138e442fc8e",
+      "title": "【ERYE196-090、ERYE196-092】查询已有成片时回复未提供有效下载入口",
+      "action": "supplement",
+      "status": "已关闭",
+      "verified": true,
+      "screenshots": 2,
+      "attachments": 2,
+      "synced_at": "2026-11-26T10:01:42.7107509+08:00",
+      "key": "ERYE199-20261126-PROD-REPEATED-EXPORT-LINK",
+      "cases": [
+        "ERYE199-049"
+      ],
+      "screenshot_receipts": [
+        {
+          "path": "erye199-20261125-049-01-evidence.png",
+          "caption": "ERYE199-049 首次重新提交后点击链接，仅打开原会话",
+          "sha256": "4b199101bacc12eb63d6c4bbfb37d741ab4e22def75b3c45507d81ce96f3f917",
+          "source": "049/repeat-A-popup.png",
+          "originalSha256": "879d0a1d9c9dcabba25b2539e3fa2fcdf0b74fb9c3edb4e7214afff12a60cf22",
+          "attachmentId": "e3e2f957f2ebe1a5749ebfbd81",
+          "size": 213216
+        },
+        {
+          "path": "erye199-20261125-049-02-evidence.png",
+          "caption": "ERYE199-049 第二次再提交的链接同样只打开同一会话",
+          "sha256": "e3f61f474a873a0b85f361d44a38fbc1b3c79f7fc66aa6edf9aee4b157fed805",
+          "source": "049/repeat-B-same-conversation-popup.png",
+          "originalSha256": "a05d847437dd7eda9c7ae23ddf34fbc6e6b996c4d3a6c61381306d848ee5d8cb",
+          "attachmentId": "f5fa8c970161da43ac4f61fdb2",
+          "size": 209498
+        }
+      ],
+      "comment_id": "24562622"
+    },
+    {
+      "id": "FWXC-591",
+      "workitem_id": "cf695e0a8ad4e178279e339726",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=cf695e0a8ad4e178279e339726",
+      "title": "【生产环境】【ERYE199-053】导入空SRT未提示无有效字幕，新增空字幕轨并持久化",
+      "action": "supplement",
+      "status": "待设计",
+      "verified": true,
+      "screenshots": 1,
+      "attachments": 1,
+      "synced_at": "2026-11-26T10:01:45.0686428+08:00",
+      "key": "ERYE199-20261126-PROD-EMPTY-SRT",
+      "cases": [
+        "ERYE199-053"
+      ],
+      "screenshot_receipts": [
+        {
+          "path": "erye199-20261125-053-01-evidence.png",
+          "caption": "ERYE199-053 空SRT拖入后出现新增空字幕轨",
+          "sha256": "4baf9d471ac8754e8b46f0de2af3e345e3b0ca74420c322503f85efb042f685e",
+          "source": "053/failure.png",
+          "originalSha256": "fc680b7806dfc8a7bc973cb82c1a840a49043fbbce6f5481cd5fc4ec71b8e923",
+          "attachmentId": "7537e5bb2067fda78dc2aca839",
+          "size": 802962
+        }
+      ],
+      "comment_id": "24563093"
+    },
+    {
+      "id": "FWXC-772",
+      "workitem_id": "4d4335357c65dbb6dc46ff5cc7",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=4d4335357c65dbb6dc46ff5cc7",
+      "title": "【生产环境】【ERYE199-053】无效时码SRT拖入后没有明确拒绝或无有效字幕提示",
+      "action": "create",
+      "status": "🤔AI提缺陷",
+      "verified": true,
+      "screenshots": 1,
+      "attachments": 1,
+      "synced_at": "2026-11-26T10:01:50.6676301+08:00",
+      "key": "ERYE199-20261126-PROD-MALFORMED-SRT-NO-FEEDBACK",
+      "cases": [
+        "ERYE199-053"
+      ],
+      "screenshot_receipts": [
+        {
+          "path": "erye199-20261125-053-01-evidence.png",
+          "caption": "ERYE199-053 损坏时码SRT拖入后的页面，无明确错误反馈",
+          "sha256": "fe127634b731168316b38d81e7a3411df2d1414ea7db7cf2b09260c6131e3bcc",
+          "source": "053/broken-outcome.png",
+          "originalSha256": "ad3e28e195a3b7fca82a89819dc3e391825224e1a578d35b4117227b2b633858",
+          "attachmentId": "52b240534bf3ef4fe18b9e3dce",
+          "size": 806004
+        }
+      ]
+    },
+    {
+      "id": "FWXC-773",
+      "workitem_id": "c159d547b246e3e1458f229acb",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=c159d547b246e3e1458f229acb",
+      "title": "【生产环境】【ERYE199-068】清空已保存工程后仍显示旧素材名，缺少空态引导且可点击导出",
+      "action": "create",
+      "status": "🤔AI提缺陷",
+      "verified": true,
+      "screenshots": 1,
+      "attachments": 1,
+      "synced_at": "2026-11-26T10:01:56.2905689+08:00",
+      "key": "ERYE199-20261126-PROD-EMPTY-PROJECT-GUIDANCE",
+      "cases": [
+        "ERYE199-068"
+      ],
+      "screenshot_receipts": [
+        {
+          "path": "erye199-20261125-068-01-evidence.png",
+          "caption": "ERYE199-068 已清空的同一工程仍显示旧素材名称，没有媒体引导",
+          "sha256": "a8dc3449b47b7156d9b573f4968db35056497dd783e45b4ae6e5230b4d5435fa",
+          "source": "068/failure.png",
+          "originalSha256": "d57568c854707cd9a587224f1891ce828003dccf4fd713672c74c4d09d452dd0",
+          "attachmentId": "a72c246ea7ee8f5c792ad21e76",
+          "size": 257426
+        }
+      ]
+    },
+    {
+      "id": "FWXC-774",
+      "workitem_id": "077cfa8cf3199cedcc0a28c2bc",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=077cfa8cf3199cedcc0a28c2bc",
+      "title": "【生产环境】【ERYE199-073/074】画质增强和去口水词完成后成品卡下载报 Failed to fetch",
+      "action": "create",
+      "status": "🤔AI提缺陷",
+      "verified": true,
+      "screenshots": 2,
+      "attachments": 2,
+      "synced_at": "2026-11-26T10:02:03.0539567+08:00",
+      "key": "ERYE199-20261126-PROD-RESULT-DOWNLOAD-FETCH",
+      "cases": [
+        "ERYE199-073",
+        "ERYE199-074"
+      ],
+      "screenshot_receipts": [
+        {
+          "path": "erye199-20261125-073-01-evidence.png",
+          "caption": "ERYE199-073 画质增强成品卡下载失败，无新文件",
+          "sha256": "35e5494e063afa1f38c819084dfc12edf95e09cb8adcebea4d6e85eefd5d68c6",
+          "source": "073/download-timeout.png",
+          "originalSha256": "e6f4a1a3cebf13e0de45d25ae2ff4967a5b62195f590e305ae6548e5a9e59e85",
+          "attachmentId": "ac30d7c23f29c3c64dff12231e",
+          "size": 723084
+        },
+        {
+          "path": "erye199-20261125-074-02-evidence.png",
+          "caption": "ERYE199-074 去口水词成品卡下载失败，无新文件",
+          "sha256": "f2bf25a962a343ab90f53bb655c12d4a705970c4574e77d7e250570a2799f804",
+          "source": "074/download-timeout.png",
+          "originalSha256": "51979f884ed406d5894a2d34569ba3769291a22d529aaf238a18fd8bea8c4dae",
+          "attachmentId": "7cae30d43e74ff66bb7c38e910",
+          "size": 438845
+        }
+      ]
+    },
+    {
+      "id": "FWXC-775",
+      "workitem_id": "ed3f8fa571389ad5e39b8cf1d0",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=ed3f8fa571389ad5e39b8cf1d0",
+      "title": "【生产环境】【ERYE199-075】30秒高光档在审核确认前只给出27.75秒选段",
+      "action": "create",
+      "status": "🤔AI提缺陷",
+      "verified": true,
+      "screenshots": 1,
+      "attachments": 1,
+      "synced_at": "2026-11-26T10:02:08.6359725+08:00",
+      "key": "ERYE199-20261126-PROD-HIGHLIGHT-PREVIEW-SHORT",
+      "cases": [
+        "ERYE199-075"
+      ],
+      "screenshot_receipts": [
+        {
+          "path": "erye199-20261125-075-01-evidence.png",
+          "caption": "ERYE199-075 30秒档的审核方案显示成片约27.75秒",
+          "sha256": "a98d68a70bd315553adb3253c3e961714dd05b834de19f38f632a8b4f2460084",
+          "source": "075/review-current.png",
+          "originalSha256": "fb7edf8572b575abd0e804fd6156bd34c2f4eed3f505c6a0a8d1311d6c2414cf",
+          "attachmentId": "2b8b5359e1530f297aa8f7791e",
+          "size": 421385
+        }
+      ]
+    },
+    {
+      "id": "FWXC-776",
+      "workitem_id": "dcd3b6dae6f10a4abb5d9d192c",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=dcd3b6dae6f10a4abb5d9d192c",
+      "title": "【生产环境】【ERYE199-076】AI生视频提交后运行初始化文件缺失，没有视频产物",
+      "action": "create",
+      "status": "🤔AI提缺陷",
+      "verified": true,
+      "screenshots": 1,
+      "attachments": 1,
+      "synced_at": "2026-11-26T10:02:14.0631845+08:00",
+      "key": "ERYE199-20261126-PROD-GENERATE-INIT-FILE",
+      "cases": [
+        "ERYE199-076"
+      ],
+      "screenshot_receipts": [
+        {
+          "path": "erye199-20261125-076-01-evidence.png",
+          "caption": "ERYE199-076 文生视频任务终态提示运行初始化文件缺失（内部路径已遮挡）",
+          "sha256": "6e815b07ca3e5eec14163874d97d6717fa5b87f63117dd5a9e80a7b7fee81ad3",
+          "source": "076/failure.png",
+          "originalSha256": "797dc77bc9c7fbf6020fc4659c3d2ae5f7422071fbd394a150b5a38121777f44",
+          "attachmentId": "dc336c0c79417934fc7d3869c2",
+          "size": 45340
+        }
+      ]
+    },
+    {
+      "id": "FWXC-694",
+      "workitem_id": "c6fcf26c6c51304682eec70a9b",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=c6fcf26c6c51304682eec70a9b",
+      "title": "【生产环境】同会话切换译文字幕和双语译配后多出前轮英文字幕轨",
+      "action": "supplement",
+      "status": "待确认",
+      "verified": true,
+      "screenshots": 2,
+      "attachments": 2,
+      "synced_at": "2026-11-26T10:02:16.9661284+08:00",
+      "key": "ERYE199-20261126-PROD-SAME-SESSION-CAPTION",
+      "cases": [
+        "ERYE199-078"
+      ],
+      "screenshot_receipts": [
+        {
+          "path": "erye199-20261125-078-01-evidence.png",
+          "caption": "ERYE199-078 同一会话第2轮实际4轨，出现额外英文字幕轨",
+          "sha256": "0fa17666878de315bdd4e29dd42f44a82de82a7625acc2f15513f6a78caf6adf",
+          "source": "078-S1/baseline-failure.png",
+          "originalSha256": "fbe2f37d518241a91c841b09bf5926281973dccab49544b96e268747d805f93d",
+          "attachmentId": "783299da442cddfc5291399754",
+          "size": 956686
+        },
+        {
+          "path": "erye199-20261125-078-02-evidence.png",
+          "caption": "ERYE199-078 同一会话第3轮实际6轨，出现额外英文字幕轨",
+          "sha256": "9b2cb01d3c2ed2e08f5dc98c8e0174857694ea3858835682c3e4ba1844afbce7",
+          "source": "078-T2/baseline-failure.png",
+          "originalSha256": "3ffdcfbf3b3c0a4a294de76e478c14de8df6059aa1f67441fd1bce2c750a4404",
+          "attachmentId": "87a84bcb1b1f496aa794074264",
+          "size": 965660
+        }
+      ],
+      "comment_id": "24563095"
+    },
+    {
+      "id": "FWXC-777",
+      "workitem_id": "787fbc6fed0158ec841b7c3660",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=787fbc6fed0158ec841b7c3660",
+      "title": "【生产环境】【ERYE199-085】画质增强成片裁头保存后预览停在1.5秒",
+      "action": "create",
+      "status": "🤔AI提缺陷",
+      "verified": true,
+      "screenshots": 1,
+      "attachments": 1,
+      "synced_at": "2026-11-26T10:02:22.5025891+08:00",
+      "key": "ERYE199-20261126-PROD-ENHANCED-TRIM-PREVIEW-STALLED",
+      "cases": [
+        "ERYE199-085"
+      ],
+      "screenshot_receipts": [
+        {
+          "path": "erye199-20261125-085-01-evidence.png",
+          "caption": "ERYE199-085 画质增强裁头后，重开预览持续停在约1.5秒",
+          "sha256": "24ca04ac60943b22522bbb2faa0165aea63b3d914f70c24ad5245ae37e522d4d",
+          "source": "timeline-081-085/085-E-trim-head/playback-timeout-readback.png",
+          "originalSha256": "ec9ada9c11b27fc1619c23608d8c2d2747e54fc4303bd8754276b16b39e038c7",
+          "attachmentId": "ef1adcd2650b3b37b1a5a1dfb8",
+          "size": 390180
+        }
+      ]
+    },
+    {
+      "id": "FWXC-700",
+      "workitem_id": "2bcaf2fdf68499e36c6bb14d74",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=2bcaf2fdf68499e36c6bb14d74",
+      "title": "【生产环境】新会话直接双语翻译配音后多出英文字幕轨，编辑器实际6轨",
+      "action": "supplement",
+      "status": "待确认",
+      "verified": true,
+      "screenshots": 1,
+      "attachments": 1,
+      "synced_at": "2026-11-26T10:02:24.6174776+08:00",
+      "key": "ERYE199-20261126-PROD-DUAL-DUBBING-CAPTION",
+      "cases": [
+        "ERYE199-091"
+      ],
+      "screenshot_receipts": [
+        {
+          "path": "erye199-20261125-091-01-evidence.png",
+          "caption": "ERYE199-091 双语配音基线中的两个同名字幕轨",
+          "sha256": "6ca2533e6560e8532376f96b43f28a595943240b3bb8f06039214a9d064ed91f",
+          "source": "native-audio-091-095/091-X2-split/baseline-failure.png",
+          "originalSha256": "57f4b2cdff6532491eb266c26b2ff60bbbadf40e92ddd0a6085619f13084bd18",
+          "attachmentId": "b0fa3315bf739b80080f5484df",
+          "size": 538737
+        }
+      ],
+      "comment_id": "24562624"
+    },
+    {
+      "id": "FWXC-778",
+      "workitem_id": "7a7ce8bc964253de2c9a615f29",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=7a7ce8bc964253de2c9a615f29",
+      "title": "【生产环境】【ERYE199-096/097/098/108/134】译配等工程的原声片段不能独立移动、裁剪、换轨或删除",
+      "action": "create",
+      "status": "🤔AI提缺陷",
+      "verified": true,
+      "screenshots": 8,
+      "attachments": 8,
+      "synced_at": "2026-11-26T10:02:36.2839856+08:00",
+      "key": "ERYE199-20261126-PROD-ORIGINAL-AUDIO-HANDLES",
+      "cases": [
+        "ERYE199-096",
+        "ERYE199-097",
+        "ERYE199-098",
+        "ERYE199-108",
+        "ERYE199-134"
+      ],
+      "screenshot_receipts": [
+        {
+          "path": "erye199-20261125-096-01-evidence.png",
+          "caption": "ERYE199-096 译文配音原声右拖后仍保留原起点",
+          "sha256": "016a0aabc5a71ab230ab005c794e22eaaf9990df31636d0fcf7959c2ef1e5f0d",
+          "source": "native-audio-096/096-T1-move/failure-after-reopen.png",
+          "originalSha256": "cae9e1d43a1f0b0eb17bc03ad37567111bc29aeb724314ed96811df945b87875",
+          "attachmentId": "33c3663c93626288df25033d6e",
+          "size": 499227
+        },
+        {
+          "path": "erye199-20261125-097-02-evidence.png",
+          "caption": "ERYE199-097 已选中原声，片段边缘没有独立裁剪入口",
+          "sha256": "d3998db62b31dcb0505948f1e0f831246ba76f7f8d0ad8838f053e444852dd25",
+          "source": "native-source-097-098/097-T1-trim-head/selected-original-phrase.png",
+          "originalSha256": "0f58ba1cf5e7f3e9b6b0d949cec8099b8af6b8676738c9c345531ef83d4d81f2",
+          "attachmentId": "2d1e95f462fae7ff5a581894e4",
+          "size": 528589
+        },
+        {
+          "path": "erye199-20261125-098-03-evidence.png",
+          "caption": "ERYE199-098 双语六轨原声无法放入空音频轨",
+          "sha256": "2b441ffdbae3e51f0e7a7fb8d014e3f292dddd0a0996fa53490a5041ea3e61cb",
+          "source": "native-source-097-098/098-X2-cross/failure.png",
+          "originalSha256": "17cb13c938286099fea259da2a3accb1e0d79959643dc58ab73954babf6e5738",
+          "attachmentId": "e8b01d0bf94ced9c6479b9186b",
+          "size": 549200
+        },
+        {
+          "path": "erye199-20261125-108-04-evidence.png",
+          "caption": "ERYE199-108 译文六轨原声右移1秒未写入，属于108的原声变体",
+          "sha256": "162ed49ad321d836332c3be640999931230a968869b5912df44dd1735757d8f9",
+          "source": "native-audio-096/096-X1-move/failure-after-reopen.png",
+          "originalSha256": "a4a5338349feffda24f0c3fcdb9cab0e770086260283354a4cad55f45e640465",
+          "attachmentId": "76018f8fa598bf8f892634296e",
+          "size": 469184
+        },
+        {
+          "path": "erye199-20261125-134-05-evidence.png",
+          "caption": "ERYE199-134 选中原声按Delete，原声仍在时间轴",
+          "sha256": "f3d6ada4f5cd9a03d03bbf30934d183b68e5ca89b1c0e28ed7f844395351a6c0",
+          "source": "134/X1-source/failure.png",
+          "originalSha256": "6fe2dcc2b304b18535b60447795fc0af3993d9a0ec647ebb9bdefddc6cd3b247",
+          "attachmentId": "b739633c21639d516211876408",
+          "size": 784761
+        },
+        {
+          "path": "erye199-20261125-108-06-evidence.png",
+          "caption": "ERYE199-108 双语六轨的原声位移也未保存",
+          "sha256": "5a7991edf676f4c0f01a8cfd408b055ac66238d8f65da67eae8feaaea1785798",
+          "source": "native-audio-096/096-X2-move/failure-after-reopen.png",
+          "originalSha256": "c57b6d56e382eb128116163744cc44e20337d21156faeef0fbd5cb3ffbd4d1f5",
+          "attachmentId": "b2034cfa4188febc3dfd12aea5",
+          "size": 503497
+        },
+        {
+          "path": "erye199-20261125-097-07-evidence.png",
+          "caption": "ERYE199-097 去口水词工程的原声裁尾缺少边缘",
+          "sha256": "daed4e5f59987184115fbdd43ab0b5ee9cacc1131d13b810099da15a93a55a98",
+          "source": "native-source-097-098/097-C-trim-tail/failure-after-reopen.png",
+          "originalSha256": "6f690baff6465b19e94c1f35b46346c8dad23f65f044fe1d7df05bc8e42a5980",
+          "attachmentId": "60de13b50354cf440fcfbb3de5",
+          "size": 257444
+        },
+        {
+          "path": "erye199-20261125-134-08-evidence.png",
+          "caption": "ERYE199-134 双语六轨只删除原声仍失败",
+          "sha256": "e855fa37970e0c14009ff8b243428cb1a0eff54d1390c8c98993465d86a1334d",
+          "source": "134/X2-source/failure.png",
+          "originalSha256": "0fbbc9bb561a71a4eaf044ef9a3930279203c49719742f0b7d963327185a83d3",
+          "attachmentId": "6fbe6f4fe4eed6d8f7bc4b0cf0",
+          "size": 787782
+        }
+      ]
+    },
+    {
+      "id": "FWXC-779",
+      "workitem_id": "e552a64750bd358c8811603e01",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=e552a64750bd358c8811603e01",
+      "title": "【生产环境】【ERYE199-117】点击时间轴空白后多选高亮仍保留",
+      "action": "create",
+      "status": "🤔AI提缺陷",
+      "verified": true,
+      "screenshots": 2,
+      "attachments": 2,
+      "synced_at": "2026-11-26T10:02:42.7146129+08:00",
+      "key": "ERYE199-20261126-PROD-BLANK-CLICK-SELECTION",
+      "cases": [
+        "ERYE199-117"
+      ],
+      "screenshot_receipts": [
+        {
+          "path": "erye199-20261125-117-01-evidence.png",
+          "caption": "ERYE199-117 点击轨内空白后仍保留多选高亮",
+          "sha256": "5b9df70652de45372630659f2ceb9fd6950b43f748ce93db2595edb051ff3314",
+          "source": "117/X1/clear-click-within-empty-lane.png",
+          "originalSha256": "9f1c4f694ed7a4e2cc5e7f4be26964ce74bb70263ce49f186f727d6137efa7d6",
+          "attachmentId": "a44bc8843239e64560cf3bb3e1",
+          "size": 637877
+        },
+        {
+          "path": "erye199-20261125-117-02-evidence.png",
+          "caption": "ERYE199-117 双语工程切面板后仍保留所选对象",
+          "sha256": "747ac2be95027677ce591713887fb7dd48132cc67e445d2c7e74708396a34373",
+          "source": "117/X2/clear-after-in-lane-and-panels.png",
+          "originalSha256": "672d1b21a0a5397c5b7739936de48979e71bd7bd0aabdeac566d9ca7d1c85183",
+          "attachmentId": "416aadfde300d28df011ded28a",
+          "size": 645574
+        }
+      ]
+    },
+    {
+      "id": "FWXC-780",
+      "workitem_id": "44a06a9f2fb29b2a07330fd6b5",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=44a06a9f2fb29b2a07330fd6b5",
+      "title": "【生产环境】【ERYE199-119/120/122】复制视频与BGM关联组并粘贴时漏复制一方",
+      "action": "create",
+      "status": "🤔AI提缺陷",
+      "verified": true,
+      "screenshots": 5,
+      "attachments": 5,
+      "synced_at": "2026-11-26T10:02:51.5955781+08:00",
+      "key": "ERYE199-20261126-PROD-LINKED-COPY-MISSING-MEMBER",
+      "cases": [
+        "ERYE199-119",
+        "ERYE199-120",
+        "ERYE199-122"
+      ],
+      "screenshot_receipts": [
+        {
+          "path": "erye199-20261125-119-01-evidence.png",
+          "caption": "ERYE199-119 从视频发起单选复制，30秒处只出现视频副本",
+          "sha256": "f9610043aa029395804788ad4ed709d3f316e2e5d644ca963d02f8a41f938cb2",
+          "source": "119/X1-video/paste-at-30.png",
+          "originalSha256": "a736f536dd8092beb4f0f4d7e93572f0bed31880e6bd5c0623b696f6dae792d7",
+          "attachmentId": "0a935bbc024731a87c37315041",
+          "size": 791191
+        },
+        {
+          "path": "erye199-20261125-120-02-evidence.png",
+          "caption": "ERYE199-120 混合多选后，新增视频与独立对象，缺原生BGM副本",
+          "sha256": "d8b56060c31da1324107841240fcda85d748f5b34bf6a00efe222fd0d155de60",
+          "source": "120/X1/after-multi-paste.png",
+          "originalSha256": "d91d91502afda1d1c9309656165d29bde13b6485447c8ebd29cf15b79ea114ac",
+          "attachmentId": "a2eaa4496554a7ba6cbdcea270",
+          "size": 316399
+        },
+        {
+          "path": "erye199-20261125-122-03-evidence.png",
+          "caption": "ERYE199-122 第一次粘贴没有形成视频与BGM关联组",
+          "sha256": "f9610043aa029395804788ad4ed709d3f316e2e5d644ca963d02f8a41f938cb2",
+          "source": "122/X1-D/paste-at-30.png",
+          "originalSha256": "a736f536dd8092beb4f0f4d7e93572f0bed31880e6bd5c0623b696f6dae792d7",
+          "attachmentId": "23d9de9a5307594f8a759f5274",
+          "size": 791191
+        },
+        {
+          "path": "erye199-20261125-119-04-evidence.png",
+          "caption": "ERYE199-119 从BGM发起时只出现BGM副本",
+          "sha256": "2fab5afa7f5589e80c37a989a447e195edf60d707659da83b90d2883e41aebe3",
+          "source": "119/X1-BGM/paste-at-30.png",
+          "originalSha256": "9eef7f0f28313ddc8ca47dcf0a1e4a74a3122acc898951d7803ad45324491b4a",
+          "attachmentId": "5d33b74d07c69fe77c978113aa",
+          "size": 291920
+        },
+        {
+          "path": "erye199-20261125-122-05-evidence.png",
+          "caption": "ERYE199-122 双语工程重复粘贴仍缺少完整关联组",
+          "sha256": "76f2a171da81ee7892ffdab37041a2c5f97d559031251277f9d93d057a152a81",
+          "source": "122/X2-D/failure.png",
+          "originalSha256": "d6fae1d68fa9aaa09cf9f51879b3e0627e68858c22629c32ea30988294f3b9c7",
+          "attachmentId": "59d810aa13f0bf718ca1fbd2f8",
+          "size": 794991
+        }
+      ]
+    },
+    {
+      "id": "FWXC-781",
+      "workitem_id": "8beaa523777cec9b1706ad1786",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=8beaa523777cec9b1706ad1786",
+      "title": "【生产环境】【ERYE199-121】剪切视频或BGM只移除一方，剪切后粘贴缺少目标视频轨",
+      "action": "create",
+      "status": "🤔AI提缺陷",
+      "verified": true,
+      "screenshots": 2,
+      "attachments": 2,
+      "synced_at": "2026-11-26T10:02:58.1122493+08:00",
+      "key": "ERYE199-20261126-PROD-LINKED-CUT-INCOMPLETE",
+      "cases": [
+        "ERYE199-121"
+      ],
+      "screenshot_receipts": [
+        {
+          "path": "erye199-20261125-121-01-evidence.png",
+          "caption": "ERYE199-121 剪切视频后，选择粘贴轨道的下拉框无候选",
+          "sha256": "30629ca9d61982c9425bf4af92638963bfef4e712507d58c44cd479e5a26c70b",
+          "source": "121/X1-video/paste-slots-30.png",
+          "originalSha256": "e40a91fb40591baab922c776660b3ae23b99abb986dd37b60b59b4b20e50c275",
+          "attachmentId": "9f91fde47d1e134613cecf8cf7",
+          "size": 280810
+        },
+        {
+          "path": "erye199-20261125-121-02-evidence.png",
+          "caption": "ERYE199-121 从BGM发起剪切后，另一方仍留在原位",
+          "sha256": "9bf2450522b98d944329b0b9eba2227ae7cdd2d656f8e520b36d41f5671a0a7e",
+          "source": "121/X2-BGM/failure.png",
+          "originalSha256": "125e3a37bee102fd6b7a538de44825d233bef10b100e30a3aeb7b86f7f1df5b5",
+          "attachmentId": "1a9f94fc61bbcf185ff40ad56e",
+          "size": 295585
+        }
+      ]
+    },
+    {
+      "id": "FWXC-782",
+      "workitem_id": "8d76ca2f606634dfa17a9ef4ca",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=8d76ca2f606634dfa17a9ef4ca",
+      "title": "【生产环境】【ERYE199-133/135/136】删除视频或BGM时关联组只删一边，批量删除还误删未选原声",
+      "action": "create",
+      "status": "🤔AI提缺陷",
+      "verified": true,
+      "screenshots": 3,
+      "attachments": 3,
+      "synced_at": "2026-11-26T10:03:05.1918990+08:00",
+      "key": "ERYE199-20261126-PROD-LINKED-DELETE-INCOMPLETE",
+      "cases": [
+        "ERYE199-133",
+        "ERYE199-135",
+        "ERYE199-136"
+      ],
+      "screenshot_receipts": [
+        {
+          "path": "erye199-20261125-133-01-evidence.png",
+          "caption": "ERYE199-133 从BGM发起删除，刷新后视频仍保留",
+          "sha256": "70006f0da4292a50bf59251b3bad16340b149c9c8d8898b855e06f6ed47f9c2d",
+          "source": "133/X1-background/after-reopen.png",
+          "originalSha256": "f4721963bac64e38021a8251ea6ae61a04fe779521441938f4d3082c22efc9ee",
+          "attachmentId": "dcf0e79f036459860920843338",
+          "size": 681889
+        },
+        {
+          "path": "erye199-20261125-135-02-evidence.png",
+          "caption": "ERYE199-135 批量删除后BGM仍在，未选原声消失",
+          "sha256": "872eb4fdf0d1a90f6742fc83f9be60685cc7a84b893e0df9a06b353249080955",
+          "source": "135/X1/after-delete.png",
+          "originalSha256": "55bc6d577f27f1200bd3966af5d2c5e011d5aa43ba467be14102ab1e4f3bf3b5",
+          "attachmentId": "54163c8caeaa17796ae3afc586",
+          "size": 260048
+        },
+        {
+          "path": "erye199-20261125-136-03-evidence.png",
+          "caption": "ERYE199-136 删除最后一条视频后，刷新仍看到对应BGM",
+          "sha256": "38c9f210f0014bdf57a04b1b03f909ed2f0fc4e67069d57c42da89c7dbbb9d24",
+          "source": "133/X1-video/after-reopen.png",
+          "originalSha256": "3299d5cac1ac9a5ba1720c5302c6c126e8d0119c2fd417ac75f85eae5dc94bff",
+          "attachmentId": "fda6be7ce939898f5989aebea9",
+          "size": 161548
+        }
+      ]
+    },
+    {
+      "id": "FWXC-783",
+      "workitem_id": "0a83f5a947f915f14eab5c8222",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=0a83f5a947f915f14eab5c8222",
+      "title": "【生产环境】【ERYE199-137】全选删除后原文字幕片段仍留在时间轴",
+      "action": "create",
+      "status": "🤔AI提缺陷",
+      "verified": true,
+      "screenshots": 1,
+      "attachments": 1,
+      "synced_at": "2026-11-26T10:03:10.5509346+08:00",
+      "key": "ERYE199-20261126-PROD-SELECT-ALL-SOURCE-CAPTION-REMAINS",
+      "cases": [
+        "ERYE199-137"
+      ],
+      "screenshot_receipts": [
+        {
+          "path": "erye199-20261125-137-01-evidence.png",
+          "caption": "ERYE199-137 全选删除后仍有灰显英文原文字幕和非零工程预览时长",
+          "sha256": "888073c64b5889ab9d20b9975a077409a27855eb9e775b45de151cf6cfce452e",
+          "source": "137/X1/after-delete.png",
+          "originalSha256": "01248cd6c149c3116012677b189ded8136babb3f1989d4d61bc526b3d0997794",
+          "attachmentId": "39d5425fadfdc414fb509bb5ee",
+          "size": 262904
+        }
+      ]
+    },
+    {
+      "id": "FWXC-784",
+      "workitem_id": "f7a4ffc4a544e803ec184dfabb",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=f7a4ffc4a544e803ec184dfabb",
+      "title": "【生产环境】【ERYE199-141】从BGM拖入已占用音频轨时关联组只平移，未新建目标音轨",
+      "action": "create",
+      "status": "🤔AI提缺陷",
+      "verified": true,
+      "screenshots": 2,
+      "attachments": 2,
+      "synced_at": "2026-11-26T10:03:16.8056907+08:00",
+      "key": "ERYE199-20261126-PROD-BGM-OCCUPIED-TRACK",
+      "cases": [
+        "ERYE199-141"
+      ],
+      "screenshot_receipts": [
+        {
+          "path": "erye199-20261125-141-01-evidence.png",
+          "caption": "ERYE199-141 从BGM拖向已占用音频轨后，BGM随视频到8秒但留在原行",
+          "sha256": "cbf7f524d7c282a2fe0f7d4c4bcd786ee5bdd20cead66b59f1311d8bcf587a2b",
+          "source": "141/X1-BGM/failure.png",
+          "originalSha256": "25f81b56093f4068032adfda5d7eefd6fd64deef464788ba74a4e90ecc6a5635",
+          "attachmentId": "9a1c224302a33fdd7b4887f58c",
+          "size": 547717
+        },
+        {
+          "path": "erye199-20261125-141-02-evidence.png",
+          "caption": "ERYE199-141 双语工程的BGM同样留在原音频轨",
+          "sha256": "d343a806063c7ed53737968770099bf4667c2bd606a7a277da245c18d864e498",
+          "source": "141/X2-BGM/failure.png",
+          "originalSha256": "f3bb3644642be8412f08a1ac161021de515272c80f409f4430fc58a334ea5190",
+          "attachmentId": "f22a18959ecddc0b83cc8155b8",
+          "size": 551903
+        }
+      ]
+    }
+  ],
+  "cases": {
+    "ERYE199-006": [
+      {
+        "id": "FWXC-770",
+        "workitem_id": "0ede8170c6085da3b22f34a833",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=0ede8170c6085da3b22f34a833",
+        "title": "【生产环境】【ERYE199-006/019/054】自然语言静态变换校验失败，位置、缩放、旋转或透明度未保存",
+        "action": "create",
+        "status": "🤔AI提缺陷",
+        "key": "ERYE199-20261126-PROD-STATIC-TRANSFORM",
+        "verified": true,
+        "screenshots": 3,
+        "synced_at": "2026-11-26T10:01:14.8237779+08:00"
+      }
+    ],
+    "ERYE199-009": [
+      {
+        "id": "FWXC-347",
+        "workitem_id": "83eea6f9c327d3ab2a909205f7",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=83eea6f9c327d3ab2a909205f7",
+        "title": "【正式环境】Agent单独裁视频片头失败，提示缺少track_id、clip_id",
+        "action": "supplement",
+        "status": "待确认",
+        "key": "ERYE199-20261126-PROD-SELECTED-TARGET",
+        "verified": true,
+        "screenshots": 1,
+        "synced_at": "2026-11-26T10:01:17.0383805+08:00"
+      }
+    ],
+    "ERYE199-017": [
+      {
+        "id": "FWXC-771",
+        "workitem_id": "b079d9cc1e96dce64dafa61112",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=b079d9cc1e96dce64dafa61112",
+        "title": "【生产环境】【ERYE199-017】同源双实例裁尾把选中视频识别为音轨，前段裁剪失败",
+        "action": "create",
+        "status": "🤔AI提缺陷",
+        "key": "ERYE199-20261126-PROD-TRIM-VIDEO-ROUTED-AS-AUDIO",
+        "verified": true,
+        "screenshots": 1,
+        "synced_at": "2026-11-26T10:01:40.0870467+08:00"
+      }
+    ],
+    "ERYE199-019": [
+      {
+        "id": "FWXC-770",
+        "workitem_id": "0ede8170c6085da3b22f34a833",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=0ede8170c6085da3b22f34a833",
+        "title": "【生产环境】【ERYE199-006/019/054】自然语言静态变换校验失败，位置、缩放、旋转或透明度未保存",
+        "action": "create",
+        "status": "🤔AI提缺陷",
+        "key": "ERYE199-20261126-PROD-STATIC-TRANSFORM",
+        "verified": true,
+        "screenshots": 3,
+        "synced_at": "2026-11-26T10:01:14.8237779+08:00"
+      }
+    ],
+    "ERYE199-049": [
+      {
+        "id": "FWXC-657",
+        "workitem_id": "f569c3849d62bbe138e442fc8e",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=f569c3849d62bbe138e442fc8e",
+        "title": "【ERYE196-090、ERYE196-092】查询已有成片时回复未提供有效下载入口",
+        "action": "supplement",
+        "status": "已关闭",
+        "key": "ERYE199-20261126-PROD-REPEATED-EXPORT-LINK",
+        "verified": true,
+        "screenshots": 2,
+        "synced_at": "2026-11-26T10:01:42.7107509+08:00"
+      }
+    ],
+    "ERYE199-053": [
+      {
+        "id": "FWXC-591",
+        "workitem_id": "cf695e0a8ad4e178279e339726",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=cf695e0a8ad4e178279e339726",
+        "title": "【生产环境】【ERYE199-053】导入空SRT未提示无有效字幕，新增空字幕轨并持久化",
+        "action": "supplement",
+        "status": "待设计",
+        "key": "ERYE199-20261126-PROD-EMPTY-SRT",
+        "verified": true,
+        "screenshots": 1,
+        "synced_at": "2026-11-26T10:01:45.0686428+08:00"
+      },
+      {
+        "id": "FWXC-772",
+        "workitem_id": "4d4335357c65dbb6dc46ff5cc7",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=4d4335357c65dbb6dc46ff5cc7",
+        "title": "【生产环境】【ERYE199-053】无效时码SRT拖入后没有明确拒绝或无有效字幕提示",
+        "action": "create",
+        "status": "🤔AI提缺陷",
+        "key": "ERYE199-20261126-PROD-MALFORMED-SRT-NO-FEEDBACK",
+        "verified": true,
+        "screenshots": 1,
+        "synced_at": "2026-11-26T10:01:50.6676301+08:00"
+      }
+    ],
+    "ERYE199-054": [
+      {
+        "id": "FWXC-770",
+        "workitem_id": "0ede8170c6085da3b22f34a833",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=0ede8170c6085da3b22f34a833",
+        "title": "【生产环境】【ERYE199-006/019/054】自然语言静态变换校验失败，位置、缩放、旋转或透明度未保存",
+        "action": "create",
+        "status": "🤔AI提缺陷",
+        "key": "ERYE199-20261126-PROD-STATIC-TRANSFORM",
+        "verified": true,
+        "screenshots": 3,
+        "synced_at": "2026-11-26T10:01:14.8237779+08:00"
+      }
+    ],
+    "ERYE199-068": [
+      {
+        "id": "FWXC-773",
+        "workitem_id": "c159d547b246e3e1458f229acb",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=c159d547b246e3e1458f229acb",
+        "title": "【生产环境】【ERYE199-068】清空已保存工程后仍显示旧素材名，缺少空态引导且可点击导出",
+        "action": "create",
+        "status": "🤔AI提缺陷",
+        "key": "ERYE199-20261126-PROD-EMPTY-PROJECT-GUIDANCE",
+        "verified": true,
+        "screenshots": 1,
+        "synced_at": "2026-11-26T10:01:56.2905689+08:00"
+      }
+    ],
+    "ERYE199-073": [
+      {
+        "id": "FWXC-774",
+        "workitem_id": "077cfa8cf3199cedcc0a28c2bc",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=077cfa8cf3199cedcc0a28c2bc",
+        "title": "【生产环境】【ERYE199-073/074】画质增强和去口水词完成后成品卡下载报 Failed to fetch",
+        "action": "create",
+        "status": "🤔AI提缺陷",
+        "key": "ERYE199-20261126-PROD-RESULT-DOWNLOAD-FETCH",
+        "verified": true,
+        "screenshots": 2,
+        "synced_at": "2026-11-26T10:02:03.0539567+08:00"
+      }
+    ],
+    "ERYE199-074": [
+      {
+        "id": "FWXC-774",
+        "workitem_id": "077cfa8cf3199cedcc0a28c2bc",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=077cfa8cf3199cedcc0a28c2bc",
+        "title": "【生产环境】【ERYE199-073/074】画质增强和去口水词完成后成品卡下载报 Failed to fetch",
+        "action": "create",
+        "status": "🤔AI提缺陷",
+        "key": "ERYE199-20261126-PROD-RESULT-DOWNLOAD-FETCH",
+        "verified": true,
+        "screenshots": 2,
+        "synced_at": "2026-11-26T10:02:03.0539567+08:00"
+      }
+    ],
+    "ERYE199-075": [
+      {
+        "id": "FWXC-775",
+        "workitem_id": "ed3f8fa571389ad5e39b8cf1d0",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=ed3f8fa571389ad5e39b8cf1d0",
+        "title": "【生产环境】【ERYE199-075】30秒高光档在审核确认前只给出27.75秒选段",
+        "action": "create",
+        "status": "🤔AI提缺陷",
+        "key": "ERYE199-20261126-PROD-HIGHLIGHT-PREVIEW-SHORT",
+        "verified": true,
+        "screenshots": 1,
+        "synced_at": "2026-11-26T10:02:08.6359725+08:00"
+      }
+    ],
+    "ERYE199-076": [
+      {
+        "id": "FWXC-776",
+        "workitem_id": "dcd3b6dae6f10a4abb5d9d192c",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=dcd3b6dae6f10a4abb5d9d192c",
+        "title": "【生产环境】【ERYE199-076】AI生视频提交后运行初始化文件缺失，没有视频产物",
+        "action": "create",
+        "status": "🤔AI提缺陷",
+        "key": "ERYE199-20261126-PROD-GENERATE-INIT-FILE",
+        "verified": true,
+        "screenshots": 1,
+        "synced_at": "2026-11-26T10:02:14.0631845+08:00"
+      }
+    ],
+    "ERYE199-078": [
+      {
+        "id": "FWXC-694",
+        "workitem_id": "c6fcf26c6c51304682eec70a9b",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=c6fcf26c6c51304682eec70a9b",
+        "title": "【生产环境】同会话切换译文字幕和双语译配后多出前轮英文字幕轨",
+        "action": "supplement",
+        "status": "待确认",
+        "key": "ERYE199-20261126-PROD-SAME-SESSION-CAPTION",
+        "verified": true,
+        "screenshots": 2,
+        "synced_at": "2026-11-26T10:02:16.9661284+08:00"
+      }
+    ],
+    "ERYE199-085": [
+      {
+        "id": "FWXC-777",
+        "workitem_id": "787fbc6fed0158ec841b7c3660",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=787fbc6fed0158ec841b7c3660",
+        "title": "【生产环境】【ERYE199-085】画质增强成片裁头保存后预览停在1.5秒",
+        "action": "create",
+        "status": "🤔AI提缺陷",
+        "key": "ERYE199-20261126-PROD-ENHANCED-TRIM-PREVIEW-STALLED",
+        "verified": true,
+        "screenshots": 1,
+        "synced_at": "2026-11-26T10:02:22.5025891+08:00"
+      }
+    ],
+    "ERYE199-091": [
+      {
+        "id": "FWXC-700",
+        "workitem_id": "2bcaf2fdf68499e36c6bb14d74",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=2bcaf2fdf68499e36c6bb14d74",
+        "title": "【生产环境】新会话直接双语翻译配音后多出英文字幕轨，编辑器实际6轨",
+        "action": "supplement",
+        "status": "待确认",
+        "key": "ERYE199-20261126-PROD-DUAL-DUBBING-CAPTION",
+        "verified": true,
+        "screenshots": 1,
+        "synced_at": "2026-11-26T10:02:24.6174776+08:00"
+      }
+    ],
+    "ERYE199-096": [
+      {
+        "id": "FWXC-778",
+        "workitem_id": "7a7ce8bc964253de2c9a615f29",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=7a7ce8bc964253de2c9a615f29",
+        "title": "【生产环境】【ERYE199-096/097/098/108/134】译配等工程的原声片段不能独立移动、裁剪、换轨或删除",
+        "action": "create",
+        "status": "🤔AI提缺陷",
+        "key": "ERYE199-20261126-PROD-ORIGINAL-AUDIO-HANDLES",
+        "verified": true,
+        "screenshots": 8,
+        "synced_at": "2026-11-26T10:02:36.2839856+08:00"
+      }
+    ],
+    "ERYE199-097": [
+      {
+        "id": "FWXC-778",
+        "workitem_id": "7a7ce8bc964253de2c9a615f29",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=7a7ce8bc964253de2c9a615f29",
+        "title": "【生产环境】【ERYE199-096/097/098/108/134】译配等工程的原声片段不能独立移动、裁剪、换轨或删除",
+        "action": "create",
+        "status": "🤔AI提缺陷",
+        "key": "ERYE199-20261126-PROD-ORIGINAL-AUDIO-HANDLES",
+        "verified": true,
+        "screenshots": 8,
+        "synced_at": "2026-11-26T10:02:36.2839856+08:00"
+      }
+    ],
+    "ERYE199-098": [
+      {
+        "id": "FWXC-778",
+        "workitem_id": "7a7ce8bc964253de2c9a615f29",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=7a7ce8bc964253de2c9a615f29",
+        "title": "【生产环境】【ERYE199-096/097/098/108/134】译配等工程的原声片段不能独立移动、裁剪、换轨或删除",
+        "action": "create",
+        "status": "🤔AI提缺陷",
+        "key": "ERYE199-20261126-PROD-ORIGINAL-AUDIO-HANDLES",
+        "verified": true,
+        "screenshots": 8,
+        "synced_at": "2026-11-26T10:02:36.2839856+08:00"
+      }
+    ],
+    "ERYE199-108": [
+      {
+        "id": "FWXC-778",
+        "workitem_id": "7a7ce8bc964253de2c9a615f29",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=7a7ce8bc964253de2c9a615f29",
+        "title": "【生产环境】【ERYE199-096/097/098/108/134】译配等工程的原声片段不能独立移动、裁剪、换轨或删除",
+        "action": "create",
+        "status": "🤔AI提缺陷",
+        "key": "ERYE199-20261126-PROD-ORIGINAL-AUDIO-HANDLES",
+        "verified": true,
+        "screenshots": 8,
+        "synced_at": "2026-11-26T10:02:36.2839856+08:00"
+      }
+    ],
+    "ERYE199-117": [
+      {
+        "id": "FWXC-779",
+        "workitem_id": "e552a64750bd358c8811603e01",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=e552a64750bd358c8811603e01",
+        "title": "【生产环境】【ERYE199-117】点击时间轴空白后多选高亮仍保留",
+        "action": "create",
+        "status": "🤔AI提缺陷",
+        "key": "ERYE199-20261126-PROD-BLANK-CLICK-SELECTION",
+        "verified": true,
+        "screenshots": 2,
+        "synced_at": "2026-11-26T10:02:42.7146129+08:00"
+      }
+    ],
+    "ERYE199-119": [
+      {
+        "id": "FWXC-780",
+        "workitem_id": "44a06a9f2fb29b2a07330fd6b5",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=44a06a9f2fb29b2a07330fd6b5",
+        "title": "【生产环境】【ERYE199-119/120/122】复制视频与BGM关联组并粘贴时漏复制一方",
+        "action": "create",
+        "status": "🤔AI提缺陷",
+        "key": "ERYE199-20261126-PROD-LINKED-COPY-MISSING-MEMBER",
+        "verified": true,
+        "screenshots": 5,
+        "synced_at": "2026-11-26T10:02:51.5955781+08:00"
+      }
+    ],
+    "ERYE199-120": [
+      {
+        "id": "FWXC-780",
+        "workitem_id": "44a06a9f2fb29b2a07330fd6b5",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=44a06a9f2fb29b2a07330fd6b5",
+        "title": "【生产环境】【ERYE199-119/120/122】复制视频与BGM关联组并粘贴时漏复制一方",
+        "action": "create",
+        "status": "🤔AI提缺陷",
+        "key": "ERYE199-20261126-PROD-LINKED-COPY-MISSING-MEMBER",
+        "verified": true,
+        "screenshots": 5,
+        "synced_at": "2026-11-26T10:02:51.5955781+08:00"
+      }
+    ],
+    "ERYE199-121": [
+      {
+        "id": "FWXC-781",
+        "workitem_id": "8beaa523777cec9b1706ad1786",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=8beaa523777cec9b1706ad1786",
+        "title": "【生产环境】【ERYE199-121】剪切视频或BGM只移除一方，剪切后粘贴缺少目标视频轨",
+        "action": "create",
+        "status": "🤔AI提缺陷",
+        "key": "ERYE199-20261126-PROD-LINKED-CUT-INCOMPLETE",
+        "verified": true,
+        "screenshots": 2,
+        "synced_at": "2026-11-26T10:02:58.1122493+08:00"
+      }
+    ],
+    "ERYE199-122": [
+      {
+        "id": "FWXC-780",
+        "workitem_id": "44a06a9f2fb29b2a07330fd6b5",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=44a06a9f2fb29b2a07330fd6b5",
+        "title": "【生产环境】【ERYE199-119/120/122】复制视频与BGM关联组并粘贴时漏复制一方",
+        "action": "create",
+        "status": "🤔AI提缺陷",
+        "key": "ERYE199-20261126-PROD-LINKED-COPY-MISSING-MEMBER",
+        "verified": true,
+        "screenshots": 5,
+        "synced_at": "2026-11-26T10:02:51.5955781+08:00"
+      }
+    ],
+    "ERYE199-133": [
+      {
+        "id": "FWXC-782",
+        "workitem_id": "8d76ca2f606634dfa17a9ef4ca",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=8d76ca2f606634dfa17a9ef4ca",
+        "title": "【生产环境】【ERYE199-133/135/136】删除视频或BGM时关联组只删一边，批量删除还误删未选原声",
+        "action": "create",
+        "status": "🤔AI提缺陷",
+        "key": "ERYE199-20261126-PROD-LINKED-DELETE-INCOMPLETE",
+        "verified": true,
+        "screenshots": 3,
+        "synced_at": "2026-11-26T10:03:05.1918990+08:00"
+      }
+    ],
+    "ERYE199-134": [
+      {
+        "id": "FWXC-778",
+        "workitem_id": "7a7ce8bc964253de2c9a615f29",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=7a7ce8bc964253de2c9a615f29",
+        "title": "【生产环境】【ERYE199-096/097/098/108/134】译配等工程的原声片段不能独立移动、裁剪、换轨或删除",
+        "action": "create",
+        "status": "🤔AI提缺陷",
+        "key": "ERYE199-20261126-PROD-ORIGINAL-AUDIO-HANDLES",
+        "verified": true,
+        "screenshots": 8,
+        "synced_at": "2026-11-26T10:02:36.2839856+08:00"
+      }
+    ],
+    "ERYE199-135": [
+      {
+        "id": "FWXC-782",
+        "workitem_id": "8d76ca2f606634dfa17a9ef4ca",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=8d76ca2f606634dfa17a9ef4ca",
+        "title": "【生产环境】【ERYE199-133/135/136】删除视频或BGM时关联组只删一边，批量删除还误删未选原声",
+        "action": "create",
+        "status": "🤔AI提缺陷",
+        "key": "ERYE199-20261126-PROD-LINKED-DELETE-INCOMPLETE",
+        "verified": true,
+        "screenshots": 3,
+        "synced_at": "2026-11-26T10:03:05.1918990+08:00"
+      }
+    ],
+    "ERYE199-136": [
+      {
+        "id": "FWXC-782",
+        "workitem_id": "8d76ca2f606634dfa17a9ef4ca",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=8d76ca2f606634dfa17a9ef4ca",
+        "title": "【生产环境】【ERYE199-133/135/136】删除视频或BGM时关联组只删一边，批量删除还误删未选原声",
+        "action": "create",
+        "status": "🤔AI提缺陷",
+        "key": "ERYE199-20261126-PROD-LINKED-DELETE-INCOMPLETE",
+        "verified": true,
+        "screenshots": 3,
+        "synced_at": "2026-11-26T10:03:05.1918990+08:00"
+      }
+    ],
+    "ERYE199-137": [
+      {
+        "id": "FWXC-783",
+        "workitem_id": "0a83f5a947f915f14eab5c8222",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=0a83f5a947f915f14eab5c8222",
+        "title": "【生产环境】【ERYE199-137】全选删除后原文字幕片段仍留在时间轴",
+        "action": "create",
+        "status": "🤔AI提缺陷",
+        "key": "ERYE199-20261126-PROD-SELECT-ALL-SOURCE-CAPTION-REMAINS",
+        "verified": true,
+        "screenshots": 1,
+        "synced_at": "2026-11-26T10:03:10.5509346+08:00"
+      }
+    ],
+    "ERYE199-141": [
+      {
+        "id": "FWXC-784",
+        "workitem_id": "f7a4ffc4a544e803ec184dfabb",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=f7a4ffc4a544e803ec184dfabb",
+        "title": "【生产环境】【ERYE199-141】从BGM拖入已占用音频轨时关联组只平移，未新建目标音轨",
+        "action": "create",
+        "status": "🤔AI提缺陷",
+        "key": "ERYE199-20261126-PROD-BGM-OCCUPIED-TRACK",
+        "verified": true,
+        "screenshots": 2,
+        "synced_at": "2026-11-26T10:03:16.8056907+08:00"
+      }
+    ]
+  }
+}

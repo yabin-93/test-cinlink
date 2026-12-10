@@ -24,15 +24,17 @@ const cases={
  const pages=await ctx.t.pages();let p2=pages.find(x=>x.label==='p2')?ctx.t.page('p2'):await ctx.t.newPage();ctx.secondary=p2;
  const other={...ctx,p:p2};s.otherBefore=await ensure(other,'multi3');await capture(other,'003-other-before');
  await goto(ctx,ctx.cfg.emptyConversation);const empty=await state(ctx.p);check(!empty.rect,'Precondition: current image document must be empty');await capture(ctx,'003-empty');s.phase='target';await checkpoint(ctx,s);}
- const f=ctx.cfg.fixtures.emptyTarget;const prompt=`打开本项目“${ctx.cfg.projectName}”中已有图片工程“${f.name}”的已保存去背景红色纸船版本（透明背景）。该目标位于本项目会话${f.cid}，已从工程入口确认可以打开。仅查看，不修改、不生成、不导出；不重新上传、不创建替代工程，不打开原始白底版本或其他图片。`;
+ const prompt='打开本项目中红色纸船已保存的透明底版本，仅查看。';
  const a=await turn(ctx,'003-target',prompt,{projectId:ctx.cfg.emptyTargetProjectId});if(!a)return{...s,status:'Pending'};
  const actual=await capture(ctx,'003-observed');s.runId=a.job_id;const other={...ctx,p:ctx.t.page('p2')};const otherAfter=await state(other.p);await matchOracle(other,otherAfter,'multi3','Other window');check(sameHistory(s.otherBefore,otherAfter),'Other window history changed');await capture(other,'003-other-after');
  check(a.status==='done',a.error_msg??'editor_open failed');await matchOracle(ctx,actual,'emptyTarget','Empty-document target');return{...s,status:'Passed',message:'Existing target opened from genuinely empty document; other window unchanged'};},
  async '004'(ctx,s){const before=await ensure(ctx,'branch3');for(const key of ['branch1','branch2','branch3']){const actual=await ensure(ctx,key);check(sameHistory(before,actual),'Viewing history changed version set');await capture(ctx,'004-'+key);}return{status:'Passed',message:'V1/V2/V3 actual canvases matched registered saved versions; returned to V3'};},
  async '005'(ctx,s){if(!s.phase){s.before=await ensure(ctx,'originalBoat');await canvasFile(ctx.p,path.join(ctx.out,'005-original-before.png'));s.phase='blue';await checkpoint(ctx,s);}
- const color=s.phase==='green'?'green':'blue',rgb=color==='blue'?'0,0,255':'0,255,0',cn=color==='blue'?'蓝':'绿';
- const prompt=color==='blue'?`将工程“11.png”当前已选择的未去背景、保留浅色原背景的原始版本背景改为纯蓝色RGB(${rgb})，红色纸船主体的形状、颜色、位置不变，保持1024×1024尺寸，生成并保存为同一图片工程的新版本，保留原图及全部历史。不要使用去背景版本，不先去背景，不新建其他工程，不导出。完成此步后停止，后续将基于实际蓝底结果改为绿底。`:`继续以本工程已保存且当前选择的蓝底结果为来源，把背景改为纯绿色RGB(${rgb})，红色纸船主体的形状、颜色、位置不变，保持1024×1024尺寸，保存到同一图片工程为新版本，保留原图和蓝底历史，不新建工程，不导出。`;
- const a=await turn(ctx,'005-'+color,prompt,{choiceContains:'11.png'});if(!a)return{...s,status:'Pending'};
+ const color=s.phase==='green'?'green':'blue';
+ const prompt=color==='blue'
+  ? '将当前选中的浅色背景原图改为纯蓝底（RGB 0,0,255）。保留红色纸船的位置、形状、颜色及1024×1024尺寸，在当前工程追加版本并保留原图。'
+  : '将当前已保存的蓝底版本改为纯绿底（RGB 0,255,0）。保留红色纸船的位置、形状、颜色及1024×1024尺寸，在当前工程追加版本，保留原图和蓝底版本。';
+ const a=await turn(ctx,'005-'+color,prompt,{choiceContains:ctx.cfg.fixtures.originalBoat.name});if(!a)return{...s,status:'Pending'};
  s[color+'RunId']=a.job_id;const files=await downloadResults(ctx,'005-'+color,a);const observed=await capture(ctx,'005-'+color+'-observed');s[color+'Observed']=observed;s[color+'Files']=files;await checkpoint(ctx,s);
  check(a.status==='done',a.error_msg??'Image edit failed');check(files.length>0,'No actual image file');s[color+'ColorAudit']=audit(ctx,'background',files[0].path,color);await write(path.join(ctx.out,'005-'+color+'-color-audit.json'),s[color+'ColorAudit']);
  const before=color==='blue'?s.before:s.blueObserved;const added=observed.history.filter(x=>!before.history.some(y=>y.id===x.id));

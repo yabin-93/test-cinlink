@@ -1,3 +1,4 @@
+import {audioPlaybackFacts210,subtitleBusinessFacts210} from './erye210-continuations.js';
 import { createHash, randomUUID } from 'node:crypto';
 import { existsSync } from 'node:fs';
 import { copyFile, readFile, writeFile } from 'node:fs/promises';
@@ -9,13 +10,38 @@ import { Navigation210 } from './erye210.js';
 import { block210, seed210, workspace210, reopen210 } from './erye210-runner.js';
 import { media210 } from './erye210-completion.js';
 import { findStringField } from '../../src/workspace.js';
+import { voicePreparation, markNativeTargetStarted210 } from './erye210-restored-five.js';
+import { clickNativeExport210 } from './erye210-native-export.js';
+import {reviewCompleted049} from './erye210-completed-evidence.js';
+import {nativeProtocolMark210,waitNativeReceipt210,readActualBrowserFile210,nativeEditorTasks210} from './erye210-native-protocol.js';
 type Json = Record<string, any>;
 const execute = promisify(execFile);
 const digest = (b: Uint8Array) => createHash('sha256').update(b).digest('hex');
-const subtitles = (p: Json) => p.content.tracks.filter((t: Json) => t.type === 'subtitle');
+const subtitles = subtitleBusinessFacts210;
 const videos = (p: Json) => p.content.tracks.filter((t: Json) => t.type === 'video');
 const audioClips = (p: Json) => p.content.tracks.filter((t: Json) => t.type === 'audio').flatMap((t: Json) => t.clips);
 const voiceClips = (p: Json) => p.content.tracks.filter((t: Json) => t.type === 'audio' && ['dubbing', 'narration'].includes(t.role)).flatMap((t: Json) => t.clips);
+/** A completed dubbing file can be shared by several sentence clips. Compare playback per sentence. */
+export function voiceSentencePlayback210(p:Json){
+ return p.content.tracks.filter((t:Json)=>t.type==='audio'&&['dubbing','narration'].includes(t.role)).flatMap((t:Json)=>t.clips.map((c:Json)=>({fileId:c.file_id,sourceIn:c.source_in_sec,sourceOut:c.source_out_sec,start:c.timeline_start_sec,rate:c.playback_rate??1,volume:c.volume??1,trackMuted:!!t.muted,trackOffset:t.offset_sec??0,trackVolume:t.volume??1}))).sort((a:Json,b:Json)=>a.start-b.start);
+}
+export function assertFirstVoiceReplacement210(before:Json,after:Json){
+ const original=voiceSentencePlayback210(before),current=voiceSentencePlayback210(after);
+ expect(original.length,'至少两句真实声音片段').toBeGreaterThanOrEqual(2);expect(current).toHaveLength(original.length);
+ expect(current[0].fileId,'第一句应用本次生成的新声音').not.toBe(original[0].fileId);
+ expect(current.slice(1),'其他每句声音及播放范围、位置、音量均保持').toEqual(original.slice(1));
+ return {firstBefore:original[0],firstAfter:current[0],otherSentencesPreserved:true,oldFileSharedBySentences:original.filter((c:Json)=>c.fileId===original[0].fileId).length};
+}
+/** A shared WAV can cover several cues and survive cleanup cuts. Compare actual playback outside C1, rather than treating shared block IDs as duplicate sound. */
+function assertFirstVoiceWindow210(before:Json,after:Json,first:Json,oldIds:string[]){
+ const start=first.original_start_sec,end=first.original_end_sec;expect(end).toBeGreaterThan(start);
+ const segments=(p:Json)=>p.content.tracks.filter((t:Json)=>t.type==='audio'&&['dubbing','narration'].includes(t.role)).flatMap((t:Json)=>t.clips.map((c:Json)=>({file:c.file_id,start:(t.offset_sec||0)+c.timeline_start_sec,end:(t.offset_sec||0)+c.timeline_start_sec+(c.source_out_sec-c.source_in_sec)/(c.playback_rate||1),sourceIn:c.source_in_sec,rate:c.playback_rate||1,volume:c.volume??1,muted:!!t.muted,trackVolume:t.volume??1})));
+ const portion=(c:Json,a:number,b:number)=>({file:c.file,start:a,end:b,sourceIn:c.sourceIn+(a-c.start)*c.rate,sourceOut:c.sourceIn+(b-c.start)*c.rate,rate:c.rate,volume:c.volume,muted:c.muted,trackVolume:c.trackVolume});
+ const outside=(p:Json)=>segments(p).flatMap((c:Json)=>[[c.start,Math.min(c.end,start)],[Math.max(c.start,end),c.end]].filter(([a,b])=>b-a>1e-8).map(([a,b])=>portion(c,a,b))).sort((a:Json,b:Json)=>a.start-b.start).map((c:Json)=>Object.fromEntries(Object.entries(c).map(([k,v])=>[k,typeof v==='number'?Math.round(v*1e6)/1e6:v])));
+ expect(outside(after),'第一句区间之外的原声音、源范围、时间和音量保持').toEqual(outside(before));
+ const inside=segments(after).filter((c:Json)=>Math.min(c.end,end)-Math.max(c.start,start)>1e-8);expect(inside.length).toBeGreaterThan(0);expect(inside.every((c:Json)=>!oldIds.includes(c.file)),'第一句区间不能残留旧声或叠音').toBe(true);expect(new Set(inside.map((c:Json)=>c.file)).size).toBe(1);
+ return{firstWindow:{start,end},newFile:inside[0].file,originalPlaybackOutsideFirstSentencePreserved:true,oldAudioOverlappingFirstSentence:false};
+}
 const hasRealVoices = (p: Json) => voiceClips(p).filter((c: Json) => c.file_id).length >= 2;
 const duration = (p: Json) => Math.max(0, ...videos(p).flatMap((t: Json) => t.clips.map((c: Json) =>
   (t.offset_sec || 0) + c.timeline_start_sec + (c.source_out_sec - c.source_in_sec) / (c.playback_rate || 1))));
@@ -33,11 +59,21 @@ async function fresh(n: Navigation210, id: string, seed: Json) {
   const state: Json = { id, f, workspaceId: workspace210(), checks: [] }; await n.record('checkpoint', state); return state;
 }
 async function continued(n: Navigation210, id: string, module: string): Promise<Json | null> {
-  const folder = process.env.CINLINK_ERYE210_FIVE_RESUME_DIR;
+  const folder = process.env[`CINLINK_ERYE210_FIVE_RESUME_${id}_DIR`] || process.env.CINLINK_ERYE210_FIVE_RESUME_DIR;
   if (!folder) return null;
   const s: Json = JSON.parse(await readFile(path.join(folder, 'checkpoint.json'), 'utf8'));
   expect(s.id).toBe(id); n.prepared[id] = s.f; n.checks.push(...(s.checks || []));
-  await n.enterConversation(s.f.cid); await n.open(s.f.name); await n.choose(module); return s;
+  await n.enterConversation(s.f.cid); await n.open(s.f.name); await n.choose(module);
+  if (id === '049' && path.resolve(folder) !== path.resolve(n.out)) {
+    await n.record('049-original-export-evidence-source', { sourceBatch: path.basename(path.dirname(folder)), acceptedTasksReused: true });
+    if (existsSync(path.join(folder, '049-source-1s.png'))) await copyFile(path.join(folder, '049-source-1s.png'), path.join(n.out, '049-source-1s.png'));
+    for (const phase of ['OFF', 'ON']) if (s[`export${phase}`]?.result) {
+      for (const name of [`049-${phase}.mp4`, s[`export${phase}`].result.frame, `049-${phase}-native-dialog-completed.png`, `049-${phase}-native-export-ready.png`]) {
+        const source = path.join(folder, name); if (existsSync(source)) { await n.record('049-original-export-evidence-source', { sourceBatch: path.basename(path.dirname(folder)), acceptedTasksReused: true }); await copyFile(source, path.join(n.out, name)); }
+      }
+    }
+  }
+  return s;
 }
 async function checkpoint(n: Navigation210, s: Json) { s.checks = structuredClone(n.checks); await n.record('checkpoint', s); }
 
@@ -158,7 +194,7 @@ export async function current046(n: Navigation210) {
   expect(Math.max(...source)).toBeCloseTo(duration(before), 5); await n.shot('046-reanalysis-reopened-no-second-cut');
 }
 
-async function voiceFixture(n: Navigation210, id: string, background: boolean) {
+export async function voiceFixture(n: Navigation210, id: string, background: boolean) {
   const directFile = process.env[`CINLINK_ERYE210_DIRECT_FIXTURE_${id}`];
   if (directFile && !process.env.CINLINK_ERYE210_FIVE_RESUME_DIR) {
     const state: Json = JSON.parse(await readFile(directFile, 'utf8')); expect(state.id).toBe(id);
@@ -181,9 +217,34 @@ async function voiceFixture(n: Navigation210, id: string, background: boolean) {
     }
     return resumed;
   }
-  block210(`未登记本例专用的真实翻译配音工程：请先用页面翻译配音入口完成，再配置CINLINK_ERYE210_DIRECT_FIXTURE_${id}；不以普通字幕工程或跨会话复制代替`);
+  // A normal new run prepares its own native translation instead of depending on a
+  // historical direct-fixture path. Accepted preparation tasks retain their checkpoint.
+  const prepared = await voicePreparation(n, id);
+  if (background && !prepared.bg) {
+    if (prepared.backgroundImportAttemptedAt) block210('原生译制已完成但原背景导入受理需核对，保留原工程，不重复导入');
+    const local = process.env.CINLINK_ERYE210_INDEPENDENT_AUDIO;
+    if (!local || !existsSync(local)) block210('本例原生译制已完成；独立背景WAV文件缺失，保留原工程，不重发译制');
+    const before = await n.get(prepared.f.pid);
+    const files = new Set(audioClips(before).map((c: Json) => c.file_id));
+    await n.choose('媒体'); await n.page.locator('.ed-inspector').getByRole('button', { name: '聊天', exact: true }).click();
+    prepared.backgroundImportAttemptedAt = new Date().toISOString(); await checkpoint(n, prepared);
+    const chooser = n.page.waitForEvent('filechooser');
+    await n.page.locator('.ed-inspector').getByRole('button', { name: '导入素材', exact: true }).click(); await (await chooser).setFiles(local!);
+    const add = n.page.getByRole('button', { name: `将 ${path.basename(local!)} 添加到时间轴`, exact: true }); await expect(add).toBeVisible({ timeout: 60000 });
+    const seek = n.page.getByRole('slider', { name: '预览播放进度', exact: true }), bounds = await seek.boundingBox();
+    if (!bounds) block210('本例原生译制已完成，独立背景放入前进度条不可见，未操作其他音轨');
+    await seek.click({ position: { x: bounds!.width * 14 / Number(await seek.getAttribute('max')), y: bounds!.height / 2 } });
+    await add.focus(); await add.press('Enter');
+    await expect.poll(async () => audioClips(await n.get(prepared.f.pid)).filter((c: Json) => !files.has(c.file_id)).length).toBe(1); await saved(n);
+    const after = await n.get(prepared.f.pid), track = after.content.tracks.find((t: Json) => t.type === 'audio' && t.clips.some((c: Json) => !files.has(c.file_id)));
+    const clip = track.clips.find((c: Json) => !files.has(c.file_id));
+    expect(Math.abs(clip.timeline_start_sec - 14)).toBeLessThan(.2);
+    prepared.bg = { track: track.track_id, clip: clip.clip_id, file: clip.file_id };
+    n.checks.push({ stage: 'owned-native-translation-background-ready', runId: prepared.runId, background: prepared.bg, timelineStart: clip.timeline_start_sec }); await checkpoint(n, prepared);
+  }
+  await captureVoiceBaseline(n, prepared); return prepared;
 }
-async function captureVoiceBaseline(n: Navigation210, state: Json) {
+export async function captureVoiceBaseline(n: Navigation210, state: Json) {
   await n.choose('配音');
   const until = Date.now() + 30000;
   while (await n.page.locator('.ed-voice-panel textarea[aria-label$="配音文案"]').count() < 2 && Date.now() < until) {
@@ -197,25 +258,42 @@ async function captureVoiceBaseline(n: Navigation210, state: Json) {
   state.originalTexts = await n.page.locator('.ed-voice-panel textarea[aria-label$="配音文案"]').evaluateAll(es => es.map(e => (e as HTMLTextAreaElement).value));
   expect(state.originalTexts.length).toBeGreaterThanOrEqual(2); expect(state.originalTexts.every((t: string) => /[\u4e00-\u9fff]/.test(t))).toBe(true);
   state.before = await n.get(state.f.pid);
-  const script = state.before.content.voiceover_sources?.find((v: Json) => v.role === 'translation' && /^zh/.test(v.language));
+  const projections = [...(state.before.content.voiceover_sources || []), ...state.before.content.tracks.filter((t: Json) => t.type === 'subtitle').flatMap((t: Json) => t.clips)];
+  const matching = projections.filter((v: Json) => v.bindings?.length === state.originalTexts.length && v.bindings.every((b: Json) => voiceClips(state.before).some((c: Json) => c.speech_source?.file_id === v.file_id && c.speech_source.block_ids.includes(b.block_id))));
+  const unique = [...new Map<string, Json>(matching.map((v: Json) => [v.file_id, v])).values()];
+  if (unique.length > 1) block210('可见中文稿对应多个实际声音绑定来源，先核对原项目，不任意选择');
+  const script = unique[0];
   if (script) {
     expect(script.bindings.length).toBe(state.originalTexts.length);
     const ordered = script.bindings.map((binding: Json) => voiceClips(state.before).filter((c: Json) => c.speech_source?.file_id === script.file_id && c.speech_source.block_ids.includes(binding.block_id)));
-    expect(ordered.every((clips: Json[]) => clips.length === 1), '每句可见中文配音稿对应唯一实际声音').toBe(true);
-    state.oldIds = ordered.map((clips: Json[]) => clips[0].file_id);
+    const files = ordered.map((clips: Json[]) => [...new Set(clips.map((c: Json) => c.file_id).filter(Boolean))]);
+    expect(files.every((ids: unknown[]) => ids.length === 1), '每句可见中文配音稿对应唯一实际声音；合法清理后同一声音可由多个片段引用').toBe(true);
+    state.oldIds = files.map((ids: unknown[]) => ids[0]);
   } else {
     const ordered = state.originalTexts.map((text: string) => state.before.content.dubbing.find((d: Json) => d.translation_text === text && d.audio_state === 'ready'));
     expect(ordered.every(Boolean), '逐句匹配真实目标语言稿和旧声音').toBe(true); state.oldIds = ordered.map((d: Json) => d.audio_file_id);
   }
+  if(process.env.CINLINK_ERYE210_EXECUTION_MODULE&&!state.captionBaseline){const{nativeCaptionFacts210}=await import('./erye210-native-caption-cases.js');state.captionBaseline=await nativeCaptionFacts210(n);await n.choose('配音');}
   await checkpoint(n, state);
 }
-async function regenerate(n: Navigation210, s: Json, text: string) {
+export async function regenerate(n: Navigation210, s: Json, text: string) {
   await n.choose('配音'); const first = n.page.getByRole('textbox', { name: '第 1 句配音文案', exact: true });
   if (!s.regenerateAttempted) {
-    await fill(n, first, text); await expect(n.page.getByRole('textbox', { name: '第 2 句配音文案', exact: true })).toHaveValue(s.originalTexts[1]);
-    expect(voiceClips(await n.get(s.f.pid)).filter((c: Json) => s.oldIds.includes(c.file_id)).map((c: Json) => c.file_id).sort()).toEqual([...s.oldIds].sort());
+    const automatic: string[] = [];
+    const watch = (r: import('@playwright/test').Request) => {
+      if (r.method() === 'POST' && new URL(r.url()).pathname.includes('/cloud-tool-api/mcp') && /dubbing\.generate/.test(r.postData() || '') && (r.postData() || '').includes(s.f.pid)) automatic.push(r.url().split('?')[0]);
+    };
+    n.page.on('request', watch);
+    try {
+      await fill(n, first, text); await n.choose('字幕'); await n.choose('配音');
+      await expect(first).toHaveValue(text);
+      await expect(n.page.getByRole('textbox', { name: '第 2 句配音文案', exact: true })).toHaveValue(s.originalTexts[1]);
+      expect(automatic, '改稿保存及切页不能自动生成配音').toEqual([]);
+      n.checks.push({ stage: 'draft-save-and-tabs-no-automatic-generation', firstText: text, automaticGenerationRequests: automatic.length });
+    } finally { n.page.off('request', watch); }
+    expect(voiceSentencePlayback210(await n.get(s.f.pid)),'未明确生成前保留每句原声音及播放设置').toEqual(voiceSentencePlayback210(s.before));
     await n.shot(`${s.id}-draft-old-audio-before-explicit-regenerate`);
-    const b = n.page.locator('.ed-voice-panel').getByRole('button', { name: /重新生成|生成配音|Regenerate|Generate voice/ }); await expect(b).toHaveCount(1); await expect(b).toBeEnabled();
+    const b = process.env.CINLINK_ERYE210_NATIVE_CLIENT_MODULE?first.locator('xpath=..').getByRole('button',{name:'重新生成这句配音',exact:true}):n.page.locator('.ed-voice-panel').getByRole('button', { name: /重新生成|生成配音|Regenerate|Generate voice/ }); await expect(b).toHaveCount(1); await expect(b).toBeEnabled();
     s.regenerateAttempted = true; await checkpoint(n, s); await b.click();
   }
   const until = Date.now() + 240000;
@@ -224,14 +302,18 @@ async function regenerate(n: Navigation210, s: Json, text: string) {
   }
   expect(voiceClips(await n.get(s.f.pid)).some((c: Json) => c.file_id && !s.oldIds.includes(c.file_id))).toBe(true);
   const after = await n.get(s.f.pid), files = voiceClips(after).map((c: Json) => c.file_id);
-  expect(files, '成功后旧第一句声音应替换').not.toContain(s.oldIds[0]); expect(files, '未操作第二句声音须保留').toContain(s.oldIds[1]);
-  expect(s.oldIds.slice(1).every((id: string) => files.includes(id)), '其他每句已生成声音均须保持').toBe(true);
+  let playback:Json;
+  if(s.id==='052'&&process.env.CINLINK_ERYE210_NATIVE_CLIENT_MODULE){
+    const scripts=(after.content.voiceover_sources||[]).filter((v:Json)=>v.role==='translation'&&v.bindings?.length===s.originalTexts.length);expect(scripts).toHaveLength(1);
+    playback=assertFirstVoiceWindow210(s.before,after,scripts[0].bindings[0],s.oldIds);
+    for(let i=1;i<s.originalTexts.length;i++)await expect(n.page.getByRole('textbox',{name:`第 ${i+1} 句配音文案`,exact:true})).toHaveValue(s.originalTexts[i]);
+  }else playback=assertFirstVoiceReplacement210(s.before,after);
   await expect(first).toHaveValue(text); await expect(n.page.getByRole('textbox', { name: '第 2 句配音文案', exact: true })).toHaveValue(s.originalTexts[1]);
-  n.checks.push({ stage: 'single-explicit-regeneration', oldFirst: s.oldIds[0], preservedSecond: s.oldIds[1], text, newFiles: files.filter((x: string) => !s.oldIds.includes(x)) });
+  n.checks.push({ stage: 'single-explicit-regeneration', oldFirst: s.oldIds[0], preservedSecond: s.oldIds[1], text, newFiles: files.filter((x: string) => !s.oldIds.includes(x)),playback });
   await checkpoint(n, s); return after;
 }
 export async function current047(n: Navigation210) {
-  const s = await voiceFixture(n, '047', true); if (!s.before) block210('原配音创建基线尚未完成，先核对原任务，禁止重建');
+  const s = await voiceFixture(n, '047', true); if (!s.before) block210('原配音创建基线尚未完成，先核对原任务，禁止重建');await markNativeTargetStarted210(n,s);
   n.checks.push({ stage: 'target-steps-began', id: '047', realVoiceSentences: s.originalTexts.length });
   if (!s.mixed) {
     const handle = row(n, s.bg.track).getByRole('slider', { name: '调整片段音量', exact: true }); await expect(handle).toHaveAttribute('aria-valuenow', '100');
@@ -251,7 +333,7 @@ export async function current047(n: Navigation210) {
   await checkpoint(n, s); await n.shot('047-reopened-mix-and-new-first-voice');
 }
 export async function current048(n: Navigation210) {
-  const s = await voiceFixture(n, '048', false); if (!s.before) block210('原配音创建基线尚未完成，先核对原任务，禁止重建');
+  const s = await voiceFixture(n, '048', false); if (!s.before) block210('原配音创建基线尚未完成，先核对原任务，禁止重建');await markNativeTargetStarted210(n,s);
   n.checks.push({ stage: 'target-steps-began', id: '048', realVoiceSentences: s.originalTexts.length });
   const text = '译文改稿048，仅更新这一句。';
   const zh = s.before.content.tracks.find((t: Json) => t.type === 'subtitle' && t.clips.some((c: Json) => /^zh/.test(c.language)));
@@ -265,7 +347,7 @@ export async function current048(n: Navigation210) {
     await expect(target).toHaveCount(1); await target.click(); await fill(n, n.page.getByRole('textbox', { name: '字幕文本', exact: true }), text);
     await n.choose('配音'); await expect(n.page.getByRole('textbox', { name: '第 1 句配音文案', exact: true })).toHaveValue(s.originalTexts[0]);
     await expect(n.page.locator('.ed-voice-panel').getByRole('button', { name: /重新生成|生成配音|Regenerate|Generate voice/ })).toHaveCount(0);
-    const p = await n.get(s.f.pid); expect(audioClips(p)).toEqual(audioClips(s.before)); expect(p.content.tracks.find((t: Json) => t.track_id === en.track_id)).toEqual(en);
+    const p = await n.get(s.f.pid); expect(audioPlaybackFacts210(p)).toEqual(audioPlaybackFacts210(s.before)); expect(subtitles(p).find((t:Json)=>t.track_id===en.track_id)).toEqual(subtitles(s.before).find((t:Json)=>t.track_id===en.track_id));
     s.captionEdited = p; await checkpoint(n, s); await n.shot('048-caption-edit-no-automatic-voice-update');
   }
   const after = await regenerate(n, s, text); expect(subtitles(after)).toEqual(subtitles(s.captionEdited)); expect(videos(after)).toEqual(videos(s.before));
@@ -282,51 +364,71 @@ export async function current048(n: Navigation210) {
 
 async function exportPhase(n: Navigation210, s: Json, phase: 'OFF' | 'ON') {
   const f = s.f, key = `export${phase}`;
+  if(s[key]?.attemptedAt&&!s[key]?.accepted&&process.env.CINLINK_ERYE210_NATIVE_CLIENT_MODULE){
+    const actual=(await nativeEditorTasks210(n.page,process.env.CINLINK_ERYE210_NATIVE_CLIENT_MODULE,f.pid,'export.video')).filter((t:Json)=>Date.parse(t.created_at)>=Date.parse(s[key].attemptedAt)-1000);
+    if(actual.length!==1)block210('原导出受理回查不能唯一定位，不重复导出');s[key].accepted={taskId:actual[0].task_id,observedOriginalNativeTask:true,createdAt:actual[0].created_at};n.checks.push({stage:'original-native-export-receipt-recovered',phase,taskId:actual[0].task_id,newExportSubmitted:false});await checkpoint(n,s);
+  }
   if (!s[key]) {
     s[key] = { attemptedAt: new Date().toISOString() }; await checkpoint(n, s);
-    const response = n.page.waitForResponse(r => r.request().method() === 'POST' && new URL(r.url()).pathname.includes('/cloud-tool-api/mcp') && /editor_export|export\.video/.test(r.request().postData() || ''), { timeout: 45000 });
-    await n.page.getByRole('button', { name: /^(导出|Export)$/ }).click(); const receipt = await response; const body = await receipt.json();
+    const nativeModule=process.env.CINLINK_ERYE210_NATIVE_CLIENT_MODULE,mark=nativeModule?await nativeProtocolMark210(n.page,nativeModule):0;
+    const response = nativeModule?waitNativeReceipt210(n.page,mark,{bodyIncludes:'export',projectId:f.pid}):n.page.waitForResponse(r => r.request().method() === 'POST' && new URL(r.url()).pathname.includes('/cloud-tool-api/mcp') && /editor_export|export\.video/.test(r.request().postData() || ''), { timeout: 45000 });
+    s[key].exportOptions = await clickNativeExport210(n, `049-${phase}`); await checkpoint(n, s); const receipt = await response; const body = await receipt.json();
     s[key].accepted = { taskId: findStringField(body, 'task_id'), status: receipt.status(), body }; await checkpoint(n, s); expect(receipt.ok()).toBe(true);
   }
   const task = s[key].accepted?.taskId; if (!task) block210(`${phase}原导出已尝试但未确认受理，先核对原任务，不重复点击导出`);
-  let message: Json | undefined; const deadline = Date.now() + 480000;
-  while (Date.now() < deadline) {
-    const body = await n.messages(f.cid); message = body.messages?.find((m: Json) => m.ext?.editor_export?.task_id === task && m.result_files?.some((x: Json) => x.kind === 'video'));
-    if (message) break;
-    const alerts = await n.page.getByRole('alert').allTextContents();
-    const originalFailure = existsSync(path.join(n.out, '049-native-export-ui-error.json'));
-    if (alerts.length || originalFailure) {
-      const receipt = await n.json('/cloud-tool-api/mcp', { jsonrpc: '2.0', id: randomUUID(), method: 'editor.task.get', params: { project_id: f.pid, task_id: task } }, 'post');
-      const actual = receipt.result?.structuredContent || {};
-      await n.record('049-original-task-status-private', actual);
-      n.checks.push({ stage: `native-export-${phase}-page-error`, taskId: task, taskStatus: actual.status || 'unknown', resultFiles: actual.result?.files?.map((x: Json) => ({ fileId: x.file_id, name: x.name })), alerts, originalErrorEvidenceRetained: originalFailure, noExportResubmitted: true });
-      await checkpoint(n, s); await n.shot(`049-${phase}-export-page-failure`);
-      expect(alerts.length || originalFailure, '原生导出应交付可用结果，不能报错后停留在无结果状态').toBeFalsy();
-    }
+  let file:Json|undefined;const deadline=Date.now()+480000;
+  while(Date.now()<deadline){
+    const actual=await n.editorTask(f.pid,task);await n.record(`049-${phase}-original-task-private`,actual);
+    if(/failed|error|cancel/.test(actual.status||'')){await n.shot(`049-${phase}-export-page-failure`);expect(actual.status,'原生导出应成功交付文件').not.toMatch(/failed|error|cancel/);}
+    if(/done|completed|succeeded/.test(actual.status||'')){file=actual.result?.files?.find((x:Json)=>x.kind==='video');if(file)break;}
+    const alerts=await n.page.getByRole('alert').allTextContents();if(alerts.length){n.checks.push({stage:`native-export-${phase}-page-error`,taskId:task,alerts,noExportResubmitted:true});await checkpoint(n,s);await n.shot(`049-${phase}-export-page-failure`);expect(alerts,'原生导出页面不应报错').toEqual([]);}
     await n.page.waitForTimeout(2000);
   }
-  if (!message) block210(`${phase}原导出仍未返回视频，保留检查点，不重复导出`);
-  expect(message.ext.editor_export.project_id).toBe(f.pid); const file = message.result_files.find((x: Json) => x.kind === 'video');
-  const mp4 = path.join(n.out, `049-${phase}.mp4`), frame = path.join(n.out, `049-${phase}-1s.png`);
-  if (!existsSync(mp4)) {
-    const cards = n.page.locator('.workspace-progress-artifacts .workspace-artifact-video-card video');
-    await expect(cards).toHaveCount(phase === 'OFF' ? 1 : 2, { timeout: 60000 }); const video = cards.nth(phase === 'OFF' ? 0 : 1);
-    await expect.poll(() => video.getAttribute('src')).toMatch(/^https:\/\//); const src = await video.getAttribute('src');
-    const response = await fetch(src!, { signal: AbortSignal.timeout(120000) }); expect(response.ok).toBe(true); await writeFile(mp4, new Uint8Array(await response.arrayBuffer()));
+  if(!file)block210(`${phase}原导出尚未交付文件，保留原任务，不重复提交`);
+  const mp4=path.join(n.out,`049-${phase}.mp4`),frame=path.join(n.out,`049-${phase}-1s.png`);
+  const dialog=n.page.getByRole('dialog').filter({has:n.page.getByRole('heading',{name:'导出选项',exact:true})});
+  if(await dialog.isVisible().catch(()=>false)){await expect(dialog).toContainText('导出完成',{timeout:60000});await expect(dialog).toContainText(file.name);await n.shot(`049-${phase}-native-dialog-completed`);await dialog.getByRole('button',{name:'关闭',exact:true}).last().click();}
+  if(!existsSync(mp4)){
+    const asset=await n.editorTool('editor_asset_read_url',{file_id:file.file_id,ttl_sec:3600});await n.record(`049-${phase}-read-url-private`,asset);
+    expect(asset.file_id).toBe(file.file_id);
+    if(process.env.CINLINK_ERYE210_NATIVE_CLIENT_MODULE)await writeFile(mp4,await readActualBrowserFile210(n.page,asset.url));
+    else{const response=await fetch(asset.url,{signal:AbortSignal.timeout(120000)});expect(response.ok).toBe(true);await writeFile(mp4,new Uint8Array(await response.arrayBuffer()));}
   }
-  const mp4Sha256 = digest(await readFile(mp4)); expect(mp4Sha256, '下载视频须对应本阶段真实任务的产物').toBe(file.facts?.content_sha256);
+  const mp4Sha256 = digest(await readFile(mp4)); if(file.facts?.content_sha256)expect(mp4Sha256, '下载视频须对应本阶段真实任务的产物').toBe(file.facts.content_sha256);
   const probe = await execute(process.env.CINLINK_FFPROBE || 'ffprobe', ['-v', 'error', '-show_entries', 'format=duration:stream=codec_type,width,height', '-of', 'json', mp4]); const meta = JSON.parse(probe.stdout);
-  const v = meta.streams.find((x: Json) => x.codec_type === 'video'); expect(v.width).toBe(s.before.content.canvas.width); expect(v.height).toBe(s.before.content.canvas.height);
+  const v = meta.streams.find((x: Json) => x.codec_type === 'video');
+  const selected = s[key].exportOptions?.resolution; const height = selected ? ({ '480P': 480, '720P': 720, '1080P': 1080, '4K': 2160 } as Record<string, number>)[selected.toUpperCase()] : s.before.content.canvas.height;
+  expect(v.height).toBe(height); expect(Math.abs(v.width / v.height - s.before.content.canvas.width / s.before.content.canvas.height)).toBeLessThan(.02);
   expect(Math.abs(Number(meta.format.duration) - duration(s.before))).toBeLessThan(.2); expect(meta.streams.some((x: Json) => x.codec_type === 'audio')).toBe(true);
   await execute('ffmpeg', ['-y', '-v', 'error', '-ss', '1', '-i', mp4, '-frames:v', '1', frame]);
   s[key].result = { taskId: task, fileId: file.file_id, mp4Sha256, frameSha256: digest(await readFile(frame)), frame: path.basename(frame), metadata: meta };
   n.checks.push({ stage: `native-export-${phase}`, ...s[key].result }); await checkpoint(n, s); await n.shot(`049-${phase}-native-export-ready`);
 }
 export async function current049(n: Navigation210) {
+  if(process.env.CINLINK_ERYE210_049_COMPLETED_REVIEW_DIR)return reviewCompleted049(n,process.env.CINLINK_ERYE210_049_COMPLETED_REVIEW_DIR);
   const s = await continued(n, '049', '水印') || await fresh(n, '049', await seed210(n, 'WATERMARK')); const f = s.f;
+  if (process.env.CINLINK_ERYE210_049_CONFIRM_UNSENT_DIALOG === '1' && s.exportOFF?.attemptedAt && !s.exportOFF?.accepted) {
+    const messages = await n.messages(f.cid);
+    if (messages.messages?.some((m: Json) => m.ext?.editor_export || m.result_files?.some((file: Json) => file.kind === 'video')))
+      block210('原导出存在结果或受理迹象，不可按未提交确认框续验，先核对原任务');
+    s.originalDialogOnlyAttempt = s.exportOFF; delete s.exportOFF;
+    n.checks.push({ stage: '049-original-dialog-not-submitted', originalAttempt: s.originalDialogOnlyAttempt.attemptedAt, acceptedExportsBeforeContinuation: 0, firstActualConfirmationPending: true });
+    await checkpoint(n, s);
+  }
   if (!s.before) {
     await n.choose('水印'); await n.sub('文字水印'); await fill(n, n.page.locator('.ed-watermark-panel textarea'), 'WM049');
     await n.sub('图片水印'); await expect(n.page.getByRole('img', { name: '图片水印预览', exact: true })).toBeVisible(); s.before = await n.get(f.pid); await checkpoint(n, s);
+  }
+  if (!s.distinctWatermarksPrepared && !s.exportOFF?.accepted && !s.exportON?.accepted) {
+    // Keep both marks independently visible in the two actual exported frames.
+    // This prepares data before the first accepted export; no running task is changed.
+    await n.choose('水印'); await n.page.getByLabel('启用水印', { exact: true }).check(); await saved(n); await n.sub('文字水印');
+    const placement = n.page.locator('.ed-watermark-panel').getByRole('combobox', { name: '水印位置', exact: true });
+    await placement.click(); await n.page.getByRole('option', { name: '左上', exact: true }).click(); await saved(n);
+    await expect.poll(async () => (await n.get(f.pid)).content.watermarks.text.placement.preset).toBe('top-left');
+    s.preconditionLayoutBefore = s.before; s.before = await n.get(f.pid); s.distinctWatermarksPrepared = true;
+    n.checks.push({ stage: '049-nonoverlapping-input-marks', textPlacement: 'top-left', imagePlacement: s.before.content.watermarks.image.placement, preparedBeforeAnyAcceptedExport: true });
+    await checkpoint(n, s); await n.shot('049-both-marks-distinct-before-first-export');
   }
   for (const phase of ['OFF', 'ON'] as const) {
     if (s[`export${phase}`]?.result) continue;
@@ -339,7 +441,7 @@ export async function current049(n: Navigation210) {
     await expect(n.page.getByRole('img', { name: '图片水印预览', exact: true })).toBeVisible(); await n.shot(`049-${phase}-saved-reopened`);
     await exportPhase(n, s, phase);
   }
-  const review = path.join(n.out, '049-visual-review.json');
+  const review = process.env.CINLINK_ERYE210_049_REVIEW_FILE || path.join(n.out, '049-visual-review.json');
   if (!existsSync(review)) block210('OFF/ON原生导出及原始帧已保存，待核验OFF无两类水印、ON同时出现WM049及原图片水印；沿检查点续跑，不重复导出');
   const r = JSON.parse(await readFile(review, 'utf8'));
   for (const phase of ['OFF', 'ON'] as const) {

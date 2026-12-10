@@ -17,7 +17,7 @@ test('范围去重、拒绝越界和无效逆序，避免执行未授权用例',
   assert.deepEqual(parseCases('051-068'), ['051','052','053','054','055','056','057','059','062','064','065','066','067','068']);
   assert.deepEqual(parseCases('062-064'),['062','064']);
   assert.deepEqual(parseCases('057-059'), ['057', '059']);
-  for (const s of ['0-5', '3-2', '1-21', '021-050', '058', '060-061', '063', '069', 'abc', '']) assert.throws(() => parseCases(s));
+  for (const s of ['0-5', '3-2', '1-21', '021', '022-027', '021-050', '058', '060-061', '063', '069', 'abc', '']) assert.throws(() => parseCases(s));
 });
 test('环境要求精确HTTPS目标，禁止近似域和附带参数', () => {
   assert.equal(targetOrigin('https://app.cinlink.ai'), 'https://app.cinlink.ai');
@@ -41,40 +41,45 @@ test('会话摘要滞后时读取同一原run的终态回复和满足标记，�
   const r = terminalAssistant({ status: 'queued', text: '', intent_fully_satisfied: false }, { status: 'done', messages: [{ role: 'assistant', content_text: '已完成', intent_fully_satisfied: true }] });
   assert.equal(r.status, 'done'); assert.equal(r.text, '已完成'); assert.equal(r.intent_fully_satisfied, true);
 });
-test('延期和人工用例保留执行门禁，已接入新版的用例继续运行', () => {
-  for (const id of ['014', '016', '018', '056']) assert.equal(currentReleaseScope(id).status, 'Not Applicable');
+test('人工用例跳过自动化，已接入新版的用例继续运行', () => {
+  for (const id of ['035', '044', '046', '056', '057', '059']) assert.equal(currentReleaseScope(id).status, 'Not Run');
   for (const id of pendingManualRevisionIds) assert.equal(currentReleaseScope(id).status, 'Not Run');
-  assert.equal(currentReleaseScope('051').status, 'Not Run');
+  for (const id of ['014', '016', '018', '021', '051']) assert.equal(currentReleaseScope(id).status, 'Not Run');
   for (const id of currentV2Ids) { assert.equal(currentReleaseScope(id), null); assert.equal(typeof currentCases[id], 'function'); }
   for (const id of ['006', '010', '012', '015', '019']) assert.equal(currentReleaseScope(id), null);
 });
-test('仅选择延期用例时不打开浏览器、不准备工程，输出不适用且未执行', async () => {
+test('仅选择新修订的四条手工用例时记录待执行，不打开浏览器或准备工程', async () => {
   const outDir = await fs.mkdtemp(path.join(os.tmpdir(), 'erye199-scope-'));
-  const results = await runSuite({ cases: ['014', '016', '018', '056'], outDir });
-  assert.equal(results.length, 4); assert.ok(results.every(r => r.status === 'Not Applicable' && r.executed === false));
+  const results = await runSuite({ cases: ['035', '044', '046', '056'], outDir });
+  assert.deepEqual(results.map(r => r.id), ['ERYE199-035', 'ERYE199-044', 'ERYE199-046', 'ERYE199-056']);
+  assert.ok(results.every(r => r.status === 'Not Run' && r.executed === false));
   assert.equal((await fs.stat(path.join(outDir, 'batch.json')).catch(() => null)), null);
 });
 
-test('045人工用例即使直接调用执行器也不重跑旧探测、不创建浏览器或工程', async () => {
+test('手工用例直接调用执行器只记录待运行，不打开浏览器或创建工程', async () => {
   const outDir = await fs.mkdtemp(path.join(os.tmpdir(), 'erye199-revised-manual-'));
-  const results = await runSuite({ cases: [...pendingManualRevisionIds], outDir });
-  assert.equal(results.length, 1);
+  const results = await runSuite({ cases: ['014', '016', '018', '021', ...pendingManualRevisionIds], outDir });
+  assert.deepEqual(results.map(r => r.id), ['ERYE199-014', 'ERYE199-016', 'ERYE199-018', 'ERYE199-021', 'ERYE199-022', 'ERYE199-023', 'ERYE199-024', 'ERYE199-025', 'ERYE199-026', 'ERYE199-027', 'ERYE199-031', 'ERYE199-032', 'ERYE199-033', 'ERYE199-035', 'ERYE199-037', 'ERYE199-038', 'ERYE199-039', 'ERYE199-041', 'ERYE199-044', 'ERYE199-045', 'ERYE199-046', 'ERYE199-056', 'ERYE199-057', 'ERYE199-059']);
   assert.ok(results.every(r => r.status === 'Not Run' && r.executed === false));
   assert.equal(await fs.stat(path.join(outDir, 'batch.json')).catch(() => null), null);
 });
-test('017普通同源实例及关联原声是独立对象，裁A夹具不能串改B', () => {
-  const c=currentFixture('017',{video:{fileId:'V'}});
-  const [v,a]=c.tracks;
-  assert.equal(a.linked_video_track_id,v.track_id);
-  assert.equal(v.clips[0].file_id,v.clips[1].file_id);
-  assert.notEqual(v.clips[0].clip_id,v.clips[1].clip_id);
-  v.clips[0].source_out_sec=3;a.clips[0].source_out_sec=3;
-  assert.equal(v.clips[1].source_out_sec,5);assert.equal(v.clips[1].timeline_start_sec,5);
-  assert.equal(a.clips[1].source_out_sec,5);assert.equal(a.clips[1].timeline_start_sec,5);
+test('017同源A和B只有一条视频轨，裁A夹具不能串改B', () => {
+  const {tracks}=currentFixture('017',{video:{fileId:'V'}});
+  assert.deepEqual(tracks.map(track=>track.type),['video']);
+  const [first,second]=tracks[0].clips;
+  assert.equal(first.file_id,second.file_id);
+  assert.notEqual(first.clip_id,second.clip_id);
+  assert.ok([first,second].every(clip=>clip.source_audio!==false));
+  first.source_out_sec=3;
+  assert.equal(second.source_out_sec,5);
+  assert.equal(second.timeline_start_sec,5);
 });
 test('011独立音乐不伪造关联，013固定字幕不伪造源绑定', () => {
   const a={video:{fileId:'V'},music:{fileId:'M'},fixed:{fileId:'S',sha256:'sha'}};
-  const music=currentFixture('011',a).tracks.at(-1);
+  const {tracks}=currentFixture('011',a);
+  assert.deepEqual(tracks.map(track=>track.type),['video','audio']);
+  assert.notEqual(tracks[0].clips[0].source_audio,false);
+  const music=tracks[1];
   assert.equal(music.linked_video_track_id,null);assert.equal(music.clips[0].timeline_start_sec,8);
   assert.equal(music.clips[0].source_out_sec,2);assert.equal(music.clips[0].volume,.3);
   const fixed=currentFixture('013',a).tracks.find(t=>t.type==='subtitle').clips[0];

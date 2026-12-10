@@ -13,15 +13,15 @@ async function verifyFrame(ctx, target, tolerance = .04) {
   assert.ok(Math.abs(frame.mediaTime - target) <= tolerance, `源画面时间${frame.mediaTime}不对应${target}`);
   return frame;
 }
-async function audio(ctx, expected, seconds = .6) {
+export async function verifyPreviewAudio(ctx, expected, name = "preview-audio") {
   const p = ctx.page;
   await p.evaluate(() => { const v = document.querySelector('[aria-label="工程实时预览"] video'), tracks = v.captureStream().getAudioTracks(); if (tracks.length !== 1) throw Error('预览没有唯一原声音轨'); const a = window.__e199Audio = { chunks: [] }; a.recorder = new MediaRecorder(new MediaStream(tracks)); a.done = new Promise(resolve => { a.recorder.onstop = async () => { const bytes = new Uint8Array(await new Blob(a.chunks).arrayBuffer()); let text = ''; for (const b of bytes) text += String.fromCharCode(b); resolve(btoa(text)); }; }); a.recorder.ondataavailable = e => a.chunks.push(e.data); a.recorder.start(); });
-  await p.click('button[aria-label="预览播放"]'); await wait(seconds * 1000); await p.click('button[aria-label="预览暂停"]');
+  await p.click('button[aria-label="预览播放"]'); await wait(600); await p.click('button[aria-label="预览暂停"]');
   const b64 = await p.evaluate(async () => { window.__e199Audio.recorder.stop(); return window.__e199Audio.done; });
-  const file = path.join(ctx.config.outDir, ctx.caseId, 'preview-audio.webm'); await fs.writeFile(file, Buffer.from(b64, 'base64'));
-  await verifyAudioFile(ctx, file, expected);
+  const file = path.join(ctx.config.outDir, ctx.caseId, name + '.webm'); await fs.writeFile(file, Buffer.from(b64, 'base64'));
+  await verifyAudioFile(ctx, file, expected, name === 'preview-audio' ? 'audio-check' : name + '-check');
 }
-export async function verifyAudioFile(ctx, file, expected) {
+export async function verifyAudioFile(ctx, file, expected, name = 'audio-check') {
   // Ego's Node bridge does not support binary stdout encoding; decode to disk.
   const pcmFile = file + '.pcm';
   execFileSync(ctx.config.ffmpeg || 'ffmpeg', ['-v', 'error', '-nostdin', '-y', '-i', file, '-ac', '1', '-ar', '48000', '-f', 's16le', pcmFile], { encoding: 'utf8' });
@@ -29,7 +29,7 @@ export async function verifyAudioFile(ctx, file, expected) {
   const samples = []; for (let i = 0; i + 1 < pcm.length; i += 2) samples.push(pcm.readInt16LE(i));
   const stable = samples.slice(Math.round(samples.length * .2), Math.round(samples.length * .8)); let crossings = 0;
   for (let i = 1; i < stable.length; i++) if (stable[i - 1] < 0 && stable[i] >= 0) crossings++;
-  const hz = crossings * 48000 / stable.length; await ctx.write('audio-check', { hz, expected, samples: samples.length });
+  const hz = crossings * 48000 / stable.length; await ctx.write(name, { hz, expected, samples: samples.length });
   assert.ok(stable.length > 8000 && Math.abs(hz - expected) < 20, `预览音频${hz}Hz不匹配源${expected}Hz`);
 }
 async function selectVideo(ctx, index = 0) { await ctx.page.click(video + ' >> nth=' + index); }
@@ -56,7 +56,7 @@ export const cases = {
       }
       assert.deepEqual((await ctx.read()).content, before.content);
     }
-    await ctx.seek(.5); await audio(ctx, 440); return '四类对象、四个画面点、原声及刷新恢复断言通过';
+    await ctx.seek(.5); await verifyPreviewAudio(ctx, 440); return '四类对象、四个画面点、原声及刷新恢复断言通过';
   },
   async '002'(ctx, a) {
     await ctx.prepare(baseline(a, { file: 'fractional' })); const before = await ctx.read();
@@ -80,7 +80,7 @@ export const cases = {
     await ctx.page.click('button[aria-label="预览播放"]'); await wait(4100); await ctx.page.click('button[aria-label="预览暂停"]');
     const observed = await ctx.page.evaluate(() => { window.__e199Frames.running = false; return window.__e199Frames.frames; });
     await ctx.write('continuous', observed); if (observed.length < 5) throw new Blocked('浏览器呈现帧回调采样不足；五处定位及刷新观察已保存'); assert.ok(observed[0] < 5 && observed.at(-1) > 5); assert.ok(observed.every((t, i) => i === 0 || t > observed[i - 1])); assert.ok(observed.every(t => pts.some(x => Math.abs(x - t) < .00001)), '连续播放出现不属于独立源PTS的帧');
-    await ctx.seek(.5); await audio(ctx, 440); return 'VFR独立PTS、跨帧率区间连续播放及刷新恢复通过';
+    await ctx.seek(.5); await verifyPreviewAudio(ctx, 440); return 'VFR独立PTS、跨帧率区间连续播放及刷新恢复通过';
   },
   async '004'(ctx, a) {
     await ctx.prepare(baseline(a, { rate: 2 })); const before = await ctx.read(), clip = clips(before)[0]; range(clip, 0, 10, 0); assert.equal(clip.playback_rate, 2);
@@ -95,7 +95,7 @@ export const cases = {
     const trimmed = await ctx.waitSaved(before.revision); await ctx.write('trimmed', trimmed); range(clips(trimmed)[0], 2, 10, 2); range(clips(trimmed, 'audio')[0], 2, 10, 2); await ctx.shot('trimmed');
     const restored = await undo(ctx, trimmed.revision); range(clips(restored)[0], 0, 10, 0); await verifyFrame(ctx, 1); await ctx.shot('undo');
     const redone = await undo(ctx, restored.revision, true); range(clips(redone)[0], 2, 10, 2); await verifyFrame(ctx, 3); await ctx.shot('redo');
-    await ctx.open(ctx.fixture); assert.deepEqual((await ctx.read()).content, redone.content); await verifyFrame(ctx, 8); await ctx.shot('reopened'); await ctx.seek(2.5); await audio(ctx, 660); return '页面裁头、撤销、重做及刷新后的源范围/原声正确';
+    await ctx.open(ctx.fixture); assert.deepEqual((await ctx.read()).content, redone.content); await verifyFrame(ctx, 8); await ctx.shot('reopened'); await ctx.seek(2.5); await verifyPreviewAudio(ctx, 660); return '页面裁头、撤销、重做及刷新后的源范围/原声正确';
   },
   async '006'(ctx, a) {
     await ctx.prepare(baseline(a));

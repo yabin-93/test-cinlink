@@ -5,7 +5,7 @@ import {businessTracks}from'./timeline-operations.mjs';
 const combinations=['T1','T2','X1','X2'];
 export const nativeAudioPlan=Object.freeze([
  ...['091','092','093','094'].flatMap(caseId=>combinations.flatMap(combination=>(caseId==='093'?['trim-head','trim-tail']:[caseId==='091'?'split':caseId==='092'?'move':'cross-bgm']).map(operation=>({key:`${caseId}-${combination}-${operation}`,caseId,profile:combination==='X1'?'T1':combination==='X2'?'T2':combination,combination,addD:combination.startsWith('X'),operation,role:'background'})))),
- ...['S0','S1','T1','T2','X1','X2','C','H'].map(combination=>({key:`095-${combination}-split`,caseId:'095',profile:combination==='X1'?'T1':combination==='X2'?'T2':combination,combination,addD:combination.startsWith('X'),operation:'split',role:'source'})),
+ ...combinations.map(combination=>({key:`095-${combination}-split`,caseId:'095',profile:combination==='X1'?'T1':combination==='X2'?'T2':combination,combination,addD:combination.startsWith('X'),operation:'split',role:'source'})),
 ]);
 const near=(a,b)=>Math.abs(a-b)<=1/30+.001;
 const clean=c=>{const v=structuredClone(c);delete v.clip_id;delete v.instance_id;delete v.speech_source;return v;};
@@ -21,9 +21,10 @@ const changedRanges=(clip,operation,h)=>{
 const matchClips=(expected,actual)=>expected.length===actual?.length&&expected.every((c,i)=>c.file_id===actual[i].file_id&&['timeline_start_sec','source_in_sec','source_out_sec'].every(k=>near(c[k],actual[i][k]))&&(c.playback_rate||1)===(actual[i].playback_rate||1));
 
 export async function nativeAudioContext(page,config){
- const base=await audioCrossContext(page,{...config,variantPlan:nativeAudioPlan});
+ const variantPlan=config.variantPlan??nativeAudioPlan;
+ const base=await audioCrossContext(page,{...config,variantPlan});
  const {state,save,shot,write,project,check,waitContent}=base;
- const spec=key=>{const s=nativeAudioPlan.find(x=>x.key===key);assert.ok(s);return s;};
+ const spec=key=>{const s=variantPlan.find(x=>x.key===key);assert.ok(s);return s;};
  const ctx={...base,
   async confirmImportedAudio(key){
    const e=state.cases[key],a=e?.audio?.D;assert.ok(e?.runStatus==='done'&&e.baseline&&a?.importIntent&&!a.registered&&!a.placementIntent&&!e.editIntent,'Only the already-dispatched D registration may be confirmed');
@@ -103,12 +104,14 @@ export async function nativeAudioContext(page,config){
   },
   async audioOperation(key,resumeSelection=false){
    const s=spec(key),e=state.cases[key];
+   await page.cdp('Page.bringToFront',{});
    let before,track,clip;
    if(resumeSelection){const fs=await import('node:fs/promises'),path=await import('node:path');before=JSON.parse(await fs.readFile(path.join(config.outDir,key,'operation-before.json'),'utf8'));assert.deepEqual(businessTracks(await project(key)),businessTracks(before),'Original selection-only project changed; inspect before resuming');track=before.content.tracks.find(t=>t.track_id===e.target.trackId);clip=track.clips[e.target.index];}
    else({before,track,clip}=await base.begin(key));
    const start=clip.timeline_start_sec,d=(clip.source_out_sec-clip.source_in_sec)/(clip.playback_rate||1),h=Math.floor((start+d/2)*30+1e-6)/30;
    e.target.splitAt=h;await save();
-   await base.seek(key,s.operation==='split'?h:start+Math.min(1,d/2));
+   const lead=s.role==='source'&&s.operation==='move'?5:1;
+   await base.seek(key,s.operation==='split'?h:start+Math.min(lead,d/2));
    if(s.operation==='split'){
     const selector=await base.clipSelector(track.track_id,clip);await page.keyboard.press('Escape');const rect=await page.evaluate(sel=>document.querySelector(sel).getBoundingClientRect().toJSON(),selector);
     const x=rect.x+Math.min(70,rect.width*.37),y=rect.bottom-5;

@@ -4,7 +4,7 @@ export function createCase008(config) {
   const b = createHarness({ ...config, ...config.projectB, app: config.app, fs: config.fs, outputDir: `${config.outputDir}/project-b`, caseId: 'ERYE196-008' });
   if (a.conversationId === b.conversationId) throw new Error('Use two independently saved project conversations');
   const t = config.target;
-  const prompt = `只把工程A（当前会话的${a.documentName}）中${t.start.toFixed(2)}～${t.end.toFixed(2)}秒、原文为${t.text}的这条字幕原文改为A目标固定，其他内容不变。`;
+  const prompt = `只把当前打开的工程A中${t.start.toFixed(2)}～${t.end.toFixed(2)}秒、原文为「${t.text}」的字幕原文改为「A目标固定」。`;
   return { a, b, prompt,
     async startA() { a.assertScan(await a.scan('a-baseline')); return a.submitOnce('target-a', prompt); },
     async switchToB() {
