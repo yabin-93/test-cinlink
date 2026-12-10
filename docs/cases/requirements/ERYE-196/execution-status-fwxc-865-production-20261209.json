@@ -1,0 +1,36 @@
+{
+  "serialNumber": "FWXC-865",
+  "originalResult": "Passed",
+  "verifiedBusiness": true,
+  "environment": "production",
+  "browser": "Google Chrome",
+  "account": "yabinc92",
+  "conversationId": "ee28fe11-d128-4e01-a1c8-968c6265c490",
+  "nativeUndoRestoredGroup": true,
+  "sampledIntermediateTrackMismatch": false,
+  "evidence": [
+    "reports/fixed-monitor-20261209-180348/execution/865/prepare-terminal.jpg",
+    "reports/fixed-monitor-20261209-180348/execution/865/original-terminal.jpg",
+    "reports/fixed-monitor-20261209-180348/execution/865/original-after-refresh.txt",
+    "reports/fixed-monitor-20261209-180348/execution/865/undo-after-refresh.jpg",
+    "reports/fixed-monitor-20261209-180348/execution/865/audio-audit.json",
+    "reports/fixed-monitor-20261209-180348/execution/865/original-actual-mix.wav"
+  ],
+  "caseId": "ERYE196-024",
+  "automation": "PLAN",
+  "cloudStatus": "✅AI通过",
+  "cloudWrites": 1,
+  "report": "docs/defects/fixed-monitor-20261209-180348.md",
+  "expansions": {
+    "E1": {
+      "result": "Failed",
+      "conversationId": "2a6523dc-ea03-4c9c-913d-4e46d50e49e4",
+      "evidence": "reports/fixed-monitor-20261209-180348/execution/865/E1/observed-intermediate.txt"
+    },
+    "E2": {
+      "result": "Passed",
+      "conversationId": "3edb93d1-20df-4a8b-8652-27ae22a524eb",
+      "evidence": "reports/fixed-monitor-20261209-180348/execution/865/E2/original-after-refresh.txt"
+    }
+  }
+}

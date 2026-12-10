@@ -6,7 +6,9 @@
   "scope": "追加定义；先不执行",
   "executionStarted": false,
   "counts": {
-    "Not Run": 32
+    "Failed": 5,
+    "Not Run": 25,
+    "Passed": 2
   },
   "automationCounts": {
     "PLAN": 32
@@ -15,13 +17,31 @@
     {
       "id": "ERYE199-117",
       "priority": "P1",
-      "status": "Not Run",
+      "status": "Failed",
       "automation": "PLAN",
       "script": null,
       "definition": "cases.md#erye199-editor-existing-feature-gaps",
       "caseVersion": "v1-existing-feature-gaps-r5-r6-20261118",
-      "actual": null,
-      "evidence": []
+      "actual": "点击时间轴下方及轨内空白的结果不符合清空选区预期，详见译文、双语及扩展记录。",
+      "evidence": [
+        "docs/defects/FWXC-779-ego-production-retest-20261130.md",
+        "reports/fwxc-779-ego-prod-20261130/translated-original-result.json",
+        "reports/fwxc-779-ego-prod-20261130/translated-extension-result.json",
+        "reports/fwxc-779-ego-prod-20261130/translated-shift-result.json",
+        "reports/fwxc-779-ego-prod-20261130/bilingual-original-result.json",
+        "reports/fwxc-779-ego-prod-20261130/bilingual-extension-result.json",
+        "reports/fwxc-779-ego-prod-20261130/bilingual-shift-result.json"
+      ],
+      "executionHistory": [
+        {
+          "source": "previous stored status",
+          "status": "Not Run",
+          "actual": null,
+          "evidence": []
+        }
+      ],
+      "latestExecutionDate": "2026-11-30",
+      "defect": "FWXC-779"
     },
     {
       "id": "ERYE199-118",
@@ -37,46 +57,139 @@
     {
       "id": "ERYE199-119",
       "priority": "P0",
-      "status": "Not Run",
+      "status": "Failed",
       "automation": "PLAN",
       "script": null,
       "definition": "cases.md#erye199-editor-existing-feature-gaps",
       "caseVersion": "v1-existing-feature-gaps-r5-r6-20261118",
-      "actual": null,
-      "evidence": []
+      "actual": "双语和译文从视频或BGM发起，在30秒均未生成副本。",
+      "evidence": [
+        "docs/defects/FWXC-780-ego-production-retest-20261130.md",
+        "reports/fwxc-780-ego-prod-20261130/bilingual-119-v-clean-result.json",
+        "reports/fwxc-780-ego-prod-20261130/bilingual-119-b-clean-result.json",
+        "reports/fwxc-780-ego-prod-20261130/translated-119-v-result.json",
+        "reports/fwxc-780-ego-prod-20261130/translated-119-b-result.json"
+      ],
+      "executionHistory": [
+        {
+          "source": "previous stored status",
+          "status": "Not Run",
+          "actual": null,
+          "evidence": []
+        }
+      ],
+      "latestExecutionDate": "2026-11-30",
+      "defect": "FWXC-780"
     },
     {
       "id": "ERYE199-120",
       "priority": "P0",
-      "status": "Not Run",
+      "status": "Failed",
       "automation": "PLAN",
       "script": null,
       "definition": "cases.md#erye199-editor-existing-feature-gaps",
       "caseVersion": "v1-existing-feature-gaps-r5-r6-20261118",
-      "actual": null,
-      "evidence": []
+      "actual": "六类目标多选后在30秒粘贴，双语和译文均未生成任何副本。",
+      "evidence": [
+        "docs/defects/FWXC-780-ego-production-retest-20261130.md",
+        "reports/fwxc-780-ego-prod-20261130/bilingual-120-clean-result.json",
+        "reports/fwxc-780-ego-prod-20261130/translated-120-result.json"
+      ],
+      "executionHistory": [
+        {
+          "source": "previous stored status",
+          "status": "Not Run",
+          "actual": null,
+          "evidence": []
+        }
+      ],
+      "latestExecutionDate": "2026-11-30",
+      "defect": "FWXC-780"
     },
     {
       "id": "ERYE199-121",
       "priority": "P0",
-      "status": "Not Run",
+      "status": "Passed",
       "automation": "PLAN",
       "script": null,
       "definition": "cases.md#erye199-editor-existing-feature-gaps",
-      "caseVersion": "v1-existing-feature-gaps-r5-r6-20261118",
-      "actual": null,
-      "evidence": []
+      "caseVersion": "v2-drag-button-undo-redo-20261130",
+      "actual": "v2生产补测通过：新项目双语完整六轨18片段，5个独立中文配音片段真实存在；V/B双向移动、D独立移动、按钮撤销重做及刷新，三主方向+两扩散25检查点均通过。结合此前完整译文范围，原缺失中文配音保护前置已补齐。旧五轨未覆盖及剪切缺陷历史保留，FWXC-781只评论不改状态。",
+      "evidence": [
+        "docs/cases/requirements/ERYE-199/results-121-v2-fresh-dubbing-production-20261130.md",
+        "reports/ERYE199-121-v2-fresh-dubbing-20261130/audit.json",
+        "docs/cases/requirements/ERYE-199/results-121-v2-drag-undo-production-20261130.md"
+      ],
+      "executionHistory": [
+        {
+          "source": "previous stored status",
+          "status": "Not Run",
+          "actual": null,
+          "evidence": []
+        },
+        {
+          "id": "ERYE199-121",
+          "priority": "P0",
+          "status": "Blocked",
+          "automation": "PLAN",
+          "script": null,
+          "definition": "cases.md#erye199-editor-existing-feature-gaps",
+          "caseVersion": "v1-existing-feature-gaps-r5-r6-20261118",
+          "actual": "2026-11-30生产点名回归：译文六轨18片段/双语实际五轨17片段，V/B/D确认选择后的CtrlX、原生CmdX及Chrome剪切菜单均未移除，原因未确认；原30秒粘贴目标轨及剪切撤销未覆盖。Agent视频组30秒扩散明确失败，BGM40秒扩散要求放宽保护条件后保持工程不变取消。云效评论24656686及6图回读，原验收Blocked状态保持AI提缺陷。",
+          "evidence": [
+            "docs/defects/FWXC-781-regression-prod-20261130.md",
+            "reports/FWXC-781-production-20261130/result.json"
+          ],
+          "executionHistory": [
+            {
+              "source": "previous stored status",
+              "status": "Not Run",
+              "actual": null,
+              "evidence": []
+            }
+          ],
+          "latestExecutionDate": "2026-11-30",
+          "defect": "FWXC-781"
+        },
+        {
+          "caseVersion": "v2-drag-button-undo-redo-20261130",
+          "status": "Blocked",
+          "actual": "v2生产拖动/按钮撤销重做/刷新：6已执行功能轮次及2扩散、40检查点全部通过；译文完整六轨覆盖。双语当前五轨通过，独立译声保护未覆盖，完整用例整体Blocked。旧剪切定义及FWXC-781历史不改通过。",
+          "evidence": [
+            "docs/cases/requirements/ERYE-199/results-121-v2-drag-undo-production-20261130.md",
+            "reports/ERYE199-121-v2-production-20261130/audit.json"
+          ],
+          "latestExecutionDate": "2026-11-30"
+        }
+      ],
+      "latestExecutionDate": "2026-11-30",
+      "defect": "FWXC-781",
+      "revision": "revision-121-drag-undo-20261130.md"
     },
     {
       "id": "ERYE199-122",
       "priority": "P0",
-      "status": "Not Run",
+      "status": "Failed",
       "automation": "PLAN",
       "script": null,
       "definition": "cases.md#erye199-editor-existing-feature-gaps",
       "caseVersion": "v1-existing-feature-gaps-r5-r6-20261118",
-      "actual": null,
-      "evidence": []
+      "actual": "两种模式均仅复制一次，30秒与60秒两次粘贴均无副本，未进入单独移动及调音量验证。",
+      "evidence": [
+        "docs/defects/FWXC-780-ego-production-retest-20261130.md",
+        "reports/fwxc-780-ego-prod-20261130/bilingual-122-clean-result.json",
+        "reports/fwxc-780-ego-prod-20261130/translated-122-result.json"
+      ],
+      "executionHistory": [
+        {
+          "source": "previous stored status",
+          "status": "Not Run",
+          "actual": null,
+          "evidence": []
+        }
+      ],
+      "latestExecutionDate": "2026-11-30",
+      "defect": "FWXC-780"
     },
     {
       "id": "ERYE199-123",
@@ -197,7 +310,15 @@
       "definition": "cases.md#erye199-editor-existing-feature-gaps",
       "caseVersion": "v1-existing-feature-gaps-r5-r6-20261118",
       "actual": null,
-      "evidence": []
+      "evidence": [],
+      "latest_defect_regression": {
+        "defect": "FWXC-782",
+        "date": "2026-11-30",
+        "status": "Passed",
+        "scope": "原生关联/批量/最后视频删除，双模式8轮40检查点；不补算人工试听等整例未执行分支",
+        "expansion": "Agent自然语言入口Failed，独立偏差待批末查重；仅D删除Passed",
+        "report": "docs/defects/fixed-regression-20261130-182645-FWXC-782.md"
+      }
     },
     {
       "id": "ERYE199-134",
@@ -208,7 +329,20 @@
       "definition": "cases.md#erye199-editor-existing-feature-gaps",
       "caseVersion": "v1-existing-feature-gaps-r5-r6-20261118",
       "actual": null,
-      "evidence": []
+      "evidence": [],
+      "latest_defect_regression": {
+        "date": "2026-11-30",
+        "defect": "FWXC-778",
+        "environment": "production",
+        "status": "Passed",
+        "scope": "原声片段独立移动、裁边、换轨和单选删除的本单涉及分支",
+        "method": "Ego Lite 有头浏览器专项脚本",
+        "automation": "PLAN",
+        "report": "docs/defects/FWXC-778-ego-production-retest-20261130.md",
+        "commentId": "24663918",
+        "cloudStatus": "🤔AI提缺陷",
+        "cloudStatusNote": ""
+      }
     },
     {
       "id": "ERYE199-135",
@@ -219,7 +353,15 @@
       "definition": "cases.md#erye199-editor-existing-feature-gaps",
       "caseVersion": "v1-existing-feature-gaps-r5-r6-20261118",
       "actual": null,
-      "evidence": []
+      "evidence": [],
+      "latest_defect_regression": {
+        "defect": "FWXC-782",
+        "date": "2026-11-30",
+        "status": "Passed",
+        "scope": "原生关联/批量/最后视频删除，双模式8轮40检查点；不补算人工试听等整例未执行分支",
+        "expansion": "Agent自然语言入口Failed，独立偏差待批末查重；仅D删除Passed",
+        "report": "docs/defects/fixed-regression-20261130-182645-FWXC-782.md"
+      }
     },
     {
       "id": "ERYE199-136",
@@ -230,18 +372,39 @@
       "definition": "cases.md#erye199-editor-existing-feature-gaps",
       "caseVersion": "v1-existing-feature-gaps-r5-r6-20261118",
       "actual": null,
-      "evidence": []
+      "evidence": [],
+      "latest_defect_regression": {
+        "defect": "FWXC-782",
+        "date": "2026-11-30",
+        "status": "Passed",
+        "scope": "原生关联/批量/最后视频删除，双模式8轮40检查点；不补算人工试听等整例未执行分支",
+        "expansion": "Agent自然语言入口Failed，独立偏差待批末查重；仅D删除Passed",
+        "report": "docs/defects/fixed-regression-20261130-182645-FWXC-782.md"
+      }
     },
     {
       "id": "ERYE199-137",
       "priority": "P1",
-      "status": "Not Run",
+      "status": "Failed",
       "automation": "PLAN",
       "script": null,
       "definition": "cases.md#erye199-editor-existing-feature-gaps",
       "caseVersion": "v1-existing-feature-gaps-r5-r6-20261118",
-      "actual": null,
-      "evidence": []
+      "actual": "2026-11-30生产原六轨18/18全选Delete报原声关联视频已变化，18片段/20秒保留；Agent扩散终态失败余12；项目内双语实际五轨17/17同错，完整六轨双语未覆盖。原译文会话为独立非项目容器，层级差异保留。云效评论24655883及6图回读；AI未通过流转HTTP400拒绝，仍AI提缺陷。",
+      "evidence": [
+        "docs/defects/FWXC-783-regression-prod-20261130.md",
+        "reports/FWXC-783-production-20261130/result.json"
+      ],
+      "executionHistory": [
+        {
+          "source": "previous stored status",
+          "status": "Not Run",
+          "actual": null,
+          "evidence": []
+        }
+      ],
+      "latestExecutionDate": "2026-11-30",
+      "defect": "FWXC-783"
     },
     {
       "id": "ERYE199-138",
@@ -279,13 +442,26 @@
     {
       "id": "ERYE199-141",
       "priority": "P0",
-      "status": "Not Run",
+      "status": "Passed",
       "automation": "PLAN",
       "script": null,
       "definition": "cases.md#erye199-editor-existing-feature-gaps",
       "caseVersion": "v1-existing-feature-gaps-r5-r6-20261118",
-      "actual": null,
-      "evidence": []
+      "actual": "2026-11-30生产FWXC-784原回归译文/双语及两扩散执行通过；BGM拖入N占用音轨产生新目标行，V/B同量平移，保护对象及撤销/重做/刷新保持。云效评论24653418已核；AI通过流转被工作流HTTP400拒绝，仍AI提缺陷。",
+      "evidence": [
+        "docs/defects/FWXC-784-regression-prod-20261130.md",
+        "reports/FWXC-784-production-20261130/result.json"
+      ],
+      "executionHistory": [
+        {
+          "source": "previous stored status",
+          "status": "Not Run",
+          "actual": null,
+          "evidence": []
+        }
+      ],
+      "latestExecutionDate": "2026-11-30",
+      "defect": "FWXC-784"
     },
     {
       "id": "ERYE199-142",
@@ -364,5 +540,55 @@
       "actual": null,
       "evidence": []
     }
-  ]
+  ],
+  "count_history": [
+    {
+      "date": "2026-11-30",
+      "reason": "before targeted FWXC-784 / ERYE199-141 regression update",
+      "counts": {
+        "Not Run": 32
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "reason": "before targeted FWXC-783 / ERYE199-137 regression update",
+      "counts": {
+        "Passed": 1,
+        "Not Run": 31
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "reason": "before targeted FWXC-780 / ERYE199-119, 120 and 122 regression update",
+      "counts": {
+        "Failed": 1,
+        "Not Run": 30,
+        "Passed": 1
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "reason": "before targeted FWXC-781 / ERYE199-121 regression update",
+      "counts": {
+        "Failed": 4,
+        "Not Run": 27,
+        "Passed": 1
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "reason": "before targeted FWXC-779 / ERYE199-117 regression update",
+      "counts": {
+        "Blocked": 1,
+        "Failed": 4,
+        "Not Run": 26,
+        "Passed": 1
+      }
+    }
+  ],
+  "latest_141_execution_report": "docs/defects/FWXC-784-regression-prod-20261130.md",
+  "latest_137_execution_report": "docs/defects/FWXC-783-regression-prod-20261130.md",
+  "latest_119_120_122_execution_report": "docs/defects/FWXC-780-ego-production-retest-20261130.md",
+  "latest_121_execution_report": "docs/cases/requirements/ERYE-199/results-121-v2-fresh-dubbing-production-20261130.md",
+  "latest_117_execution_report": "docs/defects/FWXC-779-ego-production-retest-20261130.md"
 }

@@ -1,9 +1,185 @@
+<!-- ERYE196-TP-28-32-DESIGN-20261127 -->
+
+## 当前云效测试计划
+
+2026-12-08 用户指定后续测试计划使用「重构-2:112-1」，计划 ID 为 `6ff4a9994fb67dedd3477f4f2c`。按工作流选用同一计划下的对应目录。 [用户指定的最新计划链接](https://devops.aliyun.com/testhub/plan/6ff4a9994fb67dedd3477f4f2c/case#selectedTreeIdentifier=50c26fb25a2b23bc5111d995ab) · [音乐踩点目录](https://devops.aliyun.com/testhub/plan/6ff4a9994fb67dedd3477f4f2c/case#selectedTreeIdentifier=6c8da53fa7f5dbe8c189a2021b)
+
+## 2026-12-01 ERYE196-031 云效补证据
+
+已对照原单确认同一结果卡定位问题，向 [FWXC-767](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=b62eed2930df8ed174cbd57362) 追加评论 24682745 及两张截图。云效回读为「待设计」。[复测报告](cases/requirements/ERYE-196/results-031-chrome-prod-retest-20261201.md)
+
+## 2026-12-01 ERYE196-022 验收口径修订
+
+[FWXC-854](https://devops.aliyun.com/projex/bug/FWXC-854) 已改为「不是问题」。浏览器本地导出关页可中断，云端导出续跑需确认服务端任务已受理。新版用例待执行。[修订记录](cases/requirements/ERYE-196/results-022-chrome-prod-retest-20261201.md)
+
+## 2026-12-01 ERYE196-022 缺陷提交
+
+生产关页分支复测未通过。查重后新建 [FWXC-854](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=61e9cbb892278dfbad353ff137)，截图嵌入正文和实测摘要已核验。[缺陷记录](defects/ERYE196-confirmed-failures-production-20261201.md#erye196-022)
+
+## 2026-12-01 ERYE196-001 缺陷提交
+
+生产复测未通过。查重后新建 [FWXC-853](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=5e68a40f5f33c56fb4d0dbb7c6)，回读确认截图嵌入正文、改文前 SRT 随单上传。[缺陷记录](defects/ERYE196-confirmed-failures-production-20261201.md#erye196-001)
+
+## 2026-11-30 FWXC-670全部完成
+
+FWXC-670原10批注/119字原指令、同义10批注、敏感5锚点子集均执行通过；3份实际PNG下载、查看与完整校验，10/10/5圆点完整，原截边未复现。原单✅AI通过，评论24645604含8图回读通过。当前本聊天原验收结束5项：3通过、1失败、1阻塞；797两扩散通过但正式原场景未执行，确认范围后已由外部改AI通过，避免重开不合范围新业务。333已获用户同意使用15秒等效素材及明确关联口径，最新门禁仍已修复，准备执行。 [报告](defects/FWXC-670-regression-prod-20261130.md)。
+
+## 2026-11-30 FWXC-602回归及扩散完成
+
+FWXC-602原场景429秒、同义扩散311秒完成，均实际交图且最终答复准确，原单✅AI通过；批注扩散实际交正确译图并显示图片生成完成，但遗漏要求的识读回答，独立扩散Failed待批次末查重。3份PNG下载、查看及完整解码/CRC通过，评论24644718与5图回读通过。本聊天结束4项：原验收2通过、1失败、1阻塞；8条扩散明细：653两通过、735两通过、508两失败、602一通过一失败，共5通过3失败。另9项外部状态已变跳过；20项尚未开测，继续逐项门禁。FWXC-333关联规则已获用户明确并写入规范。 [报告](defects/FWXC-602-regression-prod-20261130.md)。
+
+## 2026-11-30 FWXC-508仍失败
+
+FWXC-508六类已选中形状改色仍未应用；原场景Failed，色域点击及新建粗矩形两扩散Failed。官方状态已改❌AI未通过并回读，评论24643021含7张现场截图已核对。FWXC-735原场景/两扩散通过，FWXC-653整体阻塞/两扩散通过。本聊天已结束3项：1通过、1失败、1阻塞；初始快照4项因外部状态变化跳过，26项未开始，继续逐项门禁。无在途任务和业务重试，无Git提交。 [报告](defects/FWXC-508-regression-prod-20261130.md)。
+
+## 2026-11-30 FWXC-735原场景及扩散完成
+
+FWXC-735原场景及两条独立扩散均执行通过，3份实际PNG已下载、查看和完整校验；官方API状态改✅AI通过并回读，评论24642911及6张原始截图已核对。FWXC-653仍Blocked（两扩散通过），保持已修复。初始33项中4项外部变更已跳过，当前本聊天完成2项：1通过、1阻塞；27项未开始，逐项重新核验状态。下一项FWXC-508门禁已确认已修复。无在途任务、业务重试或Git推送。 [报告](defects/FWXC-735-regression-prod-20261130.md)。
+
+## 2026-11-30 FWXC-653回归与扩散已记录
+
+2026-11-30生产yabinc18在用户准备的test项目完成FWXC-653原场景及两条独立扩散：原场景D2问答和冷蓝PNG成功，D1 Failed to fetch致完整并行前置未认证，整体Blocked；E1/E2执行通过。5份实际PNG均下载/查看并完整校验。官方API评论24642980含6原始截图已回读，状态仍已修复，不伪报AI通过。新D1失败先记录待批次末查重。首轮33候选后复核有4项已非Fixed（821/820/817 AI通过、614 AI未通过），未开新业务，不计本聊天实测；原快照保留。现原快照仍Fixed29项，其中本项Blocked，其他28项继续逐项门禁。无在途任务、无业务重试、无Git提交推送。[独立报告](defects/FWXC-653-regression-prod-20261130.md)。
+
+## 2026-11-30 回归前置断点更新
+
+Chrome5生产yabinc18已登录，目录权限恢复且选中两份授权图片；创建项目一次失败。现有专用项目读取仍无项目、项目菜单只有无项目。浏览器工具随后要求更新ChatGPT Chrome扩展，接管未成功；0正式业务/0云效写入，不将前置失败计入FWXC653。断点见[报告](defects/fixed-regression-resume-20261130-094836.md)。
+
+## 2026-11-30 回归续跑：等待登录
+
+官方完整636项，已修复93，陈亚宾精确已修复33，与05:55集合一致。Chrome控制已恢复，生产/预发当前均登录失效；保留生产yabinc18原断点，当前0业务/0云效写入，不继承历史结果。见[本轮检查点](defects/fixed-regression-resume-20261130-094836.md)。
+2026-11-27，ERYE-196 新增 028～032 共 5 条，状态待执行，固定自动化 PLAN。现登记 32 条，16 条通过、9 条失败、1 条阻塞、1 条不适用、5 条待执行。[用例](cases/requirements/ERYE-196/cases.md#erye196-028) · [执行状态](cases/requirements/ERYE-196/execution-status.md)
+<!-- /ERYE196-TP-28-32-DESIGN-20261127 -->
+
+<!-- ERYE196-TP-24-27-DESIGN-20261127 -->
+2026-11-27，ERYE-196 追加 TP-24～TP-27，现行编号 001～027。[现行用例](cases/requirements/ERYE-196/cases.md) · [前置与数据](cases/requirements/ERYE-196/test-data.md)
+<!-- /ERYE196-TP-24-27-DESIGN-20261127 -->
+
+<!-- ERYE196-TP-RENUMBER-20261127 -->
+2026-11-27，ERYE-196 当前 TP-01～TP-23 重编为 ERYE196-001～023。现行 001、002 沿用原 166、167 的实测结果。早期旧版 001～165 按归档编号追溯，旧脚本属于历史实现。[当前用例](cases/requirements/ERYE-196/cases.md) · [编号对照](cases/requirements/ERYE-196/case-id-map-20261127.md)
+<!-- /ERYE196-TP-RENUMBER-20261127 -->
+
+<!-- ERYE196-TP-ONLY-20261127 -->
+2026-11-27，ERYE-196 当前仅保留 166～188，对应 TP-01～TP-23。001～165 的原定义、结果和登记保存在历史归档。[当前用例](cases/requirements/ERYE-196/cases.md) · [执行状态](cases/requirements/ERYE-196/execution-status.md)
+<!-- /ERYE196-TP-ONLY-20261127 -->
+
+<!-- ERYE196-008-CHROME-RETEST-20261127 -->
+2026-11-27 Chrome生产008实际重跑：Failed。A仅strike4.64～4.94改为A目标固定，B保持且终态仍显示B，A/B刷新均核；结果卡标工程A但无目标定位，实际点击仅通用占位/折叠展开。固定PLAN / —，004范围外及其他164条状态保持；未写云效，原FWXC-767关联保留。 [本轮报告](cases/requirements/ERYE-196/results-008-chrome-prod-20261127.md)。
+<!-- /ERYE196-008-CHROME-RETEST-20261127 -->
+
+<!-- ERYE196-004-OPTIMIZED-SCOPE-CHECK-20261127 -->
+2026-11-27用户要求执行优化后004；按当前“引用本版本不做”定义执行本地跳过检查，结果Not Applicable / PLAN。无浏览器业务执行，不记产品重跑通过，不替代005；全165条状态及云效保持。[检查记录](cases/requirements/ERYE-196/results-004-optimized-scope-check-20261127.md)。
+<!-- /ERYE196-004-OPTIMIZED-SCOPE-CHECK-20261127 -->
+
+<!-- ERYE196-REFERENCE-DEFERRED-20261127 -->
+2026-11-27用户确认ERYE196本版本不做引用整块；已排查165条，004按范围外改Not Applicable，相关目标定位表述更新。70P/60F/31B/4NA；其他164条实测状态保持，新版未重跑，不代表产品修复或通过；固定PLAN，未改云效。 [范围修订](cases/requirements/ERYE-196/revision-reference-deferred-20261127.md)。
+<!-- /ERYE196-REFERENCE-DEFERRED-20261127 -->
+
+<!-- ERYE196-004-RETEST-20261127-FRESH -->
+2026-11-27 Chrome生产004实际复测：Failed。按用户最新要求，新建项目及添加字幕会话后实际重跑。视频、49条原文字幕和独立BGM基线齐备；真实三对象同时选中后输入框仍无视频/字幕/BGM对象引用，未找到仅移除BGM引用入口，整例Failed。4～6秒视频批注引用及单独移除已通过。 固定PLAN / —，未写云效；其他164条状态保持。[本轮报告](cases/requirements/ERYE-196/results-004-fresh-subtitle-chrome-prod-20261127.md)。
+<!-- /ERYE196-004-RETEST-20261127-FRESH -->
+
+<!-- ERYE196-004-RETEST-20261127-EXISTING -->
+2026-11-27 Chrome生产004实际复测：Failed。重跑确认4～6秒视频批注可加入待引用项并单独移除；视频片段、原文字幕和BGM分别选择及多选检查后仍无对象引用入口、名称/时间引用标签或BGM单独移除入口。未能构成四项引用，正式改文及依赖验收未执行，整例Failed。 固定PLAN / —，未写云效；其他164条状态保持。[本轮报告](cases/requirements/ERYE-196/results-004-chrome-prod-20261127.md)。
+<!-- /ERYE196-004-RETEST-20261127-EXISTING -->
+
+<!-- ERYE237-030-ANNOTATION-REGENERATION-20261126 -->
+2026-11-26，批注生成允许位置和显示大小变化。FWXC-799 原场景仍缺蓝字，两条扩散的文字保留验收均通过。FWXC-814 已更正为「不是问题」，评论 24586289。FWXC-799 补充评论 24584852。 [复核记录](cases/requirements/ERYE-237/review-030-annotation-regeneration-20261126.md)
+<!-- /ERYE237-030-ANNOTATION-REGENERATION-20261126 -->
+
+<!-- FWXC-799-REGRESSION-20261126 -->
+2026-11-26 生产复测 FWXC-799，原场景未通过，扩散一未通过，扩散二通过。原指令复现蓝字消失，扩散一出现独立的蓝字移位放大，扩散二保留原位置蓝字。已将扩散一关联 FWXC-814。云效已回读评论 24586390 与 4 张截图，当前状态「🤔AI提缺陷」。工作流拒绝直接流转到「❌AI未通过」。 [回归记录](cases/requirements/ERYE-237/results-fwxc-799-production-retest-20261126.md)
+<!-- /FWXC-799-REGRESSION-20261126 -->
+
+<!-- FWXC-800-REGRESSION-20261126 -->
+2026-11-26 生产复测 FWXC-800，原场景通过，扩散一通过，扩散二通过。三组实际改蓝标签，生成计划和交付图片均未新增 TEST 或其他未经授权的字样。原场景仍漏蓝字和圈外红线。云效已回读评论 24585690 与 3 张截图，当前状态「🤔AI提缺陷」。工作流拒绝直接流转到「✅AI通过」。 [回归记录](cases/requirements/ERYE-237/results-fwxc-800-production-retest-20261126.md)
+<!-- /FWXC-800-REGRESSION-20261126 -->
+
+<!-- FWXC-801-COMPOSED-HISTORY-CORRECTION-20261126 -->
+2026-11-26，FWXC-801 已更正为「不是问题」，云效评论 24585282 和 2 张实测截图已回读。032 合成与左侧版本切换主路径通过。草稿整组撤销保留为独立技术项。 [更正与实测](cases/requirements/ERYE-237/review-032-composed-image-history-20261126.md)
+<!-- /FWXC-801-COMPOSED-HISTORY-CORRECTION-20261126 -->
+
+<!-- FWXC-801-REGRESSION-20261126 -->
+2026-11-26 生产复测 FWXC-801，原场景未通过，扩散一阻塞，扩散二未通过。原三步批次与直接放置两元素的合成后均无法撤销。扩散一在编辑器定位阶段失败，未覆盖撤销。云效已回读评论 24585267 与 3 张截图，当前状态「🤔AI提缺陷」。工作流拒绝直接流转到「❌AI未通过」。 [回归记录](cases/requirements/ERYE-237/results-fwxc-801-production-retest-20261126.md)
+<!-- /FWXC-801-REGRESSION-20261126 -->
+
+<!-- FWXC-802-REGRESSION-20261126 -->
+2026-11-26 生产复测 FWXC-802，原场景未通过，扩散一未通过，扩散二通过。两次无点选指令均使四个耳罩出现 TEST，单独点选右外耳罩时只有所选区域被修改。云效已回读评论 24584358 与 3 张截图，当前状态「🤔AI提缺陷」。工作流拒绝直接流转到「❌AI未通过」。 [回归记录](cases/requirements/ERYE-237/results-fwxc-802-production-retest-20261126.md)
+<!-- /FWXC-802-REGRESSION-20261126 -->
+
+<!-- FWXC-803-REGRESSION-20261126 -->
+2026-11-26 生产复测 FWXC-803，原场景未通过，扩散一未通过，扩散二未通过。三个任务均未先澄清便向明确排除的图片提交，随后失败，两张图的已保存版本均保留。云效已回读评论 24580942 与 3 张截图，当前状态「🤔AI提缺陷」。工作流拒绝直接流转到「❌AI未通过」。 [回归记录](cases/requirements/ERYE-237/results-fwxc-803-production-retest-20261126.md)
+<!-- /FWXC-803-REGRESSION-20261126 -->
+
+<!-- FWXC-804-REGRESSION-20261126 -->
+2026-11-26 生产复测 FWXC-804，原场景 4/4 通过，扩散 2/2 通过。云效评论 24582500 与 6 张截图已回读，当前状态「🤔AI提缺陷」。工作流拒绝直接流转到「✅AI通过」。 [回归记录](cases/requirements/ERYE-237/results-fwxc-804-production-retest-20261126.md)
+<!-- /FWXC-804-REGRESSION-20261126 -->
+
+<!-- FWXC-805-REGRESSION-20261126 -->
+2026-11-26生产复测FWXC-805，原场景Passed，扩散一Passed，扩散二Passed。仅验060-B封闭瓶盖，整例最新全范围记录仍单列。云效评论24579915及截图已核验，状态「🤔AI提缺陷」。[回归记录](cases/requirements/ERYE-237/results-fwxc-805-production-retest-20261126.md)
+<!-- /FWXC-805-REGRESSION-20261126 -->
+
+<!-- ERYE237-FOUR-MANUAL-ANCHOR-20261126 -->
+2026-11-26按实际点选定位逻辑更新037、054、055、076并在生产实跑。037 Failed；054 Failed；055 Failed；076 Failed。当前109个独立主用例83通过、26失败、0阻塞、0未执行，共122编号。固定PLAN。[结果](cases/requirements/ERYE-237/results-four-manual-anchor-production-20261126.md)
+<!-- /ERYE237-FOUR-MANUAL-ANCHOR-20261126 -->
+
+<!-- FWXC-806-MANUAL-ANCHOR-20261126 -->
+2026-11-26：用户确认当前须在扩图新版本上实际点选位置后修改。新版062以16:9扩图V2点击批注，实际2240×1260 PNG含瓶盖右侧新品，导出及历史复核通过，保持PLAN。806扩图回归通过；云效评论24574813已写，状态流转被拒。812/813更正为不是问题。109主用例83P/26F/0B/0NR。[回归记录](cases/requirements/ERYE-237/results-fwxc-806-production-retest-20261126.md)
+<!-- /FWXC-806-MANUAL-ANCHOR-20261126 -->
+
+<!-- FWXC-807-REGRESSION-20261126 -->
+2026-11-26，FWXC-807 生产原回归及两条扩散均扩图成功，原首步失败依赖分支未覆盖。云效保持🤔AI提缺陷，评论 24574875 及截图回读通过。原场景新图文字落错位置（FWXC-812）；两条扩散加字同样报参数校验错误（FWXC-813），均已查重提交。ERYE237-062 保持 Failed / PLAN，最新主用例汇总82通过、27失败、0阻塞、0未执行。[回归记录](cases/requirements/ERYE-237/results-fwxc-807-production-retest-20261126.md)
+<!-- /FWXC-807-REGRESSION-20261126 -->
+
+<!-- ERYE237-075-ALIGN16-REVIEW-20261126 -->
+2026-11-26按用户确认的模型生图宽高16像素对齐规则，075原1920×1088成品重评Passed，非新重跑、无新生成；原精确比例失败为预期误报。[FWXC-808](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=23347ca3ebb1f31f894f79d190)已改不是问题，更正评论24570253及状态回读通过，原正文/附件保持。最新109主结果82P/27F/0B/0NR、25个产品偏差Failed均已关联；原历史证据和Technical未覆盖保留，固定PLAN。[复核说明](cases/requirements/ERYE-237/review-075-generation16-alignment-20261126.md)。
+<!-- /ERYE237-075-ALIGN16-REVIEW-20261126 -->
+
+<!-- ERYE237-SAME-CASE-AUDIT-20261126 -->
+2026-11-26按用户询问只读复核同用例多缺陷：今天新建17条；030/062/076各两条按不同验收点拆分。028的FWXC-798（无蓝点灰痕）与FWXC-670（蓝点残缺）拆分依据偏弱，存在重复/拆分过细风险，尚未确认独立根因或重复，未合并/关闭/改云效。099/107仍共同关联811。主结果81P/28F保持，无产品重跑。[逐组对照](cases/requirements/ERYE-237/same-case-defect-audit-20261126.md)。
+<!-- /ERYE237-SAME-CASE-AUDIT-20261126 -->
+
+<!-- ERYE237-099107-CLOUD-20261126 -->
+2026-11-26 099/107共享D1背景生成失败已按用户要求查重：623 Bug、159相关正文/评论，未找到同问题，新建[FWXC-811](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=5fabb0fe471d7fdad74352b37c)，状态🤔AI提缺陷、牛诗晴。1失败UI＋1前置UI＋1原图/1审计共4附件，正文嵌图/字段/附件/状态回读通过；两例保持Failed、固定PLAN、未重跑产品。[同步说明](cases/requirements/ERYE-237/defects-099-107-shared-production-20261126.md)。
+<!-- /ERYE237-099107-CLOUD-20261126 -->
+
+<!-- ERYE237-FOUR-CURRENT-20261126 -->
+2026-11-26原阻塞059/080/099/107现行功能优化后生产重跑：{"Passed":2,"Failed":2}。TaskSpace68，旧范围/证据保留、固定PLAN。[逐例报告](cases/requirements/ERYE-237/results-four-current-functions-production-20261126.md)。
+<!-- /ERYE237-FOUR-CURRENT-20261126 -->
+
+<!-- ERYE237-LATEST-SUMMARY-20261126 -->
+2026-11-26最新主结果：122编号＝109独立＋13索引，83P/26F/0B/0NR；本轮059/080通过、099/107因共享D1生成失败未通过，后续依赖未执行如实单列，这两条已共同关联FWXC-811。062按新图点选通过；075按16像素对齐重评P、808不是问题；旧技术范围/118附加NR登记保留，固定PLAN。[全部明细](cases/requirements/ERYE-237/execution-summary-latest-20261126.md)。
+<!-- /ERYE237-LATEST-SUMMARY-20261126 -->
+
+<!-- ERYE196-DUBBING-BLOCKED10-20261126 -->
+2026-11-26 Chrome生产新配音项目补测10条，已记录10/10，{"Blocked": 10}；阶段completed_with_blockers。固定PLAN；原结果、云效关联及未覆盖分支保持历史，本轮未自动云效写入或Git提交。 [本轮报告](cases/requirements/ERYE-196/results-dubbing-blocked10-chrome-prod-20261126.md)。
+<!-- /ERYE196-DUBBING-BLOCKED10-20261126 -->
+
+<!-- ERYE237-SEVEN-CURRENT-20261126 -->
+2026-11-26七条现行功能用例036/051/063/066/070/071/072已优化并完成生产ego-browser有头重跑：7/7 Passed、0 Failed、0 Blocked。五比例/重复16:9及擦除20/8参数实际核验；旧范围和证据保留，TaskSpace67，固定PLAN，未改云效状态。[逐例报告](cases/requirements/ERYE-237/results-seven-current-functions-production-20261126.md)。
+<!-- /ERYE237-SEVEN-CURRENT-20261126 -->
+
+<!-- ERYE196-ASSOCIATED-FAILED-STATUS-20261126 -->
+2026-11-26按用户新授权同步本轮已有缺陷流程状态：已完成21/22条状态处理，实际修改17条；当前核验结果20条❌AI未通过、1条不是问题。本次已结束，1条因云效工作流限制而状态同步阻塞。本轮用例63P/58F/31B/3NA、全165条70P/61F/31B/3NA及固定脚本PLAN保持；仅修改已有缺陷status，不重跑产品，不重复提单。 [状态明细](cases/requirements/ERYE-196/defect-status-associated-production-20261126.md)。
+<!-- /ERYE196-ASSOCIATED-FAILED-STATUS-20261126 -->
+
+<!-- ERYE237-REMAINING22-CLOUD-20261126 -->
+2026-11-26：其余22条有产品偏差证据的用例，已核验24/24问题组（新建14/14、关联10/10），完整覆盖22/22例，图片/附件73/97。新单🤔AI提缺陷，旧单追加证据与缺失用例编号、保留状态；本批不重跑产品，不改原Failed或PLAN。[逐组及逐例关联](cases/requirements/ERYE-237/defects-remaining22-production-20261126.md)。
+<!-- /ERYE237-REMAINING22-CLOUD-20261126 -->
+
+<!-- ERYE237-FIVE-CLOUD-20261126 -->
+2026-11-26：ERYE237五项优化后两条未通过已查重并分别新建[FWXC-795](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=cd58ff407bc1fad8a279d3de53)（023，数值框256/预览257）与[FWXC-796](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=c810f01e3c077c5d794e5c3a3a)（054，遗漏原标签回答）。状态均🤔AI提缺陷，牛诗晴，生产环境，中/3-一般；2张失败UI截图、2张测试原图、1张实际成品及2份脱敏证据共7附件/正文嵌图/字段/状态回读通过。两项保持Failed，本轮3P/2F及固定PLAN不变；无产品任务重发或旧缺陷修改。[同步明细](cases/requirements/ERYE-237/defects-five-optimized-production-20261126.md)。
+<!-- /ERYE237-FIVE-CLOUD-20261126 -->
+
+<!-- ERYE196-011165-CLOUD-20261126 -->
+2026-11-26本轮ERYE196-011～165的58条Failed已完成58/58条云效关联；新建10、去重补充22，32/32项已回读核验。同步完成。原155条63P/58F/31B/3NA、全165条70P/61F/31B/3NA及固定脚本PLAN保持；039原“不是问题”口径保留，044仅关联首次定位失败，未重跑或Git写入。 [去重报告](cases/requirements/ERYE-196/defect-dedup-011-165-production-20261126.md)。
+<!-- /ERYE196-011165-CLOUD-20261126 -->
+
 <!-- GIT-MERGE-SYNC-20261125 -->
 2026-11-25按用户要求同步最新代码：本地更新已先提交，合并远程main新增两提交；保留远程编辑器自动化、199有效142条/210有效56条及其预期/来源/脚本映射，保留本地196的165条设计和最新执行/缺陷记录。8处文档冲突已解决；远程完整设计历史及旧入口另行归档，统一入口仅保留导航。628条用例结构0问题、TypeScript检查通过、git diff检查通过。离线130项中125通过；5项真实媒体测试因本机缺少ffmpeg（ENOENT）未通过，未改阈值或跳过后冒称全绿。凭据与签名链接扫描未发现匹配；local.env、认证状态、原始reports及渲染缓存不提交。
 <!-- /GIT-MERGE-SYNC-20261125 -->
 
 <!-- ERYE196-011165-RUN-20261125 -->
-2026-11-25 Chrome生产ERYE196-011～165已记录2/155，{"Passed": 2}；阶段013_subtitle_preparation，其余按检查点继续。固定脚本PLAN；U2分支按既有指示暂缓。本轮结果见[执行报告](cases/requirements/ERYE-196/results-011-165-chrome-prod-20261125.md)，无云效/Git写入。
+2026-11-25～26 Chrome生产ERYE196-011～165已记录155/155，{"Passed": 63, "Failed": 58, "Blocked": 31, "Not Applicable": 3}；阶段complete，本轮已结束。固定脚本PLAN；U2分支按既有指示暂缓。本轮结果见[执行报告](cases/requirements/ERYE-196/results-011-165-chrome-prod-20261125.md)，无云效/Git写入。
 <!-- /ERYE196-011165-RUN-20261125 -->
 
 <!-- ERYE196-010-CLOUD-SYNC-20261125 -->
@@ -2779,3 +2955,155 @@ FWXC-674扩散一Passed：独立会话050048b0-79e5-4cbe-b692-dede252bad03，500
 
 
 2026-11-25T17:16:31.975469+08:00 FWXC-674生产ego lite/yabinc18本轮结束：原Passed、自然语言撤销E1Passed、绝对时间E2Passed，逐项刷新核保存稿；20秒精确原访谈、实际9段配音/原声/其他字幕保护保持，旧6段布局不计覆盖。1次真实翻译配音准备+3次正式请求共4业务、1上传、0重试，无在途、释放活动锁。云效✅AI通过官方回读；曾因即时视图旧值过早误记Failed，错误AI未通过PUT被400拒绝未改状态，已按刷新真实DOM纠正并保留审计。报告docs/defects/FWXC-674-production-20261125-162557.md，机器final-summary.json；固定PLAN。624预发第二账号等待独立保留，不将本生产登录冒充624验收。
+
+
+2026-11-25T18:03:55.280423+08:00 定时只读监控：官方581项完整分页，陈亚宾精确Fixed仅624同版待人工登录，指纹不变；新增/重新修复0，未合并inbox0，业务/浏览器/云效写入0。624现有预发账号切换断点保留，不重复提醒；674生产点名轮已完成不重放。报告docs/defects/fixed-monitor-20261125-180305.md，正文/README只读。
+
+
+2026-11-25T21:58:30.653293+08:00 定时监控官方完整582项（200/200/182），陈亚宾精确Fixed仅624同版人工登录等待，修复与附件指纹不变。新增/重新修复/实质更新0，未合并inbox0，无在途；0浏览器/新业务/云效写入，保留624旧页与验证码断点，674已完成不重放。报告docs/defects/fixed-monitor-20261125-215750.md，正文/README只读，DONT_NOTIFY。
+
+
+2026-11-25T18:02:16.987Z SSO20261126执行前Blocked：恢复窗口60已不在清单，只有59/65用户窗口；0业务提交，27例/129轮未执行。新账号回归缺陷编号未确认；旧017R2不重发。报告docs/design-cases/multi-workflow/sso-nightly-prod-results-20261126.md，正文/README只读。
+
+
+2026-11-26T02:05:58.116942+08:00 定时只读检查：官方完整582项（200/200/182），陈亚宾精确Fixed仅624同版既有登录等待，修复/附件指纹无变化；0新增/重新修复/实质更新，inbox0，无在途，0浏览器/业务/云效写入。保留624断点，674完成不重放。报告docs/defects/fixed-monitor-20261126-020522.md，正文/README只读，DONT_NOTIFY。
+
+
+2026-11-26T05:57:34.694680+08:00 定时只读监控：官方完整582项（200/200/182），陈亚宾精确Fixed仅624同版既有登录等待，修复/附件指纹不变；0新增/重新修复/实质更新、inbox0，无在途，0浏览器/业务/云效写入。保留624断点，674完成不重放。报告docs/defects/fixed-monitor-20261126-055646.md，正文/README只读，DONT_NOTIFY。
+
+
+2026-11-26T09:57:06.136614+08:00 定时只读监控：官方完整582项（200/200/182），陈亚宾精确Fixed仅624同版既有登录等待，修复/附件指纹不变；0新增/重新修复/实质更新、inbox0，无在途，0浏览器/业务/云效写入。保留624断点，674完成不重放。报告docs/defects/fixed-monitor-20261126-095652.md，正文/README只读，DONT_NOTIFY。
+
+
+2026-11-26T13:59:53.318825+08:00 定时监控官方624完整分页，陈亚宾精确Fixed19；新18=首次8/重新修复10，前轮均非Fixed，指纹/原文/附件元数据/评论和旧记录已归档排队。Chrome4预发765053810实际login页，等待yabinc92人工登录；0业务/上传/云效写入，共享前置不计新实测失败。624旧第二账号待办保留，pending19，锁非活动/无在途。报告docs/defects/fixed-monitor-20261126-135654.md；正文/README只读。
+
+
+2026-11-26T18:05:24.939294+08:00 官方只读监控完整627项（200/200/200/27），陈亚宾精确Fixed19项，修复/附件指纹均为已登记待办，0新增/重新修复/实质更新；保留18新轮+624旧等待，inbox0、无在途。人工登录尚未回复，本轮0浏览器/业务/云效写入，不重复提醒。报告docs/defects/fixed-monitor-20261126-180401.md，正文/README只读，DONT_NOTIFY。
+
+
+2026-11-26T19:29:07.945408+08:00 用户最新指定当前回归改生产。Chrome3（同物理e9574bf8映射）专用标签765053914实际已登录yabinc18；此前674单项生产授权已结束，正在确认本批账号。官方完整629项、陈亚宾精确Fixed19、全部同队列指纹；18新轮+624旧等待保留。本轮0上传/项目/业务/云效写入，无在途/锁非活动。报告docs/defects/fixed-regression-production-20261126-192709.md，正文/README只读。
+
+
+2026-11-26T22:06:41.203249+08:00 官方629完整分页，陈亚宾精确Fixed16。639/527外部AI通过、496外部AI未通过已官方GET核身份并在首次业务前移出，非本源聊天实测；待办16=15新轮+624旧等待。642/638/606/379新增外部回归评论和截图，描述/进入Fixed时间未变，非新修复轮，修复指纹保留。0新业务/浏览器/云效写入，无在途，生产账号确认仍待答不重问。报告docs/defects/fixed-monitor-20261126-220210.md，正文/README只读。
+
+
+2026-11-27T01:58:04.266138+08:00 官方只读完整629项，陈亚宾精确Fixed16，修复/附件观察指纹与有效队列一致，无新增/重新修复/实质更新，inbox0。保留15新轮+624旧等待，生产账号确认仍待答、不重复提醒。0浏览器/业务/云效写入，无在途。报告docs/defects/fixed-monitor-20261127-015704.md，正文/README只读，DONT_NOTIFY。
+
+
+2026-11-27T01:48:31.782Z SSO20261127执行前Blocked：只读窗口59/65、恢复窗口60仍不存在，等待此前恢复/账号确认，阻塞未变不重复提醒。最新27例/129轮、0提交，不借历史结果。报告docs/design-cases/multi-workflow/sso-nightly-prod-results-20261127.md；正文/README只读，0云效/Git写入。
+
+
+2026-11-27T17:57:04.431Z SSO20261128执行前Blocked：只读窗口59/65，恢复窗口60仍不存在，等待此前恢复/账号确认，阻塞未变不重复提醒。最新27例/129轮、0提交，原片完整解码0。报告docs/design-cases/multi-workflow/sso-nightly-prod-results-20261128.md；正文/README只读，0云效/Git写入。
+
+
+2026-11-28T17:59:48.305Z SSO20261129执行前Blocked：窗口清单59/65均用户控制，恢复窗口60仍缺失，既有恢复/账号确认待答。最新27例/129轮、0提交，原片完整解码0。报告docs/design-cases/multi-workflow/sso-nightly-prod-results-20261129.md；正文/README只读，0云效/Git写入，DONT_NOTIFY。
+
+
+2026-11-29T17:57:01.796Z SSO20261130执行前Blocked：窗口59/65均用户控制，恢复窗口60仍缺失，既有恢复/账号确认待答。最新27例/129轮、0提交，原片完整解码0。报告docs/design-cases/multi-workflow/sso-nightly-prod-results-20261130.md；正文/README只读，0云效/Git写入，DONT_NOTIFY。
+
+
+2026-11-30 FWXC-333：生产原回归/E1/E2均Failed；用户授权15秒等效素材，视频误带独立BGM，原UI拖动人声未跟随；Agent扩散仍不能固定BGM。状态❌AI未通过及评论24645835（7图）官方回读通过。[报告](defects/FWXC-333-regression-prod-20261130.md)。当前会话040d6ac7-a5b3-45e4-a733-828bb7780e1e，无在途任务，不重复提交。
+
+
+2026-11-30续跑：用户要求暂跳素材缺失的电商项626/628/630；全用户目录（排除Library等）、/tmp、挂载卷共275885文件，113同大小候选SHA复核仍未补齐，证据preparation/material-availability-expanded.json。FWXC-590双视频实例已成但分离关联原声A/B准备失败，原目标及扩散尚未执行，保持已修复；证据FWXC-590/result.json。下一项579原入口、原20秒视频和完整原提示词已唯一受理，会话12d0be3f-f9a1-4cb6-958b-e50f13cf6a19，待原任务回读，不能重复提交。
+
+
+2026-11-30 FWXC-579：生产原场景及E1/E2执行通过，原附件20秒视频、原入口和完整原提示词；WAV实际音量线50%刷新保持，首句原文重新生成后新声0.16–2.48，扩散首句同义3.11秒、第二句隔离2.46秒，刷新保持，未声称逐字人工听审blob。官方✅AI通过及评论24647892（8图）均回读通过。[报告](defects/FWXC-579-regression-prod-20261130.md)。无在途任务，下一项495已修复门禁通过。
+
+
+2026-11-30 12:30续跑断点：579原回归/E1/E2已通过，✅AI通过及评论24647892(8图)回读。495的125最小分支及两扩散已验UI通过，原实际导出音画裁头核验通过；013原生基线7整句/7声与原49词/6声不同，目标指令未发，待用户确认，不判整单通过；023未执行。[阶段报告](defects/FWXC-495-regression-prod-20261130.md)。246预发登录页阻塞，未提交业务。12:28:27官方全分页查询，原33候选仍精确已修复6条：653/624/590/575/495/246；626/630此时已由外部改状态，非本轮通过。用户要求暂跳缺素材电商项。无在途任务；当前已完成本轮原场景4 Passed(735/602/670/579)、2 Failed(508/333)，另653/590前置阻塞、797仅两扩散通过且原正式轮未发即外部AI通过；未计外部验收为本轮实测。
+
+
+2026-11-30 continuation checkpoint: latest official full pagination13:40:13 has6 exact Fixed creator bugs.495 supplemental original013 prompt on current7sentence fixture failed subtitle source mapping: cue2 expected1.91-5.68, actual2.84-5.68, voice starts1.91; persists after reload. Actual20s artifact full decode passed, video0-18/fixedBGM0-20 correct. Strict49word and023 untested, overall status held; comment24650285 with6images verified.575 original49word fixture and exact6script reconstructed,6real WAVs generated natively,49cues/strike4.64-4.94 and6timeline windows verified. Linked dubbing record consistency synchronization failed; formal original/E1/E2 not sent; status held; comment24649903 with2images verified.624 stillFixed gate passed; logged out18 only to prepare originalU1=92, Google button did not navigate; dedicated tab765054068 now production email login92, OTP not yet sent. Original624 actual switch not tested.246 staging login still blocked. No business in flight; no retries or Git writes.
+
+
+2026-11-30 FWXC-246 production override: original exactprompt plus real@, blank nonproject,415s completed; onpageChinese summary+CN/EN SRT+actual31.49s2560x1440MP4/full decode0,33/33watermark sampledframes. OriginalPassed, official Fixed->AIpassed verified06:22:16Z. SourceactualEnglish and prior approximately30s acceptance retained; original staging notcertified. E1 currentlyrunning4807cb50-ad8a-4e80-a512-93d973e1fff9, E2notrun. [Report](defects/FWXC-246-regression-prod-20261130.md).
+
+
+2026-11-30 FWXC-246 production regression completed: original415s/E1 synonymous631s/E2 native30s shortcut454s allPassed. Three actual31.49s2560x1440 MP4s independently full audio/video decode0;99/99 sampled frames watermark; sixUTF8 SRTs verified (original8cue/highlight time; E1/E2 each15cue/source time). Original exactprompt and actual@ preserved, sourceEnglish historical difference retained, userselected production notstaging. OfficialFixed->AIpassed verified; finalcomment24652590 with9raw evidence images andbodyrefs verified, statusstillAIpassed. Three initial requests/three review confirmations/one read-only reload/zero business retries, no businessinflight; no newconfirmed defect fromthiscase. [Final report](defects/FWXC-246-regression-prod-20261130.md). Other bulk candidates and prior findings remain independently pending; noGit writes.
+
+
+2026-11-30 FWXC-784用户点名生产回归：官方原描述/截图已回读，状态🤔AI提缺陷。Chrome3/tab765054092项目创建因目录未登记而禁用，已交接人工；原/E1/E2未执行、0业务/0云效写入。断点 reports/FWXC-784-production-20261130/progress.json；报告 docs/defects/FWXC-784-regression-prod-20261130.md。
+
+
+2026-11-30 FWXC-784生产原回归（译文/双语）及E1十秒碰撞/E2换轨后平移均执行通过，真实新音轨身份、保护对象、撤销重做及刷新保存已核；两准备成片20.03秒全解码通过。官方评论24653418及6原始截图回读成功；AI提缺陷→AI通过被工作流HTTP400拒绝，云效保持AI提缺陷。ERYE199-141独立状态登记更新Passed，固定脚本仍PLAN，正文/README不写结果。2准备请求/0业务重试，无在途、无Git写入。[报告](defects/FWXC-784-regression-prod-20261130.md)。
+
+
+2026-11-30 FWXC-783生产点名回归完成：原UI六轨18/18选中Delete报“原声片段的关联视频已变化”，刷新仍18/20秒，Failed；Agent清空扩散终态失败余12；双语实际五轨17/17同错Failed，完整双语六轨未覆盖。原译文独立会话非项目容器差异已明示，E2从今天项目新建，未借旧工程。云效评论24655883及6图回读；AI提缺陷→AI未通过被工作流400拒绝，状态保持。ERYE199-137独立状态登记Failed，固定脚本PLAN，正文/README只读。2准备+1扩散业务/0业务重试，无在途、无新缺陷/Git写入。[报告](defects/FWXC-783-regression-prod-20261130.md)。
+
+
+2026-11-30 FWXC-781生产点名本轮结束：原Blocked（V/B/D的快捷键与Chrome原生剪切菜单均未建立剪切移除，原因未确认，半组/30秒粘贴候选及撤销重做未覆盖）；E1自然语言视频组30秒明确Failed；E2 BGM40秒要求联动其他轨，按原保护条件保持不变Cancelled/Blocked。独立项目会话T1六轨18、T2实际五轨17，完整双语六轨未覆盖；均刷新原位保持。官方评论24656686及6图回读，原验收Blocked保持AI提缺陷，0状态写入/新缺陷/Git；2准备+2扩散初始请求/1合法澄清/0业务重试，无在途。ERYE199-121独立状态Blocked，固定PLAN，正文/README只读。[报告](defects/FWXC-781-regression-prod-20261130.md)。
+
+
+2026-11-30用户确认ERYE199-121移除当前剪切/粘贴步骤，改为拖动移动→撤销按钮→重做→刷新保持；v2定义/旧定义归档及registry已更新。生产复用今天本单工程，6已执行轮次+2扩散，40检查点通过；T1完整六轨Passed，T2已有五轨范围Passed但独立译声保护未覆盖，整例Blocked，不把缺范围算完整通过。官方评论24658366及6图回读，FWXC-781旧剪切历史/AI提缺陷保持；0模型请求/0业务重试/0Git，双语初始D缺失重建及两处加载态补核均留审计。报告 docs/cases/requirements/ERYE-199/results-121-v2-drag-undo-production-20261130.md；证据reports/ERYE199-121-v2-production-20261130。
+
+
+2026-11-30 Chrome诊断：用户要求重新打开页面分析。Chrome3新中立页example.com（765054111）DOM、Tab原生AX及截图成功；同刻全局Chrome App AX也成功，但实际指向CinLink项目页/?project_id=a9443d38-2684-4a16-ae5c-175842b8ca88，与诊断Tab不是同页，确认目标错位现象。不能把过去单次原生URL拒绝泛化为整个Chrome永久不可用；旧拒绝的具体URL/规则仍未知，不重试被拒workspace页或绕过策略。后续仅使用明确目标标签页且遵守实时权限检查，不能混用全局原生窗口猜坐标。0配音业务/0权限改动，最新新配音工程补测尚未执行。诊断reports/chrome-control-diagnostic-20261130/result.json。
+
+
+2026-11-30 ERYE199-121 v2新配音项目补测完成：项目a9443d38-2684-4a16-ae5c-175842b8ca88，会话fffd5ab5-29eb-4f8e-a4c6-c741af405fb7，原双语完整提示词200秒真实生成；五段中文配音/英文原声均独立，补D后六轨18。三方向移动/按钮撤销重做/刷新+两扩散25检查点全通过，五中文配音每节点保持。独立译声保护缺口已补齐，结合此前完整译文范围，现行v2状态Passed；旧五轨和Blocked历史保留。官方评论24658719及6图回读，FWXC-781旧剪切缺陷仍AI提缺陷，0状态写入。1新准备请求/0重试/0Agent移动，无在途，无Git。固定单一Chrome3标签页，未再出现原生窗口URL错位。报告 docs/cases/requirements/ERYE-199/results-121-v2-fresh-dubbing-production-20261130.md。
+
+
+2026-11-30 FWXC-774生产有头Chrome回归完成：原画质增强/去口水词成品卡下载均Passed，两条无快捷入口的同义提示词扩散均Passed，4份H264/AAC MP4实际下载并完整解码0。F20原件20秒2560×1440；F60原件缺失经用户明确允许重建替代，Samantha代Zira，审核3口水词+3停顿对原3+6，两个清理成品44.76秒1280×720。4个初始请求/0业务重试，无在途。仅下载缺陷验收，不重判073/074全部功能与原声逐句质量，原状态和现行用例定义保留，新增专项结果指针。官方评论24659446及9图回读通过；AI提缺陷→AI通过仅1次PUT被HTTP400工作流限制，GET仍AI提缺陷，不伪造中间状态。无新缺陷/Git提交推送。报告docs/defects/FWXC-774-regression-prod-20261130.md，证据reports/FWXC-774-production-20261130。
+
+
+2026-11-30 FWXC-772生产回归进行中：新会话a9995551-8b17-4927-aed4-bec2be138e35，10秒A1-3/B6-8基线完成。原拖放未确认触发，待人工拖放，不能判修复；扩散E1点击broken.srt的+明确错误Passed，E2零字节点+无提示新增空轨Failed（疑似既有591，待验收后查重）；恢复编辑RECOVER053保存刷新Passed，已恢复A与干净轨道。1准备请求/0业务重试/0云效写入，无在途。报告docs/defects/FWXC-772-regression-prod-20261130.md。
+
+
+2026-11-30 FWXC-772最终本轮记录：用户要求Agent继续，第三次原生拖放仍无可确认解析触发，原路径Blocked，非产品确定失败/通过，不再等待人工。扩散broken卡+明确报错Passed；empty卡+无提示新增空轨Failed，官方回读既有FWXC-591（待设计）确认相同现象，不重复新建；RECOVER053保存刷新Passed，已恢复A/B干净工程。官方评论24661832及5原图回读，原缺陷AI提缺陷保持，0状态写入/新缺陷/Git，无在途。报告docs/defects/FWXC-772-regression-prod-20261130.md，证据reports/FWXC-772-production-20261130。
+
+
+追加：用户再次要求Agent执行拖拽，已将broken.srt文件名区域拖至字幕轨中部，并用合法V10_original_subtitles.srt同目标拖拽对照。两者均无绑定表单、导入、错误或轨道变化；原A/B和10秒V保持。该对照不能确认工具已触发HTML拖放，也不能确定是产品问题，原路径仍Blocked。保存original-user-requested-drag及legal-srt-drag-control两组原图/DOM，0新增业务请求/状态写入。
+
+
+2026-11-30 FWXC-771生产回归完成已执行范围：今天项目新会话7451165c-6e71-4608-93e5-2fb4388459df，工程V10双实例。基线准备分离无音视频和原声、4片段就绪，但明确未建立音画联动关联；严格原前置仍Blocked。3次实际裁剪（无确认选中原词71s、原生确认选中原词36s、选中同义38s）均A/原声0-3、B/原声5-10，2s源2/4s黑场/7s B源2及刷新保持，原音轨类型错误未复现；均在未关联前置下的已覆盖范围Passed，不判完整修复。首轮选择证据不足仅计无选中扩散，后续Undo恢复基线并原生AX确认A1/B0。官方评论24662531及9图回读，原AI提缺陷保持，0状态写入/新缺陷/Git；1准备+3不同条件请求，无业务重试/在途。报告docs/defects/FWXC-771-regression-prod-20261130.md，证据reports/FWXC-771-production-20261130。
+
+
+2026-11-30 18:26已修复回归批次 FWXC-830：Failed；原添加字幕、不翻译/原文、原完整提示词执行55秒。仅字幕和内嵌原声的视频共2轨，无独立原声轨；刷新加载完全后保持。。官方评论24665173及7图回读，云效❌AI未通过。报告docs/defects/fixed-regression-20261130-182645-FWXC-830.md；总进度reports/fixed-regression-20261130-182645/progress.json。
+
+
+2026-11-30 18:26已修复回归批次 FWXC-782：Passed；译文/双语原删除8变体40检查点Passed，原声误删及单边删除未复现；扩散D独立删除5检查Passed，Agent自然语言删除拒绝Failed，独立新偏差待全批查重。。官方评论24665283及9图回读，云效✅AI通过。报告docs/defects/fixed-regression-20261130-182645-FWXC-782.md；总进度reports/fixed-regression-20261130-182645/progress.json。
+
+
+2026-11-30 18:26已修复回归批次 FWXC-694：Blocked；双语T2及两扩散无额外英文轨；原S1仅交付正确中文SRT，缺少本轮工程映射，严格轨道验收Blocked，保持已修复。。官方评论24666174及9图回读，云效已修复。报告docs/defects/fixed-regression-20261130-182645-FWXC-694.md；总进度reports/fixed-regression-20261130-182645/progress.json。
+
+
+2026-11-30 18:26已修复回归批次 FWXC-653：Blocked；原跨文档问答正确，1000×666尺寸检查阻断编辑绑定；支持尺寸两扩散交付冷蓝群鸟通过，严格原路径Blocked。。官方评论24666565及11图回读，云效❌AI未通过。报告docs/defects/fixed-regression-20261130-182645-FWXC-653.md；总进度reports/fixed-regression-20261130-182645/progress.json。
+
+
+2026-11-30 18:26批次收尾：7候选，实际4项1P/1F/2B；590、575、495执行前外部已改状态，3项NotCovered。19:35完整4页656条复查，陈亚宾已修复只余694（本轮原S1编辑轨道验收阻塞）。本轮只写830→AI未通过、782→AI通过。653外部已改AI未通过，本轮未写。4条原评论/36图回读；782E1查重后新提FWXC-844/4图并关联原单。无在途、无Git。报告docs/defects/fixed-regression-20261130-182645.md。
+
+最终状态并发补充：782本轮AI通过后被外部更新为测试完成，最终七条官方GET已保存final-statuses；830未通过、782测试完成、694已修复、653未通过、590通过、575未通过、495通过。本轮不覆盖外部状态。
+
+
+2026-11-30T18:01:02.733Z SSO20261201执行前Blocked：只读窗口59/114均用户控制，恢复窗口60仍缺失，既有恢复/账号确认待答。最新27例/129轮、0提交，原片完整解码0。报告docs/design-cases/multi-workflow/sso-nightly-prod-results-20261201.md；正文/README只读，0云效/Git写入，DONT_NOTIFY。
+
+
+2026-12-01T17:57:13.087Z SSO20261202执行前Blocked：只读窗口59/114/116均用户控制，恢复窗口60仍缺失，既有恢复/账号确认待答。最新27例/129轮、0提交，原片完整解码0。报告docs/design-cases/multi-workflow/sso-nightly-prod-results-20261202.md；正文/README只读，0云效/Git写入，DONT_NOTIFY。
+
+
+2026-12-02T17:56:29.774Z SSO20261203执行前Blocked：只读窗口59/114/116/126均用户控制，恢复窗口60仍缺失，既有恢复/账号确认待答。最新27例/129轮、0提交，原片完整解码0。报告docs/design-cases/multi-workflow/sso-nightly-prod-results-20261203.md；正文/README只读，0云效/Git写入，DONT_NOTIFY。
+
+
+2026-12-03 用户确认SSO按工程状态续编，修订001～027基线口径及脚本误报判据。FWXC-842历史5轮原来源失败撤销，云效不是问题/修正正文及评论24742847已回读；非新执行、不补算完整Passed，020R4历史分支未覆盖保持。报告docs/defects/FWXC-842-project-baseline-reassessment-20261203.md。typecheck通过，cases491/0问题；README只读，无业务/Git写入。
+
+
+2026-12-03T17:57:14.339Z SSO20261204：窗口恢复阻塞未变。计划27例/129轮，本日0业务提交，原片完整解码退出0。已同步2-sso计划的工程状态验收口径。报告 docs/design-cases/multi-workflow/sso-nightly-prod-results-20261204.md。
+
+
+2026-12-04T18:00:31.298Z SSO20261205窗口阻塞未变，27例/129轮未执行，0业务提交，原片完整解码退出0。报告 docs/design-cases/multi-workflow/sso-nightly-prod-results-20261205.md。
+
+
+2026-12-05T18:04:48.828Z SSO20261206：窗口阻塞未变，27例/129轮未执行，0提交。原片1280×720，完整解码退出0。报告 docs/design-cases/multi-workflow/sso-nightly-prod-results-20261206.md。
+
+
+2026-12-06T18:05:35.403Z SSO20261207 窗口阻塞未变，27例/129轮未执行，0提交。原片1280×720，完整解码退出0。报告 docs/design-cases/multi-workflow/sso-nightly-prod-results-20261207.md。
+
+
+2026-12-07T18:04:06.772Z SSO20261208 窗口阻塞未变，27例/129轮未执行，0提交，原片完整解码退出0。报告 docs/design-cases/multi-workflow/sso-nightly-prod-results-20261208.md。
+
+
+2026-12-08T17:57:27.251Z SSO20261209 窗口阻塞未变，27例/129轮未执行，0提交，原片完整解码退出0。报告 docs/design-cases/multi-workflow/sso-nightly-prod-results-20261209.md。
+
+
+2026-12-09T18:04:42.072Z SSO20261210 窗口阻塞未变，27例/129轮未执行，0提交，原片完整解码退出0。报告 docs/design-cases/multi-workflow/sso-nightly-prod-results-20261210.md。

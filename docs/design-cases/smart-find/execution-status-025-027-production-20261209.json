@@ -1,0 +1,97 @@
+{
+  "environment": "https://app.cinlink.ai/",
+  "account": "yabinc92",
+  "browser": "Ego Lite",
+  "evidenceDirectory": "reports/sfind-025-027-production-20261209",
+  "cases": {
+    "SFIND-025": {
+      "name": "从长演讲中找到拍板决定的原声",
+      "status": "Passed",
+      "submissions": 1,
+      "automation": "PLAN",
+      "script": null,
+      "detail": "在 39 分钟演讲中命中原片 30:04.000–30:20.000。实际播放命中预览，约 30:17 处完整保留了拍板关掉线下门店的原声。预览录音与原片对应语音的两段波形相关系数分别为 0.8928、0.9249。",
+      "evidence": [
+        "025-form.png",
+        "025-terminal.png",
+        "025-previews.json",
+        "025-candidate-1-frame-2.png",
+        "025-candidate-1.m4a",
+        "025-audio-alignment.json"
+      ],
+      "conversations": {
+        "测试会话": "https://app.cinlink.ai/c/901ec09e-05bc-4e41-9aa4-37aaa39e77bc"
+      },
+      "checkedAt": "2026-12-09T13:56:18+08:00",
+      "cloud": {
+        "id": "7a4f3da9d0346d56bea86936b4",
+        "cloudCode": "WLAX-1186",
+        "planStatus": "PASS",
+        "planResultId": "fd0d537622e8ae64da0e984cb0"
+      }
+    },
+    "SFIND-026": {
+      "name": "按成片顺序交付两位讲者的选段",
+      "status": "Passed",
+      "submissions": 1,
+      "automation": "PLAN",
+      "script": null,
+      "detail": "按成片要求先交付戴黑框眼镜的男子（`9s.mp4` 00:00.350–00:03.500），再交付旗帜前穿蓝色上衣的女士（`7MB.mp4` 00:11.900–00:17.300）。两段独立预览均有本人原声，逐段核对了画面、语音、文件指纹和原片时间。",
+      "evidence": [
+        "026-form.png",
+        "026-terminal.png",
+        "026-previews.json",
+        "026-candidate-1-frame-2.png",
+        "026-candidate-1.m4a",
+        "026-candidate-1-transcript.txt",
+        "026-candidate-2-frame-2.png",
+        "026-candidate-2.m4a",
+        "026-candidate-2-transcript.txt"
+      ],
+      "conversations": {
+        "测试会话": "https://app.cinlink.ai/c/c03a8db4-6066-4ccd-bedb-57547289180c"
+      },
+      "checkedAt": "2026-12-09T13:56:18+08:00",
+      "cloud": {
+        "id": "3fa07f1dc2e1f9785b2fc24b92",
+        "cloudCode": "WLAX-1187",
+        "planStatus": "PASS",
+        "planResultId": "f241fe12d7600a1663a53f096e"
+      }
+    },
+    "SFIND-027": {
+      "name": "原片不足 12 秒时明确反馈素材不够",
+      "status": "Passed",
+      "submissions": 1,
+      "automation": "PLAN",
+      "script": null,
+      "detail": "产品明确说明 9s.mp4 的实际时长是 9.45 秒，无法提供连续 12 秒发言。随回复可播放的文件也是 9.45 秒的 F6 原片，媒体指纹与本地原片一致。",
+      "evidence": [
+        "027-form.png",
+        "027-terminal.png",
+        "027-latest.txt",
+        "027-previews.json",
+        "027-candidate-1-frame-1.png"
+      ],
+      "conversations": {
+        "测试会话": "https://app.cinlink.ai/c/f1495ed3-d093-4f16-8616-9ec442fe9b60"
+      },
+      "checkedAt": "2026-12-09T13:52:25+08:00",
+      "cloud": {
+        "id": "21f91e4c01fc0fa3d2ef77c457",
+        "cloudCode": "WLAX-1188",
+        "planStatus": "PASS",
+        "planResultId": "135843cffc32438b7288fdd259"
+      }
+    }
+  },
+  "cloudSync": {
+    "verified": true,
+    "planId": "6ff4a9994fb67dedd3477f4f2c",
+    "planName": "重构-2:112-1",
+    "directoryId": "50c26fb25a2b23bc5111d995ab",
+    "url": "https://devops.aliyun.com/testhub/plan/6ff4a9994fb67dedd3477f4f2c/case#selectedTreeIdentifier=50c26fb25a2b23bc5111d995ab",
+    "verifiedAt": "2026-12-09T14:00:41+08:00",
+    "receipt": "reports/sfind-025-027-production-20261209/cloud/verified.json"
+  }
+}

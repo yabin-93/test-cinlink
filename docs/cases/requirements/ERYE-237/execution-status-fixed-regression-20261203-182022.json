@@ -1,0 +1,18 @@
+{
+  "076": {
+    "result": "Passed",
+    "cloudStatus": "✅AI通过",
+    "cloudSync": "verified",
+    "evidence": "reports/fixed-monitor-20261203-182022/FWXC-613-original-result.json",
+    "expansions": {
+      "E1": "Passed",
+      "E2": "Passed"
+    },
+    "serialNumber": "FWXC-613",
+    "executionRun": "fixed-monitor-20261203-182022",
+    "environment": "production",
+    "browser": "Google Chrome",
+    "report": "docs/defects/fixed-monitor-20261203-182022.md",
+    "fixedRegressionAutomation": "PLAN"
+  }
+}

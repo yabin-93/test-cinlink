@@ -8,9 +8,9 @@
 
 # ERYE-237 图像编辑能力需求分析与测试点
 
-2026-11-17当前集合版本2026-11-17-contiguous-renumber-v8：122条连续001～122，其中批注补充110～122；旧来源覆盖矩阵/报告保持原语义并指向历史存档。见[新旧对照](renumbering-20261117-v8.md)，重新编号不证明需求覆盖或产品修复。
+2026-11-17 的重编号版本 2026-11-17-contiguous-renumber-v8 曾登记连续 122 个编号，其中批注补充110～122；旧来源覆盖矩阵/报告保持原语义并指向历史存档。见[新旧对照](renumbering-20261117-v8.md)，重新编号不证明需求覆盖或产品修复。
 
-2026-11-17最新：用户允许删除22条重复项，当前正文和登记已实际移除，原技术定义与删除历史见[存档](deleted-22-annotation-duplicates-20261117.md)。当前122登记、112独立主入口＋10前批合并；本批只保留13条批注UI待执行。以下144/35范围统计按各历史时点读取。
+2026-11-17 删除 22 条重复项，原技术定义与删除历史见[存档](deleted-22-annotation-duplicates-20261117.md)。以下旧范围统计按各历史时点读取，现行范围见[执行规则](execution-guide.md#三层怎么跑)。
 
 2026-11-17最新范围：110～144收敛为图片批注UI，13补充＋22合并，均未新执行。去重依据、推导的UI风险及旧技术退出边界见[修订](revision-110-144-image-annotation-20261117.md)和[历史](archive-110-144-before-annotation-20261117.md)；保留144编号但112独立主入口＋32合并索引，不再声称原技术责任由UI覆盖。
 
@@ -88,10 +88,10 @@ PRD内链接的是旧Figma文件`aViEDnEJu4EJUmsLtIXmm8`，本次UI证据使用�
 
 | 差异/风险 | 处理方式 |
 |---|---|
-| 设计注释20张图片，PRD批注10条 | 用户已确认批注按10；图片独立20张测试不映射为批注20条；导入/版本/失败计数待定 |
+| 设计注释20张图片，PRD批注10条 | 单图批注按 10 条验收。独立生图数量边界已退出本期用例。 |
 | 有的比例/背景画板写“标注”，主画板写“批注” | PRD明确本期文案统一“批注”；不因旧文字另外增加一个功能 |
 | 新文件与PRD链接文件不同 | 本次按用户指定文件建立D映射，语义/异常/参数以当前PRD及确认优先；不沿用旧用例映射 |
-| Export只有按钮，无完整设置和异常容器 | 依据PRD测试PNG/JPEG、尺寸、背景、文件名、限制/快照；不臆造弹窗布局或分享发布功能 |
+| Export只有按钮，无完整设置和异常容器 | 按相关用例核对支持的文件格式、实际成品和来源版本。指定文件名及精确尺寸的导出验收已移出当前用例范围。 |
 | RGB面板/吸管完整状态未在新画布确认 | 功能依据§3.2/§12测试；需补对应组件/异常状态，不把形状图标当颜色面板证据 |
 | 成功/加载画板较多，失败/取消/冲突/过期/字体/pending_review状态不足 | 按PRD领域状态定义测试，并列设计交付缺口；不以旧占位文案代替冻结组件 |
 | 波点加载注释概括“编辑功能不可用” | 按§3.5细化：当前文档内容/再次提交/编辑态导出禁用；查看历史、历史导出、问答、缩放、收起、取消、其他文档仍可用 |
@@ -109,7 +109,6 @@ PRD内链接的是旧Figma文件`aViEDnEJu4EJUmsLtIXmm8`，本次UI证据使用�
 
 | 编号 | 待确认/交付内容 | 对验收的影响 |
 |---|---|---|
-| Q01 | 20张图片是否计导入、派生版本、失败/取消及并发占额 | 图片限制目前只设计独立成功生成图边界，不扩推其他计数 |
 | Q02 | 标签超80字的UI处理、空白批注、Emoji/组合字符计数规则 | 基础长度用BMP汉字确定；补充输入体验按冻结规则 |
 | Q03 | guide-only且无内容/AI意图如何提交；全透明吸管取色语义 | 不自行要求付费产图或猜透明色值，需单列规则后补用例 |
 | Q04 | 字体清单/hash/分发依据、替代链、渲染引擎及缺字回退批准 | 字体一致性与拟定回退流程不能凭系统同名字体放行 |
@@ -173,7 +172,7 @@ PRD内链接的是旧Figma文件`aViEDnEJu4EJUmsLtIXmm8`，本次UI证据使用�
 | A06 | [ERYE237-039](cases.md#erye237-039)、[ERYE237-043](cases.md#erye237-043)、[ERYE237-050](cases.md#erye237-050)、[ERYE237-076](cases.md#erye237-076) |
 | A07 | [ERYE237-051](cases.md#erye237-051)、[ERYE237-052](cases.md#erye237-052)、[ERYE237-053](cases.md#erye237-053)、[ERYE237-054](cases.md#erye237-054) |
 | A08 | [ERYE237-037](cases.md#erye237-037)、[ERYE237-055](cases.md#erye237-055)、[ERYE237-056](cases.md#erye237-056) |
-| A09 | [ERYE237-058](cases.md#erye237-058)、[ERYE237-063](cases.md#erye237-063)、[ERYE237-064](cases.md#erye237-064)、[ERYE237-065](cases.md#erye237-065)、[ERYE237-076](cases.md#erye237-076)、[ERYE237-134](archive-110-144-before-annotation-20261117.md#erye237-134-previous) |
+| A09 | [ERYE237-058](cases.md#erye237-058)、[ERYE237-063](cases.md#erye237-063)、[ERYE237-065](cases.md#erye237-065)、[ERYE237-076](cases.md#erye237-076)、[ERYE237-134](archive-110-144-before-annotation-20261117.md#erye237-134-previous) |
 | A10 | [ERYE237-071](cases.md#erye237-071)、[ERYE237-072](cases.md#erye237-072)、[ERYE237-073](cases.md#erye237-073)、[ERYE237-074](cases.md#erye237-074)、[ERYE237-075](cases.md#erye237-075)、[ERYE237-076](cases.md#erye237-076) |
 | A11 | [ERYE237-059](cases.md#erye237-059)、[ERYE237-060](cases.md#erye237-060)、[ERYE237-061](cases.md#erye237-061)、[ERYE237-062](cases.md#erye237-062)、[ERYE237-134](archive-110-144-before-annotation-20261117.md#erye237-134-previous) |
 | A12 | [ERYE237-032](cases.md#erye237-032)、[ERYE237-062](cases.md#erye237-062)、[ERYE237-080](cases.md#erye237-080)、[ERYE237-092](cases.md#erye237-092) |
@@ -186,7 +185,7 @@ PRD内链接的是旧Figma文件`aViEDnEJu4EJUmsLtIXmm8`，本次UI证据使用�
 | A19 | [ERYE237-086](cases.md#erye237-086)、[ERYE237-100](cases.md#erye237-100)、[ERYE237-103](cases.md#erye237-103)、[ERYE237-108](cases.md#erye237-108)、[ERYE237-109](cases.md#erye237-109)、[ERYE237-110](archive-110-144-before-annotation-20261117.md#erye237-110-previous)、[ERYE237-111](archive-110-144-before-annotation-20261117.md#erye237-111-previous)、[ERYE237-112](archive-110-144-before-annotation-20261117.md#erye237-112-previous)、[ERYE237-113](archive-110-144-before-annotation-20261117.md#erye237-113-previous)、[ERYE237-114](archive-110-144-before-annotation-20261117.md#erye237-114-previous)、[ERYE237-115](archive-110-144-before-annotation-20261117.md#erye237-115-previous)、[ERYE237-120](archive-110-144-before-annotation-20261117.md#erye237-120-previous)、[ERYE237-121](archive-110-144-before-annotation-20261117.md#erye237-121-previous)、[ERYE237-132](archive-110-144-before-annotation-20261117.md#erye237-132-previous) |
 | A20 | [ERYE237-116](archive-110-144-before-annotation-20261117.md#erye237-116-previous)、[ERYE237-117](archive-110-144-before-annotation-20261117.md#erye237-117-previous)、[ERYE237-118](archive-110-144-before-annotation-20261117.md#erye237-118-previous)、[ERYE237-119](archive-110-144-before-annotation-20261117.md#erye237-119-previous)、[ERYE237-123](archive-110-144-before-annotation-20261117.md#erye237-123-previous) |
 | A21 | [ERYE237-004](cases.md#erye237-004)、[ERYE237-005](cases.md#erye237-005)、[ERYE237-006](cases.md#erye237-006)、[ERYE237-027](cases.md#erye237-027)、[ERYE237-044](cases.md#erye237-044) |
-| A22 | [ERYE237-077](cases.md#erye237-077)、[ERYE237-078](cases.md#erye237-078)、[ERYE237-079](cases.md#erye237-079)、[ERYE237-080](cases.md#erye237-080)、[ERYE237-081](cases.md#erye237-081) |
+| A22 | [ERYE237-077](cases.md#erye237-077)、[ERYE237-078](cases.md#erye237-078)、[ERYE237-080](cases.md#erye237-080)、[ERYE237-081](cases.md#erye237-081) |
 | A23 | [ERYE237-019](cases.md#erye237-019)、[ERYE237-021](cases.md#erye237-021)、[ERYE237-045](cases.md#erye237-045)、[ERYE237-046](cases.md#erye237-046)、[ERYE237-047](cases.md#erye237-047)、[ERYE237-048](cases.md#erye237-048)、[ERYE237-049](cases.md#erye237-049)、[ERYE237-067](cases.md#erye237-067)、[ERYE237-068](cases.md#erye237-068)、[ERYE237-074](cases.md#erye237-074)、[ERYE237-082](cases.md#erye237-082)、[ERYE237-091](cases.md#erye237-091)、[ERYE237-124](archive-110-144-before-annotation-20261117.md#erye237-124-previous)、[ERYE237-125](archive-110-144-before-annotation-20261117.md#erye237-125-previous)、[ERYE237-126](archive-110-144-before-annotation-20261117.md#erye237-126-previous)、[ERYE237-127](archive-110-144-before-annotation-20261117.md#erye237-127-previous)、[ERYE237-128](archive-110-144-before-annotation-20261117.md#erye237-128-previous)、[ERYE237-129](archive-110-144-before-annotation-20261117.md#erye237-129-previous)、[ERYE237-130](archive-110-144-before-annotation-20261117.md#erye237-130-previous)、[ERYE237-131](archive-110-144-before-annotation-20261117.md#erye237-131-previous)、[ERYE237-132](archive-110-144-before-annotation-20261117.md#erye237-132-previous)、[ERYE237-133](archive-110-144-before-annotation-20261117.md#erye237-133-previous) |
 | A24 | [ERYE237-011](cases.md#erye237-011)、[ERYE237-053](cases.md#erye237-053)、[ERYE237-056](cases.md#erye237-056)、[ERYE237-057](cases.md#erye237-057)、[ERYE237-058](cases.md#erye237-058)、[ERYE237-089](cases.md#erye237-089)、[ERYE237-090](cases.md#erye237-090)、[ERYE237-104](cases.md#erye237-104)、[ERYE237-136](archive-110-144-before-annotation-20261117.md#erye237-136-previous)、[ERYE237-143](archive-110-144-before-annotation-20261117.md#erye237-143-previous)、[ERYE237-144](archive-110-144-before-annotation-20261117.md#erye237-144-previous) |
 

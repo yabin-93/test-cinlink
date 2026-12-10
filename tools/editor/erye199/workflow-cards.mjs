@@ -7,7 +7,7 @@ export const cardDefinitions=Object.freeze({
  '070':{card:'添加字幕',prompt:'为这条视频添加简体中文字幕。',media:'F20',language:'简体中文',mode:'译文',expectedRows:3},
  '071':{card:'翻译配音',prompt:'将这条视频翻译成简体中文配音，并显示简体中文字幕。',media:'F20',language:'简体中文',mode:'译文',expectedRows:5},
  '072':{card:'翻译配音',prompt:'将这条视频翻译成简体中文配音，并显示中英双语字幕。',media:'F20',language:'简体中文',mode:'双语',expectedRows:5},
- '073':{card:'画质增强',prompt:'将这条视频的画质增强2倍，保留完整时长和原音。',media:'F20',scale:'2倍'},
+ '073':{card:'画质增强',prompt:'将这条视频的画质增强2倍，保留完整时长和原音。',media:'F20',scale:'2倍',expectedRows:1},
  '074':{card:'去口水词',prompt:'去掉这条视频中的口水词和多余停顿，保留其余内容与原音。',media:'F60'},
  '075':{card:'长视频变短',prompt:'将这条视频剪成30秒高光，保留原音。',media:'F60',duration:'30秒'},
 });
@@ -148,8 +148,14 @@ export async function workflowContext(page,config){
    const e=state.cases[id];if(e?.runStatus!=='done')throw Error('本例不是完成终态');
    const first=await this.inspect(id),failures=[];e.checks=[];const check=(name,pass,detail)=>{e.checks.push({name,pass,detail});if(!pass)failures.push(name+'：'+detail);};
    if(e.definition.expectedRows)check('原生轨道数量',first.rows.length===e.definition.expectedRows,`expected=${e.definition.expectedRows},actual=${first.rows.length},names=${first.rows.map(r=>r.name).join('/')}`);
-   const expectedNames=[e.source.name,...(['073','074','075'].includes(id)?(e.resultFiles||[]).map(f=>f.name):[])].filter(Boolean);
-   check('本轮源或产物工程对应',expectedNames.some(name=>String(first.projectName).includes(name)),`source=${e.source.name},editor=${first.projectName}`);
+   if(id==='073'){
+    const row=first.rows[0];
+    check('编辑页为原片单轨且保留内嵌原声',first.rows.length===1&&row.classes.includes('ed-track-video')&&row.classes.includes('has-embedded-audio')&&row.clips.length===1&&row.clips[0].label?.endsWith('00:00.00–00:20.00'),first.rows.map(r=>({name:r.name,classes:r.classes,clips:r.clips.map(c=>c.label)})));
+    check('编辑器预览为1280×720原片',first.preview.length===1&&first.preview[0].width===1280&&first.preview[0].height===720,first.preview);
+   }else{
+    const expectedNames=[e.source.name,...(['074','075'].includes(id)?(e.resultFiles||[]).map(f=>f.name):[])].filter(Boolean);
+    check('本轮源或产物工程对应',expectedNames.some(name=>String(first.projectName).includes(name)),`source=${e.source.name},editor=${first.projectName}`);
+   }
    const captions=first.rows.filter(r=>r.classes.includes('ed-track-subtitle'));const text=captions.flatMap(r=>r.clips.map(c=>c.text)).join(' ');
    if(id==='069'){check('原文字幕至少两句',captions.length===1&&captions[0].name.includes('原文')&&captions[0].clips.length>=2,text.slice(0,200));check('原文为英语',/sabotage|healthcare|health care/i.test(text)&&!/[\u4e00-\u9fff]/.test(text),text.slice(0,200));}
    if(['070','071','072'].includes(id))check('目标中文可编辑字幕',captions.some(r=>r.name.includes('译文'))&&/[\u4e00-\u9fff]/.test(text)&&captions.flatMap(r=>r.clips).length>=2,text.slice(0,240));
@@ -163,13 +169,13 @@ export async function workflowContext(page,config){
    await page.reload();await page.waitForSelector('[contenteditable="true"]',{state:'visible',timeout:30000});const reopened=await this.inspect(id);check('刷新后同工程轨道保持',JSON.stringify(shape(reopened))===JSON.stringify(e.initialShape),'同会话重开轨道/字幕/声音保持');
    e.failures=failures;e.stage='UI verified';await save();await shot(id,failures.length?'failure':'ui-verified');return{id,failures,checks:e.checks};
   },
-  async playback(id,time){
+  async playback(id,time,tag=time){
    await assertConversation(id);
    await page.click('button[aria-label="预览播放"]',{label:'试听本例当前位置的实际预览'});
-   const samples=[],deadline=Date.now()+30000;let progressed=false;do{const current=await page.evaluate(()=>Number(document.querySelector('input[aria-label="预览播放进度"]')?.value));samples.push({elapsedMs:30000-(deadline-Date.now()),time:current});if(current>time+.5){progressed=true;break;}await new Promise(resolve=>setTimeout(resolve,1000));}while(Date.now()<deadline);await write(id,'playback-samples-'+time,samples);if(!progressed)throw Error('预览播放后30秒内未观察到播放位置推进');
+   const samples=[],deadline=Date.now()+30000;let progressed=false;do{const current=await page.evaluate(()=>Number(document.querySelector('input[aria-label="预览播放进度"]')?.value));samples.push({elapsedMs:30000-(deadline-Date.now()),time:current});if(current>time+.5){progressed=true;break;}await new Promise(resolve=>setTimeout(resolve,1000));}while(Date.now()<deadline);await write(id,'playback-samples-'+tag,samples);if(!progressed)throw Error('预览播放后30秒内未观察到播放位置推进');
    if(await page.evaluate(()=>Boolean(document.querySelector('button[aria-label="预览暂停"]'))))await page.click('button[aria-label="预览暂停"]',{label:'结束本例当前片段试听'});
    const observation=await page.evaluate(()=>({time:Number(document.querySelector('input[aria-label="预览播放进度"]')?.value),paused:!!document.querySelector('button[aria-label="预览播放"]'),audioControls:[...document.querySelectorAll('.ed-track-audio .ed-track-heading button,.ed-track-dubbing .ed-track-heading button')].map(b=>b.getAttribute('aria-label'))}));
-   state.cases[id].playback??=[];state.cases[id].playback.push({requested:time,...observation});await write(id,'playback-'+time,observation);await save();return observation;
+   state.cases[id].playback??=[];state.cases[id].playback.push({requested:time,...observation});await write(id,'playback-'+tag,observation);await save();return observation;
   },
  };
 }

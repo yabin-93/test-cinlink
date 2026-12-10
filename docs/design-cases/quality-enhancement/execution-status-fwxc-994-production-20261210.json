@@ -1,0 +1,24 @@
+{
+  "cases": [
+    "QENH-001",
+    "QENH-009",
+    "QENH-016"
+  ],
+  "defect": "FWXC-994",
+  "environment": "production",
+  "browser": "Google Chrome",
+  "original": "Passed",
+  "queued": false,
+  "candidateSnapshotStatus": "已修复",
+  "automaticRetries": 0,
+  "automation": "PLAN",
+  "report": "docs/defects/fixed-monitor-20261210-135933.md",
+  "account": "yabinc92",
+  "conversationId": "2ebee449-3fe5-4734-821b-565d0cc1269e",
+  "cloudStatus": "✅AI通过",
+  "originalMedia": "reports/fixed-monitor-20261210-135933/execution/994/original-result.mp4",
+  "expansions": [
+    "Passed",
+    "In Progress"
+  ]
+}

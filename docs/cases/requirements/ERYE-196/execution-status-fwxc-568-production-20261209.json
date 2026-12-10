@@ -1,0 +1,73 @@
+{
+  "serialNumber": "FWXC-568",
+  "historicalCaseId": "ERYE196-017",
+  "executedDefinition": "5–10 second middle-segment ripple deletion",
+  "environment": "production",
+  "browser": "Google Chrome",
+  "account": "yabinc92",
+  "projectId": "402a2ea6-080c-4b90-b37a-bd66361a4dfb",
+  "conversationId": "4d9595a4-8b8d-42ae-857f-f28fd47ebc90",
+  "originalResult": "Passed",
+  "manualVariant": {
+    "result": "Passed",
+    "difference": "Six editable dubbing clips are present without source-video association",
+    "submittedDeleteCount": 1,
+    "deleteSeconds": 87,
+    "removedTimelineRange": [
+      5,
+      10
+    ],
+    "videoAndBgmClipCount": [
+      3,
+      2
+    ],
+    "subtitleTimedWordCount": [
+      49,
+      38
+    ],
+    "dubbingClipCount": [
+      6,
+      5
+    ],
+    "crossCutWord": {
+      "text": "opinions",
+      "before": [
+        9.66,
+        10.16
+      ],
+      "after": [
+        5.0,
+        5.16
+      ]
+    },
+    "persistedAfterReload": true,
+    "oldSymptomObserved": false,
+    "videoDurationSeconds": 15.0,
+    "containerDurationSeconds": 15.04,
+    "frameCount": 450,
+    "resolution": [
+      1280,
+      720
+    ],
+    "fullDecodeExitCode": 0,
+    "sourceCutFrameMappingVerified": true
+  },
+  "additionalIndependentVariant": "Not Run",
+  "manualListeningReview": "Not Run",
+  "cloudStatusAtStart": "已修复",
+  "cloudStatusAfter": "✅AI通过",
+  "cloudWrites": 1,
+  "automation": "PLAN",
+  "report": "docs/defects/FWXC-568-production-retest-20261209.md",
+  "evidenceDirectory": "reports/fwxc-568-production-20261209-141529",
+  "previousAssessment": {
+    "originalResult": "Blocked",
+    "blockedAt": "Required source-video dubbing association unavailable"
+  },
+  "designRevision": "20261209-independent-dubbing-ripple",
+  "caseDefinition": "docs/cases/requirements/ERYE-196/case-fwxc-568-ripple-delete.md",
+  "reviewedAtBeijing": "2026-12-09T14:38:44+08:00",
+  "reviewBasis": "Reassessment of the already accepted production delete and export; source-video binding is outside current acceptance",
+  "cloudStatusBeforeReview": "已修复",
+  "cloudStatusReadback": "reports/fwxc-568-production-20261209-141529/cloud/reviewed-status/receipt.json"
+}

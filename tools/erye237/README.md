@@ -46,7 +46,9 @@ var observed002 = await runner002.observe();
 
 脚本语法检查：`node --check tools/erye237/erye237-002.cua.mjs`。本机实测记录：`docs/cases/requirements/ERYE-237/results-002-prod-20261106.md`。
 
-## ERYE237-003 无打开文档时明确资源打开
+## ERYE237-003 历史空文档部分脚本
+
+现行 003 以当前会话已保存的图片工程为基线，从收起编辑区的状态执行。下方记录对应旧版空上下文场景。 [现行用例](../../docs/cases/requirements/ERYE-237/cases.md#erye237-003)
 
 `erye237-003.cua.mjs`同样在CUA中import，调用`createCase003({app,fs,outputDir})`。先capture基线、submit('before')及observe('before')；仅实际回执确认无打开文档后，调用confirmEmpty({toolReadback:'实际证据位置',hasOpenDocument:false})。补齐资源原始版本身份后submit('target')，等待终态并人工核对目标，最后submit('after')/observe('after')读取身份。每阶段仅一次，不能重建实例绕过保护。UI面板未显示、规划文字或任务完成不算空context证据。人工核验未覆盖时不得判Passed。
 

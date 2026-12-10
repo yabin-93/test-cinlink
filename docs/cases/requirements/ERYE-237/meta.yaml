@@ -5,7 +5,7 @@ status: designing
 automation_tag: "@ERYE-237"
 case_prefix: ERYE237
 case_set_version: "2026-11-18-annotation-single-image-v11"
-updated: "2026-11-18"
+updated: "2026-12-02"
 source_modified: "2026-10-19 10:42:09 Asia/Shanghai"
 figma_file: SqGzwtxqNjFZa9QIvUPAlc
 figma_node: "1816:50610"
@@ -15,9 +15,9 @@ execution_status: Partial
 historical_execution_status: Partial
 historical_execution_summary: "1 Passed / 12 Failed / 12 Blocked / 119 Not Run; 014-032: 1 UI-business Passed / 6 Failed / 12 Blocked; prior 001-005 and 033 Failed retained"
 historical_execution_report: docs/cases/requirements/ERYE-237/results-014-032-prod-20261109.md
-execution_summary: "122 current IDs;109 unique+13 aliases;latest optimized018/019/028/029/031 batch3P/2F/0B;028 full-V2 undo not covered due clipped fixture;PLAN"
+execution_summary: "119 current IDs = 106 independent + 13 merged; previous execution snapshots retain their original scope; PLAN"
 execution_guide: docs/cases/requirements/ERYE-237/execution-guide.md
-execution_report: "docs/cases/requirements/ERYE-237/results-018019028029031-ego-prod-20261118.md"
+execution_report: "docs/cases/requirements/ERYE-237/execution-summary-latest-20261126.md"
 latest_case_retest: "011 actual production rerun Passed: undo-return isolates reference, pure16 settings, redo old8 unchanged, new16 measured; no image generation"
 latest_case_retest_report: docs/cases/requirements/ERYE-237/results-011-ego-prod-20261113-r2.md
 defect_sync_date: "2026-11-18"
@@ -89,11 +89,26 @@ annotation_unique_additions: [ERYE237-091, ERYE237-096, ERYE237-103, ERYE237-110
 annotation_merged_reference_count: 10
 latest_110_144_annotation_scope: docs/cases/requirements/ERYE-237/revision-110-144-image-annotation-20261117.md
 latest_110_144_annotation_summary: "original scope thirteen retained cases now110-122;22 duplicates remain deleted"
-current_case_entry_count: 122
-current_unique_primary_count: 112
+current_case_entry_count: 119
+current_unique_primary_count: 106
+current_merged_reference_count: 13
 latest_deleted_duplicate_count: 22
 latest_deleted_duplicates_record: docs/cases/requirements/ERYE-237/deleted-22-annotation-duplicates-20261117.md
-current_case_number_range: "ERYE237-001～122"
+current_case_number_range: "ERYE237-001～122（064、079、087 已移除）"
+retired_cases:
+  ERYE237-064:
+    date: "2026-12-02"
+    reason: "用户要求删除该用例及对应缺陷"
+    history: docs/cases/requirements/ERYE-237/results-064-ego-production-20261202-r3.md
+    testhub_case: WLAX-830
+    projex_defect: FWXC-878
+    cloud_verification: reports/yunxiao/erye237-064-retire-20261202/final-verification.json
+  ERYE237-079:
+    date: "2026-12-02"
+    reason: "用户确认缺少指定文件名及尺寸的导出功能不作为缺陷"
+  ERYE237-087:
+    date: "2026-12-02"
+    reason: "用户确认同会话生成第 21 张独立图片不作为缺陷"
 current_annotation_case_range: "ERYE237-110～122"
 renumbering_record: docs/cases/requirements/ERYE-237/renumbering-20261117-v8.md
 
@@ -117,7 +132,7 @@ latest_boundary_case_fixture: "docs/cases/requirements/ERYE-237/fixtures-045-048
 
 latest_boundary_before_optimization_archive: "docs/cases/requirements/ERYE-237/archive-045-048-before-business-v9-20261117.md"
 
-current_primary_branch_counts: {UI: 69, Agent: 26, Technical: 17}
+current_primary_branch_counts: {UI: 72, Agent: 26, Technical: 11}
 
 latest_boundary_v9_execution_report: "docs/cases/requirements/ERYE-237/results-045-048-v9-ego-prod-20261117.md"
 
@@ -160,3 +175,236 @@ latest_050_revision_execution_status: "Not Run"
 latest_050_revision_summary: "用户确认图片批注单次仅一张，同图多批注仍允许；050改为先I1单独完成再I2单独提交，验证跨请求来源/引用/成品隔离。新版Not Run、PLAN/空脚本；旧多图请求及“未同时交付另一图”负向依据不适用，不计新版失败或通过。历史未知错误保留；本次未生成、未写云效。"
 
 latest_050_regression_applicability: "Not Applicable:old unsupported single-request multi-image scope;history retained"
+
+latest_primary_summary_20261126:
+  source: production execution records including the 027 revised UI run
+  report: docs/cases/requirements/ERYE-237/execution-summary-latest-20261126.md
+  independent: 109
+  passed: 84
+  failed: 25
+  blocked: 0
+  not_run: 0
+  pending_primary: []
+  merged_references: 13
+  supplementary_registered_not_run: 118
+  latest_027_ui: docs/cases/requirements/ERYE-237/results-027-draft-redo-production-20261126.md
+  latest_four: docs/cases/requirements/ERYE-237/results-four-current-functions-production-20261126.md
+  previous_metadata: reports/erye237-four-current-prod-20261126/meta-before-aggregate-refresh.yaml
+
+latest_shared_generation_defect_sync_20261126:
+  number: FWXC-811
+  url: https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=5fabb0fe471d7fdad74352b37c
+  report: docs/cases/requirements/ERYE-237/defects-099-107-shared-production-20261126.md
+  cases: [ERYE237-099, ERYE237-107]
+  action: create
+  verified: true
+  failed_product_evidence_cases_with_cloud_association: 26
+
+latest_075_generation16_review_20261126:
+  report: docs/cases/requirements/ERYE-237/review-075-generation16-alignment-20261126.md
+  result: Passed
+  basis: user_confirmed_16pixel_model_dimensions
+  artifact: 1920x1088
+  product_reexecution: false
+  defect: FWXC-808
+  defect_status: 不是问题
+  comment_id: "24570253"
+
+latest_fwxc807_regression_20261126:
+  report: docs/cases/requirements/ERYE-237/results-fwxc-807-production-retest-20261126.md
+  defect: "FWXC-807"
+  defect_result: "Not Covered"
+  primary_case_result: "Failed"
+  defect_status: "🤔AI提缺陷"
+  comment_id: "24574875"
+  new_defects: ["FWXC-812", "FWXC-813"]
+
+latest_062_manual_anchor_20261126:
+  report: docs/cases/requirements/ERYE-237/results-fwxc-806-production-retest-20261126.md
+  result: "Passed"
+  version: "2026-11-26-manual-anchor-new-version-v2"
+  outpaint_regression: FWXC-806
+  cloud_status: "🤔AI提缺陷"
+  cloud_comment_id: "24574813"
+  cloud_transition: "Rejected by workflow"
+  expectation_false_positives: ["FWXC-812", "FWXC-813"]
+
+latest_four_manual_anchor_20261126:
+  version: 2026-11-26-manual-anchor-four-v1
+  report: docs/cases/requirements/ERYE-237/results-four-manual-anchor-production-20261126.md
+  cases: {"ERYE237-037": "Failed", "ERYE237-054": "Failed", "ERYE237-055": "Failed", "ERYE237-076": "Failed"}
+
+latest_fwxc805_retest_20261126:
+  report: docs/cases/requirements/ERYE-237/results-fwxc-805-production-retest-20261126.md
+  case: ERYE237-060/B
+  result: "Passed"
+  cloud_status: "🤔AI提缺陷"
+  comment_id: "24579915"
+  status_sync: "Rejected by workflow"
+
+latest_fwxc804_retest_20261126:
+  report: docs/cases/requirements/ERYE-237/results-fwxc-804-production-retest-20261126.md
+  cases: ["ERYE237-056", "ERYE237-058", "ERYE237-061"]
+  result: "Passed"
+  scenarios: {"o056": "Passed", "o058-2": "Passed", "o058-3": "Passed", "o061-A": "Passed", "spread1": "Passed", "spread2": "Passed"}
+  cloud_status: "🤔AI提缺陷"
+  comment_id: "24582500"
+  status_sync: "Rejected by workflow"
+
+latest_fwxc803_retest_20261126:
+  report: docs/cases/requirements/ERYE-237/results-fwxc-803-production-retest-20261126.md
+  case: ERYE237-055/B
+  result: "Failed"
+  scenarios: {"original": "Failed", "spread1": "Failed", "spread2": "Failed"}
+  cloud_status: "🤔AI提缺陷"
+  comment_id: "24580942"
+  status_sync: "Rejected by workflow"
+
+latest_fwxc802_retest_20261126:
+  report: docs/cases/requirements/ERYE-237/results-fwxc-802-production-retest-20261126.md
+  case: ERYE237-037
+  result: "Failed"
+  scenarios: {"original": "Failed", "spread1": "Failed", "spread2": "Passed"}
+  cloud_status: "🤔AI提缺陷"
+  comment_id: "24584358"
+  status_sync: "Rejected by workflow"
+
+latest_fwxc801_retest_20261126:
+  report: docs/cases/requirements/ERYE-237/results-fwxc-801-production-retest-20261126.md
+  case: ERYE237-032
+  result: "Failed"
+  scenarios: {"original": "Failed", "spread1": "Blocked", "spread2": "Failed"}
+  cloud_status: "🤔AI提缺陷"
+  comment_id: "24585267"
+  status_sync: "Rejected by workflow"
+
+latest_fwxc801_scope_correction_20261126:
+  case: ERYE237-032
+  version: "2026-11-26-composed-image-history-v2"
+  report: docs/cases/requirements/ERYE-237/review-032-composed-image-history-20261126.md
+  main_result: Passed
+  pre_compose_undo: Not Run
+  cloud_status: "不是问题"
+  cloud_comment_id: "24585282"
+
+latest_fwxc800_retest_20261126:
+  report: docs/cases/requirements/ERYE-237/results-fwxc-800-production-retest-20261126.md
+  case: ERYE237-030
+  result: "Passed"
+  scenarios: {"original": "Passed", "spread1": "Passed", "spread2": "Passed"}
+  cloud_status: "🤔AI提缺陷"
+  comment_id: "24585690"
+  status_sync: "Rejected by workflow"
+
+latest_fwxc799_retest_20261126:
+  report: docs/cases/requirements/ERYE-237/results-fwxc-799-production-retest-20261126.md
+  case: ERYE237-030
+  result: "Failed"
+  scenarios: {"original": "Failed", "spread1": "Failed", "spread2": "Passed"}
+  cloud_status: "🤔AI提缺陷"
+  comment_id: "24586390"
+  status_sync: "Rejected by workflow"
+
+latest_fwxc799_scope_review_20261126:
+  case: ERYE237-030
+  version: "2026-11-26-annotation-regenerated-content-v2"
+  report: docs/cases/requirements/ERYE-237/review-030-annotation-regeneration-20261126.md
+  scenarios: {"original": "Failed", "spread1": "Passed", "spread2": "Passed"}
+  placement_issue: FWXC-814
+  placement_status: "不是问题"
+  placement_comment_id: "24586289"
+  retention_comment_id: "24584852"
+
+latest_fwxc798_retest_20261126:
+  case: ERYE237-028
+  version: "2026-11-26-annotation-stage-boundaries-v2"
+  report: docs/cases/requirements/ERYE-237/results-fwxc-798-production-retest-20261126.md
+  result: "Failed"
+  scenarios: {"original": "Failed", "spread1": "Failed", "spread2": "Failed"}
+  cloud_status: "🤔AI提缺陷"
+  cloud_comment_id: "24587088"
+  status_sync: "Rejected by workflow"
+
+latest_fwxc797_retest_20261126:
+  case: ERYE237-026
+  report: docs/cases/requirements/ERYE-237/results-fwxc-797-production-retest-20261126.md
+  result: "Failed"
+  scenarios: {"original": "Failed", "spread1": "Failed", "spread2": "Failed"}
+  cloud_status: "🤔AI提缺陷"
+  cloud_comment_id: "24587097"
+  status_sync: "Rejected by workflow"
+
+latest_fwxc796_retest_20261126:
+  case: ERYE237-054
+  report: docs/cases/requirements/ERYE-237/results-fwxc-796-production-retest-20261126.md
+  result: "Failed"
+  scenarios: {"original": "Failed", "spread1": "Failed", "spread2": "Passed"}
+  cloud_status: "🤔AI提缺陷"
+  cloud_comment_id: "24586336"
+  status_sync: "Rejected by workflow"
+
+latest_fwxc795_retest_20261126:
+  case: ERYE237-023
+  report: docs/cases/requirements/ERYE-237/results-fwxc-795-production-retest-20261126.md
+  result: "Failed"
+  revision: "2026-11-26-main-erase-preview-consistency"
+  design: docs/cases/requirements/ERYE-237/test-data.md#td-023-preview-consistency
+  scenarios: {"original": "Failed", "spread1": "Passed", "spread2": "Failed"}
+  cloud_status: "🤔AI提缺陷"
+  cloud_comment_id: "24587907"
+  status_sync: "Rejected by workflow"
+
+latest_four_closed_defects_retest_20261126:
+  version: "2026-11-26-current-rules-four-closed-defects-v1"
+  report: docs/cases/requirements/ERYE-237/results-four-closed-defects-production-20261126.md
+  reopened: ["FWXC-508", "FWXC-802", "FWXC-614", "FWXC-380"]
+  results: {"ERYE237-020": "Failed", "ERYE237-037": "Failed", "ERYE237-079": "Failed", "ERYE237-105": "Failed"}
+
+latest_105_compose_scope_review_20261126:
+  case: ERYE237-105
+  report: docs/cases/requirements/ERYE-237/review-105-compose-regeneration-20261126.md
+  revised_compose_execution_status: Passed
+  revised_compose_execution_report: docs/cases/requirements/ERYE-237/results-105b-text-compose-production-20261126.md
+  revised_compose_reproduction: Not Reproduced
+  original_reproduction_withdrawn: true
+  cloud_status: "再次打开"
+  latest_105b_cloud_comment_id: "24589498"
+  latest_105b_cloud_attachment_id: "672d0f69c2a0b2c94f48b418fa"
+  latest_105b_cloud_close_status: "Rejected by workflow"
+  current_cloud_status: "已关闭"
+  current_cloud_status_readback_date: "2026-11-27"
+  cloud_comment_id: "24588511"
+  status_restore: "Rejected by workflow"
+
+latest_targeted_retest_20261202:
+  date: "2026-12-02"
+  report: docs/cases/requirements/ERYE-237/results-blocked-partial-ego-production-20261202.md
+  status_record: docs/cases/requirements/ERYE-237/execution-status-blocked-partial-20261202.json
+  cases: 10
+  passed: 1
+  blocked: 4
+  partial: 5
+
+latest_existing_entry_revision_20261202:
+  version: "2026-12-02-existing-entry-v2"
+  cases: [ERYE237-003, ERYE237-030, ERYE237-080]
+  rules: docs/cases/requirements/ERYE-237/annotation-authoring-rules.md
+  execution_status: Passed
+  report: docs/cases/requirements/ERYE-237/results-existing-entry-ego-production-20261202.md
+  status_record: docs/cases/requirements/ERYE-237/execution-status-existing-entry-20261202.json
+
+latest_020_scope_review_20261202:
+  case: ERYE237-020
+  version: "2026-12-02-default-color-isolation-v2"
+  execution_status: Passed
+  mode: reassessment_of_existing_production_evidence
+  report: docs/cases/requirements/ERYE-237/results-020-ego-production-20261201-r2.md
+
+latest_testhub_sync_20261203:
+  report: docs/cases/requirements/ERYE-237/testhub-sync-current-20261203.md
+  verification: reports/testhub-erye237-current-20261203/verified.json
+  active_cases: 106
+  updated_definitions: 30
+  updated_active_statuses: 29
+  plan_results: {PASS: 94, FAILURE: 5, POSTPONE: 7}
+  retired_plan_items_postponed: [ERYE237-079, ERYE237-087]

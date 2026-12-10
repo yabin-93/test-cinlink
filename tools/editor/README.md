@@ -1,5 +1,7 @@
 # ERYE-196 编辑器业务自动化
 
+当前 ERYE196-001～023 均为 PLAN。`npm run test:editor:196` 的当前配置已排除旧版 010～015 用例。以下命令和夹具说明保留用于追溯旧批次。[当前用例](../../docs/cases/requirements/ERYE-196/cases.md) · [旧用例归档](../../docs/cases/requirements/ERYE-196/retired-cases-001-165-20261127.md)
+
 <!-- ERYE210-RETIRE-FAILED-11-20261113 -->
 ## ERYE-210退役原11条失败用例（2026-11-13）
 

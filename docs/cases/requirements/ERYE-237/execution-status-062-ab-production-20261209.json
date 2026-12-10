@@ -1,0 +1,53 @@
+{
+  "serialNumber": "FWXC-606",
+  "caseId": "ERYE237-062",
+  "designRevision": "20261209-annotation-transport",
+  "environment": "production",
+  "browser": "Google Chrome",
+  "account": "yabinc92",
+  "projectId": "402a2ea6-080c-4b90-b37a-bd66361a4dfb",
+  "automation": "PLAN",
+  "originalTriggerResult": "Failed",
+  "originalTriggerConversationId": "af80171e-afdb-46da-ad71-f9bcf5d39c4f",
+  "A": {
+    "result": "Failed",
+    "conversationId": "ac308420-06f7-4f8d-ad94-6eaf288b600b",
+    "baseline": "Passed",
+    "sourceVersionId": "image_version_f1819f0d-1de9-42fc-9607-f52978fc2f2b",
+    "v1Annotation": "Passed",
+    "outpaint": "Delivered",
+    "outpaintSeconds": 174,
+    "expandedPngDimensions": [
+      2048,
+      1152
+    ],
+    "expandedImageQuality": "Failed",
+    "expandedImageFailure": "Visible vertical seam at approximately source x=1600 on right background",
+    "blackText": "Not Run",
+    "finalPng": "Not Run",
+    "legacyUnsupportedAnnotationPromptObserved": false
+  },
+  "B": {
+    "result": "Passed",
+    "conversationId": "9dd90728-a929-4fba-b543-4a64384b166b",
+    "sourceVersionId": "image_version_147775bc-7dd2-4de8-abbc-cad7f2126a73",
+    "expandedVersionId": "image_version_793e0b85-587c-41ba-886f-adc626d3e2d9",
+    "finalVersionId": "image_version_43fe11ee-8711-41a7-aa5e-7a0b1306a6c1",
+    "reference": "One V2 annotation before and after send",
+    "outpaintSeconds": 401,
+    "editSeconds": 78,
+    "pngDimensions": [
+      2304,
+      1296
+    ],
+    "reopenedVersions": [
+      "V1",
+      "V2",
+      "V3"
+    ]
+  },
+  "cloudStatus": "❌AI未通过",
+  "cloudWrites": 0,
+  "evidenceReport": "docs/defects/FWXC-606-ab-production-20261209.md",
+  "evidenceDirectory": "reports/fwxc-606-ab-production-20261209-102800"
+}

@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-09",
+  "environment": "https://app.cinlink.ai/",
+  "mode": "headed Chrome with Ego Lite and browser control",
+  "definition": "cases.md",
+  "report": "results-010-015-production-20261209.md",
+  "summary": {
+    "passed": 6,
+    "failed": 0,
+    "blocked": 0,
+    "inProgress": 0
+  },
+  "accessEvidence": "../../../reports/style-replication-010-015-production-20261209/original-account-access.json",
+  "cases": {
+    "STYLE-010": {
+      "status": "Passed",
+      "automation": "PLAN",
+      "account": "yabinc92",
+      "session": "https://app.cinlink.ai/c/8adc0ee7-5e9a-4482-b137-0c8c0aca6715",
+      "evidence": "../../../reports/style-replication-010-014-retest-20261209/010-receipt.json",
+      "observed": "同名文件可以根据时长和尺寸区分。澄清后输出与 S1 原画、原声和英文词语对应，编辑器显示两段底部黄白字幕。",
+      "initialRun": {
+        "status": "Blocked",
+        "account": "yabinc18",
+        "session": "https://app.cinlink.ai/c/88f938ff-0f72-488a-9a31-de882d34f085",
+        "submittedAt": "2026-12-09T03:49:30.413Z",
+        "evidence": "../../../reports/style-replication-010-015-production-20261209/010-observations.ndjson",
+        "observed": "同名附件可按时长与分辨率区分，补充用途后开始分析。"
+      },
+      "artifact": "../../../reports/style-replication-010-014-retest-20261209/010-result.mp4",
+      "timeline": "../../../reports/style-replication-010-014-retest-20261209/010-timeline.json"
+    },
+    "STYLE-011": {
+      "status": "Passed",
+      "automation": "PLAN",
+      "account": "yabinc92",
+      "session": "https://app.cinlink.ai/c/3b031424-d565-4a89-8cd2-26fe235797fc",
+      "submittedAt": "2026-12-09T05:53:21.786Z",
+      "evidence": "../../../reports/style-replication-010-014-retest-20261209/011-receipt.json",
+      "observed": "替换后只使用 S2 的前 20 秒，中文原声及两处黄白字幕对应，R1 参考保留，无 S1 混入。导出音量约高 3 dB。",
+      "initialRun": {
+        "status": "Blocked",
+        "account": "yabinc18",
+        "session": "https://app.cinlink.ai/c/823dcc48-d94c-4bc9-bd1f-499a28675b2c",
+        "submittedAt": "2026-12-09T03:49:54.551Z",
+        "evidence": "../../../reports/style-replication-010-015-production-20261209/011-observations.ndjson",
+        "observed": "移除英文口播 S1 后选入中文 S2，参考 R1 保持，任务开始核对素材。"
+      },
+      "artifact": "../../../reports/style-replication-010-014-retest-20261209/011-result.mp4",
+      "timeline": "../../../reports/style-replication-010-014-retest-20261209/011-timeline.json"
+    },
+    "STYLE-012": {
+      "status": "Passed",
+      "automation": "PLAN",
+      "account": "yabinc92",
+      "session": "https://app.cinlink.ai/c/b5848b74-152f-4c2e-aaa3-a06ae44e8ec0",
+      "submittedAt": "2026-12-09T05:53:35.008Z",
+      "evidence": "../../../reports/style-replication-010-014-retest-20261209/012-receipt.json",
+      "observed": "底部居中纯白字幕贯穿三处英文锚点，连续播放记录无高亮、字号或变换变化。三段字幕、完整原视频和原声均通过核验。",
+      "initialRun": {
+        "status": "Blocked",
+        "account": "yabinc18",
+        "session": "https://app.cinlink.ai/c/c9c0a823-5285-447a-9d4f-f6f285b5f3e1",
+        "submittedAt": "2026-12-09T03:50:09.052Z",
+        "evidence": "../../../reports/style-replication-010-015-production-20261209/012-observations.ndjson",
+        "observed": "仅底部白色字幕的要求已提交，任务开始识别原声并制作英文字幕。"
+      },
+      "artifact": "../../../reports/style-replication-010-014-retest-20261209/012-result.mp4",
+      "timeline": "../../../reports/style-replication-010-014-retest-20261209/012-timeline.json",
+      "playback": "../../../reports/style-replication-010-014-retest-20261209/012-continuous-playback.json"
+    },
+    "STYLE-013": {
+      "status": "Passed",
+      "automation": "PLAN",
+      "account": "yabinc92",
+      "session": "https://app.cinlink.ai/c/0687b8dc-7d6f-4b14-a1b8-b206c5ff34ec",
+      "submittedAt": "2026-12-09T05:53:53.007Z",
+      "evidence": "../../../reports/style-replication-010-014-retest-20261209/013-receipt.json",
+      "observed": "主轨 7.00 秒覆盖指定 9～16 秒源区间，四处画面与三处原声抽样核对通过。两处黄白字幕与同句语音重叠，导出音量约高 3 dB。",
+      "initialRun": {
+        "status": "Blocked",
+        "account": "yabinc18",
+        "session": "https://app.cinlink.ai/c/911019cb-48ea-422e-b9d5-40fbfa719088",
+        "submittedAt": "2026-12-09T03:50:27.314Z",
+        "evidence": "../../../reports/style-replication-010-015-production-20261209/013-observations.ndjson",
+        "observed": "源区间 00:09.00～00:16.00 的要求已提交，任务开始截取画面与原声。"
+      },
+      "artifact": "../../../reports/style-replication-010-014-retest-20261209/013-result.mp4",
+      "timeline": "../../../reports/style-replication-010-014-retest-20261209/013-timeline.json",
+      "sourceFrameMatch": "../../../reports/style-replication-010-014-retest-20261209/013-frame-source-offset.json"
+    },
+    "STYLE-014": {
+      "status": "Passed",
+      "automation": "PLAN",
+      "account": "yabinc92",
+      "session": "https://app.cinlink.ai/c/0fb2f768-c413-4041-acf9-b1a9340e62c2",
+      "submittedAt": "2026-12-09T05:54:08.601Z",
+      "evidence": "../../../reports/style-replication-010-014-retest-20261209/014-receipt.json",
+      "observed": "预填要求直接交付，原口播、逐句黄白底部字幕符合预期。另有 8% 背景音乐，原声 100%，末段字幕 0.08 秒。",
+      "initialRun": {
+        "status": "Blocked",
+        "account": "yabinc18",
+        "session": "https://app.cinlink.ai/c/783e009c-f802-42a4-9f37-9e9e6f8a5cda",
+        "submittedAt": "2026-12-09T03:51:46.738Z",
+        "evidence": "../../../reports/style-replication-010-015-production-20261209/014-observations.ndjson",
+        "observed": "以未改动的预填剪辑要求直接提交，任务开始分析素材。"
+      },
+      "artifact": "../../../reports/style-replication-010-014-retest-20261209/014-result.mp4",
+      "timeline": "../../../reports/style-replication-010-014-retest-20261209/014-timeline.json",
+      "mixControls": "../../../reports/style-replication-010-014-retest-20261209/014-mix-controls.json"
+    },
+    "STYLE-015": {
+      "status": "Passed",
+      "automation": "PLAN",
+      "account": "yabinc92",
+      "session": "https://app.cinlink.ai/c/6d7851e4-305b-4cf7-a265-e4911b622cc1",
+      "submittedAt": "2026-12-09T03:58:02.341Z",
+      "evidence": "../../../reports/style-replication-010-015-production-20261209/015-baseline-observations.ndjson",
+      "observed": "英文字幕顶部居中，三段时码、正文及黄白样式保留。刷新重开后同一工程仍显示顶部字幕，编辑器导出 MP4 完整解码，三段原声抽样与基线一致。",
+      "artifact": "../../../reports/style-replication-010-015-production-20261209/015-baseline-result.mp4",
+      "timeline": "../../../reports/style-replication-010-015-production-20261209/015-baseline-timeline.json",
+      "baselineSamples": "../../../reports/style-replication-010-015-production-20261209/015-baseline-before-samples.json",
+      "editEvidence": "../../../reports/style-replication-010-015-production-20261209/015-edit-receipt.json",
+      "editorComparison": "../../../reports/style-replication-010-015-production-20261209/015-editor-comparison.json",
+      "editorExport": "../../../reports/style-replication-010-015-production-20261209/015-editor-export.mp4",
+      "exportEvidence": "../../../reports/style-replication-010-015-production-20261209/015-export-complete.json"
+    }
+  }
+}

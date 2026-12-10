@@ -629,7 +629,15 @@
         "height": 1440,
         "language": "en"
       },
-      "local_directory": "reports/erye199-069-075-production-20261118/073"
+      "local_directory": "reports/erye199-069-075-production-20261118/073",
+      "latest_download_defect_regression": {
+        "defect": "FWXC-774",
+        "date": "2026-11-30",
+        "status": "Passed",
+        "scope": "成品卡实际下载及MP4完整解码；非整例重判",
+        "report": "docs/defects/FWXC-774-regression-prod-20261130.md",
+        "substituteMaterialAuthorized": false
+      }
     },
     {
       "id": "ERYE199-074",
@@ -726,7 +734,15 @@
         "height": 720,
         "language": "en"
       },
-      "local_directory": "reports/erye199-069-075-production-20261118/074"
+      "local_directory": "reports/erye199-069-075-production-20261118/074",
+      "latest_download_defect_regression": {
+        "defect": "FWXC-774",
+        "date": "2026-11-30",
+        "status": "Passed",
+        "scope": "成品卡实际下载及MP4完整解码；非整例重判",
+        "report": "docs/defects/FWXC-774-regression-prod-20261130.md",
+        "substituteMaterialAuthorized": true
+      }
     },
     {
       "id": "ERYE199-075",

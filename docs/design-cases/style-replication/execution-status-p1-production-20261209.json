@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-09",
+  "environment": "https://app.cinlink.ai/",
+  "mode": "manual headed browser with Ego Lite",
+  "definition": "cases.md",
+  "report": "results-p1-production-20261209.md",
+  "summary": {"passed": 4, "failed": 1, "blocked": 0},
+  "cases": {
+    "STYLE-001": {
+      "status": "Passed",
+      "automation": "PLAN",
+      "evidence": "../../../reports/style-replication-20261209-p1/001-result.json",
+      "observed": "演示可播放和暂停，取消后重开表单无素材残留。"
+    },
+    "STYLE-005": {
+      "status": "Passed",
+      "automation": "PLAN",
+      "session": "https://app.cinlink.ai/c/d9f3a0f7-72c4-4005-b992-326d41c6c3d8",
+      "artifact": "../../../reports/style-replication-20261209-p1/005-result.mp4",
+      "timeline": "../../../reports/style-replication-20261209-p1/005-timeline.json",
+      "observed": "切换到本地参考后交付符合黄白字幕要求的已有成片，文件与 STYLE-003 相同。"
+    },
+    "STYLE-006": {
+      "status": "Passed",
+      "automation": "PLAN",
+      "session": "https://app.cinlink.ai/c/b8ce1dda-2cb0-4820-af74-57f885c76bbe",
+      "artifact": "../../../reports/style-replication-20261209-p1/006-recovered-result.mp4",
+      "timeline": "../../../reports/style-replication-20261209-p1/006-recovered-timeline.json",
+      "observed": "原链接无效提示准确，从同一会话补传本地参考后交付符合要求的已有成片。"
+    },
+    "STYLE-007": {
+      "status": "Failed",
+      "automation": "PLAN",
+      "cloudDefect": "FWXC-969",
+      "variants": {
+        "A": {"status": "Failed", "session": "https://app.cinlink.ai/c/9b44184f-69d6-464f-9865-62f0e3f375db", "observed": "未指出缺少参考，要求重认口播角色后再补另一段，无成片。"},
+        "B": {"status": "Passed", "session": "https://app.cinlink.ai/c/903df15e-aa37-4e84-ba80-c0d95a078971", "observed": "明确要求补传口播，无成片。"}
+      }
+    },
+    "STYLE-008": {
+      "status": "Passed",
+      "automation": "PLAN",
+      "variants": {
+        "A": {"status": "Passed", "session": "https://app.cinlink.ai/c/055deefa-3002-4d75-849f-3ee6c18ee50d", "artifact": "../../../reports/style-replication-20261209-p1/008A-result.mp4", "timeline": "../../../reports/style-replication-20261209-p1/008A-timeline.json", "observed": "前 20 秒中文原声和 8 段近底部黄白字幕。"},
+        "B": {"status": "Passed", "session": "https://app.cinlink.ai/c/31e2af40-1766-4ca0-89d1-2fe7de62136b", "artifact": "../../../reports/style-replication-20261209-p1/008B-result.mp4", "timeline": "../../../reports/style-replication-20261209-p1/008B-timeline.json", "observed": "前 20 秒视频与原背景音乐，无字幕或配音轨。"}
+      }
+    }
+  }
+}

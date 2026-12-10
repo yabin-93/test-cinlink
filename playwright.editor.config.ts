@@ -8,7 +8,9 @@ const invocation = Date.now().toString();
 
 export default defineConfig({
   testDir: './tests/editor',
-  testMatch: 'erye196-editing.spec.ts',
+  testMatch: 'erye196-*.spec.ts',
+  // ERYE196-010–015 remain available as historical implementations.
+  testIgnore: 'erye196-editing.spec.ts',
   fullyParallel: false,
   workers: 1,
   retries: 0,

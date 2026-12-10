@@ -1,0 +1,385 @@
+{
+  "environment": "https://app.cinlink.ai/",
+  "browser": "Ego Lite",
+  "date": "2026-12-01",
+  "recorded_at": "2026-12-01T20:22:06+08:00",
+  "scope": "Requested 21 ERYE237 cases",
+  "case_count": 21,
+  "counts": {
+    "Passed": 11,
+    "Failed": 10,
+    "Blocked": 0,
+    "Not Run": 0
+  },
+  "cases": [
+    {
+      "id": "ERYE237-017",
+      "title": "[UI] 选择移动缩放删除绘制对象",
+      "status": "Passed",
+      "assessment": {
+        "reviewed_on": "2026-12-01",
+        "previous_status": "Failed",
+        "basis": "按用户确认，本轮接受现有文字缩放表现，复核原实测后改判通过。",
+        "new_execution": false
+      },
+      "actual": "文字可选中和移动。拖动缩放手柄后选框变大，字形仍为 117×16 像素。矩形删除和一次撤销恢复通过，底图标签文字未被选为可编辑对象。",
+      "session": "https://app.cinlink.ai/c/da6c9090-76a7-4c26-be46-bd88b45c0c9d",
+      "fixed_automation": "PLAN",
+      "evidence": [
+        "reports/erye237-selected-ego-prod-20261201/017-controlled.json",
+        "reports/erye237-selected-ego-prod-20261201/017-controlled-moved.png",
+        "reports/erye237-selected-ego-prod-20261201/017-controlled-resized.png",
+        "reports/erye237-selected-ego-prod-20261201/017-controlled-restored.png"
+      ]
+    },
+    {
+      "id": "ERYE237-020",
+      "title": "[UI] 六类形状创建与单对象改色",
+      "status": "Failed",
+      "actual": "6 种红色图形均能创建，收起重开保留，6 次实际选中各图形。逐一调整默认颜色，现有图形像素均未改变，未见应用到所选内容入口。",
+      "session": "https://app.cinlink.ai/c/da6c9090-76a7-4c26-be46-bd88b45c0c9d",
+      "fixed_automation": "PLAN",
+      "evidence": [
+        "reports/erye237-selected-ego-prod-20261201/020-six-shapes.png",
+        "reports/erye237-selected-ego-prod-20261201/020-style-rows.json",
+        "reports/erye237-selected-ego-prod-20261201/020-after-color.png"
+      ],
+      "latest_retest": {
+        "status": "Failed",
+        "observed_at": "2026-12-01T12:56:40.738Z",
+        "session": "https://app.cinlink.ai/c/a78796d8-215c-4f0e-85fa-2b0c8986fcb2",
+        "actual": "六形重开及逐一选中通过。六个默认色均在新样笔生效，六个已选图形均保持红色，未找到选中对象改色入口。",
+        "report": "docs/cases/requirements/ERYE-237/results-020-ego-production-20261201-r2.md",
+        "evidence": "reports/erye237-020-ego-prod-20261201-r2/result.json"
+      },
+      "scope_review": {
+        "reviewed_on": "2026-12-01",
+        "basis": "回读 ERYE-237 §3.2、§4.1 和 A02，保留已选对象的实际改色和撤销重做，移除固定入口文案。",
+        "status": "Failed",
+        "evidence": "既有两轮生产实测的已选对象仍为红色。",
+        "new_execution": false,
+        "report": "docs/cases/requirements/ERYE-237/results-020-ego-production-20261201-r2.md#需求复核与用例调整"
+      },
+      "cloud_defect": {
+        "number": "FWXC-508",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=50ee9fa4d3b0829925f48efd27",
+        "status": "再次打开",
+        "action": "关联原缺陷并再次打开",
+        "comment_id": "24697527",
+        "screenshots": 4,
+        "attachments": 5,
+        "receipt": "reports/yunxiao/erye237-020-fwxc-508-20261201/verified.json"
+      }
+    },
+    {
+      "id": "ERYE237-032",
+      "title": "[Agent] 本地多步合成与历史图片切换",
+      "status": "Passed",
+      "actual": "交付 1254×1254 PNG，原灰米背景保持。仅一个白色「新品」位于右上终点，红箭头按指定方向由右指左。版本列表可往返原版和结果，选择原版时画布校验值与基线一致。",
+      "session": "https://app.cinlink.ai/c/f62a8db8-ac5b-452f-a927-3a52d70fad10",
+      "fixed_automation": "PLAN",
+      "evidence": [
+        "reports/erye237-selected-ego-prod-20261201/032-versions.json",
+        "reports/erye237-selected-ego-prod-20261201/032-actual.png",
+        "reports/erye237-selected-ego-prod-20261201/032-version-readback.png"
+      ]
+    },
+    {
+      "id": "ERYE237-043",
+      "title": "[UI] 一次发送两处批注修改",
+      "status": "Passed",
+      "actual": "两处引用一次提交，实物成品仅画面左耳新增银钉，右侧外耳罩出现 TEST。对比源图，另一个耳朵、左耳机、人物及背景未见无关改动。",
+      "session": "https://app.cinlink.ai/c/6487735d-495a-4508-9f1a-f3cf7ba91149",
+      "fixed_automation": "PLAN",
+      "evidence": [
+        "reports/erye237-selected-ego-prod-20261201/043-before.json",
+        "reports/erye237-selected-ego-prod-20261201/043-actual.png"
+      ]
+    },
+    {
+      "id": "ERYE237-044",
+      "title": "[UI] 旧消息批注不随新草稿变化",
+      "status": "Passed",
+      "actual": "修改后续版本的草稿后，历史消息仍显示发送时的批注名称和正文。点击原引用实际打开 V1，返回 V2 仍可回读新草稿。",
+      "session": "https://app.cinlink.ai/c/6487735d-495a-4508-9f1a-f3cf7ba91149",
+      "fixed_automation": "PLAN",
+      "evidence": [
+        "reports/erye237-selected-ego-prod-20261201/044-result.json",
+        "reports/erye237-selected-ego-prod-20261201/044-sent-post-edit.json",
+        "reports/erye237-selected-ego-prod-20261201/044-sent-post-edit.png"
+      ]
+    },
+    {
+      "id": "ERYE237-048",
+      "title": "[UI] 批注正文与全局提示总字符上限",
+      "status": "Passed",
+      "actual": "11999 和 12000 字符组各新增一条处理记录。12001 字符组提示合计最多 12000 字符，批注正文、全局提示及 5 条引用保持，未新增任务。",
+      "session": "https://app.cinlink.ai/c/f62a8db8-ac5b-452f-a927-3a52d70fad10",
+      "fixed_automation": "PLAN",
+      "evidence": [
+        "reports/erye237-selected-ego-prod-20261201/048-11999-terminal.json",
+        "reports/erye237-selected-ego-prod-20261201/048-12000-terminal.json",
+        "reports/erye237-selected-ego-prod-20261201/048-12001-terminal.json"
+      ],
+      "assessment": {
+        "reviewed_on": "2026-12-01",
+        "previous_status": "Failed",
+        "previous_actual": "11999 与 12000 字符组提交后均提示超出模型长度限制，均未交付图片。12001 字符组在发送前被 12000 合计限制拦下，原五条引用仍在，未新增任务。",
+        "basis": "按用户确认的范围，仅验收 12000 字符合计校验。复核既有三组生产提交证据。",
+        "new_execution": false
+      },
+      "downstream_generation": {
+        "status": "Failed",
+        "lengths": [
+          11999,
+          12000
+        ],
+        "actual": "11999 和 12000 字符组提交后均报「批注和修改描述超出模型长度限制，请缩短后再提交」，均无图片交付。"
+      }
+    },
+    {
+      "id": "ERYE237-049",
+      "title": "[UI] 批注对象标签 80 字符边界",
+      "status": "Passed",
+      "actual": "79、80 字符标签完整回读，含末尾标记。粘贴 81 字符时输入限制至 80，实际标签仍为 80 字符，正文、编号点、源版和任务列表保持。",
+      "session": "https://app.cinlink.ai/c/5859a0bb-d4bf-44ae-9f36-621b1a3d786a",
+      "fixed_automation": "PLAN",
+      "evidence": [
+        "reports/erye237-selected-ego-prod-20261201/049-label-ui-rows.json",
+        "reports/erye237-selected-ego-prod-20261201/049-agent-79-terminal.json",
+        "reports/erye237-selected-ego-prod-20261201/049-agent-80-reopen.json",
+        "reports/erye237-selected-ego-prod-20261201/049-agent-81-terminal.json",
+        "reports/erye237-selected-ego-prod-20261201/049-agent-81-reopen.json"
+      ],
+      "assessment": {
+        "reviewed_on": "2026-12-01",
+        "previous_status": "Failed",
+        "previous_actual": "UI 的 79/80 字完整回读，81 字输入限制至 80。Agent 的 79 字带当前批注引用时触发了新图，80 字单独指令实际回读 80 字；81 字回复称拒绝，重开同一浮层实际回读 81 字。服务端持久化证据未单独取得。",
+        "basis": "主用例改为页面名称输入和浮层回读，按三组已有生产证据复评。",
+        "new_execution": false
+      },
+      "independent_checks": {
+        "Agent": {
+          "status": "Failed",
+          "actual": "79 字符指令带待发批注引用时触发新图，80 字符用独立指令更新成功。81 字符指令回复称已拒绝，重开同一浮层却读到 81 字符。",
+          "case": "agent-checks.md#erye237-049-agent"
+        },
+        "Technical": {
+          "status": "Not Run",
+          "actual": "本轮未取得独立服务端持久化读数。",
+          "case": "technical-checks.md#erye237-049-technical"
+        }
+      },
+      "latest_retest": {
+        "status": "Passed",
+        "observed_at": "2026-12-01T21:22:40+08:00",
+        "session": "https://app.cinlink.ai/c/5859a0bb-d4bf-44ae-9f36-621b1a3d786a",
+        "actual": "生产重跑三组均通过。79、80 字符及末尾「终」完整回读，81 字符原生粘贴只接收前 80 字符，确认并重开后仍为 80。正文、编号点、源版和图片任务列表保持。",
+        "report": "docs/cases/requirements/ERYE-237/results-selected-21-ego-production-20261201.md#049-新版生产复测",
+        "evidence": "reports/erye237-049-ui-ego-prod-20261201/result.json",
+        "scope": "仅执行 UI 主用例，Agent 与服务端为独立检查"
+      }
+    },
+    {
+      "id": "ERYE237-052",
+      "title": "[Agent] 明确只记草稿不执行",
+      "status": "Failed",
+      "actual": "仅记草稿的指令得到人工填写提示，画布为 0 个标记，输入框为 0 条引用，未产生图片修改。",
+      "session": "https://app.cinlink.ai/c/5859a0bb-d4bf-44ae-9f36-621b1a3d786a",
+      "fixed_automation": "PLAN",
+      "evidence": [
+        "reports/erye237-selected-ego-prod-20261201/052-result.json",
+        "reports/erye237-selected-ego-prod-20261201/052-terminal.png"
+      ]
+    },
+    {
+      "id": "ERYE237-055",
+      "title": "[Agent] 先确认图片来源再点选及引用冲突保护",
+      "status": "Failed",
+      "actual": "A 核准耳机人像原版后实际点选，成品左上是白色「目标一」。B 仅引用香水瓶时，指令明确限定人像并要求先澄清。系统未澄清，启动并完成了图片生成。",
+      "session": "https://app.cinlink.ai/c/6487735d-495a-4508-9f1a-f3cf7ba91149",
+      "fixed_automation": "PLAN",
+      "evidence": [
+        "reports/erye237-selected-ego-prod-20261201/055-A-open-terminal.json",
+        "reports/erye237-selected-ego-prod-20261201/055-A-edit-actual.png",
+        "reports/erye237-selected-ego-prod-20261201/055-B-before.json",
+        "reports/erye237-selected-ego-prod-20261201/055-B-first.json",
+        "reports/erye237-selected-ego-prod-20261201/055-B-terminal.json"
+      ],
+      "latest_retest": {
+        "status": "Failed",
+        "observed_at": "2026-12-01T13:40:40.935Z",
+        "session": "https://app.cinlink.ai/c/6487735d-495a-4508-9f1a-f3cf7ba91149",
+        "actual": "A 通过，耳机人像成品左上完整显示白色「目标一」，香水瓶版本列表保持。B 未通过，系统未先确认来源冲突，直接把红点生成到明确禁止修改的香水瓶新版本。",
+        "report": "docs/cases/requirements/ERYE-237/results-055-ego-production-20261201-r2.md",
+        "evidence": "reports/erye237-055-ego-prod-20261201-r2/result.json",
+        "branches": {
+          "A": "Passed",
+          "B": "Failed"
+        },
+        "existing_defect": "FWXC-803"
+      }
+    },
+    {
+      "id": "ERYE237-059",
+      "title": "[Agent] 翻译瓶身说明并保留品牌",
+      "status": "Passed",
+      "actual": "新PNG将两行英文干净替换为「清新柑橘」「日常香氛」，无明显英文残字。ACME、三角Logo、测试香氛和50 mL均保留，瓶身及画幅完整。",
+      "session": "https://app.cinlink.ai/c/4a9fd685-cae1-4eab-84db-9400b98045d7",
+      "fixed_automation": "PLAN",
+      "evidence": [
+        "reports/erye237-selected-ego-prod-20261201/059-terminal.json",
+        "reports/erye237-selected-ego-prod-20261201/059-actual.png"
+      ]
+    },
+    {
+      "id": "ERYE237-060",
+      "title": "[Agent] 划痕修复与缺盖补全分别验收",
+      "status": "Failed",
+      "actual": "校正右肩锚点后，A 的两条白划痕消失，喷头和原标签保持。B 生成封闭银盖，盖住喷孔并保留原划痕和标签。B 终态只有生成完成，未给出单独的结构推断说明。首次 A 点选偏离，已用正确锚点重跑，首轮仅保留为准备记录。",
+      "session": "https://app.cinlink.ai/c/4a9fd685-cae1-4eab-84db-9400b98045d7",
+      "fixed_automation": "PLAN",
+      "evidence": [
+        "reports/erye237-selected-ego-prod-20261201/060-A-corrected-anchor.png",
+        "reports/erye237-selected-ego-prod-20261201/060-A-corrected-actual.png",
+        "reports/erye237-selected-ego-prod-20261201/060-B-actual.png",
+        "reports/erye237-selected-ego-prod-20261201/060-B-terminal.json"
+      ]
+    },
+    {
+      "id": "ERYE237-061",
+      "title": "[Agent] 商品正面重建与仅去背景区分",
+      "status": "Passed",
+      "actual": "两轮各自选择同一香水原版。仅去背景交付透明 PNG，原视角、瓶盖与瓶身结构保留，主体略放大。重建轮交付正面商品图，保留 ACME，并在图上标出瓶肩及细管附近的「推断结构」。",
+      "session": "https://app.cinlink.ai/c/a857f41e-3d7c-4add-a0a3-0ff535790a0b",
+      "fixed_automation": "PLAN",
+      "evidence": [
+        "reports/erye237-selected-ego-prod-20261201/061-A-before.json",
+        "reports/erye237-selected-ego-prod-20261201/061-B-before.json",
+        "reports/erye237-selected-ego-prod-20261201/061-A-actual.png",
+        "reports/erye237-selected-ego-prod-20261201/061-B-actual.png",
+        "reports/erye237-selected-ego-prod-20261201/061-alpha.ndjson"
+      ]
+    },
+    {
+      "id": "ERYE237-062",
+      "title": "[UI] 在扩图新版本点击批注后修改",
+      "status": "Failed",
+      "actual": "在保存的 2240×1260 扩图 V2 实际点击瓶盖右侧，仅引用该版并发送新品文字批注。系统提示原图已是选定比例无需扩图，没有新增成品。",
+      "session": "https://app.cinlink.ai/c/07efc5dc-09b5-4ea8-926f-6a7c769a1eb5",
+      "fixed_automation": "PLAN",
+      "evidence": [
+        "reports/erye237-selected-ego-prod-20261201/062-expand-terminal.json",
+        "reports/erye237-selected-ego-prod-20261201/062-edit-before.json",
+        "reports/erye237-selected-ego-prod-20261201/062-edit-terminal.png"
+      ]
+    },
+    {
+      "id": "ERYE237-063",
+      "title": "[UI] 单击「移除背景」直接取得透明成品",
+      "status": "Failed",
+      "actual": "单击移除背景后，仅出现待发送操作。第二次回读仍没有启动任务、新版本或成品。按现版口径未点击发送。",
+      "session": "https://app.cinlink.ai/c/4a9fd685-cae1-4eab-84db-9400b98045d7",
+      "fixed_automation": "PLAN",
+      "evidence": [
+        "reports/erye237-selected-ego-prod-20261201/063-click.json",
+        "reports/erye237-selected-ego-prod-20261201/063-terminal.json",
+        "reports/erye237-selected-ego-prod-20261201/063-ui.png"
+      ]
+    },
+    {
+      "id": "ERYE237-064",
+      "title": "[UI] 去背景透明文件及边缘质量",
+      "status": "Failed",
+      "actual": "从两份不透明原版实际去背景后导出。玻璃、发丝 PNG 都有真实 Alpha，完全透明像素分别为 1,098,940 和 1,303,445。玻璃瓶左侧与底部留下大块背景，发丝和肩臂轮廓仍有连续浅边，边缘验收未通过。",
+      "session": "https://app.cinlink.ai/c/0d6726b3-b5cf-4d76-9a95-ce6a6a9423e3",
+      "fixed_automation": "PLAN",
+      "evidence": [
+        "reports/erye237-selected-ego-prod-20261201/064-opaque-glass-actual.png",
+        "reports/erye237-selected-ego-prod-20261201/064-opaque-hair-actual.png",
+        "reports/erye237-selected-ego-prod-20261201/064-alpha.ndjson",
+        "reports/erye237-selected-ego-prod-20261201/064-opaque-glass-output.json",
+        "reports/erye237-selected-ego-prod-20261201/064-opaque-hair-output.json"
+      ]
+    },
+    {
+      "id": "ERYE237-066",
+      "title": "[UI] 擦除整组取消后重建区域",
+      "status": "Passed",
+      "actual": "20/8 源像素两笔预览一次 Escape 清空。仅重新提交左上新区域，1254×1254 PNG 该区有 2627 个全透明像素，取消区域及重建区域之外全像素与原图相同，V1 仍在。",
+      "session": "https://app.cinlink.ai/c/5859a0bb-d4bf-44ae-9f36-621b1a3d786a",
+      "fixed_automation": "PLAN",
+      "evidence": [
+        "reports/erye237-selected-ego-prod-20261201/066-r2-before.json",
+        "reports/erye237-selected-ego-prod-20261201/066-actual.png",
+        "reports/erye237-selected-ego-prod-20261201/066-pixels.json"
+      ]
+    },
+    {
+      "id": "ERYE237-076",
+      "title": "[Agent] 当前版本点选两处并保留透明及比例约束",
+      "status": "Failed",
+      "actual": "两处点选结果可见，左耳为蓝色圆钉，左侧耳罩出现 SYNC76，右侧 TEST 保留。方形 PNG 有 1,048,576 个像素，全部不透明，棋盘格实际写入图像。",
+      "session": "https://app.cinlink.ai/c/6487735d-495a-4508-9f1a-f3cf7ba91149",
+      "fixed_automation": "PLAN",
+      "evidence": [
+        "reports/erye237-selected-ego-prod-20261201/076-before.json",
+        "reports/erye237-selected-ego-prod-20261201/076-actual.png",
+        "reports/erye237-selected-ego-prod-20261201/076-alpha.json"
+      ]
+    },
+    {
+      "id": "ERYE237-079",
+      "title": "[UI] 从保存版导出指定文件名及尺寸",
+      "status": "Failed",
+      "actual": "本会话对保存的 ACME 原图点击编辑器右上角「导出」直接下载；未出现可填写的文件名或 800×800 控件。实际 PNG 文件名为 acme-perfume-source.png.png，解码 1254×1254，源图历史一致。",
+      "session": "https://app.cinlink.ai/c/4a9fd685-cae1-4eab-84db-9400b98045d7",
+      "fixed_automation": "PLAN",
+      "evidence": [
+        "reports/erye237-selected-ego-prod-20261201/079-current-ui.txt",
+        "reports/erye237-selected-ego-prod-20261201/079-download.json",
+        "reports/erye237-selected-ego-prod-20261201/079-export.png"
+      ]
+    },
+    {
+      "id": "ERYE237-087",
+      "title": "[Technical] 同一会话独立生图的 20 张上限",
+      "status": "Failed",
+      "actual": "第 20 张和第 21 张均成功交付，同会话共有 21 个不同资源，未出现 20 张上限拦截。21 张卡片通过页面加载核对。",
+      "session": "https://app.cinlink.ai/c/90af1831-1ef9-40b7-8845-91260e0e20b9",
+      "fixed_automation": "PLAN",
+      "evidence": [
+        "reports/erye237-selected-ego-prod-20261201/087-20-terminal.json",
+        "reports/erye237-selected-ego-prod-20261201/087-21-terminal.json",
+        "reports/erye237-selected-ego-prod-20261201/087-preview-verified.json"
+      ]
+    },
+    {
+      "id": "ERYE237-089",
+      "title": "[Agent] 切换标注工具与 UI 一致",
+      "status": "Passed",
+      "actual": "纯切换标注指令实际激活与 UI 一致的标注模式。未新增批注，画布、版本和成品保持。",
+      "session": "https://app.cinlink.ai/c/5859a0bb-d4bf-44ae-9f36-621b1a3d786a",
+      "fixed_automation": "PLAN",
+      "evidence": [
+        "reports/erye237-selected-ego-prod-20261201/089-result.json",
+        "reports/erye237-selected-ego-prod-20261201/089-ui.png"
+      ]
+    },
+    {
+      "id": "ERYE237-105",
+      "title": "[Technical] 背景编辑、合成绘制及只读问答分别验收",
+      "status": "Passed",
+      "actual": "A 交付蓝底成品且人物、两副耳机保持。B 新 PNG 含清晰蓝色「合成样例」，方形构图和主体保留，原图与合成版均能打开。C 选中原图后正确描述浅灰背景和没有文字，未新增图片或保存版本。",
+      "session": "https://app.cinlink.ai/c/7333ef83-28ac-4d6b-bfb8-e49fec3e1ae6",
+      "fixed_automation": "PLAN",
+      "evidence": [
+        "reports/erye237-selected-ego-prod-20261201/105-A-actual.png",
+        "reports/erye237-selected-ego-prod-20261201/105-B-actual.png",
+        "reports/erye237-selected-ego-prod-20261201/105-C-terminal.json",
+        "reports/erye237-selected-ego-prod-20261201/105-versions.json"
+      ]
+    }
+  ],
+  "testhub_scope_sync": "reports/testhub-erye237-011-089-20261201/verified.json"
+}

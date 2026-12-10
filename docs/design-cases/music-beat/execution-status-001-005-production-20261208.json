@@ -1,0 +1,97 @@
+{
+  "environment": "https://app.cinlink.ai/",
+  "account": "yabinc18",
+  "browser": "Ego Lite",
+  "evidenceDirectory": "reports/mbeat-001-005-production-20261208-1404",
+  "cases": {
+    "MBEAT-001": {
+      "name": "入口、演示及取消",
+      "status": "Passed",
+      "automation": "PLAN",
+      "script": null,
+      "submissions": 0,
+      "detail": "案例演示进入播放状态且 DOM 动画运行，暂停返回表单；视觉槽显示近景、动作、工业场景三份 MP4，音乐槽显示唯一 M1，剪辑要求可编辑；取消返回首页，本例没有提交创作。",
+      "evidence": [
+        "001-demo-playing.png",
+        "001-form-filled.png",
+        "001-cancelled.png",
+        "001-form-result.json"
+      ],
+      "checkedAt": "2026-12-08T14:47:13+08:00"
+    },
+    "MBEAT-002": {
+      "name": "Funkorama 多素材踩点",
+      "status": "Passed",
+      "automation": "PLAN",
+      "script": null,
+      "submissions": 1,
+      "detail": "成片 30.036 秒，720 帧完整解码，三份原片均出现，首镜是 WING IT! 的操作台动作。M1 源入点实测 9.456 秒（比要求早 24 ms），六段波形相关系数 0.997～0.998，未发现明显原声混入。抽查切点 2.417／14.292／28.542 秒，距相应清楚瞬态约 0／8／16 ms；无黑帧。",
+      "evidence": [
+        "002-terminal.png",
+        "002-result.mp4",
+        "002-contact.png",
+        "002-audio-check.txt",
+        "002-frame-check.txt"
+      ],
+      "conversation": "https://app.cinlink.ai/c/5035f92b-9501-4409-9a36-574d217c404c",
+      "checkedAt": "2026-12-08T14:22:02+08:00"
+    },
+    "MBEAT-003": {
+      "name": "Cut and Run 节拍漂移",
+      "status": "Passed",
+      "automation": "PLAN",
+      "script": null,
+      "submissions": 1,
+      "detail": "产品提示无法试听，确认采用同一曲段的实测低频起音候选后继续。成片 30.036 秒，画面 720 帧，BGM 源入点 5.006 秒（比要求早 24 ms），六段相关系数 0.999。抽查切点 6.208／15.167／28.625 秒，低频瞬态偏差约 5／7／8 ms，后段未见累积漂移。",
+      "evidence": [
+        "003-confirmation.png",
+        "003-confirmation-selected.png",
+        "003-terminal.png",
+        "003-editor.png",
+        "003-result.mp4",
+        "003-audio-check.txt",
+        "003-frame-check.txt"
+      ],
+      "conversation": "https://app.cinlink.ai/c/2704a18e-5b01-4d73-acc4-979ccb39d3a9",
+      "checkedAt": "2026-12-08T14:33:25+08:00"
+    },
+    "MBEAT-004": {
+      "name": "Disco Medusae 指定顺序",
+      "status": "Passed",
+      "automation": "PLAN",
+      "script": null,
+      "submissions": 1,
+      "detail": "输出画面 30.000 秒、导出文件 30.036 秒，720 帧。首次出现顺序为 WING IT!（0.000 秒）、CHARGE（2.083 秒）、Spring（4.208 秒）。M3 源入点 88.146 秒（早 24 ms），六段相关系数 0.995～0.998。抽测 2.083／17.750／26.083 秒为硬切，距对应音频瞬态约 41／2／9 ms。",
+      "evidence": [
+        "004-form.png",
+        "004-editor.png",
+        "004-terminal.png",
+        "004-result.mp4",
+        "004-contact.png",
+        "004-audio-check.txt",
+        "004-frame-check.txt"
+      ],
+      "conversation": "https://app.cinlink.ai/c/8ba224eb-0aba-40f1-ab45-56f554128ccd",
+      "checkedAt": "2026-12-08T14:40:03+08:00"
+    },
+    "MBEAT-005": {
+      "name": "EDM 固定切点",
+      "status": "Passed",
+      "automation": "PLAN",
+      "script": null,
+      "submissions": 1,
+      "detail": "编辑器含四个连续片段，导出画面 30.000 秒、文件 30.036 秒。逐帧核对近景→动作→工业场景→收尾，实际硬切在 8.458333／15.958333／25.333333 秒，偏差 +4.333／+1.333／+2.333 ms。M4 源入点 134.956 秒（早 24 ms），首个明显底鼓约在成片第 42 ms，六段波形相关系数 0.992～0.994。",
+      "evidence": [
+        "005-form.png",
+        "005-terminal.png",
+        "005-editor.png",
+        "005-result.mp4",
+        "005-contact.png",
+        "005-audio-check.txt",
+        "005-frame-check.txt"
+      ],
+      "conversation": "https://app.cinlink.ai/c/407e148d-fe2a-445b-8dec-8d4fc1b7e486",
+      "checkedAt": "2026-12-08T14:46:42+08:00"
+    }
+  }
+}

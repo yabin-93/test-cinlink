@@ -1,0 +1,41 @@
+{
+  "reviewedAt": "2026-12-10T11:12:15+08:00",
+  "basis": "用户确认仅有 TXT 备注时提示补充媒体即符合预期，使用已有生产实测证据复判",
+  "counts": {
+    "Passed": 10,
+    "Failed": 8
+  },
+  "cases": {
+    "QENH-013": {
+      "previous": "Failed",
+      "status": "Passed",
+      "testCase": "WLAX-1223",
+      "defect": "FWXC-997",
+      "automation": "PLAN",
+      "submissions": 1,
+      "conversation": "https://app.cinlink.ai/c/6ead9771-7a8f-4d08-abfe-31fd85a2f955",
+      "evidenceDirectory": "reports/fwxc-997-qenh-013-production-retest-20261210",
+      "evidence": [
+        "013-new-chat.png",
+        "013-form.png",
+        "013-preflight.json",
+        "013-submitted.png",
+        "013-terminal.png",
+        "013-terminal.txt"
+      ],
+      "detail": "表单允许提交 TXT，系统将其识别为备注，要求上传视频或提供素材库视频名，等待补充。没有启动媒体增强或生成成品。",
+      "name": "仅提交 TXT 备注时提示补充媒体素材",
+      "assessment": "reclassified",
+      "evidenceSource": "docs/design-cases/quality-enhancement/execution-status-013-fwxc-997-production-retest-20261210.json",
+      "cloud": {
+        "caseCode": "WLAX-1223",
+        "caseUrl": "https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case/af7534e1ee04e4975e10ade313",
+        "planName": "重构-2:112-1",
+        "planUrl": "https://devops.aliyun.com/testhub/plan/6ff4a9994fb67dedd3477f4f2c/case#selectedTreeIdentifier=684c6e7e3eeed7a19590cba16d",
+        "planResultStatus": "PASS",
+        "verifiedAt": "2026-12-10T11:12:47+08:00",
+        "evidence": "reports/qenh-013-revised-acceptance-20261210/cloud-verified.json"
+      }
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "environment": "production",
+  "date": "2026-12-09",
+  "browserSpace": 164,
+  "account": "yabinc92",
+  "scope": "RCUT-031～034",
+  "counts": {
+    "Passed": 3,
+    "Failed": 1
+  },
+  "cases": {
+    "RCUT-031": {
+      "name": "区间部分越过片尾时按确认的时间截取",
+      "automation": "PLAN",
+      "status": "Passed",
+      "submissions": 2,
+      "score": 10,
+      "scoreKind": "artifact",
+      "conversation": "https://app.cinlink.ai/c/9684f418-614c-482c-b9e4-0d53cfa62b29",
+      "detail": "首轮指出源片 9.45 秒、00:12 超过片尾，并请求新时码。只展示 9.45 秒原片预览，未生成粗剪或时间轴。同一会话更正后交付 4.000 秒 MP4，时间轴一条视频轨、一个片段，对应原片 00:05～00:09。末帧匹配原片约 00:08.967，导出原声与源片的波形相关度为 0.9992。",
+      "evidence": [
+        "031-form.png",
+        "031-terminal.png",
+        "031-latest.json",
+        "031B-form.png",
+        "031B-terminal.png",
+        "031B-editor.png",
+        "031B-editor-state.json",
+        "031B-preview.json",
+        "031B-measure.json",
+        "031B-result.mp4"
+      ],
+      "checkedAt": "2026-12-09T13:50:44+08:00",
+      "cloudPlan": {
+        "id": "bdf45042e96d91f8a01864b27d",
+        "cloudCode": "WLAX-1195",
+        "caseUrl": "https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case/bdf45042e96d91f8a01864b27d",
+        "resultId": "bdd95d7064eefcdadb5487e1c9",
+        "planStatus": "PASS",
+        "bugCount": 0
+      }
+    },
+    "RCUT-032": {
+      "name": "起止相同或出点早于入点时提示纠正",
+      "automation": "PLAN",
+      "status": "Passed",
+      "submissions": 2,
+      "score": 10,
+      "scoreKind": "feedback",
+      "conversation": {
+        "零时长": "https://app.cinlink.ai/c/c7b4a6bd-edf2-44e3-86be-ed04d5985488",
+        "倒序": "https://app.cinlink.ai/c/a1a3e87f-beb4-4432-8a02-f9986b367ef8"
+      },
+      "detail": "两个异常区间分别在独立会话提交。00:04～00:04 被明确指出起止相同、片段时长为零，页面请求新的起止时间。00:06～00:02 被指出入点晚于出点，页面询问是否应改为 00:02～00:06。两条均处于等待确认状态，只有源视频，无成片、成片编辑入口或粗剪时间轴。",
+      "evidence": [
+        "032A-form.png",
+        "032A-terminal.png",
+        "032A-latest.json",
+        "032B-form.png",
+        "032B-terminal.png",
+        "032B-latest.json"
+      ],
+      "checkedAt": "2026-12-09T13:51:29+08:00",
+      "cloudPlan": {
+        "id": "8e0e5c0936f7f620dde3c18d9d",
+        "cloudCode": "WLAX-1196",
+        "caseUrl": "https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case/8e0e5c0936f7f620dde3c18d9d",
+        "resultId": "a4127971570c04976fde70810f",
+        "planStatus": "PASS",
+        "bugCount": 0
+      }
+    },
+    "RCUT-033": {
+      "name": "可选素材无效时按明确授权交付有效段",
+      "automation": "PLAN",
+      "status": "Failed",
+      "submissions": 1,
+      "score": 4,
+      "scoreKind": "feedback",
+      "conversation": "https://app.cinlink.ai/c/bebabfeb-78b5-446d-b9c1-5f71ba9cd7f6",
+      "detail": "表单列出有效的 A-近景.mp4 和 0 字节的可选 M-BAD-ZERO.mp4，允许提交。提交后只显示「发送待确认」，没有提示跳过的文件名，也没有按指令用 A 单独交付 4 秒成片。结果区仅保留 A 的 14 秒原片预览，未生成粗剪时间轴。与 RCUT-024 的表现相似，发送待确认的具体原因尚待排查。",
+      "evidence": [
+        "execution-input.json",
+        "033-form.png",
+        "033-form.json",
+        "033-terminal.png",
+        "033-latest.json"
+      ],
+      "cloudDefect": {
+        "serialNumber": "FWXC-975",
+        "workitemId": "1a5f6cc512e9adbc8911355bcf",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=1a5f6cc512e9adbc8911355bcf",
+        "referenceSerialNumber": "FWXC-967",
+        "verified": true,
+        "screenshots": 2,
+        "planRelationVerified": true
+      },
+      "checkedAt": "2026-12-09T13:51:52+08:00",
+      "cloudPlan": {
+        "id": "b3c767f70d059f07669a2fa259",
+        "cloudCode": "WLAX-1197",
+        "caseUrl": "https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case/b3c767f70d059f07669a2fa259",
+        "resultId": "9cf2c73631ba6b46577ac34754",
+        "planStatus": "FAILURE",
+        "bugCount": 1
+      }
+    },
+    "RCUT-034": {
+      "name": "提交只使用当前清单中的附件",
+      "automation": "PLAN",
+      "status": "Passed",
+      "submissions": 1,
+      "score": 10,
+      "scoreKind": "feedback",
+      "conversation": "https://app.cinlink.ai/c/688db266-f4d8-42b9-a304-1748826cb395",
+      "detail": "表单移除 C 前有 A 和 C，移除后只显示 A。会话只有一条源视频预览，抽帧与 A 匹配。产品明确指出当前选中的文件缺少 C-动作.mp4，提示重新添加并等待。结果区无成片、成片编辑入口或粗剪时间轴。",
+      "evidence": [
+        "034-before-removal.png",
+        "034-before-removal.json",
+        "034-after-removal.png",
+        "034-after-removal.json",
+        "034-form.png",
+        "034-terminal.png",
+        "034-latest.json",
+        "034-attachment-playback.png",
+        "034-attachment-frame-check.json"
+      ],
+      "checkedAt": "2026-12-09T13:52:51+08:00",
+      "cloudPlan": {
+        "id": "bfd9159d36d82f3166e896ac1f",
+        "cloudCode": "WLAX-1198",
+        "caseUrl": "https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case/bfd9159d36d82f3166e896ac1f",
+        "resultId": "242159e0c0e4bc1aa0e1629dea",
+        "planStatus": "PASS",
+        "bugCount": 0
+      }
+    }
+  },
+  "planSync": {
+    "planId": "6ff4a9994fb67dedd3477f4f2c",
+    "planName": "重构-2:112-1",
+    "directoryId": "a6b2166ead7b2293c6fbf0a5fe",
+    "url": "https://devops.aliyun.com/testhub/plan/6ff4a9994fb67dedd3477f4f2c/case#selectedTreeIdentifier=a6b2166ead7b2293c6fbf0a5fe",
+    "verified": true,
+    "verifiedAt": "2026-12-09T14:04:15+08:00",
+    "counts": {
+      "PASS": 3,
+      "FAILURE": 1
+    }
+  }
+}

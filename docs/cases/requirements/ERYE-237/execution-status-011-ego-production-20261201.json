@@ -1,0 +1,55 @@
+{
+  "id": "ERYE237-011",
+  "case_set_version": "2026-11-18-ui-text-default-size-v11",
+  "status": "Failed",
+  "observed_at": "2026-12-01T19:22:15+08:00",
+  "environment": "https://app.cinlink.ai/",
+  "browser": "Ego Lite",
+  "session": "https://app.cinlink.ai/c/a2a4d1a9-a4a3-4282-93d1-3d93796d44e0",
+  "fixed_automation": "PLAN",
+  "checks": {
+    "agent_set_8_px_and_red": "Failed",
+    "agent_set_default_16_px": "Failed",
+    "redo_preserved_manual_8_px_red_stroke": "Passed",
+    "new_stroke_uses_16_px": "Failed",
+    "source_and_version_history_preserved": "Passed"
+  },
+  "current_scope": {
+    "case_revision": "ERYE237-011-v2",
+    "status": "Not Applicable",
+    "reason": "当前验收暂缓 Agent 切换画笔及设置默认颜色。手动草稿撤销重做由 ERYE237-016 覆盖。",
+    "updated_on": "2026-12-01",
+    "fixed_automation": "PLAN"
+  },
+  "v2_execution": {
+    "status_at_execution": "Failed",
+    "observed_at": "2026-12-01T19:32:42+08:00",
+    "session": "https://app.cinlink.ai/c/62da14a4-2fde-4e05-beb1-939855954de6",
+    "fixed_automation": "PLAN",
+    "reason": "纯颜色指令后主工具栏仍可见。手动打开画笔后默认颜色和新笔迹均为#181818。撤销重做和原图历史核验通过。",
+    "checks": {
+      "agent_opened_brush": "Failed",
+      "agent_set_default_red": "Failed",
+      "new_stroke_is_red": "Failed",
+      "draft_undo_and_redo": "Passed",
+      "source_and_version_history_preserved": "Passed",
+      "no_new_composite_output": "Passed"
+    },
+    "report": "docs/cases/requirements/ERYE-237/results-011-v2-ego-production-20261201.md",
+    "evidence": "reports/erye237-011-v2-ego-prod-20261201/result.json"
+  },
+  "related_scope_review": {
+    "id": "ERYE237-089",
+    "case_revision": "ERYE237-089-v4",
+    "status": "Passed",
+    "mode": "Reassessment of existing production evidence",
+    "reviewed_on": "2026-12-01",
+    "checks": {
+      "switch_to_brush": "Not Applicable",
+      "switch_to_annotation": "Passed"
+    },
+    "evidence": "reports/erye237-current-ego-prod-20261130/089-result.json"
+  },
+  "report": "docs/cases/requirements/ERYE-237/results-011-ego-production-20261201.md",
+  "evidence": "reports/erye237-011-ego-prod-20261201/result.json"
+}

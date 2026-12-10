@@ -1,0 +1,43 @@
+{
+  "serialNumber": "FWXC-949",
+  "originalResult": "Failed",
+  "verifiedBusiness": true,
+  "environment": "production",
+  "browser": "Google Chrome",
+  "account": "yabinc92",
+  "scope": "non-project",
+  "originalEnvironment": "production",
+  "submissionCount": 0,
+  "expected": "音乐位仅允许 MP3 或 WAV，并在前端给出限制提示",
+  "actual": "提示为建议上传 MP3 或 WAV，标准测试文件输入提交有效双音轨 MOV 后，前端仍保留为音乐附件，未见拒绝反馈",
+  "fixture": "双音轨视频测试样本.mov 是同容器与音轨形态的等效输入",
+  "evidence": [
+    "reports/fixed-monitor-20261210-020416/execution/949/original-form-before.jpg",
+    "reports/fixed-monitor-20261210-020416/execution/949/original-after-mov.jpg",
+    "reports/fixed-monitor-20261210-020416/execution/949/original-after-mov.txt",
+    "reports/fixed-monitor-20261210-020416/execution/949/original-input-contract.json",
+    "reports/fixed-monitor-20261210-020416/execution/949/input/mov-decode.txt"
+  ],
+  "automation": "PLAN",
+  "cloudStatus": "❌AI未通过",
+  "cloudWrites": 1,
+  "report": "docs/defects/fixed-monitor-20261210-020416.md",
+  "expansions": {
+    "E1": {
+      "result": "Failed",
+      "selected": "M4A",
+      "evidence": "reports/fixed-monitor-20261210-020416/execution/949/E1/after-m4a.txt"
+    },
+    "E2": {
+      "result": "Passed",
+      "selected": [
+        "MP3",
+        "WAV"
+      ],
+      "evidence": [
+        "reports/fixed-monitor-20261210-020416/execution/949/E2/after-mp3.txt",
+        "reports/fixed-monitor-20261210-020416/execution/949/E2/after-wav.txt"
+      ]
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-02",
+  "timezone": "Asia/Shanghai",
+  "environment": "https://app.cinlink.ai/",
+  "browser": "Ego Lite 有头",
+  "version": "2026-12-02-existing-entry-v2",
+  "case_count": 3,
+  "counts": {
+    "Passed": 3,
+    "Failed": 0,
+    "Blocked": 0,
+    "Partial": 0
+  },
+  "report": "docs/cases/requirements/ERYE-237/results-existing-entry-ego-production-20261202.md",
+  "cases": [
+    {
+      "id": "ERYE237-003",
+      "branch": "Agent",
+      "status": "Passed",
+      "session": "https://app.cinlink.ai/c/2f7207e3-da38-4918-b38d-c6d2c65b8ee2",
+      "actual": "收起编辑区后发送一次只读指令，正确打开水鸟工程 V1。画布为 1000×666，像素指纹、保存版本和图片卡片均与基线一致。",
+      "evidence": [
+        "reports/erye237-existing-entry-ego-prod-20261202/003-before.json",
+        "reports/erye237-existing-entry-ego-prod-20261202/003-collapsed.png",
+        "reports/erye237-existing-entry-ego-prod-20261202/003-result.json",
+        "reports/erye237-existing-entry-ego-prod-20261202/003-result.png"
+      ],
+      "version": "2026-12-02-existing-entry-v2",
+      "fixed_automation": "PLAN"
+    },
+    {
+      "id": "ERYE237-030",
+      "branch": "UI",
+      "status": "Passed",
+      "session": "https://app.cinlink.ai/c/4af89b6d-6b27-4df1-a2c3-40c326021e9d",
+      "actual": "用现有标注入口点选香水标签并发送一条批注。新版本实际 PNG 中标签底色为蓝色，原标签字样、蓝色「保留内容」、左上原图红线及瓶身保持。源版可从历史重开，画布指纹与提交前一致。",
+      "source_status": "准备时复用已验证的红线源图和既有蓝字图样，组合为固定测试图。上传后的保存版与本地测试图逐像素一致。",
+      "artifact_sha256": "4142b762f0eed98180d718c4676821e4783634e536b3d9650e68a8777adb229d",
+      "evidence": [
+        "reports/erye237-existing-entry-ego-prod-20261202/030-fixture-source-audit.json",
+        "reports/erye237-existing-entry-ego-prod-20261202/030-source.png",
+        "reports/erye237-existing-entry-ego-prod-20261202/030-annotation-intent.json",
+        "reports/erye237-existing-entry-ego-prod-20261202/030-send.png",
+        "reports/erye237-existing-entry-ego-prod-20261202/030-actual.png",
+        "reports/erye237-existing-entry-ego-prod-20261202/030-terminal.json",
+        "reports/erye237-existing-entry-ego-prod-20261202/030-reopen.json"
+      ],
+      "version": "2026-12-02-existing-entry-v2",
+      "fixed_automation": "PLAN"
+    },
+    {
+      "id": "ERYE237-080",
+      "branch": "UI",
+      "status": "Passed",
+      "session": "https://app.cinlink.ai/c/a2a4d1a9-a4a3-4282-93d1-3d93796d44e0",
+      "actual": "实际下载两份 1254×1254 PNG。相对原图，F1 仅红线区域变化 1159 像素；相对 F1，F2 仅绿线区域变化 1298 像素。F1 哈希保持，第二笔仍可选中编辑，任务和完成版本数量保持。",
+      "evidence": [
+        "reports/erye237-existing-entry-ego-prod-20261202/080-source.png",
+        "reports/erye237-existing-entry-ego-prod-20261202/080-F1.png",
+        "reports/erye237-existing-entry-ego-prod-20261202/080-F2.png",
+        "reports/erye237-existing-entry-ego-prod-20261202/080-source-F1-diff.json",
+        "reports/erye237-existing-entry-ego-prod-20261202/080-F1-F2-diff.json",
+        "reports/erye237-existing-entry-ego-prod-20261202/080-second-selected.png",
+        "reports/erye237-existing-entry-ego-prod-20261202/080-readback.json",
+        "reports/erye237-existing-entry-ego-prod-20261202/080-after-cleanup.json"
+      ],
+      "version": "2026-12-02-existing-entry-v2",
+      "fixed_automation": "PLAN"
+    }
+  ]
+}

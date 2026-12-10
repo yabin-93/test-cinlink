@@ -1,0 +1,58 @@
+{
+  "ERYE237-023": {
+    "serialNumber": "FWXC-795",
+    "result": "Passed",
+    "validatedEnvironment": "production",
+    "browser": "Google Chrome",
+    "sourceQueue": "fixed-monitor-20261203-135644",
+    "executionVersion": "20261203-1734",
+    "fixedRegressionAutomation": "PLAN",
+    "cloudStatus": "✅AI通过",
+    "cloudSync": "verified",
+    "expansions": {
+      "E1": "Passed",
+      "E2": "Passed"
+    },
+    "conversationId": "1bd81e4e-4343-45fb-a675-c79fd391c5fd",
+    "evidence": "reports/production-regression-20261203-1734/FWXC-795-original-result.json",
+    "report": "docs/defects/production-regression-20261203-1734.md"
+  },
+  "ERYE237-052": {
+    "serialNumber": "FWXC-871",
+    "result": "Passed",
+    "validatedEnvironment": "production",
+    "browser": "Google Chrome",
+    "sourceQueue": "fixed-monitor-20261203-135644",
+    "executionVersion": "20261203-1734",
+    "fixedRegressionAutomation": "PLAN",
+    "cloudStatus": "✅AI通过",
+    "cloudSync": "verified",
+    "expansions": {
+      "E1": "Passed",
+      "E2": "Passed"
+    },
+    "conversationId": "8d9ee413-033e-44f2-ad84-61176c97b0e6",
+    "evidence": "reports/production-regression-20261203-1734/FWXC-871-original-result.json",
+    "report": "docs/defects/production-regression-20261203-1734.md",
+    "expansionEvidence": "reports/production-regression-20261203-1734/871-expansions.json"
+  },
+  "ERYE237-063": {
+    "serialNumber": "FWXC-876",
+    "result": "Passed",
+    "validatedEnvironment": "production",
+    "browser": "Google Chrome",
+    "sourceQueue": "fixed-monitor-20261203-135644",
+    "executionVersion": "20261203-1734",
+    "fixedRegressionAutomation": "PLAN",
+    "cloudStatus": "✅AI通过",
+    "cloudSync": "verified",
+    "expansions": {
+      "E1": "Passed",
+      "E2": "Failed"
+    },
+    "conversationId": "348145c2-3023-4c0c-a713-f76d9fccf6cc",
+    "evidence": "reports/production-regression-20261203-1734/FWXC-876-original-result.json",
+    "report": "docs/defects/production-regression-20261203-1734.md",
+    "expansionEvidence": "reports/production-regression-20261203-1734/876-expansions.json"
+  }
+}

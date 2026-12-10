@@ -1,0 +1,20 @@
+{
+  "FWXC-920": {
+    "result": "Failed",
+    "environment": "production",
+    "cloudStatus": "❌AI未通过",
+    "cloudSync": "verified",
+    "expansions": {
+      "E1": "Failed",
+      "E2": "Passed"
+    },
+    "complete": true,
+    "completedAtBeijing": "2026-12-03T22:22:46+08:00",
+    "evidence": "reports/fixed-monitor-20261203-220323/FWXC-920-original-result.json",
+    "serialNumber": "FWXC-920",
+    "executionVersion": "fixed-monitor-20261203-220323",
+    "fixedRegressionAutomation": "PLAN",
+    "scenarioSource": "云效截图重建，暂无登记用例编号",
+    "report": "docs/defects/fixed-monitor-20261203-220323.md"
+  }
+}

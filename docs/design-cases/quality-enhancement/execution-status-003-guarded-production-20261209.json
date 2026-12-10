@@ -1,0 +1,33 @@
+{
+  "environment": "production",
+  "checkedAt": "2026-12-09T19:47:44.517000+08:00",
+  "cases": {
+    "QENH-003": {
+      "previous": "Blocked",
+      "status": "Passed",
+      "automation": "PLAN",
+      "submissions": 1,
+      "conversation": "https://app.cinlink.ai/c/63fdcdfb-cb69-4f09-83f3-704f3898912e",
+      "detail": "使用内容完全一致的临时副本，浏览器预检读完 901,891 字节。新会话正常受理，52 秒生成一张 3438×1440 PNG，预览和成品卡下载均成功。与原图对照，横幅边界、机械臂位置、地面格栅和冷绿色调得到保留，未见明显裁剪、补边或主体替换。",
+      "evidenceDirectory": "reports/qenh-003-guarded-production-20261209",
+      "evidence": [
+        "003-new-chat.png",
+        "003-preflight.json",
+        "003-form.png",
+        "003-submitted.png",
+        "003-terminal.png",
+        "003-preview.png",
+        "003-download.json",
+        "QENH-003-B-工厂_两倍细节增强.png"
+      ],
+      "artifact": {
+        "filename": "QENH-003-B-工厂_两倍细节增强.png",
+        "format": "PNG",
+        "width": 3438,
+        "height": 1440,
+        "bytes": 4271997,
+        "sha256": "1912572ea0a9aa0cdba552a619bffa08aa5524f5fb1a82ecbdeaaf5c73ec3cea"
+      }
+    }
+  }
+}

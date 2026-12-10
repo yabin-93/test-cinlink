@@ -4,13 +4,13 @@
 新批次先读取ego-browser技能、建立唯一TaskSpace并新建专用项目；使用 `prepare-combination-media.ps1 -OutputDirectory <新报告目录> -F20Source <20秒原片>` 准备F20/D（Windows、PowerShell7、System.Speech、ffmpeg）。把实际TaskSpace、项目ID/名与空cases写入新报告execution.json，不复用已完成批次检查点。
 
 - 076/077：open→确认页面5秒16:9/1K1:1默认参数→submit一次→observe→verifyGeneratedVideo/verifyGeneratedImage；图片走独立画布，不走视频轨检查。
-- 078：用078-S0的open/configure/upload/submit开始；完成后verifyBaseline、mapping和download。续轮078-S1、078-T2只能prepareFollowup→selectFollowupCard→upload→submitFollowup→observe→verifyBaseline/mapping/download；三轮全部结束后verifyHistory。依照原run对应结果按钮进入，不按同名文件盲选，不在续轮新开会话。
+- 078：组合执行器保留旧版验收，三轮均依赖 MP4 下载和编辑入口。现行 [078 v2](../../../docs/cases/requirements/ERYE-199/cases.md#erye199-078) 为 PLAN，使用有头浏览器按正文执行，前两轮下载 SRT，第三轮核对 MP4 和编辑器。
 - 079/080：open/configure/upload/submit→observe→verifyBaseline→registerD→placeD→alignD→verifyD。只有原生五类基线成立才放入D；空白处原生拖入，微调避开音量线，四声音隔离播放后恢复，刷新后可从原结果重开。D的界面名可能也是“背景音乐”，必须看源和无视频关联。
 
 每个浏览器命令进程结束后再下一个；observe单次不超过40秒，必要补槽按用例原值填写继续原run，不能重发。实际文件由 `audit-combination-artifacts.py` 解码/辅助ASR，`archive-workflow-combinations.py` 只在本批7个原run及UI核验完成后归档5条主用例。归档保留其他137条和FWXC-693关联，078后续已有云效关联时拒绝旧归档覆盖。
 
 ```powershell
-# 本批真实命令示例；space7结束后不可照搬，需要新TaskSpace/新报告目录。
+# 2026-11-18 旧版历史命令，供追溯旧执行流程。
 node tools/editor/erye199/run-workflow-combinations.mjs --case 078-T2 --action verifyHistory --space 7 --report reports/erye199-076-080-production-20261118
 node --test tools/editor/erye199/workflow-combinations.test.mjs tools/editor/erye199/workflow-cards.test.mjs
 ```
@@ -169,7 +169,7 @@ node tools/editor/erye199/run-audio-cross-track.mjs --variant 090-T1-cross-audio
 
 ## 090重跑及091～095原生声音编辑
 
-090仍使用 `run-audio-cross-track.mjs --case 090`；091～095使用 `run-native-audio-operations.mjs --case <编号>`，共享本批真实task.json和execution.json检查点。每个变体新建原生会话/工程，T1/T2与额外导入D的X1/X2分别执行；093左右裁边各自独立，095另含S0/S1/E/C/H。合计31个变体，不复用上一批090结果。
+090仍使用 `run-audio-cross-track.mjs --case 090`；091～095使用 `run-native-audio-operations.mjs --case <编号>`，共享本批真实task.json和execution.json检查点。每个变体新建原生会话/工程，T1/T2与额外导入D的X1/X2分别执行；093左右裁边各自独立，095另含S0/S1/C/H。现行合计30个变体。2026-11-19归档命令对应当时执行的31个变体。
 
 ```powershell
 node tools/editor/erye199/run-native-audio-operations.mjs --case 091 --space <实际编号> --report <本批目录>

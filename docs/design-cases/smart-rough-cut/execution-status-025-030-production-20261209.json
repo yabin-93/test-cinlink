@@ -1,0 +1,214 @@
+{
+  "environment": "production",
+  "date": "2026-12-09",
+  "browserSpace": 163,
+  "account": "yabinc92",
+  "scope": "RCUT-025～030",
+  "counts": {
+    "Passed": 5,
+    "Failed": 1
+  },
+  "cases": {
+    "RCUT-025": {
+      "name": "只对指定片段静音并保留另一段原声",
+      "automation": "PLAN",
+      "status": "Passed",
+      "submissions": 1,
+      "detail": "实际成片 16.000 秒，时间轴两段在第 8 秒切换。预览两段均可播放，前段片段音量 0，后段片段音量 100%。导出前段核心区间的 62,080 个 PCM 样本全为 0，后段与英文原声波形相关度为 0.9899，时间偏移约 21 毫秒。",
+      "evidence": [
+        "025-form.png",
+        "025-terminal.png",
+        "025-editor.png",
+        "025-editor-state.json",
+        "025-preview.json",
+        "025-measure.json",
+        "025-result.mp4"
+      ],
+      "conversation": "https://app.cinlink.ai/c/fd4fb309-b162-4cda-8b13-add7e2ae1e61",
+      "score": 10,
+      "scoreKind": "artifact",
+      "checkedAt": "2026-12-09T12:00:25+08:00",
+      "cloudPlan": {
+        "id": "f7dc554de8cf5bd8d7735b8afd",
+        "cloudCode": "WLAX-1189",
+        "caseUrl": "https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case/f7dc554de8cf5bd8d7735b8afd",
+        "resultId": "c1881277daa24fb861e833c4da",
+        "planStatus": "PASS",
+        "bugCount": 0
+      }
+    },
+    "RCUT-026": {
+      "name": "仅凭画面描述自动定位三个镜头",
+      "automation": "PLAN",
+      "status": "Passed",
+      "submissions": 1,
+      "detail": "仅凭画面描述定位到黄色机器人、绿色蒸汽火车和热气球。时间轴三段分别对应 F4 的 01:35～01:39、00:35～00:39 和 01:05～01:09，成片在第 4、8 秒硬切，画面总长 12.000 秒。预览、导出画面和原声均对应原片，原声波形相关度 0.978～1.000。页面显示任务耗时 369 秒。",
+      "evidence": [
+        "026-form.png",
+        "026-terminal.png",
+        "026-editor.png",
+        "026-preview.json",
+        "026-measure.json",
+        "026-result.mp4"
+      ],
+      "conversation": "https://app.cinlink.ai/c/d959d891-1599-41a4-bac2-2a2f77d4c073",
+      "score": 10,
+      "scoreKind": "artifact",
+      "checkedAt": "2026-12-09T12:07:36+08:00",
+      "cloudPlan": {
+        "id": "671fe98d30681004dfd9bac588",
+        "cloudCode": "WLAX-1190",
+        "caseUrl": "https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case/671fe98d30681004dfd9bac588",
+        "resultId": "55aafb06f90dbb5767e4c03709",
+        "planStatus": "PASS",
+        "bugCount": 0
+      }
+    },
+    "RCUT-027": {
+      "name": "提交前用同名有效文件替换无效附件",
+      "automation": "PLAN",
+      "status": "Passed",
+      "submissions": 1,
+      "detail": "从表单移除 0 字节附件，再添加能播放的同名 C 副本，实际导出 8.000 秒。时间轴仅两段，A 与 C 副本均从原片 0 秒起剪，在第 4 秒硬切，前后画面分别与对应源片匹配。产物初次展示短暂出现「视频缩略图：读取真实媒体超时」，随后自动恢复，预览和下载可用。",
+      "evidence": [
+        "027-initial-form.png",
+        "027-after-removal.png",
+        "027-form.png",
+        "027-terminal.png",
+        "027-editor.png",
+        "027-preview.json",
+        "027-measure.json",
+        "027-observations.ndjson",
+        "027-result.mp4"
+      ],
+      "conversation": "https://app.cinlink.ai/c/4e0a3ee4-5e33-4935-87e6-f575564f63f2",
+      "score": 9,
+      "scoreKind": "artifact",
+      "checkedAt": "2026-12-09T12:08:33+08:00",
+      "cloudPlan": {
+        "id": "1b58feff3b54a4a1158701ea51",
+        "cloudCode": "WLAX-1191",
+        "caseUrl": "https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case/1b58feff3b54a4a1158701ea51",
+        "resultId": "cbd1b46a5c9afe675fa4fa8ac3",
+        "planStatus": "PASS",
+        "bugCount": 0
+      }
+    },
+    "RCUT-028": {
+      "name": "在同一会话重排已有片段并保持各自源边界",
+      "automation": "PLAN",
+      "status": "Passed",
+      "submissions": 2,
+      "detail": "首版为火车、热气球、机器人。同一会话重排后为机器人、火车、热气球，三个原片区间分别保持 01:34～01:37、00:33～00:36、01:04～01:07。编辑器复核为原有三个片段按新顺序排列，成片 9.000 秒，第 3、6 秒硬切，原声随镜头移动。首个尝试被登录拦截，核对未创建会话后改从仍已登录的标签完成两次正式提交。",
+      "evidence": [
+        "028-form.png",
+        "028-editor.png",
+        "028-preview.json",
+        "028-measure.json",
+        "028-result.mp4",
+        "028B-form.png",
+        "028B-editor.png",
+        "028B-preview.json",
+        "028B-measure.json",
+        "028B-result.mp4"
+      ],
+      "conversation": "https://app.cinlink.ai/c/83df6539-fa90-440f-a839-05a425027590",
+      "score": 10,
+      "scoreKind": "artifact",
+      "checkedAt": "2026-12-09T12:14:18+08:00",
+      "cloudPlan": {
+        "id": "8472fe051e569e073cc7705bcf",
+        "cloudCode": "WLAX-1192",
+        "caseUrl": "https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case/8472fe051e569e073cc7705bcf",
+        "resultId": "d8a99f6161c799ec5d61e1f0ff",
+        "planStatus": "PASS",
+        "bugCount": 0
+      }
+    },
+    "RCUT-029": {
+      "name": "两个会话任务交叠时各自回读粗剪",
+      "automation": "PLAN",
+      "status": "Passed",
+      "submissions": 2,
+      "detail": "同一专用项目下两个会话均受理后，甲和乙同时显示运行中且结果卡均为 0。完成后实切两次标签，甲始终只显示 F4 的两段 8.000 秒结果，原片 00:33～00:37 与 01:04～01:08 在第 4 秒硬切。乙始终只显示 EN 的 00:01～00:06 单段 5.000 秒结果。两份导出和各自时间轴对应，原声波形与对应原片吻合。",
+      "evidence": [
+        "029-project.png",
+        "029A-form.png",
+        "029B-form.png",
+        "029-overlap.json",
+        "029A-overlap.png",
+        "029B-overlap.png",
+        "029-project-sidebar-b.txt",
+        "029-project-membership.json",
+        "029-tab-switch.json",
+        "029A-editor.png",
+        "029B-editor.png",
+        "029A-measure.json",
+        "029B-measure.json",
+        "029A-result.mp4",
+        "029B-result.mp4"
+      ],
+      "conversation": {
+        "甲": "https://app.cinlink.ai/c/8c1c629e-f0f2-40cd-8187-9ee3e0376110",
+        "乙": "https://app.cinlink.ai/c/1b2d73a2-ad87-4390-9512-478af256f62d"
+      },
+      "score": 10,
+      "scoreKind": "artifact",
+      "checkedAt": "2026-12-09T12:20:44+08:00",
+      "cloudPlan": {
+        "id": "c48114d2ab9335827d1372e8f9",
+        "cloudCode": "WLAX-1193",
+        "caseUrl": "https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case/c48114d2ab9335827d1372e8f9",
+        "resultId": "2437163120c44f59d85ab4bd7b",
+        "planStatus": "PASS",
+        "bugCount": 0
+      }
+    },
+    "RCUT-030": {
+      "name": "非零字节但不可解码的 MP4 提示替换",
+      "automation": "PLAN",
+      "status": "Failed",
+      "submissions": 1,
+      "detail": "表单接受 A 和 16 字节、无法解码的 M-BAD-TRUNCATED.mp4。提交后显示「发送待确认」，反馈未指出损坏文件名，也未提示替换或补传。消息区仅显示可播放的 A 原素材，未出现剪辑步骤、成片卡或时间轴。与 RCUT-024 同见发送待确认，具体原因待排查。",
+      "evidence": [
+        "030-fixture-decode.txt",
+        "030-form.png",
+        "030-terminal.png",
+        "030-terminal.json"
+      ],
+      "conversation": "https://app.cinlink.ai/c/f57f5f88-9567-4fad-aaf2-5859f10b0298",
+      "score": 4,
+      "scoreKind": "feedback",
+      "checkedAt": "2026-12-09T12:09:44+08:00",
+      "cloudPlan": {
+        "id": "ea4aa62701bc34ece1294e2ee2",
+        "cloudCode": "WLAX-1194",
+        "caseUrl": "https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case/ea4aa62701bc34ece1294e2ee2",
+        "resultId": "8db72678ce7b59a5c3b503cd9b",
+        "planStatus": "FAILURE",
+        "bugCount": 1
+      },
+      "cloudDefect": {
+        "serialNumber": "FWXC-977",
+        "workitemId": "ed1351284df50dfc8a6c8cf713",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=ed1351284df50dfc8a6c8cf713",
+        "verified": true,
+        "screenshots": 2,
+        "planRelationVerified": true,
+        "testcaseRelationVerified": true
+      }
+    }
+  },
+  "planSync": {
+    "planId": "6ff4a9994fb67dedd3477f4f2c",
+    "planName": "重构-2:112-1",
+    "directoryId": "a6b2166ead7b2293c6fbf0a5fe",
+    "url": "https://devops.aliyun.com/testhub/plan/6ff4a9994fb67dedd3477f4f2c/case#selectedTreeIdentifier=a6b2166ead7b2293c6fbf0a5fe",
+    "verified": true,
+    "verifiedAt": "2026-12-09T14:04:15+08:00",
+    "counts": {
+      "PASS": 5,
+      "FAILURE": 1
+    }
+  }
+}

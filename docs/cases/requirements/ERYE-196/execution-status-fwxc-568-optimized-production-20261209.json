@@ -1,0 +1,120 @@
+{
+  "serialNumber": "FWXC-568",
+  "designRevision": "20261209-independent-dubbing-ripple",
+  "caseDefinition": "docs/cases/requirements/ERYE-196/case-fwxc-568-ripple-delete.md",
+  "environment": "production",
+  "browser": "Google Chrome",
+  "browserMode": "headed",
+  "account": "yabinc92",
+  "projectId": "402a2ea6-080c-4b90-b37a-bd66361a4dfb",
+  "conversationId": "41647b13-75f2-4678-bcbc-0ed37668fea9",
+  "freshIndependentConversation": true,
+  "originalResult": "Passed",
+  "oldSymptomObserved": false,
+  "completedAtBeijing": "2026-12-09T15:01:16+08:00",
+  "prepareReportedSeconds": 159,
+  "deleteReportedSeconds": 121,
+  "submittedDeleteCount": 1,
+  "removedTimelineRange": [
+    5,
+    10
+  ],
+  "videoAndBgmClipCount": [
+    3,
+    2
+  ],
+  "originalAudioEnabledAfterReload": true,
+  "subtitleTimedWordCount": [
+    49,
+    38
+  ],
+  "exactSubtitleTextAndTimecodes": true,
+  "dubbingClipCount": [
+    6,
+    5
+  ],
+  "dubbingTimings": {
+    "before": [
+      [
+        0.16,
+        4.2
+      ],
+      [
+        5.0,
+        7.68
+      ],
+      [
+        8.6,
+        12.48
+      ],
+      [
+        12.52,
+        16.52
+      ],
+      [
+        16.56,
+        17.08
+      ],
+      [
+        17.96,
+        19.96
+      ]
+    ],
+    "after": [
+      [
+        0.16,
+        4.2
+      ],
+      [
+        5.0,
+        7.48
+      ],
+      [
+        7.52,
+        11.52
+      ],
+      [
+        11.56,
+        12.08
+      ],
+      [
+        12.96,
+        14.96
+      ]
+    ]
+  },
+  "crossCutWord": {
+    "text": "opinions",
+    "before": [
+      9.66,
+      10.16
+    ],
+    "after": [
+      5.0,
+      5.16
+    ]
+  },
+  "persistedAfterReload": true,
+  "manualListeningReview": "Not Run",
+  "media": {
+    "videoDurationSeconds": 15.0,
+    "containerDurationSeconds": 15.04,
+    "frameCount": 450,
+    "resolution": [
+      1280,
+      720
+    ],
+    "frameRate": 30,
+    "fullDecodeExitCode": 0,
+    "bytes": 4977062,
+    "sha256": "75b7ef2c90f7bf6b3fe8d6ce8a6c524229e8f860f52d65258ffeeefa23d83ac6",
+    "sourceFrameMappingVerified": true
+  },
+  "cloudStatusAtStart": "✅AI通过",
+  "cloudStatusAfter": "✅AI通过",
+  "cloudWrites": 0,
+  "cloudStatusReadback": "reports/fwxc-568-production-20261209-144156-optimized/cloud/final-receipt.json",
+  "automation": "PLAN",
+  "report": "docs/defects/FWXC-568-optimized-production-retest-20261209.md",
+  "evidenceDirectory": "reports/fwxc-568-production-20261209-144156-optimized"
+}

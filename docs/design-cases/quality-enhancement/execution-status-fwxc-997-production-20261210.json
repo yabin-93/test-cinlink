@@ -1,0 +1,36 @@
+{
+  "serialNumber": "FWXC-997",
+  "originalResult": "Failed",
+  "verifiedBusiness": true,
+  "environment": "production",
+  "browser": "Google Chrome",
+  "account": "yabinc92",
+  "scope": "non-project",
+  "conversationId": "50dd4a0c-48fc-4b74-9a06-e15a19f71cae",
+  "selectedFile": "备注.txt",
+  "businessSubmissions": 1,
+  "evidence": [
+    "reports/fixed-monitor-20261210-020416/execution/997/form-after-exact.txt",
+    "reports/fixed-monitor-20261210-020416/execution/997/form-after-exact.jpg",
+    "reports/fixed-monitor-20261210-020416/execution/997/original-terminal.txt",
+    "reports/fixed-monitor-20261210-020416/execution/997/original-terminal.jpg"
+  ],
+  "caseId": "QENH-013",
+  "cloudStatus": "❌AI未通过",
+  "cloudWrites": 1,
+  "automation": "PLAN",
+  "report": "docs/defects/fixed-monitor-20261210-020416.md",
+  "expansions": {
+    "E1": {
+      "result": "Passed",
+      "scenario": "native Chrome picker filters TXT",
+      "evidence": "reports/fixed-monitor-20261210-020416/execution/997/chooser-after-txt.jpg"
+    },
+    "E2": {
+      "result": "Failed",
+      "scenario": "CSV through original form file input",
+      "conversationId": "8070f6a1-f1fb-4a9f-99bd-f33e07276d77",
+      "evidence": "reports/fixed-monitor-20261210-020416/execution/997/E2/terminal.txt"
+    }
+  }
+}

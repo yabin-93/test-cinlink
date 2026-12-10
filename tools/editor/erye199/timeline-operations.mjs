@@ -84,8 +84,9 @@ export async function timelineContext(page,config){
    if(e.definition.expectedRows)check(key,'原生轨道组合',view.rows.length===e.definition.expectedRows,view.rows.map(x=>x.name));
    const video=doc.content.tracks.find(t=>t.track_id===e.videoTrackId);e.nativeBgmTrackId=doc.content.tracks.find(t=>t.type==='audio'&&t.role==='background')?.track_id||null;
    const profile=e.profile||definition(key).profile,input=e.uploadedFiles?.find(f=>f.name===e.source.name),resultVideo=e.resultFiles?.find(f=>f.kind==='video');
-   const expectedSource=['E','G'].includes(profile)?resultVideo?.file_id:input?.file_id;
+   const expectedSource=profile==='G'?resultVideo?.file_id:input?.file_id;
    check(key,'编辑对象为本例原片或明确生成结果',!!expectedSource&&video.clips.every(c=>c.file_id===expectedSource),{expectedSource,actual:video.clips.map(c=>c.file_id)});
+   if(profile==='E')check(key,'画质增强编辑页显示原片单轨并保留内嵌原声',view.rows.length===1&&view.rows[0].classes.includes('ed-track-video')&&view.rows[0].classes.includes('has-embedded-audio'),view.rows.map(r=>r.classes));
    const duration=Math.max(...video.clips.map(c=>c.timeline_start_sec+(c.source_out_sec-c.source_in_sec)/(c.playback_rate||1)));
    if(profile==='H')check(key,'高光最终编辑基线为30秒',Math.abs(duration-30)<=1/30,duration);
    if(profile==='C')check(key,'清理最终基线与删除后的源区间对应',duration<59&&video.clips.length>1,{duration,sourceRanges:video.clips.map(c=>[c.source_in_sec,c.source_out_sec])});
@@ -197,7 +198,12 @@ export async function timelineContext(page,config){
    await shot(key,e.failures.length?'failure':'operation-verified');
    if(spec.operation==='split'){await this.playWindow(key,Math.max(0,h-1),h+1);}
    else{await base.seek(key,Math.min(s+1.5,end-.5));await base.playback(key,Math.min(s+1.5,end-.5));}
-   await this.historyStep(key,'撤销',before,'undo-restores-baseline');await this.historyStep(key,'重做',after,'redo-restores-edit');await this.persist(key,after,'refresh-preserves-edit');
+   await this.historyStep(key,'撤销',before,'undo-restores-baseline');await this.historyStep(key,'重做',after,'redo-restores-edit');const reopened=await this.persist(key,after,'refresh-preserves-edit');
+   if(spec.profile==='E'&&spec.operation==='trim-head'&&JSON.stringify(businessTracks(reopened))===JSON.stringify(businessTracks(after))){
+    const previewTime=s+1.5;
+    await this.verifyPreviewMapping(key,reopened,previewTime,'preview-source-mapping-after-reopen');
+    await base.playback(key,previewTime,'after-reopen-'+previewTime);
+   }
    e.status=e.failures.length?'Failed':'Passed';e.stage='Executed';await save();await shot(key,e.failures.length?'failure-after-reopen':'verified');return{key,status:e.status,failures:e.failures};
   },
   async playWindow(key,start,end){
@@ -210,10 +216,10 @@ export async function timelineContext(page,config){
    }
    const actual=await page.evaluate(()=>({time:Number(document.querySelector('input[aria-label="预览播放进度"]')?.value),videos:[...document.querySelectorAll('[aria-label="工程实时预览"] video')].map(v=>({time:v.currentTime,ready:v.readyState,width:v.videoWidth,height:v.videoHeight}))}));check(key,'连续预览跨越切点前后各1秒',actual.time>=end,actual);await write(key,'cross-split-playback',{start,end,actual});await shot(key,'cross-split-playback');await save();return actual;
   },
-  async verifyPreviewMapping(key,doc,time){
+  async verifyPreviewMapping(key,doc,time,tag='preview-source-mapping'){
    const e=state.cases[key],track=doc.content.tracks.find(t=>t.track_id===e.videoTrackId),clip=track.clips.find(c=>time>=c.timeline_start_sec&&time<c.timeline_start_sec+(c.source_out_sec-c.source_in_sec)/(c.playback_rate||1));assert.ok(clip,'核验点必须位于目标视频片段内');const expected=clip.source_in_sec+(time-clip.timeline_start_sec)*(clip.playback_rate||1);
    await base.seek(key,time);let ready=true;try{await page.waitForFunction(t=>{const v=document.querySelector('[aria-label="工程实时预览"] video');return v?.readyState>=2&&!v.seeking&&Math.abs(v.currentTime-t)<=.04},expected,{timeout:15000});}catch{ready=false;}
-   const actual=await page.evaluate(()=>[...document.querySelectorAll('[aria-label="工程实时预览"] video')].map(v=>({time:v.currentTime,ready:v.readyState,seeking:v.seeking,width:v.videoWidth,height:v.videoHeight})));check(key,'预览映射到编辑后的源视频时间',ready,{playhead:time,expectedSourceTime:expected,actual});await write(key,'preview-source-mapping',{playhead:time,expectedSourceTime:expected,actual});await save();return{ready,expected,actual};
+   const actual=await page.evaluate(()=>[...document.querySelectorAll('[aria-label="工程实时预览"] video')].map(v=>({time:v.currentTime,ready:v.readyState,seeking:v.seeking,width:v.videoWidth,height:v.videoHeight})));check(key,'预览映射到编辑后的源视频时间',ready,{playhead:time,expectedSourceTime:expected,actual});await write(key,tag,{playhead:time,expectedSourceTime:expected,actual});await save();return{ready,expected,actual};
   },
   async supplement(key){
    const e=state.cases[key];assert.ok(e?.stage==='Executed'&&e.operation==='split'&&e.target,'仅补核验已经实际分割的结果');assert.ok(!e.supplementedAt,'本例补充核验已完成');

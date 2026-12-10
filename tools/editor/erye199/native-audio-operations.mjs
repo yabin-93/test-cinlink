@@ -5,7 +5,7 @@ import {businessTracks}from'./timeline-operations.mjs';
 const combinations=['T1','T2','X1','X2'];
 export const nativeAudioPlan=Object.freeze([
  ...['091','092','093','094'].flatMap(caseId=>combinations.flatMap(combination=>(caseId==='093'?['trim-head','trim-tail']:[caseId==='091'?'split':caseId==='092'?'move':'cross-bgm']).map(operation=>({key:`${caseId}-${combination}-${operation}`,caseId,profile:combination==='X1'?'T1':combination==='X2'?'T2':combination,combination,addD:combination.startsWith('X'),operation,role:'background'})))),
- ...['S0','S1','T1','T2','X1','X2','E','C','H'].map(combination=>({key:`095-${combination}-split`,caseId:'095',profile:combination==='X1'?'T1':combination==='X2'?'T2':combination,combination,addD:combination.startsWith('X'),operation:'split',role:'source'})),
+ ...['S0','S1','T1','T2','X1','X2','C','H'].map(combination=>({key:`095-${combination}-split`,caseId:'095',profile:combination==='X1'?'T1':combination==='X2'?'T2':combination,combination,addD:combination.startsWith('X'),operation:'split',role:'source'})),
 ]);
 const near=(a,b)=>Math.abs(a-b)<=1/30+.001;
 const clean=c=>{const v=structuredClone(c);delete v.clip_id;delete v.instance_id;delete v.speech_source;return v;};

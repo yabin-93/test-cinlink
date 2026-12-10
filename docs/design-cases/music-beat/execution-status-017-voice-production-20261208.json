@@ -1,0 +1,37 @@
+{
+  "environment": "https://app.cinlink.ai/",
+  "account": "yabinc18",
+  "browser": "Ego Lite",
+  "project": "FWXC-370 生产复测 20261204",
+  "evidenceDirectory": "reports/mbeat-017-voice-production-20261208",
+  "cases": {
+    "MBEAT-017": {
+      "name": "踩点混剪默认保留原视频人声",
+      "status": "Passed",
+      "automation": "PLAN",
+      "script": null,
+      "submissions": 1,
+      "clarification": null,
+      "detail": "首次生成保留首段视频原声。源片、首次导出、编辑器静音配乐后的原声采样均由本机离线识别为「你好机器人」。原声与背景音乐可分别控制，验证后恢复背景音乐。该句段内配乐估算平均电平比人声高约 8 dB。",
+      "evidence": [
+        "017-form.png",
+        "017-states.ndjson",
+        "017-terminal.png",
+        "017-result.mp4",
+        "017-video-check.txt",
+        "017-export-first-8s.wav",
+        "017-local-speech-recognition.txt",
+        "017-audio-check.txt",
+        "017-audio-analysis.json",
+        "017-editor-audio-controls.json",
+        "017-editor-bgm-muted.png",
+        "017-editor-isolated.wav",
+        "017-editor-restored.png"
+      ],
+      "conversations": {
+        "会话": "https://app.cinlink.ai/c/cef4c91a-f414-435d-8580-62d35f0e9050"
+      },
+      "checkedAt": "2026-12-08T17:10:16+08:00"
+    }
+  }
+}

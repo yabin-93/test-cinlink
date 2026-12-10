@@ -1,0 +1,155 @@
+{
+  "environment": "https://app.cinlink.ai/",
+  "account": "yabinc18",
+  "browser": "Ego Lite",
+  "evidenceDirectory": "reports/mbeat-012-017-production-20261208",
+  "sourceExecutionStatus": "execution-status-012-017-production-20261208.json",
+  "cases": {
+    "MBEAT-012": {
+      "name": "两段视频和两张图片自动踩点",
+      "status": "Passed",
+      "automation": "PLAN",
+      "script": null,
+      "submissions": 1,
+      "detail": "MP4 画面 30.000 秒、24 fps、720 帧，按 A→B→C→D 各出现一次。两段静帧分别停留 3.750 秒、7.958 秒。三个硬切在 8.000、11.750、22.042 秒，距对应重拍约 9、6、35 ms。六处波形与目标 M4 高度匹配，无明显原视频声音混入。",
+      "evidence": [
+        "012-form.png",
+        "012-terminal.png",
+        "012-editor.png",
+        "012-timeline.json",
+        "012-result.mp4",
+        "012-measure.txt",
+        "012-contact.png"
+      ],
+      "products": [
+        {
+          "round": "012",
+          "score": [
+            3.8,
+            2.9,
+            2.1
+          ],
+          "detail": "四份素材顺序准确，三处自动换镜贴合重拍。从取物、工厂到冲突和离场的关系清楚，结尾定格近 8 秒，最后一段画面变化少。"
+        }
+      ],
+      "conversations": {
+        "会话": "https://app.cinlink.ai/c/e9093e00-3a99-4ca2-8dde-688fb689fb79"
+      },
+      "checkedAt": "2026-12-08T16:15:52+08:00"
+    },
+    "MBEAT-013": {
+      "name": "视频与静帧按固定切点轮换",
+      "status": "Passed",
+      "automation": "PLAN",
+      "script": null,
+      "submissions": 1,
+      "detail": "表单按 D→C→B→A 加入素材。预览与实际 30 秒画面均按 A→B→C→D 排列，逐帧硬切时刻为 8.458、15.958、25.333 秒，距指令时码约 4.3、1.3、2.3 ms。B、D 分别稳定显示 7.500、4.667 秒，M4 背景音乐连续。",
+      "evidence": [
+        "013-form.png",
+        "013-terminal.png",
+        "013-editor.png",
+        "013-timeline.json",
+        "013-result.mp4",
+        "013-measure.txt",
+        "013-contact.png"
+      ],
+      "products": [
+        {
+          "round": "013",
+          "score": [
+            3.9,
+            2.9,
+            2.1
+          ],
+          "detail": "指定顺序和三个固定时码完成准确。工厂静帧连续 7.500 秒，前后动作段反差较大，中段推进偏慢。"
+        }
+      ],
+      "conversations": {
+        "会话": "https://app.cinlink.ai/c/dfd0a9f0-84ee-410a-bfc8-8c9255b21391"
+      },
+      "checkedAt": "2026-12-08T16:18:10+08:00"
+    },
+    "MBEAT-014": {
+      "name": "重复选择音乐与多选反馈",
+      "status": "Passed",
+      "automation": "PLAN",
+      "script": null,
+      "submissions": 0,
+      "detail": "音乐槽为单选。已实际选择 EDM Detection Mode，然后重新选择 Funkorama，音乐槽仅保留 Funkorama，原两份视觉素材保持。",
+      "evidence": [
+        "014-before.png",
+        "014-form.png",
+        "014-selection.json"
+      ],
+      "products": [],
+      "checkedAt": "2026-12-08T16:11:12+08:00"
+    },
+    "MBEAT-015": {
+      "name": "移除图片后按最终素材混剪",
+      "status": "Passed",
+      "automation": "PLAN",
+      "script": null,
+      "submissions": 1,
+      "detail": "表单从四份素材中移除 B-工厂.png 后提交。时间线只有两段视频和一段图片，MP4 的 720 帧只匹配 A→C→D，各出现一次，B 未出现。D 停留 4.208 秒，两处硬切在 13.625、25.792 秒，分别距对应 M4 重拍约 6、27 ms。",
+      "evidence": [
+        "016-before.png",
+        "016-form.png",
+        "016-terminal.png",
+        "016-editor.png",
+        "016-timeline.json",
+        "016-result.mp4",
+        "016-measure.txt",
+        "016-contact.png"
+      ],
+      "products": [
+        {
+          "round": "016",
+          "score": [
+            3.8,
+            2.9,
+            2.3
+          ],
+          "detail": "移除素材后正确保留三份画面，取物、对峙、离场衔接清楚。两个新剪辑切点都贴合重拍，第一段源视频持续 13.625 秒才切换到下一份素材。"
+        }
+      ],
+      "conversations": {
+        "会话": "https://app.cinlink.ai/c/66c20378-e913-4573-9256-506b771f2167"
+      },
+      "checkedAt": "2026-12-08T16:24:50+08:00",
+      "legacy_id": "MBEAT-016"
+    },
+    "MBEAT-016": {
+      "name": "提交前换歌后按最终音乐生成",
+      "status": "Passed",
+      "automation": "PLAN",
+      "script": null,
+      "submissions": 1,
+      "detail": "提交前将 M4 改为 M1，视频编辑器只有一段 BGM。MP4 全长 720 帧，按 A→B→C 播放，工厂静帧停留 4.792 秒。两处换镜在 11.917、16.708 秒，距 Funkorama 重拍约 4、34 ms。六处采样与指定 M1 源段的相关系数为 0.993～0.999，未检出明显的旧音轨 EDM 混入。",
+      "evidence": [
+        "017-form.png",
+        "017-terminal.png",
+        "017-editor.png",
+        "017-timeline.json",
+        "017-result.mp4",
+        "017-measure.txt",
+        "017-contact.png"
+      ],
+      "products": [
+        {
+          "round": "017",
+          "score": [
+            3.8,
+            2.9,
+            2.0
+          ],
+          "detail": "最终选曲正确，两处换镜贴合新歌。取物视频、工厂静帧和冲突视频顺序明确，工厂空镜持续近 5 秒，片尾停在对峙进行中，收束较弱。"
+        }
+      ],
+      "conversations": {
+        "会话": "https://app.cinlink.ai/c/0e9308f5-c08a-434b-be1e-a172d7f5580f"
+      },
+      "checkedAt": "2026-12-08T16:35:06+08:00",
+      "legacy_id": "MBEAT-017"
+    }
+  }
+}

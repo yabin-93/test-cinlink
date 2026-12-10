@@ -1,4 +1,6 @@
-# ERYE-196 已执行脚本与自动化入口
+# ERYE-196 自动化登记与历史脚本
+
+当前 ERYE196-001～034 的固定自动化均为 PLAN。Playwright 当前配置排除了旧版 010～015 脚本。下方是旧批次的脚本与执行记录。[当前用例](cases.md) · [当前执行状态](execution-status.md)
 
 本轮执行中（2026-11-11）：[134条逐例最新执行进度](execution-status-20261111.md)，[结构化结果](execution-status-20261111.json)。下方原执行结论保留为历史，不代表本轮已重跑。
 
@@ -33,7 +35,7 @@ B02缺陷已于2026-11-06同步为[FWXC-350](../../../defects/CINLINK-ERYE196-VI
 
 历史005～009的[准备、提交与最终证据模块清单](../../../../tools/editor/history-20261105/README.md)，[原执行报告及真实截图](results-005-009-ui-20261105.md)。这些模块不提供一键重跑，原用例仍按实际自动化成熟度登记，不能因归档把001～009全部标AUTO。
 
-当前命令：`npm run test:editor:196`，默认有头、单worker、零重试；准备素材与单例命令见[脚本说明](../../../../tools/editor/README.md)。不修改云端产品代码，不向云效自动新建缺陷。
+旧批次使用 `npm run test:editor:196`，默认有头、单 worker、零重试。原夹具与命令见[历史脚本说明](../../../../tools/editor/README.md)。
 
 正式环境013于2026-11-06执行Failed，缺少commands，独立环境结果及截图见[正式报告](results-013-prod-20261106.md)；上传、基线和登录参数见[正式运行说明](../../../../tools/editor/README.md#正式环境仅执行013)。
 

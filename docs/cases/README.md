@@ -2,12 +2,14 @@
 
 本页仅提供用例分类、正文、脚本和运行命令的导航。详细步骤在分类正文维护；执行结果、缺陷状态及证据在各自报告和进度文档维护。
 
+[当前云效测试计划「重构-2:112-1」](https://devops.aliyun.com/testhub/plan/6ff4a9994fb67dedd3477f4f2c/case#selectedTreeIdentifier=50c26fb25a2b23bc5111d995ab)
+
 ## 正式需求用例
 
 | 需求 | 用例正文 | 配套资料 |
 |---|---|---|
 | ERYE-160 计费逻辑 | [计费用例](requirements/ERYE-160/cases.md) | [正式需求登记表](registry.yaml) |
-| ERYE-196 编辑器能力接入 | [详细用例](requirements/ERYE-196/cases.md) | [需求分析](requirements/ERYE-196/analysis.md) · [前置与数据](requirements/ERYE-196/test-data.md) |
+| ERYE-196 编辑器能力接入 | [当前用例](requirements/ERYE-196/cases.md) | [需求说明](requirements/ERYE-196/requirement-brief.md) · [测试功能点](requirements/ERYE-196/functional-test-points.md) · [需求溯源](requirements/ERYE-196/analysis.md) · [前置与数据](requirements/ERYE-196/test-data.md) |
 | ERYE-199 编辑器能力 | [编辑器用例](requirements/ERYE-199/cases.md) | [正式需求登记表](registry.yaml) |
 | ERYE-206 会话与视频工程协作 | [详细用例](requirements/ERYE-206/cases.md) | [需求分析](requirements/ERYE-206/analysis.md) · [前置与数据](requirements/ERYE-206/test-data.md) |
 | ERYE-210 编辑器默认页签 | [详细用例](requirements/ERYE-210/cases.md) | [需求分析](requirements/ERYE-210/analysis.md) · [前置与数据](requirements/ERYE-210/test-data.md) |
@@ -29,6 +31,12 @@
 | 剪辑、配音与字幕同步 | [SYNC用例](../design-cases/multi-workflow/editing-dubbing-sync-cases.md) | 按正文及登记表查映射 |
 | AI生图 | [IG用例](../design-cases/multi-workflow/ai-image-p0-cases.md) | [卡片脚本](../../tests/staging/g3-g7-cards.spec.ts) |
 | 本地素材查找 | [LF用例及素材](../design-cases/multi-workflow/local-footage-p0-cases.md) | [素材查找脚本](../../tests/local-footage/local-footage.spec.ts) · [运行说明](../../tools/local-footage/README.md) |
+| 音乐踩点 MBEAT-001～017 | [用例正文](../design-cases/music-beat/cases.md) | — |
+| 风格复刻 STYLE-001～021 | [用例正文](../design-cases/style-replication/cases.md) | — |
+| 音频处理 APROC-001～020 | [用例正文](../design-cases/audio-processing/cases.md) | — |
+| 智能找片 SFIND-001～027 | [用例正文](../design-cases/smart-find/cases.md) | — |
+| 智能粗剪 RCUT-001～034 | [用例正文](../design-cases/smart-rough-cut/cases.md) | — |
+| 画质增强 QENH-001～018 | [用例正文](../design-cases/quality-enhancement/cases.md) | — |
 | 跨工作流链路与上下文 | [工作流矩阵](../design-cases/14-workflow-material-paths.md) | [链路脚本](../../tests/staging/g3-g7-chains.spec.ts) |
 
 ## 设计稿与界面专项
@@ -79,4 +87,5 @@
 
 - [ICP电商工作流](../design-cases/icp-workflows/cases.md)
 - [功能卡片与多轨组合、现有功能补充](requirements/ERYE-199/cases.md)
+- [ERYE199-121 v2：拖动移动与按钮撤销/重做定义修订](requirements/ERYE-199/revision-121-drag-undo-20261130.md)
 - [编辑器默认TAB调整](requirements/ERYE-210/cases.md)

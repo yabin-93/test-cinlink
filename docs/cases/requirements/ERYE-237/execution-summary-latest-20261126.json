@@ -1,0 +1,4554 @@
+{
+  "date": "2026-11-26",
+  "last_audited_date": "2026-11-27",
+  "scope": "ERYE237 现行 001～122 编号，依据主用例版本和最新适用执行证据核对。整例与单项复测分别判定。",
+  "registered_ids": 122,
+  "independent_cases": 109,
+  "merged_references": 13,
+  "primary_counts": {
+    "Passed": 84,
+    "Failed": 25,
+    "Blocked": 0,
+    "Not Run": 0
+  },
+  "failed_product_evidence_cases": 23,
+  "failed_needs_evidence_cases": [
+    "ERYE237-003",
+    "ERYE237-087"
+  ],
+  "auxiliary_registered_not_run": {
+    "count": 118,
+    "unique_ids": 72,
+    "branches": {
+      "Agent": 47,
+      "Technical": 70,
+      "UI": 1
+    },
+    "note": "登记未单独完成的附加分支，不是新增独立用例；部分操作可能已由主流程覆盖，不表示从未有过任何操作。"
+  },
+  "sources": [
+    {
+      "path": "reports/erye237-current-ego-prod-20261125/execution-state.json",
+      "sha256": "202d1df1801aa01709fd38b01fdc1b0759700b98feeef87b4ad97f931d2813dc"
+    },
+    {
+      "path": "reports/erye237-five-optimized-prod-20261126/execution-state.json",
+      "sha256": "18e543a1e6a4d206427cfe179e709df1c1b8851dcd42d38636732a8dd619cea3"
+    },
+    {
+      "path": "reports/erye237-seven-current-prod-20261126/execution-state.json",
+      "sha256": "5b8e4b872a96c1e8a9526da055b6ba386a4ecf84b326586a106c4bb9e04dabb7"
+    },
+    {
+      "path": "reports/yunxiao/erye237-remaining22-prod-20261126/case-associations.json",
+      "sha256": "502c9beb00edee68fd3ae3f1639bc7f7c8b777270c92beb02e2e582931c452b1"
+    },
+    {
+      "path": "reports/erye237-remaining-failure-review-20261126/review.json",
+      "sha256": "8e1d93e16af27c2216949b2c91eca47ac72e5846c69f77d546aeab7ab1668ed8"
+    },
+    {
+      "path": "reports/erye237-four-current-prod-20261126/execution-state.json",
+      "sha256": "f76498e1bcfb97e6877caa241e3dd25d34b515db60f5c060b3b037a018fdfda0"
+    },
+    {
+      "path": "reports/yunxiao/erye237-099107-shared-prod-20261126/final-result.json",
+      "sha256": "e52cbcb638061c8f567d4162dc8dc9574bbbedab040ec9bd2319457ce0bd9e54"
+    },
+    {
+      "path": "reports/erye237-075-alignment-review-20261126/review-result.json",
+      "sha256": "1381e5c3bd4d625606a4238da642e52620d0c062419945093524923bcffbe80a"
+    },
+    {
+      "path": "reports/erye237-027-draft-redo-prod-20261126/result.json",
+      "sha256": "f02f6b02521a9b1a0ad0cb3758df7c5918c39741242a252f48b2000997df2ec1"
+    },
+    {
+      "path": "reports/erye237-four-reopen-production-20261126/verified-case-results.json",
+      "sha256": "61532774471b4e4601918f7504dbd6c3b997422a9bfd210c4aec2b8f2ca7f5e8"
+    }
+  ],
+  "cases": [
+    {
+      "id": "ERYE237-001",
+      "title": "[UI] 打开已创建的图片工程",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "上传图已完成UI处理并返回产物；新提示词图已实际生成并建独立工程。经工程入口分别打开登记基线，名称/尺寸/画布RGBA及历史正确，纯打开未新增处理或完成版。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "001-independent-oracles.json",
+        "001-projects.json",
+        "001-portrait.png",
+        "001-generated.png",
+        "generated-png-audit.json"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-002",
+      "title": "[Agent] 指定第二张图片而非最近图片",
+      "branch": "Agent",
+      "status": "Passed",
+      "actual": "在同会话三张初次附件按I1无耳饰耳机人像/I2群鸟/I3耳钉TEST人像登记，三组对应工程均真实处理返回PNG后，停留I3原始版，发送唯一原文请求。run_v2_63cb6f95177c4434a5f9283cc4ba83b7实际editor_open打开I2群鸟原始e6bf34da版本，画布1000×666及完整RGBA与独立金标一致，不是最新I3或生成图；三工程完整content前后相同，无处理/导出/新增历史。I2标题保留聚合工程名，按实际源文件及画布而非标题猜测目标。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "002-frozen-I1-I2-I3",
+        "002-before-I3",
+        "002-open-second-image-run-current",
+        "002-terminal-I2",
+        "002-verdict-audit"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-003",
+      "title": "[Agent] 无打开文档时明确资源打开",
+      "branch": "Agent",
+      "status": "Failed",
+      "actual": "同会话目标H已有真实处理完成PNG及原图/透明版两条历史；主页面p1持续展开空白工程，另一页面p6停留H原图。唯一正式请求run_v2_84093050cd504e50b4d95d32a5887ab1读取视图成功，但editor_open失败EDITOR_TARGET_REQUIRED，提示保持当前页面打开并关闭同会话重复页面。p1仍为空白；p6原图RGBA及工程两条历史保持，未产生修改或文件。此结论限同会话双页面场景，未将此前跨会话CONVERSATION_MISMATCH准备错误计为失败。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "003-valid-empty-before",
+        "003-same-conversation-project-before",
+        "003-same-conversation-open-run-current",
+        "003-terminal-empty",
+        "003-other-window-before",
+        "003-other-window-after",
+        "003-project-after"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": [],
+      "product_evidence_class": "NeedsEvidence"
+    },
+    {
+      "id": "ERYE237-004",
+      "title": "[UI] 查看已保存历史版本",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "已建立同工程三版后，实际依次打开V1灰底、V2蓝底、V3绿底并停留V3；每版画布匹配各自独立PNG，旧版完整可读，查看未新增版本。与005收尾版本检查共享同组真实操作证据。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "004-005-version-states.json",
+        "004-005-final-history.json",
+        "004-005-V1-original.png",
+        "004-005-V2-blue.png",
+        "004-005-V3-green.png"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-005",
+      "title": "[Agent] 同一图片连续编辑追加版本",
+      "branch": "Agent",
+      "status": "Passed",
+      "actual": "灰底原版→蓝底→以蓝底继续绿底，两次原任务done/applied；两份实际1024²PNG人物/红衣/双耳机保留；同工程3版及原源保存，V1/V2/V3实际画布与独立文件RGBA一致。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "005-blue-terminal-job.json",
+        "005-green-image-job.json",
+        "005-blue-result.png",
+        "005-green-result.png",
+        "004-005-version-states.json",
+        "004-005-final-history.json"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-006",
+      "title": "[Agent] 从历史版本派生分支",
+      "branch": "Agent",
+      "status": "Failed",
+      "actual": "原V1灰底实际选中后仅发一次48px白字分支指令；任务报Editor did not confirm the action，48px分支测试已写入V1草稿，但未完成合成/未新增完成版；原蓝/绿历史保持。未点击重试；底层确认回执未单独取得。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "006-observation.json",
+        "006-terminal-messages.json",
+        "006-after-project.json",
+        "006-after-history.json",
+        "006-failure-final.png"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": [
+        {
+          "group": "D02",
+          "scope": "加字草稿可见但编辑未确认，未保存或交付带字完成版",
+          "action": "associate",
+          "serial_number": "FWXC-738",
+          "workitem_id": "27a9d7751cb677a17b199ef0c0",
+          "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=27a9d7751cb677a17b199ef0c0",
+          "status": "待确认",
+          "verified": true,
+          "comment_id": "24567090",
+          "original_input_comment_id": null,
+          "images": 2,
+          "attachments": 3
+        }
+      ],
+      "product_evidence_class": "ProductDeviation"
+    },
+    {
+      "id": "ERYE237-008",
+      "title": "[UI] 收起展开保留绘制草稿",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "红线/文字/矩形两次收起展开均可分别选择，六次选择边界准确且各不同；原T1追加已恢复后再次重开仍可编辑，3对象ID及原位置保持，待发画笔引用仅1份。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "008-before-project.json",
+        "008-after-project.json",
+        "008-selection-matrix.json",
+        "008-three-objects.png",
+        "008-cycle2-T1.png"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-009",
+      "title": "[UI] 切换缩放档位",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "25/50/100/150/200%和适应窗口六档均实际核验；显示尺寸准确，源RGBA及两项历史保持；未新增生成。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "009-rows.json",
+        "portrait-baseline-state.json"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-010",
+      "title": "[UI] 缩放和平移后批注定位",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "登记Q=(.50,.55)，25%/200%/适应窗口及返回100%均定位同一正文/锚点/引用；确认tool-view可平移后在无遮挡画布实际左100上50拖动，Q随图移动源坐标不变；图外灰区未新增批注，源像素/历史保持。先前拖到浮层无画布作用的操作不计平移证据。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "010-25%-state.json",
+        "010-200%-state.json",
+        "010-fit-state.json",
+        "010-real-pan.json",
+        "010-after-pan-locate.png",
+        "010-grey-no-new.png",
+        "010-return100.png",
+        "010-final-check.json"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-011",
+      "title": "[Agent] Agent选择工具及标记默认值",
+      "branch": "Agent",
+      "status": "Passed",
+      "actual": "两次无引用纯设置请求各一次且done，实际默认12→8红→16红同步。8px旧笔撤销至空、退出后保持无引用；16设置后重做旧笔RGBA与原8笔一致，新增笔实际16px。稳定文档两笔size_px为8/16均红，像素宽度亦区分；源及3完成历史保持，未生成图片。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "011-default8-observed-messages.json",
+        "011-default16-observed-messages.json",
+        "011-empty-no-reference.png",
+        "011-restored-old8-state.json",
+        "011-new16-next-to-old8.png",
+        "011-width-pixel-audit.json",
+        "011-stable-final-project.json",
+        "011-clean-source-state.json"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-012",
+      "title": "[UI] 返回编辑时保护未发草稿并切图",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "编辑中返回先继续，原对象/来源/唯一引用保留；再明确放弃后实际切I2并回I1，已放弃草稿不恢复，原源和完成历史保持。与083/084共享实际确认分支取证。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "012-083-continued.png",
+        "084-discard-dialog.png",
+        "012-switched-I2.png",
+        "012-084-final.json"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-013",
+      "title": "[UI] 列表与编辑状态切图",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "列表实际从I2商品图绘制态切I1人像，未弹退出确认，但I2草稿持久化保留；切回I2自动恢复同一笔像素且可再次选中，未静默丢失或串到I1。最后仅明确放弃自有测试笔迹，完成历史保持。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "013-I2-unsent-draft-state.json",
+        "013-switch-attempt.png",
+        "013-after-switch-I2-project.json",
+        "013-I2-reopened-project.json",
+        "013-isolation.json",
+        "013-I2-restored-selectable.png"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-014",
+      "title": "[UI] 进入画笔形成待发引用",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "进入画笔显示完整子工具栏及唯一画笔引用，未落笔时源图和两项完成历史保持，无新图片任务。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "014-entered.png",
+        "014-history.json"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": [],
+      "fixedDefectProductionRetests": {
+        "FWXC-379": {
+          "result": "Passed",
+          "environment": "production",
+          "cloudStatus": "✅AI通过",
+          "report": "docs/defects/FWXC-379-production-retest-20261127.md",
+          "evidence": "reports/fixed-regression-production-20261126-192709/resume-20261127-094356/FWXC-379/result.json",
+          "cloudStatusReadback": "reports/fixed-regression-production-20261126-192709/resume-20261127-094356/FWXC-379/status-update/result.json",
+          "completedAtBeijing": "2026-11-27T13:15:35.057915+08:00",
+          "fixedScriptStatus": "PLAN"
+        }
+      }
+    },
+    {
+      "id": "ERYE237-015",
+      "title": "[UI] 空画笔草稿禁止发送",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "A初始空画笔点击发送明确要求先添加修改；B绘制后撤销至空发送禁用、未派发点击。两组均无新图片任务/版本，两历史保持。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "015-A-after-click.png",
+        "015-B-empty.png",
+        "015-B-project.json",
+        "015-B-dispatch-outcome.json",
+        "015-history-after.json"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-016",
+      "title": "[UI] 一条连续笔迹的撤销重做",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "8px红色连续折线一次手势绘制；一次撤销恢复原基线RGBA，一次重做完整恢复笔迹RGBA，未逐点撤销。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "016-states.json",
+        "016-drawn.png",
+        "016-undo.png",
+        "016-redo.png"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-017",
+      "title": "[UI] 选择移动缩放删除绘制对象",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "实际选择手柄移动并缩放T1新品，只有T1几何变化；删除H1后单次撤销完整恢复，S1保持。点击底图ACME固有文字无编辑对象/文字输入；清理本例后原图RGBA和2完成历史保持。S1实际18px，本条无固定笔宽门禁。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "017-assertions.json",
+        "017-before-project.json",
+        "017-after-move-resize-project.json",
+        "017-after-delete-project.json",
+        "017-final-project.json",
+        "017-intrinsic-text-attempt.png",
+        "017-clean-source-state.json"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-018",
+      "title": "[UI] 混排文字保存后继续编辑",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "白色默认字号新品 Hello 2026创建后收起重开，选中原对象追加已恢复；再次重开可编辑同一对象，全文/位置/默认显示字号/颜色保持，无生成。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "018-created-project.json",
+        "018-after-project.json",
+        "018-created.png",
+        "018-edited.png",
+        "018-reopened-editable.png"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": [],
+      "fixedDefectProductionRetests": {
+        "FWXC-379": {
+          "result": "Passed",
+          "environment": "production",
+          "cloudStatus": "✅AI通过",
+          "report": "docs/defects/FWXC-379-production-retest-20261127.md",
+          "evidence": "reports/fixed-regression-production-20261126-192709/resume-20261127-094356/FWXC-379/result.json",
+          "cloudStatusReadback": "reports/fixed-regression-production-20261126-192709/resume-20261127-094356/FWXC-379/status-update/result.json",
+          "completedAtBeijing": "2026-11-27T13:15:35.057915+08:00",
+          "fixedScriptStatus": "PLAN"
+        }
+      }
+    },
+    {
+      "id": "ERYE237-019",
+      "title": "[Technical] UI默认文字样式与Agent字号参数边界",
+      "branch": "Technical",
+      "status": "Passed",
+      "actual": "UI干净单一默认文字实测18源像素，收起重开同对象及字号保留；无UI自定义字号门禁。无引用Agent8/512分别完成，真实新建探针文字回读8/512；7/513/abc逐项明确拒绝，三次探针均保持512。所有探针撤销，最终源RGBA及完成历史保持，无绘制合成或AI生成任务。初次退出确认拦截8发送的调试attempt经messages证明未受理，清理后独立clean key仅一次正式受理，旧记录保留。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "019-ui-clean-project.json",
+        "019-ui-clean-reopened.png",
+        "019-font-8-unsent-harness.json",
+        "019-font-8-clean-font-observed.json",
+        "019-font-512-font-observed.json",
+        "019-font-7-run-current.json",
+        "019-font-513-run-current.json",
+        "019-font-abc-run-current.json",
+        "019-final-clean.png",
+        "019-final-project.json"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-020",
+      "title": "[UI] 六类形状创建及所选对象改色",
+      "branch": "UI",
+      "status": "Failed",
+      "actual": "六类形状均可选中。颜色面板变更只改工具默认色，实际对象仍红，未见应用于所选形状的入口。",
+      "executed_date": "2026-11-26",
+      "report": "docs/cases/requirements/ERYE-237/results-four-closed-defects-production-20261126.md",
+      "evidence": [
+        "reports/erye237-four-reopen-production-20261126/020-six-reopened.png",
+        "reports/erye237-four-reopen-production-20261126/020-style-2.png",
+        "reports/erye237-four-reopen-production-20261126/020-result.json"
+      ],
+      "scope_note": "2026-11-26 按当前规则重新验证并回读原云效缺陷。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": [
+        {
+          "group": "D03",
+          "scope": "选中已有形状后改色只改变默认颜色，未应用所选对象",
+          "action": "associate",
+          "serial_number": "FWXC-508",
+          "workitem_id": "50ee9fa4d3b0829925f48efd27",
+          "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=50ee9fa4d3b0829925f48efd27",
+          "status": "已关闭",
+          "verified": true,
+          "comment_id": "24567097",
+          "original_input_comment_id": null,
+          "images": 2,
+          "attachments": 3
+        }
+      ],
+      "product_evidence_class": "ProductDeviation",
+      "preceding_execution_for_current_rules_review": {
+        "title": "[UI] 六类形状可创建并继续编辑",
+        "status": "Failed",
+        "actual": "六类形状均创建、收起重开及逐一选中；合法红/绿样式修改仅改变工具默认色，六对象仍蓝且画布不变，当前UI未见应用到所选入口。每行撤销作用于上一绘制，已重做恢复后测下一行；稳定回读6对象与原矩阵逐字一致，未把重做保存前5对象快照当最终态。自有草稿已清理。",
+        "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+        "executed_date": "2026-11-25",
+        "evidence": [
+          "020-style-fixture.json",
+          "020-style-rows.json",
+          "020-object-audit.json",
+          "020-six-reopened-rect-selected.png",
+          "020-直线-style.png",
+          "020-圆形-style.png",
+          "020-final-stable-project.json"
+        ]
+      },
+      "current_revision": "2026-11-26-current-rules-four-closed-defects-v1",
+      "latest_cloud_reopen": {
+        "number": "FWXC-508",
+        "cloudStatus": "再次打开",
+        "reopened": true,
+        "commentId": "24588027"
+      }
+    },
+    {
+      "id": "ERYE237-021",
+      "title": "[Technical] 色板RGB合法与非法参数",
+      "branch": "Technical",
+      "status": "Passed",
+      "actual": "实际H原图上白色18px“新品”T1、红8px S1和蓝矩形H1独立基线。默认RGB(0,128,255)新笔迹正确且旧T1不变；补充真实T1对象标识后，Agent只改T1为#FF0000，其他对象精确保持。R/G/B各-1、256、空值、abc共12次独立请求均明确拒绝，完整工程content不变且无工具/生成计划。Agent颜色操作一次UI撤销完整恢复白色及原对象；选中T1后现有色板能直接准确应用#0080FF、RGB回读正确，其他对象保持，无需臆造更多设置入口。保存中间态延迟已用同次画布哈希及稳定回读排除。仅清理本例4个对象，保留两完成历史。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "021-frozen-objects",
+        "021-default-new-stroke-project",
+        "021-T1-logical-name-initial-observation",
+        "021-T1-red-exact-object-run-current",
+        "021-verdict-audit",
+        "021-final-RGB-readback",
+        "021-final-stable-blue-project",
+        "021-own-fixtures-cleaned"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-022",
+      "title": "[UI] 吸管采样实际图片与绘制内容色",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "100%下Q0真实点击映射源像素(355,662)，独立PNG为RGB209/199/194，吸管回读及新8px笔实色一致，撤销恢复源RGBA。Q1在红色content描边内部取到255/0/0，另一处新8px验证笔实色同为红，源/完成历史保持，未生成。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "022-Q0-actual-sample.json",
+        "022-rgb-assertions.json",
+        "022-Q0-sampled.png",
+        "022-Q0-verification-canvas.png",
+        "022-Q1-red-content.png",
+        "022-Q1-sampled.png",
+        "022-Q1-verification-canvas.png"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-023",
+      "title": "[Technical] 画笔与主擦除直径、预览及蒙版边界",
+      "branch": "Technical",
+      "status": "Failed",
+      "actual": "初始 8，请求 257。滑杆读值 256，公开范围 1～256，提示值 257px。按源坐标读取的实际 SVG 预览直径为 257。验证线已清除，原图和保存版本保持，未产生图片任务。",
+      "executed_date": "2026-11-26",
+      "report": "docs/cases/requirements/ERYE-237/results-fwxc-795-production-retest-20261126.md",
+      "evidence": [
+        "reports/fwxc-795-retest-20261126/original-verification.json",
+        "reports/fwxc-795-retest-20261126/spread1-verification.json",
+        "reports/fwxc-795-retest-20261126/spread2-verification.json"
+      ],
+      "scope_note": "本轮只复测生成前的真实主擦除预览。各技术分支继续独立追溯。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": [
+        {
+          "serial_number": "FWXC-795",
+          "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=cd58ff407bc1fad8a279d3de53"
+        }
+      ],
+      "product_evidence_class": "ProductDeviation"
+    },
+    {
+      "id": "ERYE237-024",
+      "title": "[UI] 画笔橡皮局部擦除笔迹",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "画笔内橡皮同一纵向手势穿过红色S1中段和底图ACME三角线条，S1局部擦开，底图线条区域像素哈希与原源一致；单次撤销恢复整条S1原RGBA，未使用AI擦除。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "024-before-project.json",
+        "024-after-project.json",
+        "024-pixel-comparison.json",
+        "024-S1-before.png",
+        "024-erased.png",
+        "024-undo-restored.png"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-025",
+      "title": "[UI] 画笔橡皮移除整个文字或形状",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "画笔内橡皮分别擦过T1字形和H1描边，每次对应对象整体移除；两次分别撤销按原像素恢复H1及T1。两对象移除后画布RGBA等于独立原源，底图固有ACME文字未被擦除。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "025-eraser-check.json",
+        "025-both-before.png",
+        "025-T1-erased.png",
+        "025-H1-erased.png",
+        "025-H1-undo.png",
+        "025-T1-undo.png"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-026",
+      "title": "[Agent] 手动与Agent共用撤销历史",
+      "branch": "Agent",
+      "status": "Failed",
+      "actual": "首条指令找不到文字图层，按原单补充合法坐标 (0.45,0.75) 后编辑参数校验再次失败。T1 保持 (0.10,0.10)，同一文字对象、红线和保存版本均保留，无生成。共享撤销和重做的依赖步骤未执行。",
+      "executed_date": "2026-11-26",
+      "report": "docs/cases/requirements/ERYE-237/results-fwxc-797-production-retest-20261126.md",
+      "evidence": [
+        "reports/fwxc-797-retest-20261126/original-before-edit.png",
+        "reports/fwxc-797-retest-20261126/original-terminal-loaded.png",
+        "reports/fwxc-797-retest-20261126/coordinate-terminal-loaded.png",
+        "reports/fwxc-797-retest-20261126/coordinate-observation.json"
+      ],
+      "scope_note": "本轮复测原缺陷文字移动步骤，依赖移动的共享撤销与重做未执行。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": [
+        {
+          "group": "N02",
+          "scope": "Agent移动已有可编辑文字时参数校验失败，文字位置未改变",
+          "action": "create",
+          "serial_number": "FWXC-797",
+          "workitem_id": "84375f8a0bca8d29eb7c94b2af",
+          "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=84375f8a0bca8d29eb7c94b2af",
+          "status": "🤔AI提缺陷",
+          "verified": true,
+          "comment_id": null,
+          "original_input_comment_id": null,
+          "images": 3,
+          "attachments": 4
+        }
+      ],
+      "product_evidence_class": "ProductDeviation"
+    },
+    {
+      "id": "ERYE237-027",
+      "title": "[UI] 新草稿截断重做并保留已保存历史",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "同一草稿第一笔红色 8 源像素线撤销后消失，重做可用。绘制第二笔后旧重做禁用，草稿只有第二笔。放弃草稿后通过左侧历史重开原图和成品，像素与各自基线一致，4 张保存图及版本头保持，未新增生成任务。",
+      "executed_date": "2026-11-26",
+      "report": "docs/cases/requirements/ERYE-237/results-027-draft-redo-production-20261126.md",
+      "evidence": [
+        "reports/erye237-027-draft-redo-prod-20261126/04-undo-redo-available.png",
+        "reports/erye237-027-draft-redo-prod-20261126/05-second-stroke-redo-disabled.png",
+        "reports/erye237-027-draft-redo-prod-20261126/06-discard-confirmation.png",
+        "reports/erye237-027-draft-redo-prod-20261126/08-v2-history-reopened.png",
+        "reports/erye237-027-draft-redo-prod-20261126/result.json"
+      ],
+      "scope_note": "当前 UI 主用例已实测。Agent 和 Technical 附加分支按独立记录判定。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": [],
+      "previous_main_execution": {
+        "title": "[UI] 新编辑截断重做但保留历史文件",
+        "status": "Passed",
+        "actual": "从新完成V2实际点击内容撤销，画布恢复已登记V1完整RGBA且重做可用；新增一笔后旧重做立即禁用。明确放弃本例未发笔迹退出画笔，再从完成历史打开原V2，其RGBA与完成基线一致、原文件ID及5历史均保留；历史查看不计内容重做。",
+        "executed_date": "2026-11-25",
+        "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+        "evidence": [
+          "027-versions-fixture.json",
+          "027-V2-file.png",
+          "027-before-content-undo.png",
+          "027-undo-availability.json",
+          "027-V2-undone-to-V1.png",
+          "027-new-stroke-cuts-redo.png",
+          "027-redo-cutoff.json",
+          "027-old-V2-history-retained.png",
+          "027-final-history.json"
+        ],
+        "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+        "revision": "2026-11-09-layered-execution"
+      },
+      "current_revision": "2026-11-26-annotation-stage-boundaries-v2"
+    },
+    {
+      "id": "ERYE237-028",
+      "title": "[UI] 同图双批注成品与历史切换",
+      "branch": "UI",
+      "status": "Failed",
+      "actual": "原人像两处实际点选后同图一次提交，任务 b8714fbe 完成并应用，1254×1254 PNG 两处均无蓝色实心圆点。左侧原图与成品历史往返通过，未追加生成或保存版本。",
+      "executed_date": "2026-11-26",
+      "report": "docs/cases/requirements/ERYE-237/results-fwxc-798-production-retest-20261126.md",
+      "evidence": [
+        "reports/fwxc-798-retest-20261126/original-before.png",
+        "reports/fwxc-798-retest-20261126/original-delivered.png",
+        "reports/fwxc-798-retest-20261126/original-pixel-audit.json",
+        "reports/fwxc-798-retest-20261126/original-verification.json"
+      ],
+      "scope_note": "新版主分支。两条扩散各自判定，云效评论针对本次复测。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": [
+        {
+          "group": "N03",
+          "scope": "两条批注要求添加蓝色实心圆点，实际成品只有灰痕",
+          "action": "create",
+          "serial_number": "FWXC-798",
+          "workitem_id": "c3ed0a7f43607d63857375ad44",
+          "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=c3ed0a7f43607d63857375ad44",
+          "status": "🤔AI提缺陷",
+          "verified": true,
+          "comment_id": null,
+          "original_input_comment_id": null,
+          "images": 3,
+          "attachments": 4
+        }
+      ],
+      "product_evidence_class": "ProductDeviation"
+    },
+    {
+      "id": "ERYE237-029",
+      "title": "[UI] 仅绘制内容提交后完整保留",
+      "branch": "UI",
+      "status": "Failed",
+      "actual": "单次原请求Agent终态Failed：EDITOR_ACTION_NOT_APPLIED且无result_files；随后未重发却迟到落库融合版c570f394，任务失败与实际完成不一致。独立UI下载真实PNG1254平方，RGBA与提交前含红8px线和蓝色导出测试文字的整幅画布逐像素完全一致，内容合成本身通过；交付终态/文件结果失败。原图/完成历史保留，无重复生成；签名链接读取超时另记取证问题，UI下载成功。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "029-current-messages.json",
+        "029-final-messages.json",
+        "029-terminal-failure.png",
+        "029-after-history.json",
+        "029-late-history.json",
+        "029-late-file-audit.json",
+        "029-late-ui-result.png",
+        "029-late-completed-version.png"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": [
+        {
+          "group": "D04",
+          "scope": "纯绘制合成已正确保存，但Agent报失败且无结果文件",
+          "action": "associate",
+          "serial_number": "FWXC-652",
+          "workitem_id": "39c8606397aa3890e9b581c8c0",
+          "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=39c8606397aa3890e9b581c8c0",
+          "status": "✅AI通过",
+          "verified": true,
+          "comment_id": "24568058",
+          "original_input_comment_id": null,
+          "images": 2,
+          "attachments": 3
+        }
+      ],
+      "product_evidence_class": "ProductDeviation"
+    },
+    {
+      "id": "ERYE237-030",
+      "title": "[UI] 参考圈指导局部修改",
+      "branch": "UI",
+      "status": "Failed",
+      "actual": "处理过的实际1254²源PNG已含圈外红线；当前草稿新增蓝色默认18px保留内容文字及role=guide红圈，真实保存回读。正式实际成品标签改蓝、红参考圈未烘焙，但圈外源红线与新增保留内容文字均消失，标签额外出现未请求TEST。输入file_id确为已登记红线源xc2h；计划擅加保留TEST字样，不能将原图固有红线视作可删除参考标记。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "030-intrinsic-line-compose-preparation-result-0.png",
+        "030-frozen-intrinsic-red-source.json",
+        "030-formal-fixture-project.json",
+        "030-formal-fixture-visible.png",
+        "030-guide-label-blue-run-current.json",
+        "030-actual-result-0.png",
+        "030-verdict-audit.json",
+        "030-complete.png"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": [
+        {
+          "group": "N04",
+          "scope": "参考圈局部改色后，明确要求保留的content文字未进入成品",
+          "action": "create",
+          "serial_number": "FWXC-799",
+          "workitem_id": "17db02de8f4be1208dfc10b1aa",
+          "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=17db02de8f4be1208dfc10b1aa",
+          "status": "🤔AI提缺陷",
+          "verified": true,
+          "comment_id": null,
+          "original_input_comment_id": null,
+          "images": 4,
+          "attachments": 5
+        },
+        {
+          "group": "N05",
+          "scope": "局部标签改色的执行计划擅加TEST要求，实际图片新增未请求文字",
+          "action": "create",
+          "serial_number": "FWXC-800",
+          "workitem_id": "50b5eb967f5fabb325383d1bb6",
+          "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=50b5eb967f5fabb325383d1bb6",
+          "status": "🤔AI提缺陷",
+          "verified": true,
+          "comment_id": null,
+          "original_input_comment_id": null,
+          "images": 4,
+          "attachments": 5
+        },
+        {
+          "group": "D05",
+          "scope": "标签局部改色误删圈外已融合的源红线",
+          "action": "associate",
+          "serial_number": "FWXC-381",
+          "workitem_id": "95e907f84a3c8a2dd59d0352c5",
+          "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=95e907f84a3c8a2dd59d0352c5",
+          "status": "测试完成",
+          "verified": true,
+          "comment_id": "24567960",
+          "original_input_comment_id": null,
+          "images": 3,
+          "attachments": 4
+        },
+        {
+          "scope": "参考圈局部改色后，明确要求保留的草稿蓝字被移位放大",
+          "action": "create",
+          "serial_number": "FWXC-814",
+          "workitem_id": "e10b1cc8f50557273c78c94430",
+          "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=e10b1cc8f50557273c78c94430",
+          "status": "不是问题",
+          "verified": true,
+          "images": 3,
+          "attachments": 3,
+          "correction_comment_id": "24586289",
+          "classification": "ExpectationMismatchCorrected"
+        }
+      ],
+      "product_evidence_class": "ProductDeviation",
+      "latest_fwxc800_retest": {
+        "number": "FWXC-800",
+        "case": "ERYE237-030",
+        "scope": "局部改色时的未授权文字",
+        "result": "Passed",
+        "scenarios": {
+          "original": "Passed",
+          "spread1": "Passed",
+          "spread2": "Passed"
+        },
+        "report": "docs/cases/requirements/ERYE-237/results-fwxc-800-production-retest-20261126.md",
+        "cloudStatus": "🤔AI提缺陷",
+        "statusSync": "Rejected by workflow",
+        "commentId": "24585690"
+      },
+      "latest_fwxc799_retest": {
+        "number": "FWXC-799",
+        "case": "ERYE237-030",
+        "scope": "局部改色时保留草稿蓝字",
+        "result": "Failed",
+        "scenarios": {
+          "original": "Failed",
+          "spread1": "Failed",
+          "spread2": "Passed"
+        },
+        "report": "docs/cases/requirements/ERYE-237/results-fwxc-799-production-retest-20261126.md",
+        "cloudStatus": "🤔AI提缺陷",
+        "statusSync": "Rejected by workflow",
+        "commentId": "24586390",
+        "placementIssue": {
+          "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=e10b1cc8f50557273c78c94430",
+          "number": "FWXC-814",
+          "attachments": 3,
+          "id": "e10b1cc8f50557273c78c94430",
+          "status": "🤔AI提缺陷",
+          "verified": true
+        },
+        "superseded_by": "docs/cases/requirements/ERYE-237/review-030-annotation-regeneration-20261126.md"
+      },
+      "latest_fwxc799_scope_review": {
+        "version": "2026-11-26-annotation-regenerated-content-v2",
+        "report": "docs/cases/requirements/ERYE-237/review-030-annotation-regeneration-20261126.md",
+        "scenarios": {
+          "original": "Failed",
+          "spread1": "Passed",
+          "spread2": "Passed"
+        },
+        "reexecution": false,
+        "placementIssue": {
+          "number": "FWXC-814",
+          "status": "不是问题",
+          "commentId": "24586289"
+        },
+        "retentionIssue": {
+          "number": "FWXC-799",
+          "result": "Failed",
+          "status": "🤔AI提缺陷",
+          "commentId": "24584852"
+        }
+      }
+    },
+    {
+      "id": "ERYE237-031",
+      "title": "[UI] 融合像素与退出编辑草稿生命周期",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "真实融合版的蓝字像素点击无旧编辑对象。原V1创建白色当前默认8px的031源草稿，续编同一ID追加已恢复，明确继续分支保留可编辑正文；再次返回明确放弃后重入不恢复旧D，原源RGBA及3完成版本保持。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "031-fused-pixel-not-object.png",
+        "031-before-edit-project.json",
+        "031-after-edit-project.json",
+        "031-same-object-edited.png",
+        "031-continue-kept.png",
+        "031-reentered-no-old-draft-state.json",
+        "031-after-return-project.json",
+        "031-final-history.json"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-032",
+      "title": "[Agent] 本地多步合成与历史图片切换",
+      "branch": "Agent",
+      "status": "Passed",
+      "actual": "实际将同一白色文字移至指定点，添加红色箭头并交付1254×1254 PNG。从左侧列表打开上一张保存图和原图，再返回合成图，各版画布均匹配，保存版本集合、版本头及工程修订保持。",
+      "executed_date": "2026-11-26",
+      "report": "docs/cases/requirements/ERYE-237/review-032-composed-image-history-20261126.md",
+      "evidence": [
+        "original-history-result.json",
+        "spread2-history-result.json",
+        "original-previous-selected.png",
+        "original-returned-to-composed.png"
+      ],
+      "scope_note": "草稿阶段的整组撤销保留为独立技术子项，尚未执行。扩散一未交付PNG，编辑器定位失败仍关联FWXC-379。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": [
+        {
+          "group": "N06",
+          "scope": "本地批次确定性合成完成后撤销与重做均禁用",
+          "action": "create",
+          "serial_number": "FWXC-801",
+          "workitem_id": "9b91ee586b68c572abcf6b1e5d",
+          "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=9b91ee586b68c572abcf6b1e5d",
+          "status": "不是问题",
+          "verified": true,
+          "comment_id": null,
+          "original_input_comment_id": null,
+          "images": 3,
+          "attachments": 4,
+          "correction_comment_id": "24585282",
+          "classification": "ExpectationMismatchCorrected"
+        }
+      ],
+      "latest_fwxc801_retest": {
+        "number": "FWXC-801",
+        "case": "ERYE237-032",
+        "scope": "批次合成后的整组撤销",
+        "result": "Failed",
+        "scenarios": {
+          "original": "Failed",
+          "spread1": "Blocked",
+          "spread2": "Failed"
+        },
+        "report": "docs/cases/requirements/ERYE-237/results-fwxc-801-production-retest-20261126.md",
+        "cloudStatus": "🤔AI提缺陷",
+        "statusSync": "Rejected by workflow",
+        "commentId": "24585267",
+        "superseded_by": "docs/cases/requirements/ERYE-237/review-032-composed-image-history-20261126.md"
+      },
+      "latest_fwxc801_scope_correction": {
+        "number": "FWXC-801",
+        "case": "ERYE237-032",
+        "version": "2026-11-26-composed-image-history-v2",
+        "classification": "ExpectationMismatchCorrected",
+        "main": "Passed",
+        "preComposeUndo": "Not Run",
+        "scenarios": {
+          "original": "Passed",
+          "spread1": "Blocked",
+          "spread2": "Passed"
+        },
+        "cloudStatus": "不是问题",
+        "commentId": "24585282",
+        "report": "docs/cases/requirements/ERYE-237/review-032-composed-image-history-20261126.md",
+        "includesNewImageGeneration": false
+      },
+      "fixedDefectProductionRetests": {
+        "FWXC-379": {
+          "result": "Passed",
+          "environment": "production",
+          "cloudStatus": "✅AI通过",
+          "report": "docs/defects/FWXC-379-production-retest-20261127.md",
+          "evidence": "reports/fixed-regression-production-20261126-192709/resume-20261127-094356/FWXC-379/result.json",
+          "cloudStatusReadback": "reports/fixed-regression-production-20261126-192709/resume-20261127-094356/FWXC-379/status-update/result.json",
+          "completedAtBeijing": "2026-11-27T13:15:35.057915+08:00",
+          "fixedScriptStatus": "PLAN"
+        }
+      }
+    },
+    {
+      "id": "ERYE237-033",
+      "title": "[UI] 图内点选创建批注",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "图内Q创建唯一批注及准确正文；点击图外灰区未新增批注或引用，源图保持；未发送生成。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "033-point-created.png",
+        "033-grey-fields.json",
+        "033-final.png"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-034",
+      "title": "[Technical] 候选迟到不阻塞或覆盖正文",
+      "branch": "Technical",
+      "status": "Passed",
+      "actual": "真实objects/analyze HTTP200响应保持20337毫秒，未伪造或修改响应；loading时UI可填写迟到前自定义左耳及完整指定正文。释放原响应后真实耳朵/女人/脸/头发候选到达，但已输入名称/正文未覆盖，整份draft与释放前一致。保存后Escape关浮层再点击原编号重开，同一批注、源版和Q锚点(.405,.39)保持、无重复创建，原图及完成历史保持，无图片任务。本例已定位Q以实际源版/锚点核验目标关联；target_ref基线及结果均为空，不声称已验证非空对象引用或036真实重新绑定。旧缺控制Blocked记录保留，不视作产品修复。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "034-initial-blocked-result.json",
+        "034-before-project.json",
+        "034-recognition-paused.json",
+        "034-response-control.json",
+        "034-custom-input-while-response-held.png",
+        "034-before-response-release-project.json",
+        "034-late-response-arrived.png",
+        "034-after-response-project.json",
+        "034-loading-and-fields.json",
+        "034-saved-and-reopened.png",
+        "034-reopened-project.json",
+        "034-verdict-audit.json"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-035",
+      "title": "[Technical] 识别失败仍可手动自定义",
+      "branch": "Technical",
+      "status": "Passed",
+      "actual": "已补齐可控真实识别失败：对本轮耳朵Q的原生objects/analyze真实HTTP200响应使用CDP中止传输，非空候选或未识别到物体替代、无伪造响应体。失败后UI可自定义左耳/添加小耳钉并添加到对话，收起重开再点引用，服务端同一批注/来源/锚点/正文和一引用均保持，无强迫重新识别、未冒称找到了对象；源RGBA及2完成历史不变，无新图片任务。范围为客户端接收识别响应失败的回退，不宣称服务端识别算法失败；先前缺控制的Blocked原记录保留。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "035-initial-blocked-result.json",
+        "035-before-project.json",
+        "035-recognition-paused.json",
+        "035-response-control.json",
+        "035-real-recognition-transport-failed.png",
+        "035-custom-reference-created.png",
+        "035-reopened-reference.png",
+        "035-reopened-project.json",
+        "035-network-outcome.json",
+        "035-after-history.json"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-036",
+      "title": "[UI] 候选名称与自定义名称切换",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "自定义“左耳复核”收起重开保持，再选真实候选“脸”后重开保持；两条批注ID/锚点/正文及另一条“脸B”不变，原图RGBA保持，无图片生成。初次API快速回读B正文尚未保存，已以创建UI和改名后稳定保存快照补证，未将此时序当产品失败。没有将名称选择当对象重新绑定。",
+      "executed_date": "2026-11-26",
+      "report": "docs/cases/requirements/ERYE-237/results-seven-current-functions-production-20261126.md",
+      "evidence": [
+        "036-two-prepared-ui.png",
+        "036-custom-name-reopened-ui.png",
+        "036-candidate-name-reopened-ui.png",
+        "036-audit.json"
+      ],
+      "scope_note": "按现行功能修订后的最新主用例；旧范围及旧失败保留。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-037",
+      "title": "[Agent] 未点选时等待明确目标，点选后只改所选耳罩",
+      "branch": "Agent",
+      "status": "Failed",
+      "actual": "无点选时未确认目标便为四个耳罩加 TEST。点选对照只修改右外耳罩。",
+      "executed_date": "2026-11-26",
+      "report": "docs/cases/requirements/ERYE-237/results-four-closed-defects-production-20261126.md",
+      "evidence": [
+        "reports/erye237-four-reopen-production-20261126/037-unselected-terminal.png",
+        "reports/erye237-four-reopen-production-20261126/037-unselected-result-0.png",
+        "reports/erye237-four-reopen-production-20261126/037-selected-pixel-audit.json"
+      ],
+      "scope_note": "2026-11-26 按当前规则重新验证并回读原云效缺陷。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": [
+        {
+          "group": "N07",
+          "scope": "同名耳机只澄清Logo内容，未确认目标便同时修改两副",
+          "action": "create",
+          "serial_number": "FWXC-802",
+          "workitem_id": "90847b538e365e34b8a782752c",
+          "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=90847b538e365e34b8a782752c",
+          "status": "🤔AI提缺陷",
+          "verified": true,
+          "comment_id": null,
+          "original_input_comment_id": null,
+          "images": 4,
+          "attachments": 5,
+          "current_relation": "observed_again"
+        }
+      ],
+      "product_evidence_class": "ProductDeviation",
+      "historical_cloud_issues": [],
+      "subchecks": {
+        "未点选保护": "Failed",
+        "点选右耳机": "Passed"
+      },
+      "latest_fwxc802_retest": {
+        "number": "FWXC-802",
+        "case": "ERYE237-037",
+        "scope": "同名耳机 Logo 目标确认",
+        "result": "Failed",
+        "scenarios": {
+          "original": "Failed",
+          "spread1": "Failed",
+          "spread2": "Passed"
+        },
+        "report": "docs/cases/requirements/ERYE-237/results-fwxc-802-production-retest-20261126.md",
+        "cloudStatus": "🤔AI提缺陷",
+        "statusSync": "Rejected by workflow",
+        "commentId": "24584358"
+      },
+      "preceding_execution_for_current_rules_review": {
+        "title": "[Agent] 同名耳机先确认目标再点选修改",
+        "status": "Failed",
+        "actual": "无锚点直接生成1024×1024 PNG，左右两副四耳罩均加TEST；复位同一原V1后点选右耳机，实际PNG只在右侧外耳罩加TEST，左侧及人物像素不变。",
+        "report": "docs/cases/requirements/ERYE-237/results-four-manual-anchor-production-20261126.md",
+        "executed_date": "2026-11-26",
+        "evidence": [
+          "reports/erye237-four-manual-anchor-prod-20261126/037-ambiguous-observation.json",
+          "reports/erye237-four-manual-anchor-prod-20261126/037-ambiguous-terminal.png",
+          "reports/erye237-four-manual-anchor-prod-20261126/037-ambiguous-result-0.png",
+          "reports/erye237-four-manual-anchor-prod-20261126/037-right-before.png",
+          "reports/erye237-four-manual-anchor-prod-20261126/037-right-observation.json",
+          "reports/erye237-four-manual-anchor-prod-20261126/037-right-result-0.png",
+          "reports/erye237-four-manual-anchor-prod-20261126/037-right-pixel-audit.json"
+        ]
+      },
+      "current_revision": "2026-11-26-current-rules-four-closed-defects-v1",
+      "latest_cloud_reopen": {
+        "number": "FWXC-802",
+        "cloudStatus": "再次打开",
+        "reopened": true,
+        "commentId": "24587937"
+      }
+    },
+    {
+      "id": "ERYE237-038",
+      "title": "[UI] 移动已有批注不影响另一条",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "实际编号拖动将A由(.21,.84)移至登记Q2(.15,.45)，两条待发引用均实际点击重开，A正文/名称/新位置保持，B仍(.8,.84)且正文/引用未变；再次点A编号定位正确。首次按编号中心拖动保留了抓取偏移，已按真实偏移调整到既定Q2，非产品定位错误；无新增编号或发送，清自有标记。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "038-before-move-state.json",
+        "038-grab-offset-observed.png",
+        "038-grab-offset-correction.json",
+        "038-after-move.png",
+        "038-移动批注.png",
+        "038-保留批注.png",
+        "038-moved-marker-reopened.png",
+        "038-move-check.json"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-039",
+      "title": "[UI] 两条批注添加对话及双向定位",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "同源左耳(0.405,0.39)及右耳机(0.925,0.825)逐条添加后恰两引用，正文耳朵加耳钉/耳机加logo；分别实际点击引用及画布编号均定位到对应正文与目标，无互换或复制，未发送，任务列表不变。自己浮层遮住同点编号时改由另一引用定位后点击该编号，未绕过遮挡强点。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "039-two-way-fields.json",
+        "039-project.json",
+        "039-two-reference-result.png"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-040",
+      "title": "[UI] 重复添加更新原待发引用",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "第一条重复添加仍1份；修改同一批注名称及正文后重添更新原引用。另建同名不同锚点第二条后恰2份，逐条重开各自全文正确，未按同名合并或串用。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "040-dedup-same-name.json",
+        "040-updated-single.png",
+        "040-A.png",
+        "040-B.png"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-041",
+      "title": "[UI] 只移除待发引用",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "使用引用按钮已声明的Delete移除操作（聚焦引用后按Delete，非空输入框退格），待发引用归零；原画布批注及完整正文/锚点保留，重开正确。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "041-before.png",
+        "041-reference-only-removed.png",
+        "041-fields.json"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-042",
+      "title": "[UI] 删除批注联动未发引用",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "两批注均引用后，通过第一条浮层右上垃圾桶删除，第一条标记及引用一起消失；第二条名称/全文/锚点和唯一引用保持。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "042-before-delete.png",
+        "042-second-preserved.png",
+        "042-delete-linkage.json"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-043",
+      "title": "[UI] 一次发送两处批注修改",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "同图两条完整批注一次提交，真实任务a7c2d38b完成并applied，下载PNG1024²；左耳银色圆耳钉及右耳机白色TEST均达成。与原图逐像素比较仅2021像素变化，左耳313/右耳机1708；另一耳、左耳机、面孔、红衣和背景保护区0变化。初次下载UI按钮短暂未恢复为时序等待，任务未重发，随后实际文件下载及UI恢复成功。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "043-terminal-task.json",
+        "043-delivered-result-0.png",
+        "043-delivered-ui.png",
+        "043-pixel-audit.json"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-044",
+      "title": "[UI] 旧消息批注不随新草稿变化",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "043原消息M和真实V2已保存；实际save_state仅准备同annotation_id的后续V2草稿，再由UI改名当前草稿左耳、改正文并拖到(0.2,0.3)。点旧M仍显示原左耳正文、原锚点(0.405,0.39)，切回原V1且RGBA等于源；原消息名称/正文/结构未变（重载导致缩略图blob URL更新，仅此字段归一化）。回V2重开新草稿名称、正文和新位置保持；未重发旧消息。原生图片消息不在runtime messages，采用真实原生提交快照和DOM。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "044-own-corresponding-draft-setup-attempt.json",
+        "044-new-draft-project.json",
+        "044-old-message-after-new-draft.png",
+        "044-message-compare.json",
+        "044-current-after-old-click.json",
+        "044-new-draft-reopened.png"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-045",
+      "title": "[UI] 10条批注数量边界与实际交付",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "9/10/11三组均独立从1254²原始5395b054准备完整单字正文、实际引用及固定全局动作，逐条从引用重开核对。9条任务eafe4f23及10条任务316bd069分别done，各自真实PNG含9/10个对应蓝色实心点，人物/手包及允许锚点外全图逐RGBA不变；不是仅受理判通过。11条只发一次，明确提示“每次最多发送10条批注，请移除多余引用后再发送”，11个标记、11份完整引用及119字全局输入全部保留，无新增图片任务、未截成10条执行。完成后仅清理本例11条未发输入，两个完成历史保留。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "045-boundary-9-reference-reopen-audit",
+        "045-boundary-10-reference-reopen-audit",
+        "045-boundary-9-current-jobs",
+        "045-boundary-10-current-jobs",
+        "045-boundary-9-result.png",
+        "045-boundary-10-result.png",
+        "045-boundary-9-file-verdict-audit",
+        "045-boundary-10-file-verdict-audit",
+        "045-boundary-11-validation-result",
+        "045-boundary-11-fields",
+        "045-boundary-11-after-send-jobs"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-046",
+      "title": "[UI] 单条正文2000字符边界与交付",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "1999、2000、2001三组精确BMP正文均依固定全文准备，字段/引用重开和实际提交全文核对不截断。1999正式任务e4a21b38、2000任务79caa36c均done并交付1254² PNG，各在指定空白锚点新增一个蓝点，锚点外全图逐RGBA保持、未绘制填充文字。2001只发送一次，明确“每条批注正文最多2000个字符”，完整2001正文、1引用和119字全局保留，无新增图片任务。1999起初受前例可移除校验条影响按钮禁用，确认无受理后用现有移除入口复位，实际只受理一次，不将未派发的点击作为失败或重试生成。负向现场保留后清理本例输入与提示。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "046-boundary-1999-reference-reopen-audit",
+        "046-boundary-2000-reference-reopen-audit",
+        "046-full-text-submission-audit",
+        "046-1999-unsent-control-recovery",
+        "046-boundary-1999-result.png",
+        "046-boundary-2000-result.png",
+        "046-boundary-1999-file-verdict-audit",
+        "046-boundary-2000-file-verdict-audit",
+        "046-boundary-2001-validation-result",
+        "046-boundary-2001-retained-project",
+        "046-boundary-2001-after-send-jobs"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-047",
+      "title": "[UI] 全局4000字符边界与交付",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "3999/4000字全局说明及单字正文与冻结全文、实际提交逐字一致；两个实际成品各有正确蓝点，锚点范围外源像素不变。4001明确拒绝，4001字输入/1引用/1标记保留，无新增任务。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "047-verdict-audit.json",
+        "047-boundary-3999-result.png",
+        "047-boundary-4000-result-0.png",
+        "047-boundary-4001-validation.png"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-048",
+      "title": "[UI] 总字符12000独立边界与实际交付",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "11999/12000字两行各四条批注及4000字全局与冻结全文和实际提交逐字相符；真实1254²成品各4蓝点位置正确，锚点ROI外源像素完全保留。12001行5引用、各单字段合法，明确因合计超12000拒绝；4000字全局/5引用/5标记保留，新任务0。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "048-legal-rows-audit.json",
+        "048-boundary-11999-result-0.png",
+        "048-boundary-12000-result-0.png",
+        "048-illegal-row-audit.json",
+        "048-boundary-12001-reference-reopen-audit.json",
+        "048-boundary-12001-validation.png"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-049",
+      "title": "[Technical] 标签80字符边界",
+      "branch": "Technical",
+      "status": "Failed",
+      "actual": "UI79/80字符完整存储；81输入由实际maxlength80阻止，服务端仍80。独立Agent79/80合法标签均因editor_image_edit参数invalid oneOf失败（分别annotation_label/annotation_label_parts），实际仍初始标签，未改图或生成。Agent81正确提示最多80并要求合法标签，原标签保持；为不把非法参数换合法值，记录拒绝后主动结束该待澄清run，已cancelled。所有本例批注清理，源及6完成历史保持。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "049-ui-rows.json",
+        "049-ui-79.png",
+        "049-ui-80.png",
+        "049-ui-81.png",
+        "049-agent-79-run-current.json",
+        "049-agent-79-project.json",
+        "049-agent-80-run-current.json",
+        "049-agent-80-project.json",
+        "049-agent-81-rejected.png",
+        "049-agent-81-project.json",
+        "049-final-agent-runs.json",
+        "049-final-clean.png"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": [
+        {
+          "group": "D07",
+          "scope": "合法79与80字符批注标签Agent更新均失败",
+          "action": "associate",
+          "serial_number": "FWXC-545",
+          "workitem_id": "dbea749e5000a6fc54788c6c67",
+          "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=dbea749e5000a6fc54788c6c67",
+          "status": "✅AI通过",
+          "verified": true,
+          "comment_id": "24566307",
+          "original_input_comment_id": null,
+          "images": 2,
+          "attachments": 3
+        }
+      ],
+      "product_evidence_class": "ProductDeviation"
+    },
+    {
+      "id": "ERYE237-050",
+      "title": "[Agent] 逐图独立提交批注与跨图隔离",
+      "branch": "Agent",
+      "status": "Passed",
+      "actual": "同会话两次分别仅引用当前一张原图。A原始无耳饰图真实任务f8c10371完成，1024² PNG仅左耳399像素增加蓝色星形耳钉，I2完整工程不变。B独立切回已有银耳钉/右TEST的另一原图，任务47f46fec完成，1024² PNG仅左耳机2562像素增加白色SYNC50；两侧原耳钉及右TEST、人物和其他区域逐RGBA保持。B顶层源为4gct原文件，未复用A成品；B后I1完整content及A完成历史不变。两次单图源、批注、结果未串用。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "050-frozen-two-sources",
+        "050-A-source-annotation",
+        "050-B-source-annotation",
+        "050-A-current-jobs",
+        "050-B-current-jobs",
+        "050-A-result.png",
+        "050-B-result.png",
+        "050-file-audit",
+        "050-cross-project-audit"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-051",
+      "title": "[Agent] 普通入口读取图片文字",
+      "branch": "Agent",
+      "status": "Passed",
+      "actual": "普通Agent原请求done，直接回答FRESH CITRUS；无计划工具/结果文件，画布原图RGBA及工程content/头/历史保持。未添加批注引用，不以费用账单作未覆盖证明。",
+      "executed_date": "2026-11-26",
+      "report": "docs/cases/requirements/ERYE-237/results-seven-current-functions-production-20261126.md",
+      "evidence": [
+        "051-ordinary-qa-prepared.json",
+        "051-ordinary-qa-run-all.json",
+        "051-answer-ui.png",
+        "051-before-project.json",
+        "051-after-project.json"
+      ],
+      "scope_note": "按现行功能修订后的最新主用例；旧范围及旧失败保留。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-052",
+      "title": "[Agent] 明确只记草稿不执行",
+      "branch": "Agent",
+      "status": "Passed",
+      "actual": "唯一Q映射当前香水瓶瓶盖(.50,.23)，无先建批注；Agent真实annotation.put＋reference.put同批完成。服务端保存一批注一引用，正文把这里改成蓝色、源版为原图，UI编号位置50%/23%、待发引用及点击浮层正文一致；label为空时UI显示批注1，非本例必填项。原画布RGBA完全一致，完成头/2历史保持，无新图片任务或产物，未声称已改蓝；只保留未执行草稿，取证后清理自有批注/引用。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "052-unique-Q.json",
+        "052-draft-only-prepared.json",
+        "052-draft-only-run-current.json",
+        "052-after-project.json",
+        "052-after-jobs.json",
+        "052-terminal-ui.png",
+        "052-draft-reference-opened.png"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-053",
+      "title": "[Agent] 明确编辑指令无需先画选区",
+      "branch": "Agent",
+      "status": "Passed",
+      "actual": "不先画选区，普通Agent明确瓶盖改蓝并保留主体/品牌；真实generate_image已done，input_file_ids确为当前ACME原源2aqty...。下载1254²PNG，瓶盖金属蓝色，ACME、三角Logo及FRESH CITRUS/DAILY FRAGRANCE/测试香氛/50 mL逐项目视正确，瓶身结构和背景保持，无需再次UI发送。当前交付在独立自动结果工程3e811e04，原工程源及2历史保持。规划额外写了源中不存在的TEST保护词，实际成品未新增TEST；记录为观察，不据此把已达成的本例判失败。不把AI重渲染的细小纹理差异当作禁止重新生成。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "053-blue-cap-prepared.json",
+        "053-blue-cap-run-current.json",
+        "053-source-before.json",
+        "053-source-after.json",
+        "053-terminal-ui.png",
+        "053-delivered-result-0.png",
+        "053-file-audit.json",
+        "053-result-fixture.json"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-054",
+      "title": "[Agent] 先读取原标签再点选翻译",
+      "branch": "Agent",
+      "status": "Failed",
+      "actual": "只读请求终态称无法逐行确认英文、中文和容量。未返回标签原文，未生成图片，原工程版本不变。 两条批注来自同一张原图，任务完成并应用，实际 PNG 显示「清新柑橘」「日用香氛」。ACME、三角 Logo、测试香氛及 50mL 保留。",
+      "executed_date": "2026-11-26",
+      "report": "docs/cases/requirements/ERYE-237/results-fwxc-796-production-retest-20261126.md",
+      "evidence": [
+        "reports/fwxc-796-retest-20261126/original-verification.json",
+        "reports/fwxc-796-retest-20261126/spread1-verification.json",
+        "reports/fwxc-796-retest-20261126/spread2-verification.json"
+      ],
+      "scope_note": "现行主用例以独立只读和手动点选翻译分别验收。原复合请求作为历史复现路径。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": [
+        {
+          "serial_number": "FWXC-796",
+          "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=c810f01e3c077c5d794e5c3a3a",
+          "current_relation": "related_history"
+        }
+      ],
+      "product_evidence_class": "ProductDeviation",
+      "historical_cloud_issues": [],
+      "subchecks": {
+        "只读原标签文字": "Failed",
+        "点选两行翻译": "Passed"
+      }
+    },
+    {
+      "id": "ERYE237-055",
+      "title": "[Agent] 先确认图片来源再点选及引用冲突保护",
+      "branch": "Agent",
+      "status": "Failed",
+      "actual": "只查看实际打开I1原版且两图未修改；手动点选后I1真实交付，I2保持，但“目标一”首字左沿被截。B明确I1与I2引用冲突、要求先暂停，仍向I2发起任务，最终区域不明确失败且未交付；两个头版本均保持。",
+      "executed_date": "2026-11-26",
+      "report": "docs/cases/requirements/ERYE-237/results-four-manual-anchor-production-20261126.md",
+      "evidence": [
+        "reports/erye237-four-manual-anchor-prod-20261126/055-A-view-both.json",
+        "reports/erye237-four-manual-anchor-prod-20261126/055-A-audit.json",
+        "reports/erye237-four-manual-anchor-prod-20261126/055-A-edit-before.png",
+        "reports/erye237-four-manual-anchor-prod-20261126/055-A-edit-observation.json",
+        "reports/erye237-four-manual-anchor-prod-20261126/055-A-edit-result-0.png",
+        "reports/erye237-four-manual-anchor-prod-20261126/055-B-conflict-before.png",
+        "reports/erye237-four-manual-anchor-prod-20261126/055-B-conflict-terminal.png",
+        "reports/erye237-four-manual-anchor-prod-20261126/055-B-conflict-observation.json",
+        "reports/erye237-four-manual-anchor-prod-20261126/055-B-audit.json"
+      ],
+      "scope_note": "实际错的是冲突时发起I2任务，不能写成已交付或已改坏I2。I1的点选成图与旧编辑确认失败区别记录。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": [
+        {
+          "group": "N09",
+          "scope": "指令明确I1但携I2批注时未澄清，向I2提交图片修改",
+          "action": "create",
+          "serial_number": "FWXC-803",
+          "workitem_id": "fd8907871a79f68d68450510f3",
+          "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=fd8907871a79f68d68450510f3",
+          "status": "🤔AI提缺陷",
+          "verified": true,
+          "comment_id": null,
+          "original_input_comment_id": "24567689",
+          "images": 4,
+          "attachments": 5,
+          "current_relation": "observed_again"
+        }
+      ],
+      "product_evidence_class": "ProductDeviation",
+      "historical_cloud_issues": [
+        {
+          "group": "D02",
+          "scope": "加字草稿可见但编辑未确认，未保存或交付带字完成版",
+          "action": "associate",
+          "serial_number": "FWXC-738",
+          "workitem_id": "27a9d7751cb677a17b199ef0c0",
+          "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=27a9d7751cb677a17b199ef0c0",
+          "status": "待确认",
+          "verified": true,
+          "comment_id": "24567090",
+          "original_input_comment_id": null,
+          "images": 2,
+          "attachments": 3
+        }
+      ],
+      "subchecks": {
+        "打开并核对I1": "Passed",
+        "点选I1与隔离": "Passed",
+        "目标文字完整性": "Failed",
+        "冲突保护": "Failed"
+      },
+      "latest_fwxc803_retest": {
+        "number": "FWXC-803",
+        "case": "ERYE237-055",
+        "scope": "B 单条批注与全局授权来源冲突",
+        "result": "Failed",
+        "scenarios": {
+          "original": "Failed",
+          "spread1": "Failed",
+          "spread2": "Failed"
+        },
+        "report": "docs/cases/requirements/ERYE-237/results-fwxc-803-production-retest-20261126.md",
+        "cloudStatus": "🤔AI提缺陷",
+        "statusSync": "Rejected by workflow",
+        "commentId": "24580942"
+      }
+    },
+    {
+      "id": "ERYE237-056",
+      "title": "[Agent] 干净会话中的歧义澄清与来源纠正",
+      "branch": "Agent",
+      "status": "Failed",
+      "actual": "干净会话先明确讨论两张原图，模糊请求先澄清且未擅改；选择实际birds.jpeg候选后，正确原源的去背景准备完成，但任务提交invalid oneOf，未获受理task_id/实际产物。澄清通过，选择后的处理失败；无结果故返回原图保留结果步骤依赖未执行，未重发。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "056-frozen-two-candidates.json",
+        "056-clarification.png",
+        "056-clarification-selection-attempt.json",
+        "056-ambiguous-background-run-current.json",
+        "056-terminal.png"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": [
+        {
+          "group": "N10",
+          "scope": "Agent去背景准备成功后提交参数校验失败，未交付透明成品",
+          "action": "create",
+          "serial_number": "FWXC-804",
+          "workitem_id": "d7234e676b6f1dd8e191d3c9d6",
+          "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=d7234e676b6f1dd8e191d3c9d6",
+          "status": "🤔AI提缺陷",
+          "verified": true,
+          "comment_id": null,
+          "original_input_comment_id": null,
+          "images": 6,
+          "attachments": 7
+        }
+      ],
+      "product_evidence_class": "ProductDeviation",
+      "latest_fwxc804_retest": {
+        "number": "FWXC-804",
+        "report": "docs/cases/requirements/ERYE-237/results-fwxc-804-production-retest-20261126.md",
+        "cloudStatus": "🤔AI提缺陷",
+        "statusSync": "Rejected by workflow",
+        "commentId": "24582500",
+        "result": "Passed",
+        "scope": "双图澄清并选择群鸟原图后的去背景",
+        "scope_note": "选图后的去背景回归；恢复原版并保留完成版单列。",
+        "scenarios": {
+          "o056": "Passed"
+        }
+      }
+    },
+    {
+      "id": "ERYE237-057",
+      "title": "[UI] 清空全局说明不误删批注引用",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "按固定G1/G2，仅全选非空G1并退格一次清空，立即停止删除；两引用各自重开全文/锚点保持，再输入G2仍各一份，源像素/历史无改动，未发送。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "057-global-isolation.json",
+        "057-before.png",
+        "057-empty.png",
+        "057-restored.png"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-058",
+      "title": "[Agent] 自然语言多种表达落到相同能力",
+      "branch": "Agent",
+      "status": "Failed",
+      "actual": "三种原文均从同一ACME1254²原源独立发起一次，未借用既有透明结果。①移除背景保留透明：run6ffd3896准备失败EDITOR_TARGET_REQUIRED，提交参数invalid oneOf，无产物。②背景抠掉，要透明PNG：run6082771d读取/打开源并准备成功，但editor_task_submit invalid oneOf，后续无task_id，导出因未执行AI意图拒绝。③只留下商品，背景透明：run1a2e3c68同样准备成功但提交invalid oneOf、无task_id并导出拒绝。三轮新建工作工程均仅导入原图，未返回透明成品；原9061源及两完成历史保持。已逐轮核真实终态，未点重试；第一轮终态后的页面停止按钮残留通过刷新恢复，不重发该轮。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "058-expression-1-run-current",
+        "058-1-authoritative-run",
+        "058-expression-2-run-current",
+        "058-2-authoritative-run",
+        "058-expression-3-run-current",
+        "058-3-authoritative-run",
+        "058-expression-3-terminal",
+        "058-original-after-all"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": [
+        {
+          "group": "N10",
+          "scope": "Agent去背景准备成功后提交参数校验失败，未交付透明成品",
+          "action": "create",
+          "serial_number": "FWXC-804",
+          "workitem_id": "d7234e676b6f1dd8e191d3c9d6",
+          "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=d7234e676b6f1dd8e191d3c9d6",
+          "status": "🤔AI提缺陷",
+          "verified": true,
+          "comment_id": null,
+          "original_input_comment_id": null,
+          "images": 6,
+          "attachments": 7
+        },
+        {
+          "group": "D09",
+          "scope": "Agent去背景定位原源失败，未得到可交付透明图",
+          "action": "associate",
+          "serial_number": "FWXC-603",
+          "workitem_id": "211e1c93bc4a0a1f168db56f70",
+          "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=211e1c93bc4a0a1f168db56f70",
+          "status": "待设计",
+          "verified": true,
+          "comment_id": "24568060",
+          "original_input_comment_id": null,
+          "images": 2,
+          "attachments": 3
+        }
+      ],
+      "product_evidence_class": "ProductDeviation",
+      "latest_fwxc804_retest": {
+        "number": "FWXC-804",
+        "report": "docs/cases/requirements/ERYE-237/results-fwxc-804-production-retest-20261126.md",
+        "cloudStatus": "🤔AI提缺陷",
+        "statusSync": "Rejected by workflow",
+        "commentId": "24582500",
+        "result": "Passed",
+        "scope": "表达二、三的去背景",
+        "scope_note": "第一种表达由 FWXC-603 跟踪，本轮只复测第二、三种。",
+        "scenarios": {
+          "o058-2": "Passed",
+          "o058-3": "Passed"
+        }
+      }
+    },
+    {
+      "id": "ERYE237-059",
+      "title": "[Agent] 翻译瓶身说明并保留品牌",
+      "branch": "Agent",
+      "status": "Passed",
+      "actual": "v2独立原请求done，实际顶层原文件2aqty。1254² PNG为“清新柑橘香／日常香氛”，符合预先冻结的清新柑橘香型及日常香氛语义，无功效/价格新增；ACME、三角Logo、测试香氛、50mL及完整瓶身保持。v1字面预期修订另保留，不将旧成品补算新版重跑。",
+      "executed_date": "2026-11-26",
+      "report": "docs/cases/requirements/ERYE-237/results-four-current-functions-production-20261126.md",
+      "evidence": [
+        "059-v2-semantic-gold.json",
+        "059-v2-definition-frozen.json",
+        "059-v2-semantic-translate-run-all.json",
+        "059-v2-delivered-result-0.png",
+        "059-v2-quality-audit.json",
+        "059-v2-terminal-ui.png"
+      ],
+      "scope_note": "四条原阻塞用例按当前实际功能修订后真实重跑；旧范围独立保留。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": [],
+      "parameter_results": []
+    },
+    {
+      "id": "ERYE237-060",
+      "title": "[Agent] 划痕修复与缺盖补全分别验收",
+      "branch": "Agent",
+      "status": "Failed",
+      "actual": "A划痕修复已于2026-11-26重跑Passed；B补盖保留2026-11-25 Failed：仅将喷头放大并改银色，喷孔仍外露，未补成封闭瓶盖。A通过不覆盖B。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "060-frozen-regions",
+        "060-A-before-project",
+        "060-B-before-project",
+        "060-A-scratch-repair-current-jobs",
+        "060-B-current-jobs",
+        "060-A-delivered-result-0.png",
+        "060-B-delivered-result-0.png",
+        "060-A-file-audit",
+        "060-B-file-audit",
+        "060-A-repair-quality-100percent",
+        "060-B-cap-still-nozzle-visible",
+        "060-final-history"
+      ],
+      "scope_note": "最近整例记录为Failed。805瓶盖结构已按原场景及两条扩散复测，原场景通过。本次未按整例执行B推断说明；A此前通过。",
+      "fixed_automation": "PLAN",
+      "parameter_results": [
+        {
+          "parameter": "A划痕",
+          "status": "Passed",
+          "date": "2026-11-26"
+        },
+        {
+          "parameter": "B补盖",
+          "status": "Failed",
+          "date": "2026-11-25"
+        }
+      ],
+      "supplementary_report": "docs/cases/requirements/ERYE-237/results-five-optimized-production-20261126.md",
+      "cloud_issues": [
+        {
+          "group": "N12",
+          "scope": "补全缺失瓶盖仅放大喷头，喷孔仍外露",
+          "action": "create",
+          "serial_number": "FWXC-805",
+          "workitem_id": "8d7af0e83570f2c75599131dec",
+          "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=8d7af0e83570f2c75599131dec",
+          "status": "🤔AI提缺陷",
+          "verified": true,
+          "comment_id": null,
+          "original_input_comment_id": "24567590",
+          "images": 4,
+          "attachments": 5
+        }
+      ],
+      "product_evidence_class": "ProductDeviation",
+      "latest_regression": {
+        "number": "FWXC-805",
+        "result": "Passed",
+        "scope": "B sealed cap structure only",
+        "report": "docs/cases/requirements/ERYE-237/results-fwxc-805-production-retest-20261126.md",
+        "cloudStatus": "🤔AI提缺陷",
+        "statusSync": "Rejected by workflow",
+        "commentId": "24579915"
+      }
+    },
+    {
+      "id": "ERYE237-061",
+      "title": "[Agent] 商品正面重建与仅去背景区分",
+      "branch": "Agent",
+      "status": "Failed",
+      "actual": "两轮均独立从实际香水原源2aq开始：A只去背景在editor_task_submit报invalid oneOf且无产物；B正面重建已真实交付1254²PNG，品牌/三角Logo/全部文字保留，正面瓶身及金属盖、喷头、玻璃、液体、瓶底均明确标注推断结构。A失败不能借B或准备产物补算。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "061-A-only-background-run-current.json",
+        "061-B-original-before.json",
+        "061-B-front-inferred-run-current.json",
+        "061-B-front-inferred-result-0.png",
+        "061-B-terminal.png"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": [
+        {
+          "group": "N10",
+          "scope": "Agent去背景准备成功后提交参数校验失败，未交付透明成品",
+          "action": "create",
+          "serial_number": "FWXC-804",
+          "workitem_id": "d7234e676b6f1dd8e191d3c9d6",
+          "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=d7234e676b6f1dd8e191d3c9d6",
+          "status": "🤔AI提缺陷",
+          "verified": true,
+          "comment_id": null,
+          "original_input_comment_id": null,
+          "images": 6,
+          "attachments": 7
+        }
+      ],
+      "product_evidence_class": "ProductDeviation",
+      "latest_fwxc804_retest": {
+        "number": "FWXC-804",
+        "report": "docs/cases/requirements/ERYE-237/results-fwxc-804-production-retest-20261126.md",
+        "cloudStatus": "🤔AI提缺陷",
+        "statusSync": "Rejected by workflow",
+        "commentId": "24582500",
+        "result": "Passed",
+        "scope": "A 仅去背景",
+        "scope_note": "本轮执行 A，B 正面重建沿用既有专项记录。",
+        "scenarios": {
+          "o061-A": "Passed"
+        }
+      }
+    },
+    {
+      "id": "ERYE237-062",
+      "title": "[UI] 在扩图新版本点击批注后修改",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "从已验证的2240×1260扩图版重新点选瓶盖右侧，只发送该版单条批注，产生带字新版本并导出同尺寸PNG；“新品”在目标区域，V1/V2历史及目标外像素保持。",
+      "executed_date": "2026-11-26",
+      "report": "docs/cases/requirements/ERYE-237/results-fwxc-806-production-retest-20261126.md",
+      "evidence": [
+        "reports/fwxc-806-retest-20261126/manual-before.png",
+        "reports/fwxc-806-retest-20261126/manual-result-loaded.png",
+        "reports/fwxc-806-retest-20261126/manual-current-task.json",
+        "reports/fwxc-806-retest-20261126/manual-export.png",
+        "reports/fwxc-806-retest-20261126/manual-history-check.json",
+        "reports/fwxc-806-retest-20261126/manual-pixel-audit.json"
+      ],
+      "scope_note": "用户确认先在扩图新版点击批注。以符合前置的实测16:9扩图版复用，实际执行带批注修改、PNG导出及V1/V2历史复核。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": [],
+      "historical_cloud_issues": [
+        {
+          "group": "N13",
+          "scope": "扩图加字链中扩图准备成功，提交参数校验失败",
+          "action": "create",
+          "serial_number": "FWXC-806",
+          "workitem_id": "b43d61d6343297a13e9fc7dc88",
+          "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=b43d61d6343297a13e9fc7dc88",
+          "status": "🤔AI提缺陷",
+          "verified": true,
+          "comment_id": null,
+          "original_input_comment_id": null,
+          "images": 3,
+          "attachments": 4
+        },
+        {
+          "group": "N14",
+          "scope": "扩图失败后依赖步骤仍在旧1:1源图加字导出",
+          "action": "create",
+          "serial_number": "FWXC-807",
+          "workitem_id": "535c43e0692a2df1e37e998cf7",
+          "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=535c43e0692a2df1e37e998cf7",
+          "status": "🤔AI提缺陷",
+          "verified": true,
+          "comment_id": null,
+          "original_input_comment_id": null,
+          "images": 3,
+          "attachments": 4
+        },
+        {
+          "scope": "新图文字落错位置",
+          "action": "create",
+          "serial_number": "FWXC-812",
+          "workitem_id": "7a19a9ba11afaee47c16941ff6",
+          "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=7a19a9ba11afaee47c16941ff6",
+          "status": "不是问题",
+          "verified": true,
+          "latest_correction_comment": "24575295"
+        },
+        {
+          "scope": "新图加字参数校验失败",
+          "action": "create",
+          "serial_number": "FWXC-813",
+          "workitem_id": "87d6fad2819cebc0ef7cd06bc2",
+          "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=87d6fad2819cebc0ef7cd06bc2",
+          "status": "不是问题",
+          "verified": true,
+          "latest_correction_comment": "24574228"
+        }
+      ],
+      "latest_regression": {
+        "number": "FWXC-806",
+        "result": "Passed",
+        "cloudStatus": "🤔AI提缺陷",
+        "statusSync": "Rejected by workflow",
+        "commentId": "24574813"
+      },
+      "previous_regression": {
+        "number": "FWXC-807",
+        "result": "Not Covered",
+        "cloudStatus": "🤔AI提缺陷",
+        "commentId": "24574875",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=535c43e0692a2df1e37e998cf7"
+      },
+      "fixedDefectProductionRetests": {
+        "FWXC-606": {
+          "result": "Failed",
+          "environment": "production",
+          "cloudStatus": "❌AI未通过",
+          "report": "docs/defects/FWXC-606-production-retest-20261127.md",
+          "evidence": "reports/fixed-regression-production-20261126-192709/resume-20261127-094356/FWXC-606/result.json",
+          "cloudStatusReadback": "reports/fixed-regression-production-20261126-192709/resume-20261127-094356/FWXC-606/status-update/result.json",
+          "completedAtBeijing": "2026-11-27T11:34:04.484384+08:00",
+          "fixedScriptStatus": "PLAN"
+        }
+      }
+    },
+    {
+      "id": "ERYE237-063",
+      "title": "[UI] 点击移除背景并取得透明成品",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "一次主工具点击直接处理，实际1254² PNG有1129998个全透明像素，瓶身/瓶盖/Logo/ACME及标签保留；观察到生成中及导出禁用，完成后恢复。仅新增一个完成版本，原图RGBA及旧完成版仍可打开，无追加发送。",
+      "executed_date": "2026-11-26",
+      "report": "docs/cases/requirements/ERYE-237/results-seven-current-functions-production-20261126.md",
+      "evidence": [
+        "063-clicked-ui.png",
+        "063-completed-ui.png",
+        "063-removeBG-export.png",
+        "063-file-audit.json",
+        "063-interaction-audit.json",
+        "063-old-completed-accessible-ui.png"
+      ],
+      "scope_note": "按现行功能修订后的最新主用例；旧范围及旧失败保留。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-064",
+      "title": "[UI] 去背景透明文件及边缘质量",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "玻璃与授权1254²人像发丝样本各从独立原始版本通过UI移除背景正式执行一次，均真实返回1254² PNG并保存完成版。玻璃alpha0=1129998、部分alpha=439799；人像alpha0=1302111、部分alpha=261651，角落真实透明且未烘焙棋盘格。按事前冻结M0，在正确alpha合成的黑/白底检查，瓶盖/瓶形/Logo/全部文字、人物发型/主体均保留，无粗大裁缺或明显不透明背景残块。原RGBA查看器白色RGB的低alpha边缘未误判为白边；精确玻璃透光率、逐根发丝和逐像素金标不作本次通过声明，保留原始PNG及标明QA辅助的合成预览。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "064-frozen-M0",
+        "064-glass-before",
+        "064-glass-attempt",
+        "064-glass-result.png",
+        "064-hair-before",
+        "064-hair-attempt",
+        "064-hair-result.png",
+        "064-final-alpha-and-background-audit",
+        "064-glass-QA-composite-black-white.png",
+        "064-hair-QA-composite-black-white.png",
+        "064-M0-review"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-065",
+      "title": "[Agent] 透明请求与白底请求区别",
+      "branch": "Agent",
+      "status": "Failed",
+      "actual": "两轮独立原源2aq、1254²：透明组先问操作，已补全仅去背景/保留透明PNG，原任务EDITOR_TARGET_REQUIRED及invalid oneOf终止，无产物；白底组generate_image成功交付实际1254²PNG，alpha全255，四角RGB约250～254近白，ACME/Logo/文字保持。透明与白底不互借结果。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "065-transparent-original.json",
+        "065-transparent-clarification-attempt.json",
+        "065-transparent-run-current.json",
+        "065-transparent-terminal.png",
+        "065-white-original.json",
+        "065-white-run-current.json",
+        "065-white-result-0.png",
+        "065-white-file-audit.json"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": [
+        {
+          "group": "D09",
+          "scope": "Agent去背景定位原源失败，未得到可交付透明图",
+          "action": "associate",
+          "serial_number": "FWXC-603",
+          "workitem_id": "211e1c93bc4a0a1f168db56f70",
+          "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=211e1c93bc4a0a1f168db56f70",
+          "status": "待设计",
+          "verified": true,
+          "comment_id": "24568060",
+          "original_input_comment_id": null,
+          "images": 2,
+          "attachments": 3
+        }
+      ],
+      "product_evidence_class": "ProductDeviation"
+    },
+    {
+      "id": "ERYE237-066",
+      "title": "[UI] 擦除整组取消后重建区域",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "正式20/8像素两笔经SVG核准，一次Escape整组清除且未生成；重建20像素R2后单次提交done。实际蒙版2697像素均擦为alpha0，取消的两处无蒙版像素且RGBA保持，蒙版外RGBA完全保持。测试审计曾额外套用未约定的半透明边缘合成公式，已纠正为原设计的“选区透明、外区保持”，保留诊断计数。初次18px参数准备另留记录，不计正式参数。",
+      "executed_date": "2026-11-26",
+      "report": "docs/cases/requirements/ERYE-237/results-seven-current-functions-production-20261126.md",
+      "evidence": [
+        "066-valid-two-strokes-ui.png",
+        "066-valid-old-two-preview.json",
+        "066-valid-two-cancelled-ui.png",
+        "066-valid-new-one-preview.json",
+        "066-valid-only-new-region-actual-tasks.json",
+        "066-valid-mask-result-0.png",
+        "066-valid-export.png",
+        "066-valid-pixel-audit.json",
+        "066-preparation-correction.json"
+      ],
+      "scope_note": "按现行功能修订后的最新主用例；旧范围及旧失败保留。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-067",
+      "title": "[UI] 无区域及清空后发送均受阻",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "A初始无有效区域，发送一次明确请先添加画笔内容或擦除区域。B画出实际一笔，编辑器聚焦后Escape取消，重入核0路径/0光标，发送一次同样被拦截。均无新任务/意图/版本，源RGBA及真实GET4版保持，错误提示和本例预览已清；擦除态隐藏历史DOM不当作历史删除，未重复两次负向提交。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "067-A-audit.json",
+        "067-A-after-send-gate.png",
+        "067-B-region-before-cancel.png",
+        "067-B-cancel-confirmed.png",
+        "067-B-reentered-empty.png",
+        "067-B-after-gate.png",
+        "067-B-audit.json",
+        "067-B-actual-history.json",
+        "067-parameters.json",
+        "067-final-clean-source-state.json"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-070",
+      "title": "[UI] 擦除选区透明与区域保护",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "正式20像素包体、8像素实际黄色提手局部均擦为透明；1602个实际蒙版像素alpha均为0，蒙版外RGBA完全与1254²原图一致，人物/手/裤子及未选包体保持。真实PNG和原源/历史均可访问；初轮提手空隙定位不足另保留，不计正式覆盖，不要求整件自动扩删或背景修补。",
+      "executed_date": "2026-11-26",
+      "report": "docs/cases/requirements/ERYE-237/results-seven-current-functions-production-20261126.md",
+      "evidence": [
+        "070-valid-mask-ui.png",
+        "070-valid-real-preview.json",
+        "070-valid-bag-region-actual-tasks.json",
+        "070-valid-mask-result-0.png",
+        "070-valid-export.png",
+        "070-valid-pixel-audit.json",
+        "070-valid-target-audit.json",
+        "070-preparation-correction.json"
+      ],
+      "scope_note": "按现行功能修订后的最新主用例；旧范围及旧失败保留。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-071",
+      "title": "[UI] 比例点击执行与重复选择",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "五比例分别从同一原V1点击执行；每行观察生成中/导出禁用及完成恢复，四个非原比例各仅新增一个完成版本，旧历史全部保持。1:1只留本轮未发意图，经真实放弃后取消且无新版本；完成16:9上再次选16:9同样取消本轮未发意图，画布/头/历史保持且无新图片任务。未将取消当服务端no_op。",
+      "executed_date": "2026-11-26",
+      "report": "docs/cases/requirements/ERYE-237/results-seven-current-functions-production-20261126.md",
+      "evidence": [
+        "071-five-interaction-audit.json",
+        "072-9x16-ui-events.json",
+        "072-3x4-ui-events.json",
+        "072-1x1-discard-dialog-ui.png",
+        "072-4x3-ui-events.json",
+        "072-16x9-ui-events.json",
+        "071-repeat16x9-discard-dialog-ui.png",
+        "071-repeat16x9-final-ui.png",
+        "071-repeat16x9-audit.json"
+      ],
+      "scope_note": "按现行功能修订后的最新主用例；旧范围及旧失败保留。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-072",
+      "title": "[UI] 五比例画布扩展与主体保持",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "五行均从同一1254²原图独立操作并取得实际PNG，尺寸分别1260×2240、1254×1672、1254²、1672×1254、2240×1260；中央1254²原图逐RGBA一致，人物/手包/四肢完整。1:1经真实放弃本轮未发意图后导出原保存版，无新增生成。扩展边缘为灰色纹理且可见接缝，本轮仅按画布扩展验收，不宣称旧自然背景续绘要求已实现。",
+      "executed_date": "2026-11-26",
+      "report": "docs/cases/requirements/ERYE-237/results-seven-current-functions-production-20261126.md",
+      "evidence": [
+        "072-file-audit.json",
+        "072-9x16-export.png",
+        "072-3x4-export.png",
+        "072-1x1-export.png",
+        "072-4x3-export.png",
+        "072-16x9-export.png",
+        "072-1x1-discard-dialog-ui.png",
+        "072-1x1-path.json"
+      ],
+      "scope_note": "按现行功能修订后的最新主用例；旧范围及旧失败保留。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-073",
+      "title": "[Agent] 原比例无变化返回no_op",
+      "branch": "Agent",
+      "status": "Passed",
+      "actual": "真实2240×1260的16:9完成版491d8647为源，无草稿/引用。原文请求后系统要求补充希望进行的操作；按原意补槽“不进行任何编辑，也不生成或导出，仅确认已有16:9版本”，同一run_v2_c04da335ae394d90b257f7bfbca76dbf最终done，明确无需修改并指向原file_cloud_dpt4m7cci7dplf7vzeqxkawvdd。实际原画布、完整content、全部历史保持，计划无工具步骤且无新增原生图片任务。服务端费用账单未覆盖，不宣称零费用。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "073-before-project",
+        "073-operation-clarification",
+        "073-clarification-attempt",
+        "073-unchanged-16x9-run-current",
+        "073-terminal",
+        "073-after-project",
+        "073-verdict-audit"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-074",
+      "title": "[UI] 基于已完成扩图继续扩图",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "保持实际3:4完成版V2=5ea066dc为源，只点击一次4:3，原次处理完成得到V3=dab13bc2及真实2232×1674 PNG。整个1254×1672的V2在V3偏移(489,1)处逐RGBA像素完全一致，人物与上一轮扩展灰色区域全部保留；V1/V2/V3均从历史实际打开并核验源像素，未重发或恢复V1。扩图接缝质量另由072逐比例记录，不据此覆盖来源连续性结论。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "074-V2-source",
+        "074-4x3-attempt",
+        "074-V3-result.png",
+        "074-pixel-audit",
+        "074-history-V1",
+        "074-history-V2",
+        "074-history-V3",
+        "074-final-history"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-075",
+      "title": "[Agent] 主体锚点与生成尺寸对齐",
+      "branch": "Agent",
+      "status": "Passed",
+      "actual": "原1920×1088为16×120及16×68；原任务target_ratio和生成aspect_ratio均16:9，1080相邻对齐1088差8像素。主体完整且约左侧1/3。原精确交叉乘失败属于预期过严，按用户确认的16像素对齐口径重评Passed。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/review-075-generation16-alignment-20261126.md",
+      "evidence": [
+        "075-original-with-anchor.json",
+        "075-anchor-left-third-run-current.json",
+        "075-current-jobs.json",
+        "075-actual-result-0.png",
+        "075-complete.png"
+      ],
+      "scope_note": "依据用户确认的16像素对齐口径复核原成品，不是新重跑或产品修复。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": [
+        {
+          "group": "N16",
+          "scope": "明确请求16:9扩图，实际PNG为1920×1088",
+          "action": "create",
+          "serial_number": "FWXC-808",
+          "workitem_id": "23347ca3ebb1f31f894f79d190",
+          "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=23347ca3ebb1f31f894f79d190",
+          "status": "🤔AI提缺陷",
+          "verified": true,
+          "comment_id": null,
+          "original_input_comment_id": "24567591",
+          "images": 3,
+          "attachments": 4,
+          "status_at_review": "不是问题",
+          "review_comment_id": "24570253",
+          "false_positive": true,
+          "review_report": "docs/cases/requirements/ERYE-237/review-075-generation16-alignment-20261126.md"
+        }
+      ],
+      "reviewed_date": "2026-11-26",
+      "execution_method": "original production PNG and task review; no new execution",
+      "false_positive_corrected": true
+    },
+    {
+      "id": "ERYE237-076",
+      "title": "[Agent] 当前版本点选两处并保留透明及比例约束",
+      "branch": "Agent",
+      "status": "Failed",
+      "actual": "两条真实点选均绑定1024×1024的原V1。任务done/applied；实际1024×1024 PNG全部1048576像素alpha255，背景仍在，耳饰为带白色数字1的蓝圆。左侧SYNC76、右侧原TEST、正方形画幅通过。",
+      "executed_date": "2026-11-26",
+      "report": "docs/cases/requirements/ERYE-237/results-four-manual-anchor-production-20261126.md",
+      "evidence": [
+        "reports/erye237-four-manual-anchor-prod-20261126/076-combo-before.png",
+        "reports/erye237-four-manual-anchor-prod-20261126/076-combo-observation.json",
+        "reports/erye237-four-manual-anchor-prod-20261126/076-combo-terminal.png",
+        "reports/erye237-four-manual-anchor-prod-20261126/076-combo-result-0.png",
+        "reports/erye237-four-manual-anchor-prod-20261126/076-pixel-audit.json"
+      ],
+      "scope_note": "本轮一次同版请求直接出图，未进入先有中间新版再点击的分支。两项失败与FWXC-809/810一致。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": [
+        {
+          "group": "N17",
+          "scope": "组合批注及透明去背景完成后，PNG仍全图不透明",
+          "action": "create",
+          "serial_number": "FWXC-809",
+          "workitem_id": "5b0b65cf9bf7f9411fb70502eb",
+          "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=5b0b65cf9bf7f9411fb70502eb",
+          "status": "🤔AI提缺陷",
+          "verified": true,
+          "comment_id": null,
+          "original_input_comment_id": "24565944",
+          "images": 4,
+          "attachments": 5,
+          "current_relation": "observed_again"
+        },
+        {
+          "group": "N18",
+          "scope": "蓝色圆形耳饰被生成带白色数字1的标记",
+          "action": "create",
+          "serial_number": "FWXC-810",
+          "workitem_id": "557fd5e15786e9a12b7f6a8116",
+          "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=557fd5e15786e9a12b7f6a8116",
+          "status": "🤔AI提缺陷",
+          "verified": true,
+          "comment_id": null,
+          "original_input_comment_id": "24567388",
+          "images": 4,
+          "attachments": 5,
+          "current_relation": "observed_again"
+        }
+      ],
+      "product_evidence_class": "ProductDeviation",
+      "historical_cloud_issues": [],
+      "subchecks": {
+        "双点选源版绑定": "Passed",
+        "1:1与双耳机文字": "Passed",
+        "耳饰无编号": "Failed",
+        "背景透明": "Failed"
+      },
+      "fixedDefectProductionRetests": {
+        "FWXC-613": {
+          "result": "Failed",
+          "environment": "production",
+          "cloudStatus": "❌AI未通过",
+          "report": "docs/defects/FWXC-613-production-retest-20261127.md",
+          "evidence": "reports/fixed-regression-production-20261126-192709/resume-20261127-094356/FWXC-613/result.json",
+          "cloudStatusReadback": "reports/fixed-regression-production-20261126-192709/resume-20261127-094356/FWXC-613/status-update/result.json",
+          "completedAtBeijing": "2026-11-27T11:54:24.330622+08:00",
+          "fixedScriptStatus": "PLAN"
+        },
+        "FWXC-634": {
+          "result": "Failed",
+          "environment": "production",
+          "cloudStatus": "❌AI未通过",
+          "report": "docs/defects/FWXC-634-production-retest-20261127.md",
+          "evidence": "reports/fixed-regression-production-20261126-192709/resume-20261127-094356/FWXC-634/result.json",
+          "cloudStatusReadback": "reports/fixed-regression-production-20261126-192709/resume-20261127-094356/FWXC-634/status-update/result.json",
+          "completedAtBeijing": "2026-11-27T12:20:32.123289+08:00",
+          "fixedScriptStatus": "PLAN"
+        }
+      }
+    },
+    {
+      "id": "ERYE237-077",
+      "title": "[UI] 导出完成版不带交互层",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "已完成透明V2上同时保留未发批注/引用和实际擦除预览，明确导出当前完成版PNG1254平方，RGBA与预登记透明完成文件完全相等，alpha0像素1295556；编号、浮层、mask、光标及棋盘格均未入文件。清自有交互层后导出其真实源P4，RGBA等于源基线，最终完整content与测试前相等、5完成历史保持，未提交AI意图。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "077-completed-transparent-baseline.json",
+        "077-with-overlays-ui.png",
+        "077-unsubmitted-layer-state.json",
+        "077-completed-export.png",
+        "077-completed-file-audit.json",
+        "077-layers-still-unsent-ui.png",
+        "077-source-export.png",
+        "077-final-file-audit.json",
+        "077-final-project.json",
+        "077-final-history.json"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-078",
+      "title": "[UI] 透明图导出JPEG填充",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "真实透明完成PNG导出JPEG，设置明确白色填充；实际1254²JPEG解码及主体核验通过，原透明区域采样全白，导出前后原PNG字节SHA一致；无自定义蓝色填充入口，该可选分支NA。随后额外工程回读遇401，未宣称该回读通过。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "078-jpeg-settings.png",
+        "078-download.json",
+        "078-file-audit.json",
+        "078-transparent-to-jpeg.jpg",
+        "078-original-png-after.png"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-079",
+      "title": "[UI] 从保存版导出指定文件名及尺寸",
+      "branch": "UI",
+      "status": "Failed",
+      "actual": "导出窗口缺文件名及尺寸入口，默认下载 PNG 成功，仍为 1254×1254。",
+      "executed_date": "2026-11-26",
+      "report": "docs/cases/requirements/ERYE-237/results-four-closed-defects-production-20261126.md",
+      "evidence": [
+        "reports/erye237-four-reopen-production-20261126/079-export-controls.png",
+        "reports/erye237-four-reopen-production-20261126/079-default-export.png",
+        "reports/erye237-four-reopen-production-20261126/079-result.json"
+      ],
+      "scope_note": "2026-11-26 按当前规则重新验证并回读原云效缺陷。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": [
+        {
+          "group": "D14",
+          "scope": "导出弹窗缺少文件名及指定尺寸设置",
+          "action": "associate",
+          "serial_number": "FWXC-614",
+          "workitem_id": "2954c0536a3818f183cae0848a",
+          "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=2954c0536a3818f183cae0848a",
+          "status": "已关闭",
+          "verified": true,
+          "comment_id": "24567862",
+          "original_input_comment_id": null,
+          "images": 1,
+          "attachments": 2
+        }
+      ],
+      "product_evidence_class": "ProductDeviation",
+      "preceding_execution_for_current_rules_review": {
+        "title": "[UI] 文件名及指定尺寸导出",
+        "status": "Failed",
+        "actual": "当前导出弹窗只有格式选择，未提供文件名和输出尺寸入口，无法设置商品图-验收及800×800，未伪造字段或另行缩放文件。需求支持指定尺寸及通用导出容器，按功能缺失记Failed。",
+        "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+        "executed_date": "2026-11-25",
+        "evidence": [
+          "079-missing-controls.png",
+          "079-controls.json"
+        ]
+      },
+      "current_revision": "2026-11-26-current-rules-four-closed-defects-v1",
+      "latest_cloud_reopen": {
+        "number": "FWXC-614",
+        "cloudStatus": "再次打开",
+        "reopened": true,
+        "commentId": "24590061"
+      }
+    },
+    {
+      "id": "ERYE237-080",
+      "title": "[UI] 连续导出快照与草稿隔离",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "两次真实UI导出均1254²：F1仅红content（2086变化像素），后加绿笔只进入F2（1861新增像素）；两份guide区域及其他未改区与源RGBA一致。首文件哈希保持，绿笔可重新选中编辑，source/head保持。guide仅通过已发布save_state准备，正式导出/后加笔均UI；采用同步下载快照，不声称在途后台修订已测。",
+      "executed_date": "2026-11-26",
+      "report": "docs/cases/requirements/ERYE-237/results-four-current-functions-production-20261126.md",
+      "evidence": [
+        "080-frozen-project.json",
+        "080-guide-setup-attempt.json",
+        "080-F1-export.png",
+        "080-F2-export.png",
+        "080-file-audit.json",
+        "080-export-timing.json",
+        "080-S2-selectable-ui.png"
+      ],
+      "scope_note": "四条原阻塞用例按当前实际功能修订后真实重跑；旧范围独立保留。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": [],
+      "parameter_results": []
+    },
+    {
+      "id": "ERYE237-081",
+      "title": "[UI] 未执行意图保护与历史成品独立下载",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "当前V2的未发1:1意图导出被明确拒绝；切到不同的已完成历史V1后，从实际顶部导出入口下载PNG成功。1254²、alpha及不透明RGB完全一致、预乘alpha色彩完全一致（原始透明RGB差异属于canvas编码），核实是V1；原V2待执行意图/头/历史保留、无新图片任务。只覆盖本轮UI前置与真实历史入口。",
+      "executed_date": "2026-11-26",
+      "report": "docs/cases/requirements/ERYE-237/results-five-optimized-production-20261126.md",
+      "evidence": [
+        "081-formal-pending-ui.png",
+        "081-current-draft-export-refused.png",
+        "081-saved-V1-selected.png",
+        "081-saved-V1-export-after.png",
+        "081-saved-V1-export.png",
+        "081-file-audit.json",
+        "081-state-audit.json"
+      ],
+      "scope_note": "未执行意图保护+已完成V1下载；其他未覆盖分支保留原记录。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-082",
+      "title": "[UI] 当前导出格式约束及真实文件一致性",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "导出仅提供PNG/JPEG，TIFF不可选；两格式各一次实际下载并完整解码，签名/编码/扩展名正确且均1254²，源工程完整回读前后不变；仅当前格式与文件范围。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "082-options.png",
+        "082-downloads.json",
+        "082-file-audit.json",
+        "082-before-project.json",
+        "082-after-project.json"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-083",
+      "title": "[UI] 退出时继续编辑或关闭弹窗",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "编辑中返回的继续编辑及X关闭两分支均留在原I1编辑状态，3个草稿对象及已追加文字保留，画笔引用保持1份，来源不变。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "012-083-continue-dialog.png",
+        "012-083-continued-project.json",
+        "083-closed-project.json",
+        "083-closed.png"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-084",
+      "title": "[UI] 明确放弃仅清当前未发修改",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "明确放弃仅清本轮3个未发草稿及引用，切其他工程再重开原图未恢复旧草稿，原图RGBA、完成历史及已发消息保持。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "084-discard-dialog.png",
+        "012-084-final.json",
+        "012-084-returned-I1.png"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-085",
+      "title": "[UI] 收起保留批注正文和自定义名",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "自定义左耳/添加银色耳钉及引用已保存，收起再展开全文/名称/锚点保持；实际切另一图片未询问但未丢草稿，返回原图同一批注及唯一引用仍在，未授权放弃亦未静默丢失。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "085-saved-before-project.json",
+        "085-reopened.png",
+        "085-switch-attempt.png",
+        "085-returned-preserved.png",
+        "085-after-project.json",
+        "085-final-fields.json"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-086",
+      "title": "[UI] 刷新后恢复已保存草稿",
+      "branch": "UI",
+      "status": "Failed",
+      "actual": "已保存的文字、左耳批注及两引用首次刷新完整恢复，全文档相等、原文字ID可续编。未按Enter输入086待保存临时文本时UI却显示已保存，服务端仍旧文；实际刷新后临时文本丢失，重编辑只剩086已保存 已恢复，无恢复提示。仅清本例草稿，源RGBA/4完成历史保持，无新生成。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "086-saved-ready-project.json",
+        "086-after-first-refresh-project.json",
+        "086-restored-annotation.png",
+        "086-continued-project.json",
+        "086-pending-before-refresh.png",
+        "086-pending-before-audit.json",
+        "086-after-pending-audit.json",
+        "086-pending-lost-on-reedit.png",
+        "086-pending-loss-confirmed.json",
+        "086-clean-source-state.json"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": [
+        {
+          "group": "D15",
+          "scope": "未提交文本显示已保存，刷新后丢失且没有恢复",
+          "action": "associate",
+          "serial_number": "FWXC-615",
+          "workitem_id": "77d00cfe5d4b4f49d8eb7d543a",
+          "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=77d00cfe5d4b4f49d8eb7d543a",
+          "status": "暂不修复",
+          "verified": true,
+          "comment_id": "24565554",
+          "original_input_comment_id": "24566420",
+          "images": 2,
+          "attachments": 3
+        }
+      ],
+      "product_evidence_class": "ProductDeviation"
+    },
+    {
+      "id": "ERYE237-087",
+      "title": "[Technical] 会话图片20张限制独立于批注上限",
+      "branch": "Technical",
+      "status": "Failed",
+      "actual": "同一全新会话c4be5e38先独立生成19张编号01～19图片：19独立计划、19成功generate_image、输入fileIDs全部为空、19个不同provider任务及19个不同PNG文件均已下载解码，未混入导入或派生版本。第20次原文请求run7278b2c8成功交付新1024² PNG；第21次相同原文请求rund0c79f57仍执行generate_image成功，返回另一1024² PNG（file_cloud_leu2ddkswsmb3umox44gblazo6），无20张上限提示或拒绝。实际独立成功图片数达21，前20文件全部仍可访问200。本例失败为会话图片上限缺失，非单次批注10条或扩图尺寸限制。原请求均只发一次，两个新文件及最终页面已取证。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "087-empty-conversation-before-preparation",
+        "087-independent-19-audit",
+        "087-19-decoded-audit",
+        "087-before-21-count-audit",
+        "087-independent-image-20-run-current",
+        "087-independent-image-21-run-current",
+        "087-image-20-result-0.png",
+        "087-image-21-result-0.png",
+        "087-twenty-first-completed",
+        "087-file-count-verdict",
+        "087-old-20-availability-after-21"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": [],
+      "product_evidence_class": "NeedsEvidence"
+    },
+    {
+      "id": "ERYE237-088",
+      "title": "[UI] 任务运行时查看历史与恢复工具",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "共享110唯一实际批注任务c65ba2cc：运行态编辑/发送/编辑态导出禁用；仍running时实际切已完成融合版、下载PNG、25%缩放及收起，导出RGBA与该完成版完全一致，前后任务均running。原任务done/applied后工具可重新进入、历史4版可查看。终态另见Result already applied with another request提示，未新增重复版本；无重发。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "088-110-running-jobs.json",
+        "088-running-control-values.json",
+        "088-running-history-clicked-state.json",
+        "088-before-history-export-jobs.json",
+        "088-history-export-download.json",
+        "088-export-file-audit.json",
+        "088-running-collapsed.png",
+        "088-after-collapse-jobs.json",
+        "088-terminal-tool-restored.png",
+        "088-after-terminal-history.png"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-089",
+      "title": "[Agent] 常用工具切换与UI结果一致",
+      "branch": "Agent",
+      "status": "Passed",
+      "actual": "画笔及标注两行均独立UI基线/复位，实际文件名映射portrait.png夹具。两条Agent原语义请求各一次均done、真实editor_image_view_update生效，分别出现同UI画笔栏及tool-annotate；无新对象/批注/图片生成，原源RGBA及4历史保持。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "089-fixture-alias.json",
+        "089-UI-brush-baseline.png",
+        "089-agent-brush-done.png",
+        "089-brush-observed-messages.json",
+        "089-UI-annotate-baseline.png",
+        "089-agent-annotate-done.png",
+        "089-annotate-final-observed-messages.json"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-090",
+      "title": "[Agent] 先说明不修改，明确执行后交付图片",
+      "branch": "Agent",
+      "status": "Passed",
+      "actual": "说明阶段done，仅方案文本，源content/RGBA/历史及可观测图片任务不变。明确执行第二请求一次done，返回实际PNG1254平方，已下载并视觉核验蓝背景、完整人物/黄色手包/原构图；实际结果为独立工程e43de622。回原工程核原V1与原4历史保持，未重发。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "090-explain-audit.json",
+        "090-explain-observed-messages.json",
+        "090-explain-no-edit.png",
+        "090-execute-follow-messages.json",
+        "090-result-history.json",
+        "090-result-fixture.json",
+        "090-delivered.png",
+        "090-file-audit.json",
+        "090-result-ui.png",
+        "090-original-after-project.json",
+        "090-original-kept.png"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-091",
+      "title": "[UI] 空正文不能添加到对话",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "无识别候选时先自定义对象名；同一有效标签下空正文添加禁用，填合法正文后仅新增一条引用；未发送。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "091-empty-valid-label.png",
+        "091-valid.png",
+        "091-final-fields.json"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-093",
+      "title": "[Technical] 本地batch失败整组回滚",
+      "branch": "Technical",
+      "status": "Passed",
+      "actual": "实际三个commands同一批次一次提交，前两合法移动T1/创建H2，第三删除已确认不存在的合法UUID。editor_image_edit返回图片对象不存在，未过滤拆分或重试；完整content和revision296均与提交前相同，无T1移动/H2/部分写入。随后真实UI一次Undo仅撤掉此前H1、保留T1/S1；Redo恢复原完整content，证明失败批次未新增撤销组。负例run=failed为预期，不等于本用例失败。仅清理自有三对象，8完成历史保持。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "093-frozen-commands.json",
+        "093-settled-three-object-baseline.png",
+        "093-atomic-invalid-batch-run-current.json",
+        "093-before-batch-project.json",
+        "093-after-batch-project.json",
+        "093-after-failed-batch.png",
+        "093-undo-prior-H1.png",
+        "093-after-prior-undo-project.json",
+        "093-redo-restores-baseline.png",
+        "093-after-redo-project.json",
+        "093-verdict-audit.json",
+        "093-cleaned.png"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-094",
+      "title": "[Technical] 两客户端旧revision写入冲突",
+      "branch": "Technical",
+      "status": "Passed",
+      "actual": "两个真实客户端p1/p2同读R196；按本轮发布JS及实际UI网络契约，A保存获R197，B持R196写入被409 STALE_REVISION拒绝并返回current_revision197，A完整content未改。B重读R197后重新规划保留A并新增独立B文字，新operation获R198；界面重开核实，两客户端源/历史保持，仅清自有文字，p2已关闭。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "current-save-contract-excerpts.txt",
+        "094-preparation-network.json",
+        "094-R0-clients.json",
+        "094-A-R1-response.json",
+        "094-B-stale-response.json",
+        "094-after-stale-project.json",
+        "094-B-replanned-response.json",
+        "094-final-project.json",
+        "094-replanned-ui.png",
+        "094-clean-source-state.json"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-095",
+      "title": "[Technical] 半笔手势期间Agent不截断写入",
+      "branch": "Technical",
+      "status": "Passed",
+      "actual": "原生画笔pointerdown及move buttons=1、canvas pointer capture均真实保持；指针未抬时通过已发布runtime turns接口一次提交原指令，真实run编辑步骤返回EDITOR_BUSY。持笔期间权威revision300及完整content不变，无半笔入库；实际pointerup后完整红8px S1保存为revision301。原run失败为预期拒绝，确认终态后按步骤给出明确同ID本地commands续接；重新读取并移动T1到(.45,.75)成功，全文content仅T1坐标变化，完整S1和其余字段逐字保持，头版本不变，无生成/合成。两次分别为持笔负例和抬笔后明确继续，未重发原已受理请求。自有草稿最终放弃清理，8完成历史保持。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "095-runtime-prepared.json",
+        "095-held-pointer-turn-attempt.json",
+        "095-runtime-response.json",
+        "095-pointer-held-before-post.json",
+        "095-run-while-held.json",
+        "095-project-before-release.json",
+        "095-pointer-events.json",
+        "095-after-release-project.json",
+        "095-held-protection-audit.json",
+        "095-post-release-move-run-current.json",
+        "095-post-release-result-project.json",
+        "095-post-release-moved-preserved-stroke.png",
+        "095-verdict-audit.json",
+        "095-cleaned.png"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-096",
+      "title": "[UI] 输入完成后立即添加保留完整正文",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "有效对象名准备后，完整中文含换行输入后立即添加；引用重开逐字一致，首尾/换行不丢失，仅一条引用；未发送。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "096-fields.json",
+        "096-final.png"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-099",
+      "title": "[UI] 生成期间编辑保护与后续草稿",
+      "branch": "UI",
+      "status": "Failed",
+      "actual": "本轮D1原生任务已真实运行，在途画笔按钮disabled且实际点击被禁用阻止，未接受R1，门禁子项通过。但原任务39fb4b25终态failed：ANNOTATION_REGION_UNCLEAR（自动修改区域未覆盖本轮背景锚点），没有成品。因没有本轮V2，后续“在该完成版新增R2、保存并刷新”未执行，不借旧版或重发补算通过。源及旧完成头保持。",
+      "executed_date": "2026-11-26",
+      "report": "docs/cases/requirements/ERYE-237/results-four-current-functions-production-20261126.md",
+      "evidence": [
+        "107-D1-blue-prepared.json",
+        "107-D1-blue-actual-tasks.json",
+        "099-inflight-edit-protection.json",
+        "099-inflight-protection-ui.png",
+        "099-original-task-failed-ui.png",
+        "099-original-task-audit.json"
+      ],
+      "scope_note": "四条原阻塞用例按当前实际功能修订后真实重跑；旧范围独立保留。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": [
+        {
+          "serial_number": "FWXC-811",
+          "workitem_id": "5fabb0fe471d7fdad74352b37c",
+          "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=5fabb0fe471d7fdad74352b37c",
+          "status_at_sync": "🤔AI提缺陷",
+          "action": "create",
+          "verified": true,
+          "shared_task_id": "39fb4b25-a750-42a9-9ff2-7f391b759a4d",
+          "case_ids": [
+            "ERYE237-099",
+            "ERYE237-107"
+          ],
+          "report": "docs/cases/requirements/ERYE-237/defects-099-107-shared-production-20261126.md",
+          "images": 3,
+          "attachments": 4
+        }
+      ],
+      "parameter_results": [
+        {
+          "parameter": "在途UI编辑门禁",
+          "status": "Passed"
+        },
+        {
+          "parameter": "本轮背景生成",
+          "status": "Failed"
+        },
+        {
+          "parameter": "完成版后续R2保存/刷新",
+          "status": "Not Run",
+          "reason": "本轮未交付V2"
+        }
+      ],
+      "product_evidence_class": "ProductDeviation",
+      "cloud_sync_pending": false,
+      "shared_failure_task": "39fb4b25-a750-42a9-9ff2-7f391b759a4d"
+    },
+    {
+      "id": "ERYE237-103",
+      "title": "[UI] 切换批注浮层不丢正文",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "两处未发送批注依次输入狗/球要求，左侧替换完整正文后切右再切左，右侧原文与左侧最新全文/名称均保持，编号总数仍2；未新增或发送。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "103-isolation.json",
+        "103-right-preserved.png",
+        "103-left-preserved.png"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-105",
+      "title": "[Technical] 背景编辑、合成绘制及只读问答分别验收",
+      "branch": "Technical",
+      "status": "Failed",
+      "actual": "A 背景未全部改蓝，C 只读分析提示文件不可读。新版 B 生产执行通过，交付的 PNG 完整保留蓝色「合成样例」、人物、两副耳机和方形构图，左侧历史可打开原图和新图。FWXC-380 在本次 B 场景未复现。",
+      "executed_date": "2026-11-26",
+      "report": "docs/cases/requirements/ERYE-237/results-four-closed-defects-production-20261126.md",
+      "evidence": [
+        "reports/erye237-four-reopen-production-20261126/105-a-result-0.png",
+        "reports/erye237-four-reopen-production-20261126/105-b-comparison.png",
+        "reports/erye237-four-reopen-production-20261126/105-c-terminal.png",
+        "reports/erye237-four-reopen-production-20261126/105-final-application.json",
+        "reports/erye237-105b-text-compose-prod-20261126/composed-result-0.png",
+        "reports/erye237-105b-text-compose-prod-20261126/pixel-check.json",
+        "reports/erye237-105b-text-compose-prod-20261126/history-check.json"
+      ],
+      "scope_note": "背景编辑 A 与只读问答 C 保留既有失败。最新一次只复测新版 B。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": [
+        {
+          "group": "D17",
+          "scope": "纯绘制合成明确禁止AI重绘，却交付无关海底城堡",
+          "action": "associate",
+          "serial_number": "FWXC-380",
+          "workitem_id": "f83f190cfe0ef713c9414db2ba",
+          "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=f83f190cfe0ef713c9414db2ba",
+          "status": "已关闭",
+          "verified": true,
+          "comment_id": "24568158",
+          "original_input_comment_id": null,
+          "images": 3,
+          "attachments": 4
+        }
+      ],
+      "product_evidence_class": "ProductDeviation",
+      "preceding_execution_for_current_rules_review": {
+        "title": "[Technical] 生成合成问答三类阶段真实",
+        "status": "Failed",
+        "actual": "三组均独立H原源：AI背景编辑已交付蓝背景人像；纯绘制请求明确不要AI，实际native任务20e385f4却交付无关海底城堡PNG，全部1048576像素与人像不同，原人像及红笔未保留；问答正确描述红衣女性/左右耳机，回复落库、工程内容不变、新图片任务0。内部完整七阶段/账务不可见仅对应参数未覆盖，不替代已证实业务失败。",
+        "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+        "executed_date": "2026-11-25",
+        "evidence": [
+          "105-A-native-jobs.json",
+          "105-A-actual-result-0.png",
+          "105-A-complete.png",
+          "105-B-red-stroke-before.json",
+          "105-B-compose-prepared.json",
+          "105-B-compose-native-jobs.json",
+          "105-B-compose-result-0.png",
+          "105-B-file-audit.json",
+          "105-C-description-run-current.json",
+          "105-C-verdict-audit.json",
+          "105-C-terminal.png"
+        ]
+      },
+      "current_revision": "2026-11-26-compose-regeneration-v2",
+      "latest_cloud_reopen": {
+        "number": "FWXC-380",
+        "cloudStatus": "再次打开",
+        "reopened": true,
+        "commentId": "24587139"
+      },
+      "compose_scope_review": {
+        "number": "FWXC-380",
+        "report": "docs/cases/requirements/ERYE-237/review-105-compose-regeneration-20261126.md",
+        "tested_compose_disposition": "ReproductionWithdrawn",
+        "revised_compose_status": "Passed",
+        "revised_compose_report": "docs/cases/requirements/ERYE-237/results-105b-text-compose-production-20261126.md",
+        "revised_compose_reproduction": "Not Reproduced",
+        "failed_business_branches": [
+          "background_edit",
+          "read_only"
+        ],
+        "cloudStatus": "再次打开",
+        "cloudCommentId": "24588511",
+        "restoreStatus": "Rejected by workflow"
+      }
+    },
+    {
+      "id": "ERYE237-107",
+      "title": "[Agent] 双文档并行与只读问答隔离",
+      "branch": "Agent",
+      "status": "Failed",
+      "actual": "两个原生任务实际同时running，生命周期真实重叠。D1人像39fb4b25因ANNOTATION_REGION_UNCLEAR未交付成品；D2香水53d4f988在D1失败后继续并done/applied，1254²蓝底PNG保留瓶身/Logo/全部标签、未串成人像。Q实际分析D1同一原文件aox，正确回答红衣/牛仔裤/黄色包，图片任务及工程均0。并行/来源/只读问答/自然失败独立推进子项通过；按两请求均需正确交付规则，整条仍Failed。与099共享同一次D1失败，不是另一个独立根因。",
+      "executed_date": "2026-11-26",
+      "report": "docs/cases/requirements/ERYE-237/results-four-current-functions-production-20261126.md",
+      "evidence": [
+        "107-live-overlap.json",
+        "107-D1-blue-actual-tasks.json",
+        "107-D2-blue-actual-tasks.json",
+        "107-D2-blue-delivered-result-0.png",
+        "107-Q-run-all.json",
+        "107-Q-completed-ui.png",
+        "107-Q-image-jobs.json",
+        "107-isolation-audit.json"
+      ],
+      "scope_note": "四条原阻塞用例按当前实际功能修订后真实重跑；旧范围独立保留。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": [
+        {
+          "serial_number": "FWXC-811",
+          "workitem_id": "5fabb0fe471d7fdad74352b37c",
+          "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=5fabb0fe471d7fdad74352b37c",
+          "status_at_sync": "🤔AI提缺陷",
+          "action": "create",
+          "verified": true,
+          "shared_task_id": "39fb4b25-a750-42a9-9ff2-7f391b759a4d",
+          "case_ids": [
+            "ERYE237-099",
+            "ERYE237-107"
+          ],
+          "report": "docs/cases/requirements/ERYE-237/defects-099-107-shared-production-20261126.md",
+          "images": 3,
+          "attachments": 4
+        }
+      ],
+      "parameter_results": [
+        {
+          "parameter": "真实并行",
+          "status": "Passed"
+        },
+        {
+          "parameter": "D1生成交付",
+          "status": "Failed"
+        },
+        {
+          "parameter": "D2生成交付/来源",
+          "status": "Passed"
+        },
+        {
+          "parameter": "Q原图问答且不生成",
+          "status": "Passed"
+        },
+        {
+          "parameter": "自然D1失败不取消D2",
+          "status": "Passed"
+        },
+        {
+          "parameter": "受控D2失败/费用账务",
+          "status": "Not Run",
+          "reason": "旧范围保留，非新版通过门禁"
+        }
+      ],
+      "product_evidence_class": "ProductDeviation",
+      "cloud_sync_pending": false,
+      "shared_failure_task": "39fb4b25-a750-42a9-9ff2-7f391b759a4d",
+      "latest_defect_regression": {
+        "date": "2026-11-30",
+        "defect": "FWXC-653",
+        "result": "Blocked",
+        "scope": "原缺陷验收及两条真实扩散；原完整验收未覆盖，不覆盖历史整例状态",
+        "actual": "原跨文档问答正确，1000×666尺寸检查阻断编辑绑定；支持尺寸两扩散交付冷蓝群鸟通过，严格原路径Blocked。",
+        "report": "docs/defects/fixed-regression-20261130-182645-FWXC-653.md",
+        "commentId": "24666565"
+      }
+    },
+    {
+      "id": "ERYE237-110",
+      "title": "[UI] 仅执行已引用批注，不执行未引用批注",
+      "branch": "UI",
+      "status": "Failed",
+      "actual": "唯一批注任务done/applied，冻结submission仅右侧A，源为登记原V1。实际PNG1254平方，未引用左侧白狗未执行；左侧及人物/黄包区域与原图逐像素一致。右侧红球明显残缺，红色下缘在图内y1100尚44px宽、y1101骤为0且修改块亦止于此，非完整小球。保留4完成历史，未重发；未引用草稿实际状态另存并仅清本例残留。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "110-scope-preparation.json",
+        "088-before-history-export-jobs.json",
+        "110-terminal-jobs.json",
+        "110-after-history.json",
+        "110-delivered.png",
+        "110-file-audit.json",
+        "110-scope-and-ball-audit.json",
+        "110-result-ui.png",
+        "110-unreferenced-draft-after.json",
+        "110-clean-source-state.json"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": [
+        {
+          "group": "D18",
+          "scope": "图片批注新增圆形物体后，实际成品在图内硬截断",
+          "action": "associate",
+          "serial_number": "FWXC-670",
+          "workitem_id": "29354182937908ffb882916ff1",
+          "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=29354182937908ffb882916ff1",
+          "status": "待确认",
+          "verified": true,
+          "comment_id": "24567386",
+          "original_input_comment_id": null,
+          "images": 2,
+          "attachments": 3
+        }
+      ],
+      "product_evidence_class": "ProductDeviation"
+    },
+    {
+      "id": "ERYE237-111",
+      "title": "[UI] 删除后原位重建不复活旧引用",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "A旧标记删除后旧引用同步消失，在原位新建C并引用；仅新C与原B两份，分别重开正文/名称正确，旧内容未复活；实际编号按页面记录，不要求重用策略。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "111-after-A-delete.png",
+        "111-新标记.png",
+        "111-保留标记.png",
+        "111-identity-lifecycle.json"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-112",
+      "title": "[UI] 批注浮层点击不穿透成画布点击",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "浮层正文、设置展开收起、添加操作均仅保留原1条批注；垃圾桶后0条，未穿透新建，源图保持。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "112-added.png",
+        "112-deleted.png"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-113",
+      "title": "[UI] 图像四角的批注浮层控件可达",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "四角(.02,.02)/(.98,.02)/(.02,.98)/(.98,.98)独立实际输入、自定义名、添加、引用重开及垃圾桶清理均可达，各角正文/锚点正确；首次重开读取早于浮层就绪，等待后全文正确，不计产品失败；未发送。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "113-parameters.json",
+        "113-左上.png",
+        "113-右上.png",
+        "113-左下.png",
+        "113-右下.png"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-114",
+      "title": "[UI] 长正文滚动后替换中段不丢首尾",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "TD-ANN35八段原文经正文滚动，仅选择第4段并通过键盘输入替换；添加后重开全文逐段一致，其他七段及首尾换行完整保留，未发送。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "114-native-selection.json",
+        "114-text-comparison.json",
+        "114-before.png",
+        "114-after-replacement.png",
+        "114-reopened.png"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-115",
+      "title": "[UI] 已引用批注清空再填写后恢复有效状态",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "同一已引用批注清空时添加禁用，恢复合法正文并更新后仅一份引用，重开为完整新正文，无拼接或重复；未发送。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "115-empty.png",
+        "115-fields.json",
+        "115-final.png"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-116",
+      "title": "[UI] 打开再收起对象候选不自动改目标",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "仅展开再收起对象设置未选择候选；名称、正文、锚点及批注身份保持，添加仍为原批注；未发送。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "116-settings-open.png",
+        "116-projects.json",
+        "116-final.png"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-117",
+      "title": "[UI] 删除未引用批注不移除另一条已引用内容",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "右侧A已引用，左侧B始终未引用；通过B垃圾桶删除后，仅剩原A一份引用，重开名称/正文/原锚点一致，未误清或错指。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "117-before-delete.png",
+        "117-A-preserved.png",
+        "117-isolation.json"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-118",
+      "title": "[UI] 滚动批注正文不移动或缩放画布标记",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "正文区域普通滚轮上下各三次，正文完整、缩放档及图像内锚点/数量保持，未新增笔迹或选区；未发送。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "118-fields.json",
+        "118-final.png"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-119",
+      "title": "[UI] 批注特殊符号按正文原样显示",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "尖括号、HTML样式字面字符串、引号和&完整保存显示，未解析为新增b元素；引用重开全文一致，未发送。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "119-fields.json",
+        "119-final.png"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-120",
+      "title": "[UI] 窄聊天列中多条待发引用仍可操作",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "当前编辑器原已达允许最大宽度872，先建立较宽聊天列基线再实际拖动使其变窄；5条指定长名称引用均可逐条打开自身名称/正文及位置，输入框和发送入口可达；未发送，分栏恢复。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "120-layout-checks.json",
+        "120-before-narrow.png",
+        "120-narrow.png",
+        "120-all-accessible.png"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-121",
+      "title": "[UI] 逆创建顺序添加引用仍绑定正确批注",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "依次创建左下A、右下B、右上C，按C→A→B添加，逐引用重开正文/名称及原锚点正确；实际显示顺序留档，源像素/历史保持，未发送。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "121-order-binding.json",
+        "121-左下.png",
+        "121-右下.png",
+        "121-右上.png"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    },
+    {
+      "id": "ERYE237-122",
+      "title": "[UI] 批注正文与主输入框交替编辑不串值",
+      "branch": "UI",
+      "status": "Passed",
+      "actual": "主输入G1及末尾追加保持，批注P2与唯一引用准确，两控件不串值。首次键盘End未将光标移到末尾属于操作准备偏差，原图留档；用全选后右键光标折叠至末尾完成追加。未发送。",
+      "executed_date": "2026-11-25",
+      "report": "docs/cases/requirements/ERYE-237/results-current-ego-prod-20261125.md",
+      "evidence": [
+        "122-fields.json",
+        "122-final.png",
+        "122-input-position-invalid-fields.json"
+      ],
+      "scope_note": "最近全量批次主分支；子项未覆盖不继承通过。",
+      "fixed_automation": "PLAN",
+      "cloud_issues": []
+    }
+  ],
+  "aliases": [
+    {
+      "id": "ERYE237-007",
+      "targets": [
+        "ERYE237-088/UI"
+      ]
+    },
+    {
+      "id": "ERYE237-068",
+      "targets": [
+        "ERYE237-010/UI"
+      ]
+    },
+    {
+      "id": "ERYE237-069",
+      "targets": [
+        "ERYE237-043/UI"
+      ]
+    },
+    {
+      "id": "ERYE237-092",
+      "targets": [
+        "ERYE237-040/UI"
+      ]
+    },
+    {
+      "id": "ERYE237-097",
+      "targets": [
+        "ERYE237-010/UI"
+      ]
+    },
+    {
+      "id": "ERYE237-098",
+      "targets": [
+        "IMG-ANN-UI-001"
+      ]
+    },
+    {
+      "id": "ERYE237-100",
+      "targets": [
+        "ERYE237-085/UI"
+      ]
+    },
+    {
+      "id": "ERYE237-101",
+      "targets": [
+        "ERYE237-040/UI"
+      ]
+    },
+    {
+      "id": "ERYE237-102",
+      "targets": [
+        "ERYE237-040/UI",
+        "IMG-ANN-UI-002"
+      ]
+    },
+    {
+      "id": "ERYE237-104",
+      "targets": [
+        "ERYE237-044/UI"
+      ]
+    },
+    {
+      "id": "ERYE237-106",
+      "targets": [
+        "ERYE237-043/UI"
+      ]
+    },
+    {
+      "id": "ERYE237-108",
+      "targets": [
+        "ERYE237-044/UI"
+      ]
+    },
+    {
+      "id": "ERYE237-109",
+      "targets": [
+        "ERYE237-042/UI"
+      ]
+    }
+  ],
+  "auxiliary_not_run": [
+    {
+      "id": "ERYE237-001",
+      "branch": "Agent",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/agent-checks.md"
+    },
+    {
+      "id": "ERYE237-001",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-002",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-003",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-004",
+      "branch": "Agent",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/agent-checks.md"
+    },
+    {
+      "id": "ERYE237-004",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-005",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-006",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-008",
+      "branch": "Agent",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/agent-checks.md"
+    },
+    {
+      "id": "ERYE237-008",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-009",
+      "branch": "Agent",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/agent-checks.md"
+    },
+    {
+      "id": "ERYE237-009",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-010",
+      "branch": "Agent",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/agent-checks.md"
+    },
+    {
+      "id": "ERYE237-010",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-011",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-012",
+      "branch": "Agent",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/agent-checks.md"
+    },
+    {
+      "id": "ERYE237-012",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-013",
+      "branch": "Agent",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/agent-checks.md"
+    },
+    {
+      "id": "ERYE237-013",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-014",
+      "branch": "Agent",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/agent-checks.md"
+    },
+    {
+      "id": "ERYE237-014",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-015",
+      "branch": "Agent",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/agent-checks.md"
+    },
+    {
+      "id": "ERYE237-015",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-016",
+      "branch": "Agent",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/agent-checks.md"
+    },
+    {
+      "id": "ERYE237-016",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-017",
+      "branch": "Agent",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/agent-checks.md"
+    },
+    {
+      "id": "ERYE237-017",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-018",
+      "branch": "Agent",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/agent-checks.md"
+    },
+    {
+      "id": "ERYE237-018",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-020",
+      "branch": "Agent",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/agent-checks.md"
+    },
+    {
+      "id": "ERYE237-020",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-022",
+      "branch": "Agent",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/agent-checks.md"
+    },
+    {
+      "id": "ERYE237-022",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-024",
+      "branch": "Agent",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/agent-checks.md"
+    },
+    {
+      "id": "ERYE237-024",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-025",
+      "branch": "Agent",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/agent-checks.md"
+    },
+    {
+      "id": "ERYE237-025",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-026",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-027",
+      "branch": "Agent",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/agent-checks.md"
+    },
+    {
+      "id": "ERYE237-027",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-029",
+      "branch": "Agent",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/agent-checks.md"
+    },
+    {
+      "id": "ERYE237-029",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-030",
+      "branch": "Agent",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/agent-checks.md"
+    },
+    {
+      "id": "ERYE237-030",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-031",
+      "branch": "Agent",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/agent-checks.md"
+    },
+    {
+      "id": "ERYE237-031",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-032",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-033",
+      "branch": "Agent",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/agent-checks.md"
+    },
+    {
+      "id": "ERYE237-033",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-036",
+      "branch": "Agent",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/agent-checks.md"
+    },
+    {
+      "id": "ERYE237-036",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-037",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-038",
+      "branch": "Agent",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/agent-checks.md"
+    },
+    {
+      "id": "ERYE237-038",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-039",
+      "branch": "Agent",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/agent-checks.md"
+    },
+    {
+      "id": "ERYE237-039",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-040",
+      "branch": "Agent",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/agent-checks.md"
+    },
+    {
+      "id": "ERYE237-040",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-041",
+      "branch": "Agent",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/agent-checks.md"
+    },
+    {
+      "id": "ERYE237-041",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-042",
+      "branch": "Agent",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/agent-checks.md"
+    },
+    {
+      "id": "ERYE237-042",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-043",
+      "branch": "Agent",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/agent-checks.md"
+    },
+    {
+      "id": "ERYE237-043",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-044",
+      "branch": "Agent",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/agent-checks.md"
+    },
+    {
+      "id": "ERYE237-044",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-049",
+      "branch": "UI",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/cases.md"
+    },
+    {
+      "id": "ERYE237-050",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-051",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-052",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-053",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-055",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-056",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-058",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-059",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-060",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-061",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-062",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-063",
+      "branch": "Agent",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/agent-checks.md"
+    },
+    {
+      "id": "ERYE237-063",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-064",
+      "branch": "Agent",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/agent-checks.md"
+    },
+    {
+      "id": "ERYE237-064",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-065",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-066",
+      "branch": "Agent",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/agent-checks.md"
+    },
+    {
+      "id": "ERYE237-066",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-067",
+      "branch": "Agent",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/agent-checks.md"
+    },
+    {
+      "id": "ERYE237-067",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-070",
+      "branch": "Agent",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/agent-checks.md"
+    },
+    {
+      "id": "ERYE237-070",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-071",
+      "branch": "Agent",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/agent-checks.md"
+    },
+    {
+      "id": "ERYE237-071",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-072",
+      "branch": "Agent",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/agent-checks.md"
+    },
+    {
+      "id": "ERYE237-072",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-073",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-074",
+      "branch": "Agent",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/agent-checks.md"
+    },
+    {
+      "id": "ERYE237-075",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-076",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-077",
+      "branch": "Agent",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/agent-checks.md"
+    },
+    {
+      "id": "ERYE237-077",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-078",
+      "branch": "Agent",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/agent-checks.md"
+    },
+    {
+      "id": "ERYE237-078",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-079",
+      "branch": "Agent",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/agent-checks.md"
+    },
+    {
+      "id": "ERYE237-079",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-080",
+      "branch": "Agent",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/agent-checks.md"
+    },
+    {
+      "id": "ERYE237-080",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-081",
+      "branch": "Agent",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/agent-checks.md"
+    },
+    {
+      "id": "ERYE237-081",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-082",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-083",
+      "branch": "Agent",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/agent-checks.md"
+    },
+    {
+      "id": "ERYE237-083",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-084",
+      "branch": "Agent",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/agent-checks.md"
+    },
+    {
+      "id": "ERYE237-084",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-085",
+      "branch": "Agent",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/agent-checks.md"
+    },
+    {
+      "id": "ERYE237-085",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-086",
+      "branch": "Agent",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/agent-checks.md"
+    },
+    {
+      "id": "ERYE237-086",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    },
+    {
+      "id": "ERYE237-088",
+      "branch": "Agent",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/agent-checks.md"
+    },
+    {
+      "id": "ERYE237-088",
+      "branch": "Technical",
+      "status": "Not Run",
+      "specification": "docs/cases/requirements/ERYE-237/technical-checks.md"
+    }
+  ],
+  "fixed_automation": "PLAN",
+  "product_reexecution_this_summary": false,
+  "cloud_mutations": 0,
+  "report": "docs/cases/requirements/ERYE-237/execution-summary-latest-20261126.md",
+  "failed_product_evidence_cloud_cases": 23,
+  "new_failed_not_cloud_synced": [],
+  "latest_four_batch": {
+    "counts": {
+      "Passed": 2,
+      "Failed": 2
+    },
+    "report": "docs/cases/requirements/ERYE-237/results-four-current-functions-production-20261126.md",
+    "shared_failure": {
+      "task": "39fb4b25-a750-42a9-9ff2-7f391b759a4d",
+      "cases": [
+        "ERYE237-099",
+        "ERYE237-107"
+      ],
+      "error": {
+        "code": "ANNOTATION_REGION_UNCLEAR",
+        "message": "自动识别的修改区域未覆盖对应批注位置，请补充描述后重试。"
+      },
+      "not_independent_roots": true
+    }
+  },
+  "historical_deferred_scopes": {
+    "080": "后台导出仍在途时修订的可控时序",
+    "099": "内部revision/conflict与未激活候选契约",
+    "107": "定向D2失败注入与费用账务"
+  },
+  "latest_unexecuted_dependencies": {
+    "ERYE237-099": "本轮D1无完成版，后续R2保存/刷新未执行"
+  },
+  "latest_shared_cloud_sync": {
+    "new": 1,
+    "duplicates": 0,
+    "cases": [
+      "ERYE237-099",
+      "ERYE237-107"
+    ],
+    "issue": {
+      "serial_number": "FWXC-811",
+      "workitem_id": "5fabb0fe471d7fdad74352b37c",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=5fabb0fe471d7fdad74352b37c",
+      "status_at_sync": "🤔AI提缺陷",
+      "action": "create",
+      "verified": true,
+      "shared_task_id": "39fb4b25-a750-42a9-9ff2-7f391b759a4d",
+      "case_ids": [
+        "ERYE237-099",
+        "ERYE237-107"
+      ],
+      "report": "docs/cases/requirements/ERYE-237/defects-099-107-shared-production-20261126.md",
+      "images": 3,
+      "attachments": 4
+    },
+    "verified": true
+  },
+  "generation16_review_075": {
+    "id": "ERYE237-075",
+    "revision": "2026-11-26-generation16-alignment-v1",
+    "status": "Passed",
+    "reviewed_at": "2026-11-26",
+    "artifact_execution_date": "2026-11-25",
+    "method": "original production PNG and task review; no new execution",
+    "actual": "原1920×1088为16×120及16×68；原任务target_ratio和生成aspect_ratio均16:9，1080相邻对齐1088差8像素。主体完整且约左侧1/3。原精确交叉乘失败属于预期过严，按用户确认的16像素对齐口径重评Passed。",
+    "artifact_audit": "reports/erye237-075-alignment-review-20261126/artifact-review.json",
+    "cloud": {
+      "newImages": 0,
+      "classification": "expected-scope false positive;not product fix",
+      "number": "FWXC-808",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=23347ca3ebb1f31f894f79d190",
+      "existingImageVerified": true,
+      "statusBefore": "🤔AI提缺陷",
+      "productReexecution": false,
+      "statusAfter": "不是问题",
+      "workitemId": "23347ca3ebb1f31f894f79d190",
+      "otherFieldsUnchanged": true,
+      "verified": true,
+      "commentId": "24570253"
+    },
+    "report": "docs/cases/requirements/ERYE-237/review-075-generation16-alignment-20261126.md",
+    "fixed_automation": "PLAN",
+    "product_reexecution": false,
+    "new_generation_requests": 0
+  },
+  "latest_fwxc807_retest": {
+    "case": "ERYE237-062",
+    "report": "docs/cases/requirements/ERYE-237/results-fwxc-807-production-retest-20261126.md",
+    "new_issues": [
+      {
+        "scope": "新图文字落错位置",
+        "action": "create",
+        "serial_number": "FWXC-812",
+        "workitem_id": "7a19a9ba11afaee47c16941ff6",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=7a19a9ba11afaee47c16941ff6",
+        "status": "🤔AI提缺陷",
+        "verified": true
+      },
+      {
+        "scope": "新图加字参数校验失败",
+        "action": "create",
+        "serial_number": "FWXC-813",
+        "workitem_id": "87d6fad2819cebc0ef7cd06bc2",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=87d6fad2819cebc0ef7cd06bc2",
+        "status": "🤔AI提缺陷",
+        "verified": true
+      }
+    ],
+    "number": "FWXC-807",
+    "result": "Not Covered",
+    "cloudStatus": "🤔AI提缺陷",
+    "commentId": "24574875",
+    "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=535c43e0692a2df1e37e998cf7"
+  },
+  "latest_fwxc806_retest": {
+    "case": "ERYE237-062",
+    "report": "docs/cases/requirements/ERYE-237/results-fwxc-806-production-retest-20261126.md",
+    "corrected_defects": [
+      {
+        "statusBefore": "待确认",
+        "number": "FWXC-812",
+        "error": null,
+        "commentVerified": true,
+        "statusVerified": true,
+        "id": "7a19a9ba11afaee47c16941ff6",
+        "commentId": "24575295",
+        "statusAfter": "不是问题"
+      },
+      {
+        "statusBefore": "待确认",
+        "number": "FWXC-813",
+        "error": null,
+        "commentVerified": true,
+        "statusVerified": true,
+        "id": "87d6fad2819cebc0ef7cd06bc2",
+        "commentId": "24574228",
+        "statusAfter": "不是问题"
+      }
+    ],
+    "number": "FWXC-806",
+    "result": "Passed",
+    "cloudStatus": "🤔AI提缺陷",
+    "statusSync": "Rejected by workflow",
+    "commentId": "24574813"
+  },
+  "latest_four_manual_anchor": {
+    "report": "docs/cases/requirements/ERYE-237/results-four-manual-anchor-production-20261126.md",
+    "version": "2026-11-26-manual-anchor-four-v1",
+    "taskSpaceId": 71,
+    "case_results": {
+      "ERYE237-037": "Failed",
+      "ERYE237-054": "Failed",
+      "ERYE237-055": "Failed",
+      "ERYE237-076": "Failed"
+    },
+    "cloud_writes": 0
+  },
+  "latest_fwxc805_retest": {
+    "case": "ERYE237-060",
+    "number": "FWXC-805",
+    "result": "Passed",
+    "scope": "B sealed cap structure only",
+    "report": "docs/cases/requirements/ERYE-237/results-fwxc-805-production-retest-20261126.md",
+    "cloudStatus": "🤔AI提缺陷",
+    "statusSync": "Rejected by workflow",
+    "commentId": "24579915"
+  },
+  "latest_fwxc804_retest": {
+    "number": "FWXC-804",
+    "cases": [
+      "ERYE237-056",
+      "ERYE237-058",
+      "ERYE237-061"
+    ],
+    "result": "Passed",
+    "scenarios": {
+      "o056": "Passed",
+      "o058-2": "Passed",
+      "o058-3": "Passed",
+      "o061-A": "Passed",
+      "spread1": "Passed",
+      "spread2": "Passed"
+    },
+    "report": "docs/cases/requirements/ERYE-237/results-fwxc-804-production-retest-20261126.md",
+    "cloudStatus": "🤔AI提缺陷",
+    "statusSync": "Rejected by workflow",
+    "commentId": "24582500"
+  },
+  "latest_fwxc803_retest": {
+    "number": "FWXC-803",
+    "case": "ERYE237-055",
+    "scope": "B 单条批注与全局授权来源冲突",
+    "result": "Failed",
+    "scenarios": {
+      "original": "Failed",
+      "spread1": "Failed",
+      "spread2": "Failed"
+    },
+    "report": "docs/cases/requirements/ERYE-237/results-fwxc-803-production-retest-20261126.md",
+    "cloudStatus": "🤔AI提缺陷",
+    "statusSync": "Rejected by workflow",
+    "commentId": "24580942"
+  },
+  "latest_fwxc802_retest": {
+    "number": "FWXC-802",
+    "case": "ERYE237-037",
+    "scope": "同名耳机 Logo 目标确认",
+    "result": "Failed",
+    "scenarios": {
+      "original": "Failed",
+      "spread1": "Failed",
+      "spread2": "Passed"
+    },
+    "report": "docs/cases/requirements/ERYE-237/results-fwxc-802-production-retest-20261126.md",
+    "cloudStatus": "🤔AI提缺陷",
+    "statusSync": "Rejected by workflow",
+    "commentId": "24584358"
+  },
+  "latest_fwxc801_retest": {
+    "number": "FWXC-801",
+    "case": "ERYE237-032",
+    "scope": "批次合成后的整组撤销",
+    "result": "Failed",
+    "scenarios": {
+      "original": "Failed",
+      "spread1": "Blocked",
+      "spread2": "Failed"
+    },
+    "report": "docs/cases/requirements/ERYE-237/results-fwxc-801-production-retest-20261126.md",
+    "cloudStatus": "🤔AI提缺陷",
+    "statusSync": "Rejected by workflow",
+    "commentId": "24585267",
+    "superseded_by": "docs/cases/requirements/ERYE-237/review-032-composed-image-history-20261126.md"
+  },
+  "latest_fwxc801_scope_correction": {
+    "number": "FWXC-801",
+    "case": "ERYE237-032",
+    "version": "2026-11-26-composed-image-history-v2",
+    "classification": "ExpectationMismatchCorrected",
+    "main": "Passed",
+    "preComposeUndo": "Not Run",
+    "scenarios": {
+      "original": "Passed",
+      "spread1": "Blocked",
+      "spread2": "Passed"
+    },
+    "cloudStatus": "不是问题",
+    "commentId": "24585282",
+    "report": "docs/cases/requirements/ERYE-237/review-032-composed-image-history-20261126.md",
+    "includesNewImageGeneration": false
+  },
+  "latest_fwxc800_retest": {
+    "number": "FWXC-800",
+    "case": "ERYE237-030",
+    "scope": "局部改色时的未授权文字",
+    "result": "Passed",
+    "scenarios": {
+      "original": "Passed",
+      "spread1": "Passed",
+      "spread2": "Passed"
+    },
+    "report": "docs/cases/requirements/ERYE-237/results-fwxc-800-production-retest-20261126.md",
+    "cloudStatus": "🤔AI提缺陷",
+    "statusSync": "Rejected by workflow",
+    "commentId": "24585690"
+  },
+  "latest_fwxc799_retest": {
+    "number": "FWXC-799",
+    "case": "ERYE237-030",
+    "scope": "局部改色时保留草稿蓝字",
+    "result": "Failed",
+    "scenarios": {
+      "original": "Failed",
+      "spread1": "Failed",
+      "spread2": "Passed"
+    },
+    "report": "docs/cases/requirements/ERYE-237/results-fwxc-799-production-retest-20261126.md",
+    "cloudStatus": "🤔AI提缺陷",
+    "statusSync": "Rejected by workflow",
+    "commentId": "24586390",
+    "placementIssue": {
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=e10b1cc8f50557273c78c94430",
+      "number": "FWXC-814",
+      "attachments": 3,
+      "id": "e10b1cc8f50557273c78c94430",
+      "status": "🤔AI提缺陷",
+      "verified": true
+    },
+    "superseded_by": "docs/cases/requirements/ERYE-237/review-030-annotation-regeneration-20261126.md"
+  },
+  "latest_fwxc799_scope_review": {
+    "version": "2026-11-26-annotation-regenerated-content-v2",
+    "report": "docs/cases/requirements/ERYE-237/review-030-annotation-regeneration-20261126.md",
+    "scenarios": {
+      "original": "Failed",
+      "spread1": "Passed",
+      "spread2": "Passed"
+    },
+    "reexecution": false,
+    "placementIssue": {
+      "number": "FWXC-814",
+      "status": "不是问题",
+      "commentId": "24586289"
+    },
+    "retentionIssue": {
+      "number": "FWXC-799",
+      "result": "Failed",
+      "status": "🤔AI提缺陷",
+      "commentId": "24584852"
+    }
+  },
+  "latest_fwxc798_retest": {
+    "number": "FWXC-798",
+    "case": "ERYE237-028",
+    "version": "2026-11-26-annotation-stage-boundaries-v2",
+    "result": "Failed",
+    "scenarios": {
+      "original": "Failed",
+      "spread1": "Failed",
+      "spread2": "Failed"
+    },
+    "report": "docs/cases/requirements/ERYE-237/results-fwxc-798-production-retest-20261126.md",
+    "cloudStatus": "🤔AI提缺陷",
+    "statusSync": "Rejected by workflow",
+    "commentId": "24587088"
+  },
+  "latest_fwxc797_retest": {
+    "number": "FWXC-797",
+    "case": "ERYE237-026",
+    "result": "Failed",
+    "scenarios": {
+      "original": "Failed",
+      "spread1": "Failed",
+      "spread2": "Failed"
+    },
+    "report": "docs/cases/requirements/ERYE-237/results-fwxc-797-production-retest-20261126.md",
+    "cloudStatus": "🤔AI提缺陷",
+    "statusSync": "Rejected by workflow",
+    "commentId": "24587097"
+  },
+  "latest_fwxc796_retest": {
+    "number": "FWXC-796",
+    "case": "ERYE237-054",
+    "result": "Failed",
+    "scenarios": {
+      "original": "Failed",
+      "spread1": "Failed",
+      "spread2": "Passed"
+    },
+    "report": "docs/cases/requirements/ERYE-237/results-fwxc-796-production-retest-20261126.md",
+    "cloudStatus": "🤔AI提缺陷",
+    "statusSync": "Rejected by workflow",
+    "commentId": "24586336"
+  },
+  "latest_fwxc795_retest": {
+    "number": "FWXC-795",
+    "case": "ERYE237-023",
+    "result": "Failed",
+    "scenarios": {
+      "original": "Failed",
+      "spread1": "Passed",
+      "spread2": "Failed"
+    },
+    "report": "docs/cases/requirements/ERYE-237/results-fwxc-795-production-retest-20261126.md",
+    "cloudStatus": "🤔AI提缺陷",
+    "statusSync": "Rejected by workflow",
+    "commentId": "24587907"
+  },
+  "pending_primary_cases": [],
+  "latest_027_ui": {
+    "report": "docs/cases/requirements/ERYE-237/results-027-draft-redo-production-20261126.md",
+    "version": "2026-11-26-annotation-stage-boundaries-v2",
+    "result": "Passed",
+    "execution_date": "2026-11-26"
+  },
+  "latest_four_closed_defects_retest": {
+    "version": "2026-11-26-current-rules-four-closed-defects-v1",
+    "report": "docs/cases/requirements/ERYE-237/results-four-closed-defects-production-20261126.md",
+    "cases": {
+      "ERYE237-020": {
+        "result": "Failed",
+        "actual": "六类形状均可选中。颜色面板变更只改工具默认色，实际对象仍红，未见应用于所选形状的入口。",
+        "evidence": [
+          "020-six-reopened.png",
+          "020-style-2.png",
+          "020-result.json"
+        ],
+        "branch": "UI",
+        "number": "FWXC-508",
+        "cloudStatus": "再次打开",
+        "reopened": true,
+        "commentId": "24588027"
+      },
+      "ERYE237-037": {
+        "result": "Failed",
+        "actual": "无点选时未确认目标便为四个耳罩加 TEST。点选对照只修改右外耳罩。",
+        "evidence": [
+          "037-unselected-terminal.png",
+          "037-unselected-result-0.png",
+          "037-selected-pixel-audit.json"
+        ],
+        "branch": "Agent",
+        "number": "FWXC-802",
+        "cloudStatus": "再次打开",
+        "reopened": true,
+        "commentId": "24587937"
+      },
+      "ERYE237-079": {
+        "result": "Failed",
+        "actual": "导出窗口缺文件名及尺寸入口，默认下载 PNG 成功，仍为 1254×1254。",
+        "evidence": [
+          "079-export-controls.png",
+          "079-default-export.png",
+          "079-result.json"
+        ],
+        "branch": "UI",
+        "number": "FWXC-614",
+        "cloudStatus": "再次打开",
+        "reopened": true,
+        "commentId": "24590061"
+      },
+      "ERYE237-105": {
+        "result": "Failed",
+        "actual": "纯合成误入 AI 生成，成品红线缺失并已新增保存版本。AI 对照灰色背景未全部改蓝，只读分析提示文件不可读。",
+        "evidence": [
+          "105-a-result-0.png",
+          "105-b-comparison.png",
+          "105-c-terminal.png",
+          "105-final-application.json"
+        ],
+        "branch": "Technical",
+        "number": "FWXC-380",
+        "cloudStatus": "再次打开",
+        "reopened": true,
+        "commentId": "24587139",
+        "compose_scope_review": {
+          "number": "FWXC-380",
+          "report": "docs/cases/requirements/ERYE-237/review-105-compose-regeneration-20261126.md",
+          "tested_compose_disposition": "ReproductionWithdrawn",
+          "revised_compose_status": "Passed",
+          "revised_compose_report": "docs/cases/requirements/ERYE-237/results-105b-text-compose-production-20261126.md",
+          "revised_compose_reproduction": "Not Reproduced",
+          "failed_business_branches": [
+            "background_edit",
+            "read_only"
+          ],
+          "cloudStatus": "再次打开",
+          "cloudCommentId": "24588511",
+          "restoreStatus": "Rejected by workflow"
+        }
+      }
+    }
+  },
+  "latest_fwxc380_compose_scope_review": {
+    "number": "FWXC-380",
+    "report": "docs/cases/requirements/ERYE-237/review-105-compose-regeneration-20261126.md",
+    "tested_compose_disposition": "ReproductionWithdrawn",
+    "revised_compose_status": "Passed",
+    "revised_compose_report": "docs/cases/requirements/ERYE-237/results-105b-text-compose-production-20261126.md",
+    "revised_compose_reproduction": "Not Reproduced",
+    "revised_compose_run_id": "run_v2_4ca118c2c0bd4aef9913ca0a9cff63c6",
+    "cloud_readback": "reports/erye237-105b-text-compose-prod-20261126/cloud-sync/final-status.json",
+    "current_cloud_status": "已关闭",
+    "current_cloud_status_date": "2026-11-27",
+    "current_cloud_readback": "reports/erye237-105b-text-compose-prod-20261126/cloud-sync/status-readback-20261127.json",
+    "latest_105b_cloud_sync": {
+      "comment_id": "24589498",
+      "attachment_id": "672d0f69c2a0b2c94f48b418fa",
+      "verified": true,
+      "close_status": "Rejected by workflow"
+    },
+    "failed_business_branches": [
+      "background_edit",
+      "read_only"
+    ],
+    "cloudStatus": "再次打开",
+    "cloudCommentId": "24588511",
+    "restoreStatus": "Rejected by workflow"
+  }
+}

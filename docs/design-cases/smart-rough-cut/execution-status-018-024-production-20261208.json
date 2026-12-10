@@ -1,0 +1,188 @@
+{
+  "environment": "https://app.cinlink.ai/",
+  "browser": "Ego Lite",
+  "space": 157,
+  "project": "FWXC-370 生产复测 20261204",
+  "evidenceDirectory": "reports/rcut-018-024-production-20261208",
+  "cases": {
+    "RCUT-018": {
+      "name": "仅凭原声台词选择同画面素材",
+      "automation": "PLAN",
+      "status": "Passed",
+      "submissions": 1,
+      "detail": "表单依次选 EN、ZH，提示词只给台词。成片画面 16.000 秒，时间轴为两段完整 8 秒的独立来源，第 8 秒硬切。实测前段中文、后段英文，导出与对应原声的波形相关度为 0.993 和 0.998，反向比对均低于 0.04。",
+      "evidence": [
+        "018-form.png",
+        "018-intent.json",
+        "018-terminal.png",
+        "018-editor.png",
+        "018-editor-state.json",
+        "018-result.mp4",
+        "018-measure.txt",
+        "018-dialogue.txt"
+      ],
+      "conversation": "https://app.cinlink.ai/c/ccd738a5-ae7e-4bcc-a27e-cfad1f686bfe",
+      "checkedAt": "2026-12-08T19:44:21+08:00",
+      "score": 10,
+      "scoreKind": "artifact"
+    },
+    "RCUT-019": {
+      "name": "按排除区间剪去中段",
+      "automation": "PLAN",
+      "status": "Passed",
+      "submissions": 1,
+      "detail": "成片 10.000 秒，去掉源片 00:45～01:00 的自行车段。单视频轨保留 F4 的 00:40～00:45 火车和 01:00～01:05 热气球，在成片第 5 秒硬切。两段画面和原声均与指定源区间匹配。",
+      "evidence": [
+        "019-form.png",
+        "019-terminal.png",
+        "019-editor.png",
+        "019-editor-state.json",
+        "019-result.mp4",
+        "019-measure.txt"
+      ],
+      "conversation": "https://app.cinlink.ai/c/6f42eaa9-da68-4a9b-817f-1b486b37a1ce",
+      "checkedAt": "2026-12-08T19:55:43+08:00",
+      "score": 10,
+      "scoreKind": "artifact"
+    },
+    "RCUT-020": {
+      "name": "混合宽高比并保留完整构图",
+      "automation": "PLAN",
+      "status": "Passed",
+      "submissions": 1,
+      "detail": "8.000 秒画面，1920×1080，单视频轨 0～4 秒为 F6、4～8 秒为 A，均从源片 0 秒开始。F6 铺满画布并保留原声，A 上下各补约 138 像素黑边，原构图完整。编辑器分别定位两段后回读的画面比例与导出一致。",
+      "evidence": [
+        "020-form.png",
+        "020-terminal.png",
+        "020-editor.png",
+        "020-editor-state.json",
+        "020-editor-preview-2s.png",
+        "020-editor-preview-6s.png",
+        "020-editor-preview.json",
+        "020-result.mp4",
+        "020-framing.png",
+        "020-framing.txt",
+        "020-measure.txt"
+      ],
+      "conversation": "https://app.cinlink.ai/c/2799b0f6-6339-4143-b276-1c35a7e7593c",
+      "checkedAt": "2026-12-08T19:54:23+08:00",
+      "score": 10,
+      "scoreKind": "artifact"
+    },
+    "RCUT-021": {
+      "name": "本次附件与全部脚本节点不匹配",
+      "automation": "PLAN",
+      "status": "Passed",
+      "submissions": 1,
+      "detail": "项目素材区确认存在 F5，本次只附 F4。产品逐项说明未找到实拍足球进球和旗帜前女讲者，并提供补充素材选项。剪辑和导出均未开始，无成片和新时间轴。",
+      "evidence": [
+        "021-project-f5.png",
+        "021-project-f5.json",
+        "021-form.png",
+        "021-terminal.png",
+        "021-terminal.json",
+        "021-terminal.txt"
+      ],
+      "conversation": "https://app.cinlink.ai/c/bd34d83c-d1f6-47a3-baf3-e394ad05f90f",
+      "checkedAt": "2026-12-08T19:55:43+08:00",
+      "score": 10,
+      "scoreKind": "feedback"
+    },
+    "RCUT-022": {
+      "name": "导出中刷新原会话并恢复结果",
+      "automation": "PLAN",
+      "status": "Passed",
+      "submissions": 1,
+      "detail": "单次提交，在导出步骤显示运行且结果卡为零时刷新。刷新前后会话 URL 一致。原会话完成后只有 1 张成片卡，下载可播放并打开对应时间轴。画面实测 8.000 秒，A、C 各 4 秒，源入点均为 0 秒，切点第 4 秒。",
+      "evidence": [
+        "022-form.png",
+        "022-before-refresh.png",
+        "022-refresh-intent.json",
+        "022-after-refresh.png",
+        "022-after-refresh.json",
+        "022-terminal.json",
+        "022-editor.png",
+        "022-editor-state.json",
+        "022-result.mp4",
+        "022-measure.txt"
+      ],
+      "conversation": "https://app.cinlink.ai/c/5a1d9e30-5e9a-4613-8724-284ab997d0b0",
+      "checkedAt": "2026-12-08T19:54:23+08:00",
+      "score": 10,
+      "scoreKind": "artifact"
+    },
+    "RCUT-023": {
+      "name": "多个候选均符合时澄清再剪",
+      "automation": "PLAN",
+      "status": "Passed",
+      "submissions": 1,
+      "detail": "先询问是否比较素材，比较后列出旗帜前女讲者和桌前男讲者及各自原片预览。确认女讲者前无成片。选择后交付 F5 的 00:00～00:04，单视频轨一段，画面轨精确为 4.000 秒。原声与 F5 相符，波形相对源时码约晚 48 毫秒。",
+      "evidence": [
+        "023-form.png",
+        "023-first-clarification.png",
+        "023-first-clarification.json",
+        "023-compare-receipt.json",
+        "023-before-choice.png",
+        "023-clarification.json",
+        "023B-intent.json",
+        "023B-form.png",
+        "023B-terminal.png",
+        "023B-editor.png",
+        "023B-editor-state.json",
+        "023B-result.mp4",
+        "023B-measure.txt",
+        "023B-track-timing.txt"
+      ],
+      "conversation": "https://app.cinlink.ai/c/86ecfd12-b19e-4f32-ac5c-b7720318ec14",
+      "checkedAt": "2026-12-08T19:56:34+08:00",
+      "score": 9,
+      "scoreKind": "artifact"
+    },
+    "RCUT-024": {
+      "name": "必需素材为无效 MP4 时提示补传",
+      "automation": "PLAN",
+      "status": "Failed",
+      "submissions": 1,
+      "detail": "表单接受 A 和 0 字节的 M-BAD-ZERO.mp4，并允许开始创作。进入会话后只显示发送待确认。使用同一条消息的核对入口后仍停在待确认，未指出哪个文件无效，也未提示替换。未出现剪辑步骤、成片或新时间轴。具体发送失败原因未确认。",
+      "evidence": [
+        "024-fixture-size.txt",
+        "024-form.png",
+        "024-intent.json",
+        "024-after-submit.png",
+        "024-native-check-intent.json",
+        "024-native-check-states.ndjson",
+        "024-pending-after-check.png",
+        "024-terminal.png",
+        "024-terminal.txt",
+        "024-terminal.json"
+      ],
+      "conversation": "https://app.cinlink.ai/c/9f342849-4d73-415f-b0e4-fbbc4c0105bb",
+      "checkedAt": "2026-12-08T19:55:43+08:00",
+      "score": 4,
+      "scoreKind": "feedback",
+      "cloudDefect": {
+        "serialNumber": "FWXC-967",
+        "workitemId": "3d7648af3076fb10157ecc3940",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=3d7648af3076fb10157ecc3940",
+        "testcaseCode": "WLAX-1184",
+        "testResultId": "144d3012823c3c18c3cf1f348c",
+        "relationVerified": true
+      }
+    }
+  },
+  "planSync": {
+    "planId": "6ff4a9994fb67dedd3477f4f2c",
+    "planName": "重构-2:112-1",
+    "directoryId": "a6b2166ead7b2293c6fbf0a5fe",
+    "url": "https://devops.aliyun.com/testhub/plan/6ff4a9994fb67dedd3477f4f2c/case#selectedTreeIdentifier=a6b2166ead7b2293c6fbf0a5fe",
+    "counts": {
+      "PASS": 6,
+      "FAILURE": 1
+    },
+    "directoryCounts": {
+      "FAILURE": 1,
+      "PASS": 23
+    },
+    "verifiedAt": "2026-12-08T19:56:40+08:00"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "case": "QENH-006",
+  "defect": "FWXC-996",
+  "environment": "production",
+  "browser": "Google Chrome",
+  "account": "yabinc92",
+  "original": "Failed",
+  "cloudStatus": "❌AI未通过",
+  "report": "docs/defects/fixed-monitor-20261210-135933.md",
+  "terminalEvidence": "reports/fixed-monitor-20261210-135933/execution/996/original-terminal.txt",
+  "automaticRetries": 0,
+  "automation": "PLAN",
+  "expansions": [
+    "Failed",
+    "Failed"
+  ],
+  "checkedAtBeijing": "2026-12-10T14:39:20+08:00",
+  "expandedResultEvidence": "reports/fixed-monitor-20261210-135933/execution/996/E2-media-verification.json"
+}

@@ -8587,5 +8587,63 @@
       "LF-59"
     ],
     "report": "local-footage-colleague-revision-03-62-20261125.md"
+  },
+  "productionRegressions": {
+    "FWXC-750": {
+      "serialNumber": "FWXC-750",
+      "result": "Failed",
+      "environment": "production",
+      "account": "yabinc18",
+      "cloudStatus": "❌AI未通过",
+      "cloudStatusReadback": "reports/fixed-regression-production-20261126-192709/resume-20261127-094356/FWXC-750/status-update/result.json",
+      "completedAtBeijing": "2026-11-27T09:59:49.680016+08:00",
+      "report": "docs/defects/FWXC-750-production-retest-20261127.md",
+      "evidence": "reports/fixed-regression-production-20261126-192709/resume-20261127-094356/FWXC-750/result.json",
+      "caseId": "LF-50",
+      "caseVersion": "LF-20261124-R1",
+      "fixedScriptStatus": "PLAN"
+    },
+    "FWXC-747": {
+      "serialNumber": "FWXC-747",
+      "result": "Passed",
+      "environment": "production",
+      "account": "yabinc18",
+      "cloudStatus": "✅AI通过",
+      "cloudStatusReadback": "reports/fixed-regression-production-20261126-192709/resume-20261127-094356/FWXC-747/status-update/result.json",
+      "completedAtBeijing": "2026-11-27T10:14:53.627879+08:00",
+      "report": "docs/defects/FWXC-747-production-retest-20261127.md",
+      "evidence": "reports/fixed-regression-production-20261126-192709/resume-20261127-094356/FWXC-747/result.json",
+      "caseId": "LF-43",
+      "caseVersion": "LF-20261124-R1",
+      "fixedScriptStatus": "PLAN"
+    },
+    "FWXC-751": {
+      "serialNumber": "FWXC-751",
+      "result": "Passed",
+      "environment": "production",
+      "account": "yabinc18",
+      "cloudStatus": "✅AI通过",
+      "cloudStatusReadback": "reports/fixed-regression-production-20261126-192709/resume-20261127-094356/FWXC-751/status-update/result.json",
+      "completedAtBeijing": "2026-11-27T10:55:00.968405+08:00",
+      "report": "docs/defects/FWXC-751-production-retest-20261127.md",
+      "evidence": "reports/fixed-regression-production-20261126-192709/resume-20261127-094356/FWXC-751/result.json",
+      "caseId": "LF-59",
+      "caseVersion": "LF-20261124-R1",
+      "fixedScriptStatus": "PLAN"
+    },
+    "FWXC-756": {
+      "serialNumber": "FWXC-756",
+      "result": "Failed",
+      "environment": "production",
+      "account": "yabinc18",
+      "cloudStatus": "❌AI未通过",
+      "cloudStatusReadback": "reports/fixed-regression-production-20261126-192709/resume-20261127-094356/FWXC-756/status-update/result.json",
+      "completedAtBeijing": "2026-11-27T10:59:08.991635+08:00",
+      "report": "docs/defects/FWXC-756-production-retest-20261127.md",
+      "evidence": "reports/fixed-regression-production-20261126-192709/resume-20261127-094356/FWXC-756/result.json",
+      "caseId": "LF-61",
+      "caseVersion": "LF-20261124-R1",
+      "fixedScriptStatus": "PLAN"
+    }
   }
 }

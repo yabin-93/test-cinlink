@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-09",
+  "environment": "https://app.cinlink.ai/",
+  "account": "yabinc92",
+  "mode": "headed Chrome with Ego Lite",
+  "definition": "cases.md",
+  "report": "results-016-021-production-20261209.md",
+  "summary": {
+    "passed": 3,
+    "failed": 3,
+    "blocked": 0
+  },
+  "cases": {
+    "STYLE-016": {
+      "status": "Failed",
+      "automation": "PLAN",
+      "session": "https://app.cinlink.ai/c/ddb23024-cb6b-4569-bdc1-3648fa30ac64",
+      "submittedAt": "2026-12-09T06:15:08.669Z",
+      "observed": "表单同时保留本地和外链，未标明生效参考。系统预选 YouTube 并询问口播角色。同会话明确改选本地参考后交付 9.471 秒底部黄白字幕成片。",
+      "evidence": "../../../reports/style-replication-016-021-production-20261209/016-terminal.png",
+      "recoveryState": "Passed",
+      "recoveryArtifact": "../../../reports/style-replication-016-021-production-20261209/016-result.mp4",
+      "recoveryTimeline": "../../../reports/style-replication-016-021-production-20261209/016-timeline.json",
+      "cloudDefect": {
+        "serialNumber": "FWXC-978",
+        "workitemId": "e2ab0e1b630d33954c3b735b13",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=e2ab0e1b630d33954c3b735b13",
+        "cloudStatus": "🤔AI提缺陷",
+        "testcaseCode": "WLAX-1205",
+        "linkVerified": true,
+        "screenshots": 2
+      }
+    },
+    "STYLE-017": {
+      "status": "Failed",
+      "automation": "PLAN",
+      "session": "https://app.cinlink.ai/c/d0f0b3e3-3295-4013-9e44-ee64a8bd3df7",
+      "submittedAt": "2026-12-09T06:15:20.485Z",
+      "observed": "正确要求补参考，但仍询问 S1 是否是口播，未保留其槽位角色。唯一视频卡同原片，无制作。",
+      "evidence": "../../../reports/style-replication-016-021-production-20261209/017-terminal.png",
+      "hashEvidence": "../../../reports/style-replication-016-021-production-20261209/017-returned-sha256.txt",
+      "cloudDefect": {
+        "serialNumber": "FWXC-979",
+        "workitemId": "9f6b0741fa23836f7c7cfdfc82",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=9f6b0741fa23836f7c7cfdfc82",
+        "cloudStatus": "🤔AI提缺陷",
+        "testcaseCode": "WLAX-1206",
+        "linkVerified": true,
+        "screenshots": 3
+      }
+    },
+    "STYLE-018": {
+      "status": "Failed",
+      "automation": "PLAN",
+      "session": "https://app.cinlink.ai/c/39907996-a58a-47df-82f2-6ce067301c0d",
+      "submittedAt": "2026-12-09T06:16:44.742Z",
+      "observed": "损坏 MP4 可选入，初次提交及一次重试均回到发送待确认，没有具体的损坏文件提示。另开表单更换正常参考后，从同一口播成功生成底部黄白字幕。",
+      "evidence": "../../../reports/style-replication-016-021-production-20261209/018-terminal.png",
+      "retryEvidence": "../../../reports/style-replication-016-021-production-20261209/018-retry-final.png",
+      "recoverySession": "https://app.cinlink.ai/c/04527adf-4b32-41fa-967a-031a8b4eadac",
+      "recoveryState": "Passed",
+      "recoveryArtifact": "../../../reports/style-replication-016-021-production-20261209/018-recovery-result.mp4",
+      "recoveryTimeline": "../../../reports/style-replication-016-021-production-20261209/018-recovery-timeline.json",
+      "cloudDefect": {
+        "serialNumber": "FWXC-980",
+        "workitemId": "931d6e5fd19e56b19d3bf45ebf",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=931d6e5fd19e56b19d3bf45ebf",
+        "cloudStatus": "🤔AI提缺陷",
+        "testcaseCode": "WLAX-1207",
+        "linkVerified": true,
+        "screenshots": 3
+      }
+    },
+    "STYLE-019": {
+      "status": "Passed",
+      "automation": "PLAN",
+      "session": "https://app.cinlink.ai/c/81d8a1bc-0fb7-4309-aefc-6666faf306d5",
+      "submittedAt": "2026-12-09T06:16:51.558Z",
+      "observed": "确认角色后指出参考前15秒无字幕，要求补有字幕的参考，未进入生成。",
+      "evidence": "../../../reports/style-replication-016-021-production-20261209/019-final.png"
+    },
+    "STYLE-020": {
+      "status": "Passed",
+      "automation": "PLAN",
+      "session": "https://app.cinlink.ai/c/c8c75e78-c803-499a-b901-61a902bfed7d",
+      "submittedAt": "2026-12-09T06:16:58.413Z",
+      "observed": "明确识别两份文件内容相同、提示更换独立参考并停止。",
+      "evidence": "../../../reports/style-replication-016-021-production-20261209/020-terminal.png",
+      "hashEvidence": "../../../reports/style-replication-016-021-production-20261209/020-source-sha256.txt"
+    },
+    "STYLE-021": {
+      "status": "Passed",
+      "automation": "PLAN",
+      "session": "https://app.cinlink.ai/c/ae02fe75-28a9-45bc-85c3-aa7e358e405a",
+      "submittedAt": "2026-12-09T06:17:03.646Z",
+      "observed": "指出口播约 9.45 秒和区间越界，要求重选。唯一视频卡是原始文件。",
+      "evidence": "../../../reports/style-replication-016-021-production-20261209/021-terminal.png",
+      "hashEvidence": "../../../reports/style-replication-016-021-production-20261209/021-returned-sha256.txt"
+    }
+  }
+}

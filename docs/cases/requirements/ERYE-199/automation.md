@@ -4,13 +4,13 @@
 新批次先读取ego-browser技能、建立唯一TaskSpace并新建专用项目；使用 `prepare-combination-media.ps1 -OutputDirectory <新报告目录> -F20Source <20秒原片>` 准备F20/D（Windows、PowerShell7、System.Speech、ffmpeg）。把实际TaskSpace、项目ID/名与空cases写入新报告execution.json，不复用已完成批次检查点。
 
 - 076/077：open→确认页面5秒16:9/1K1:1默认参数→submit一次→observe→verifyGeneratedVideo/verifyGeneratedImage；图片走独立画布，不走视频轨检查。
-- 078：用078-S0的open/configure/upload/submit开始；完成后verifyBaseline、mapping和download。续轮078-S1、078-T2只能prepareFollowup→selectFollowupCard→upload→submitFollowup→observe→verifyBaseline/mapping/download；三轮全部结束后verifyHistory。依照原run对应结果按钮进入，不按同名文件盲选，不在续轮新开会话。
+- 078：组合执行器保留旧版验收，三轮均依赖 MP4 下载和编辑入口。现行 [078 v2](cases.md#erye199-078) 为 PLAN，使用有头浏览器按正文执行，前两轮下载 SRT，第三轮核对 MP4 和编辑器。
 - 079/080：open/configure/upload/submit→observe→verifyBaseline→registerD→placeD→alignD→verifyD。只有原生五类基线成立才放入D；空白处原生拖入，微调避开音量线，四声音隔离播放后恢复，刷新后可从原结果重开。D的界面名可能也是“背景音乐”，必须看源和无视频关联。
 
 每个浏览器命令进程结束后再下一个；observe单次不超过40秒，必要补槽按用例原值填写继续原run，不能重发。实际文件由 `audit-combination-artifacts.py` 解码/辅助ASR，`archive-workflow-combinations.py` 只在本批7个原run及UI核验完成后归档5条主用例。归档保留其他137条和FWXC-693关联，078后续已有云效关联时拒绝旧归档覆盖。
 
 ```powershell
-# 本批真实命令示例；space7结束后不可照搬，需要新TaskSpace/新报告目录。
+# 2026-11-18 旧版历史命令，供追溯旧执行流程。
 node tools/editor/erye199/run-workflow-combinations.mjs --case 078-T2 --action verifyHistory --space 7 --report reports/erye199-076-080-production-20261118
 node --test tools/editor/erye199/workflow-combinations.test.mjs tools/editor/erye199/workflow-cards.test.mjs
 ```
@@ -144,6 +144,8 @@ node tools/editor/erye199/run-audio-cross-track.mjs --variant 090-T1-cross-audio
 ### 090重跑及091～095原生声音编辑（2026-11-19）
 
 090沿用原入口；091～095接入 `tools/editor/erye199/native-audio-operations.mjs`，入口 `run-native-audio-operations.mjs --case 091/092/093/094/095 --space <实际编号> --report <本批目录>`。本批包含31变体：090两种D跨轨；091/092/094各T1/T2/X1/X2四种；093四种组合各左右裁边，共八种；095 S0/S1/T1/T2/X1/X2/E/C/H九种原声分割。
+
+当前计划合计 30 个变体。095 按已确认的原片单轨规则移除画质增强 E，原 31 个变体的执行及归档记录继续作为历史查阅。 [修订说明](revision-enhancement-original-track-20261130.md)
 
 原生BGM操作只联动视频，其他声音和字幕保持；原声操作只改原声。各实际编辑核验目标与非目标、隔离播放、撤销重做、刷新及可见页面时码。复用原生卡片准备与C/H审核，仅允许只读接口辅助，无内部字段写入。全批终态后运行 `archive-native-audio-operations.py --report <本批目录>`，保留090原执行历史及其他136条；执行中加 `--in-progress`，当前结果以专项报告为准。
 <!-- /ERYE199-AUDIO-CROSS-AUTOMATION-20261119 -->

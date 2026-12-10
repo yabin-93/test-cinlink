@@ -1,0 +1,109 @@
+{
+  "environment": "https://app.cinlink.ai/",
+  "account": "yabinc18",
+  "browser": "Ego Lite",
+  "evidenceDirectory": "reports/sfind-001-005-production-20261208",
+  "cases": {
+    "SFIND-001": {
+      "name": "打开智能找片并取消",
+      "status": "Passed",
+      "submissions": 0,
+      "automation": "PLAN",
+      "script": null,
+      "detail": "案例演示可播放、暂停。表单同时显示两份视频和修改后的要求。待侧栏加载完成后复核，取消前后会话列表中的 30 个会话相同，回到首页，0 次提交。",
+      "evidence": [
+        "001-demo.png",
+        "001-form.png",
+        "001-cancelled.png",
+        "001-ui.json"
+      ],
+      "checkedAt": "2026-12-08T18:04:06+08:00"
+    },
+    "SFIND-002": {
+      "name": "单视频定位指定同框场景",
+      "status": "Passed",
+      "submissions": 1,
+      "automation": "PLAN",
+      "script": null,
+      "detail": "结果卡来源为 F4，原片时间 01:30.000～01:45.000。点击预览，源视频约 97.5 秒的实际画面可见黄色机器人与折线黑板同框。",
+      "evidence": [
+        "002-form.png",
+        "002-terminal.png",
+        "002-playing-1.png",
+        "002-hit-1.png",
+        "ref-F4-robot.png",
+        "002-previews.json"
+      ],
+      "conversations": {
+        "生产会话": "https://app.cinlink.ai/c/fcb138df-27f5-4a89-9b0f-0e4ba887108e"
+      },
+      "checkedAt": "2026-12-08T18:12:05+08:00"
+    },
+    "SFIND-003": {
+      "name": "多素材按人物和场景定位",
+      "status": "Passed",
+      "submissions": 1,
+      "automation": "PLAN",
+      "script": null,
+      "detail": "只一条候选，引用 9s.mp4 的 00:00.000～00:09.450。实播可见黑框眼镜男子在木桌前、画面右侧有笔记本电脑。7MB.mp4 未被标为匹配。提交时沿用当前专用复测项目，表单的附件为两份指定素材。",
+      "evidence": [
+        "003-form.png",
+        "003-terminal.png",
+        "003-playing-1.png",
+        "003-hit-1.png",
+        "003-previews.json",
+        "ref-F6-person.png"
+      ],
+      "conversations": {
+        "生产会话": "https://app.cinlink.ai/c/1a2c4386-0096-4f55-a8ab-4c7608cf521a"
+      },
+      "checkedAt": "2026-12-08T18:16:11+08:00"
+    },
+    "SFIND-004": {
+      "name": "同一原片定位两个不相邻片段",
+      "status": "Passed",
+      "submissions": 1,
+      "automation": "PLAN",
+      "script": null,
+      "detail": "返回同一 F4 的两张可独立预览的结果卡，按顺序为 00:30.000～00:45.000、02:30.000～02:45.000。逐个打开确认第一处是轨道上的绿色火车，第二处是单独出现的宇航员。",
+      "evidence": [
+        "004-form.png",
+        "004-terminal.png",
+        "004-hit-1.png",
+        "004-hit-2.png",
+        "004-previews.json",
+        "ref-F4-train.png",
+        "ref-F4-astronaut.png"
+      ],
+      "conversations": {
+        "生产会话": "https://app.cinlink.ai/c/e6fcdd38-c553-4be1-a9b3-dab5ebeaa77d"
+      },
+      "checkedAt": "2026-12-08T18:21:11+08:00"
+    },
+    "SFIND-005": {
+      "name": "限定时间范围的正反对照",
+      "status": "Passed",
+      "submissions": 2,
+      "automation": "PLAN",
+      "script": null,
+      "detail": "正对照限定 01:25～01:50，返回 F4 的 01:30.000～01:45.000，实播确认机器人与黑板同框。反对照在独立会话限定 02:00～02:25，明确提示该范围内无匹配，未返回命中卡片。",
+      "evidence": [
+        "005-A-form.png",
+        "005-A-terminal.png",
+        "005-A-playing-1.png",
+        "005-A-hit-1.png",
+        "005-A-previews.json",
+        "005-B-form.png",
+        "005-B-terminal.png",
+        "005-B-latest.txt",
+        "ref-F4-negative.png",
+        "ref-F4-negative-guitar.png"
+      ],
+      "conversations": {
+        "正对照会话": "https://app.cinlink.ai/c/88e88f76-e8ca-49c3-96df-db9a5933dfd1",
+        "反对照会话": "https://app.cinlink.ai/c/c33bb3b2-6abc-4816-a0de-aec19b480207"
+      },
+      "checkedAt": "2026-12-08T18:27:18+08:00"
+    }
+  }
+}

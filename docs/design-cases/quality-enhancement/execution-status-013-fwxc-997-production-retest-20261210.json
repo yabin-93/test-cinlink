@@ -1,0 +1,25 @@
+{
+  "environment": "https://app.cinlink.ai/",
+  "checkedAt": "2026-12-10T11:05:43.386000+08:00",
+  "cases": {
+    "QENH-013": {
+      "previous": "Failed",
+      "status": "Failed",
+      "testCase": "WLAX-1223",
+      "defect": "FWXC-997",
+      "automation": "PLAN",
+      "submissions": 1,
+      "conversation": "https://app.cinlink.ai/c/6ead9771-7a8f-4d08-abfe-31fd85a2f955",
+      "evidenceDirectory": "reports/fwxc-997-qenh-013-production-retest-20261210",
+      "evidence": [
+        "013-new-chat.png",
+        "013-form.png",
+        "013-preflight.json",
+        "013-submitted.png",
+        "013-terminal.png",
+        "013-terminal.txt"
+      ],
+      "detail": "在非项目空白会话从画质增强卡片选入原始 备注.txt，文件完整读取 16 字节，表单仍保留并允许提交。会话识别为备注并要求另传视频或提供素材库视频名称，未指出 TXT 格式不支持，没有成品。"
+    }
+  }
+}

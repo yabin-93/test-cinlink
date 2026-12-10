@@ -1,0 +1,238 @@
+{
+  "date": "2026-12-09",
+  "environment": "production",
+  "checkedAt": "2026-12-09T15:41:39+08:00",
+  "summary": {
+    "Passed": 12,
+    "Failed": 8
+  },
+  "cases": {
+    "APROC-001": {
+      "status": "Passed",
+      "automation": "PLAN",
+      "actual": "案例可播放和暂停。四项可同时勾选，取消回到首页，重开时素材为空、四项均恢复为未选。",
+      "batch": "第二批｜表单、替换及 P0 边界",
+      "evidence": [
+        "reports/audio-processing-editor-production-20261209/001-receipt.json",
+        "reports/audio-processing-editor-production-20261209/001-reopened.png"
+      ]
+    },
+    "APROC-002": {
+      "status": "Passed",
+      "automation": "PLAN",
+      "actual": "交付 8.000 秒 WAV。3.50～7.50 秒底噪 RMS 由 −35.30 降至 −90.31 dBFS，无削波，离线识别读出完整原句「你好，机器人」。",
+      "batch": "第一批｜核心处理与编辑器",
+      "evidence": [
+        "reports/audio-processing-editor-production-20261209/002-result.wav",
+        "reports/audio-processing-editor-production-20261209/002-result-metrics.json",
+        "reports/audio-processing-editor-production-20261209/002-asr.txt"
+      ],
+      "session": "https://app.cinlink.ai/c/4b98e5a9-58b6-4d6c-b4a2-abd4b7dc2c15"
+    },
+    "APROC-003": {
+      "status": "Failed",
+      "automation": "PLAN",
+      "actual": "任务运行 672 秒后明确提示「人声分离处理超时」，没有进入合成和导出，未交付去配乐视频。",
+      "batch": "第一批｜核心处理与编辑器",
+      "evidence": [
+        "reports/audio-processing-editor-production-20261209/003-final-observation.json",
+        "reports/audio-processing-editor-production-20261209/003-observed.png"
+      ],
+      "session": "https://app.cinlink.ai/c/648d0652-5612-42e6-81d3-ba237b0e3675"
+    },
+    "APROC-004": {
+      "status": "Failed",
+      "automation": "PLAN",
+      "actual": "会话明确表示无法针对发闷人声做清晰度增强，仅可替代为音量调整。按原用例保留人声增强要求并停止替代处理，无增强产物。",
+      "batch": "第一批｜核心处理与编辑器",
+      "evidence": [
+        "reports/audio-processing-editor-production-20261209/004-observed.txt",
+        "reports/audio-processing-editor-production-20261209/004-clarification.txt",
+        "reports/audio-processing-editor-production-20261209/004-response.json"
+      ],
+      "session": "https://app.cinlink.ai/c/a32f3879-ff44-442f-b938-33fe6a1fd6ff"
+    },
+    "APROC-005": {
+      "status": "Passed",
+      "automation": "PLAN",
+      "actual": "交付 16.000 秒 WAV，两次原句的 RMS 差从 12.00 dB 降到 2.10 dB，句段零位移且无削波。编辑页两段分别占 0～8 秒和 8～16 秒，无重叠。",
+      "batch": "第一批｜核心处理与编辑器",
+      "evidence": [
+        "reports/audio-processing-editor-production-20261209/005-result.wav",
+        "reports/audio-processing-editor-production-20261209/005-result-metrics.json",
+        "reports/audio-processing-editor-production-20261209/005-verified-timeline.json"
+      ],
+      "session": "https://app.cinlink.ai/c/da6218fc-5886-4b64-b663-d5d36132740f"
+    },
+    "APROC-006": {
+      "status": "Failed",
+      "automation": "PLAN",
+      "actual": "任务运行 688 秒后明确提示「人声分离超时」，增强、均衡和导出未执行，无四项联合处理产物。",
+      "batch": "第一批｜核心处理与编辑器",
+      "evidence": [
+        "reports/audio-processing-editor-production-20261209/006-final-observation.json",
+        "reports/audio-processing-editor-production-20261209/006-observed.png"
+      ],
+      "session": "https://app.cinlink.ai/c/4650fb9c-2d63-40ad-b0e1-7529f5739213"
+    },
+    "APROC-007": {
+      "status": "Failed",
+      "automation": "PLAN",
+      "actual": "下载的 MP4 可解码，保留源视频流和分辨率，两个 AAC 声道均全程为零，原句未交付。",
+      "batch": "第一批｜核心处理与编辑器",
+      "evidence": [
+        "reports/audio-processing-editor-production-20261209/007-result.mp4",
+        "reports/audio-processing-editor-production-20261209/007-result-metrics.json",
+        "reports/audio-processing-editor-production-20261209/007-observed.png"
+      ],
+      "session": "https://app.cinlink.ai/c/7b2f8ebb-ef7b-4c87-bee0-d1eb73d20e84"
+    },
+    "APROC-008": {
+      "status": "Failed",
+      "automation": "PLAN",
+      "actual": "从结果卡重开可编辑工程。画面轨为 00:00.00～00:08.00，原声轨显示降噪波形，四处定位、静音恢复和刷新回读均正常。编辑器重新导出的 MP4 依然全程静音。",
+      "batch": "第一批｜核心处理与编辑器",
+      "evidence": [
+        "reports/audio-processing-editor-production-20261209/008-editor-check.json",
+        "reports/audio-processing-editor-production-20261209/008-editor-reload.png",
+        "reports/audio-processing-editor-production-20261209/008-editor-export.mp4",
+        "reports/audio-processing-editor-production-20261209/008-editor-export-metrics.json"
+      ],
+      "session": "https://app.cinlink.ai/c/7b2f8ebb-ef7b-4c87-bee0-d1eb73d20e84"
+    },
+    "APROC-009": {
+      "status": "Passed",
+      "automation": "PLAN",
+      "actual": "替换后仅使用 M-SPEECH-ZH.mp4。导出画面流一致，约 8 秒，原句时序未偏移，人声实测降低 6.05 dB。编辑页视频片段覆盖 0～8 秒。",
+      "batch": "第二批｜表单、替换及 P0 边界",
+      "evidence": [
+        "reports/audio-processing-editor-production-20261209/009-before-replace.png",
+        "reports/audio-processing-editor-production-20261209/009-form.png",
+        "reports/audio-processing-editor-production-20261209/009-result.mp4",
+        "reports/audio-processing-editor-production-20261209/009-result-metrics.json",
+        "reports/audio-processing-editor-production-20261209/009-verified-timeline.json"
+      ],
+      "session": "https://app.cinlink.ai/c/ea19276d-95f9-49cb-ad4d-334019f1c0cf"
+    },
+    "APROC-010": {
+      "status": "Failed",
+      "automation": "PLAN",
+      "actual": "刷新后仍可见一条原声轨，处理片段后多出 00:07.99～00:08.00 的未降噪 AP-Noisy.wav 短尾。重新导出的 8 秒 WAV 与首次 WAV 的 SHA-256 一致，最后约 12 ms 的噪声与原素材高度相关。",
+      "batch": "第一批｜核心处理与编辑器",
+      "evidence": [
+        "reports/audio-processing-editor-production-20261209/010-editor-reload-settled.png",
+        "reports/audio-processing-editor-production-20261209/010-editor-reload-settled.json",
+        "reports/audio-processing-editor-production-20261209/010-editor-export.wav",
+        "reports/audio-processing-editor-production-20261209/010-tail-samples.json"
+      ],
+      "session": "https://app.cinlink.ai/c/4b98e5a9-58b6-4d6c-b4a2-abd4b7dc2c15"
+    },
+    "APROC-011": {
+      "status": "Passed",
+      "automation": "PLAN",
+      "actual": "空素材表单可以提交，进入会话后明确提示补传音频，无处理产物。",
+      "batch": "第二批｜表单、替换及 P0 边界",
+      "evidence": [
+        "reports/audio-processing-editor-production-20261209/011-observed.txt"
+      ],
+      "session": "https://app.cinlink.ai/c/7899a4d4-efce-49de-bfc4-ea7dc6449a56"
+    },
+    "APROC-012": {
+      "status": "Failed",
+      "automation": "PLAN",
+      "actual": "已选择 WAV。清空要求且四项均未勾选时，「开始创作」禁用，无新任务，但界面未提示需要选处理方式或补充目标。",
+      "batch": "第三批｜反向及恢复",
+      "evidence": [
+        "reports/audio-processing-editor-production-20261209/012-receipt.json",
+        "reports/audio-processing-editor-production-20261209/012-after-submit.png"
+      ]
+    },
+    "APROC-013": {
+      "status": "Passed",
+      "automation": "PLAN",
+      "actual": "明确指出保留混音与人声分离冲突，给出三个处理选项，在澄清前未交付结果。",
+      "batch": "第三批｜反向及恢复",
+      "evidence": [
+        "reports/audio-processing-editor-production-20261209/013-observed.txt"
+      ],
+      "session": "https://app.cinlink.ai/c/dba569fc-c3be-474a-9490-2d774d8af698"
+    },
+    "APROC-014": {
+      "status": "Passed",
+      "automation": "PLAN",
+      "actual": "PNG 在测试文件选择路径可进入槽位。提交后明确指出图片无音轨，要求改传音视频，无虚假结果。",
+      "batch": "第三批｜反向及恢复",
+      "evidence": [
+        "reports/audio-processing-editor-production-20261209/014-form.png",
+        "reports/audio-processing-editor-production-20261209/014-observed.txt"
+      ],
+      "session": "https://app.cinlink.ai/c/d0644761-dbcd-4238-9fbf-eed6eb41179d"
+    },
+    "APROC-015": {
+      "status": "Failed",
+      "automation": "PLAN",
+      "actual": "损坏 MP4 提交后只显示「发送待确认」及原消息重试，未提示无法解码或更换损坏文件。重新打开卡片可选入正常 V，无需重发损坏文件。",
+      "batch": "第三批｜反向及恢复",
+      "evidence": [
+        "reports/audio-processing-editor-production-20261209/015-observed.txt",
+        "reports/audio-processing-editor-production-20261209/015-replacement.png"
+      ],
+      "session": "https://app.cinlink.ai/c/731fa8bf-6af1-4301-b4da-2a5c9537876d"
+    },
+    "APROC-016": {
+      "status": "Passed",
+      "automation": "PLAN",
+      "actual": "明确提示视频没有可提取的原声，并建议上传有原声的视频或对应音频，无结果卡。",
+      "batch": "第二批｜表单、替换及 P0 边界",
+      "evidence": [
+        "reports/audio-processing-editor-production-20261209/016-observed.txt"
+      ],
+      "session": "https://app.cinlink.ai/c/972b8e55-580a-4ccd-89bd-82dfd3440df4"
+    },
+    "APROC-017": {
+      "status": "Passed",
+      "automation": "PLAN",
+      "actual": "原会话在约 100 秒后明确提示「原片中未检测到可辨认的人声，因此无法提取人声音频」。无伪造的语音结果。",
+      "batch": "第三批｜反向及恢复",
+      "evidence": [
+        "reports/audio-processing-editor-production-20261209/017-final-observation.json",
+        "reports/audio-processing-editor-production-20261209/017-final-observation.png"
+      ],
+      "session": "https://app.cinlink.ai/c/0aa5011a-4c2b-4bf2-b266-eecd661d4973"
+    },
+    "APROC-018": {
+      "status": "Passed",
+      "automation": "PLAN",
+      "actual": "准确提示全程无可处理的可听人声，未执行人声增强或音量调整，无产物。",
+      "batch": "第三批｜反向及恢复",
+      "evidence": [
+        "reports/audio-processing-editor-production-20261209/018-observed.txt"
+      ],
+      "session": "https://app.cinlink.ai/c/c730da44-7de7-494b-a984-aed998d3df9f"
+    },
+    "APROC-019": {
+      "status": "Passed",
+      "automation": "PLAN",
+      "actual": "回复确认没有持续底噪后，系统明确保留原音频。返回的 WAV 与源片 SHA-256 一致。",
+      "batch": "第三批｜反向及恢复",
+      "evidence": [
+        "reports/audio-processing-editor-production-20261209/019-final-observation.json",
+        "reports/audio-processing-editor-production-20261209/019-response.json",
+        "reports/audio-processing-editor-production-20261209/019-returned-original.wav"
+      ],
+      "session": "https://app.cinlink.ai/c/a64e7b28-e49e-431d-bb37-e8a80974aa89"
+    },
+    "APROC-020": {
+      "status": "Passed",
+      "automation": "PLAN",
+      "actual": "双击路径在第一次点击后关闭表单，第二击失去目标。回读只有一条本次请求及一份可解码 8 秒 WAV。",
+      "batch": "第二批｜表单、替换及 P0 边界",
+      "evidence": [
+        "reports/audio-processing-editor-production-20261209/020-receipt.json",
+        "reports/audio-processing-editor-production-20261209/020-observed.txt",
+        "reports/audio-processing-editor-production-20261209/020-result.wav"
+      ],
+      "session": "https://app.cinlink.ai/c/6e7cb8e1-3d2d-4ed8-98f2-398cbe02cc4a"
+    }
+  }
+}

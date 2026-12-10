@@ -1,0 +1,84 @@
+{
+  "serialNumber": "FWXC-606",
+  "caseId": "ERYE237-062",
+  "designRevision": "20261209-annotation-transport-readable-text",
+  "environment": "production",
+  "browser": "Google Chrome",
+  "account": "yabinc92",
+  "projectId": "402a2ea6-080c-4b90-b37a-bd66361a4dfb",
+  "automation": "PLAN",
+  "A": {
+    "result": "Passed",
+    "conversationId": "11fbb77b-f6bb-4056-9f74-a12b09f3b07d",
+    "sourceVersionId": "image_version_d2bea7d8-6b10-4e6d-9f82-29d939d03f23",
+    "v1Annotation": "Passed",
+    "outpaint": "Passed",
+    "outpaintSeconds": 371,
+    "expandedPngDimensions": [
+      2304,
+      1296
+    ],
+    "expandedImageQuality": "Passed",
+    "observedBackgroundSeamSourceColumns": [
+      551,
+      1847
+    ],
+    "blackText": "Passed",
+    "finalPng": "Passed",
+    "legacyUnsupportedAnnotationPromptObserved": false,
+    "resultUnderPreviousSeamRule": "Failed",
+    "expandedVersionId": "image_version_a17fa4d5-cd77-40c3-b20e-b947251b04b0",
+    "backgroundSeamDisposition": "Observation only per user",
+    "v2AnnotationTarget": "瓶盖右侧空白",
+    "finalVersionId": "image_version_b123bea9-3ec2-478b-8594-fa69fa5bbcd7",
+    "blackEditSeconds": 263,
+    "finalPngDimensions": [
+      2304,
+      1296
+    ],
+    "reopenedVersions": [
+      "V1",
+      "V2",
+      "Final"
+    ],
+    "requestedTextHeightSourcePixels": 48,
+    "changedGlyphHeightSourcePixels": 46,
+    "darkInkHeightSourcePixels": 44,
+    "previousStrictHeightAssessment": {
+      "result": "Failed",
+      "exactTextHeight": "Failed",
+      "failedAcceptance": "48 source-pixel requested height"
+    },
+    "textReadability": "Passed",
+    "textOcclusion": "Passed",
+    "heightDisposition": "Reference only"
+  },
+  "B": {
+    "result": "Passed",
+    "conversationId": "03e5ec3f-c9e9-4f04-864e-ce3b25deeffa",
+    "sourceVersionId": "image_version_b79bc08a-3b5e-4a44-9f6d-1c78b172dd7b",
+    "outpaint": "Passed",
+    "expandedVersionId": "image_version_4b976a8c-9e8f-4137-978e-3fe512a97f3c",
+    "finalVersionId": "image_version_da727284-f488-4511-abfc-146cbb625a15",
+    "outpaintSeconds": 206,
+    "whiteText": "Passed",
+    "editSeconds": 76,
+    "pngDimensions": [
+      2304,
+      1296
+    ],
+    "reopenedVersions": [
+      "V1",
+      "V2",
+      "Final"
+    ]
+  },
+  "cloudStatusAtStart": "❌AI未通过",
+  "cloudWrites": 0,
+  "evidenceReport": "docs/defects/FWXC-606-ab-production-20261209-111745.md",
+  "evidenceDirectory": "reports/fwxc-606-ab-production-20261209-111745-rerun",
+  "cloudStatus": "已关闭",
+  "overallResult": "Passed",
+  "reviewedAtBeijing": "2026-12-09T13:52:33+08:00",
+  "reviewBasis": "Existing production PNGs and version-history evidence"
+}

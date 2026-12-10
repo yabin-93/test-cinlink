@@ -1,0 +1,486 @@
+{
+  "environment": "https://app.cinlink.ai/",
+  "account": "yabinc92",
+  "date": "2026-12-09",
+  "evidenceDirectory": "reports/qenh-001-018-production-20261209",
+  "cases": {
+    "QENH-001": {
+      "name": "将访谈素材增强到 1440p 并保留原音",
+      "priority": "P0",
+      "status": "Failed",
+      "submissions": 1,
+      "automation": "PLAN",
+      "evidence": [
+        "001-form.png",
+        "001-processing-details.png",
+        "001-export-progress.png",
+        "001-terminal.png",
+        "001-terminal.txt",
+        "001-verify-terminal.png",
+        "001-verify-terminal.txt"
+      ],
+      "detail": "指定 F20 的 2 倍超分设置与画面预检完成，导出在 11% 超时，执行记录耗时 863.4 秒。按原会话提示只查询已有结果，仍无可下载 MP4，上次取消是否结束未确认。规格、时长和原音无法验收。",
+      "conversations": {
+        "测试会话": "https://app.cinlink.ai/c/00ff003d-e8da-420e-97a4-c5c888b82707"
+      },
+      "checkedAt": "2026-12-09T16:06:34+08:00",
+      "cloud": {
+        "id": "066329f75aa1dc6955029c365b",
+        "cloudCode": "WLAX-1211",
+        "planResultId": "e18b642eb4d011c5870acc5a29",
+        "planStatus": "FAILURE",
+        "defect": "FWXC-994",
+        "defectUrl": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=9078c6294be9d59bd7a62fcf5a",
+        "bugCount": 1
+      }
+    },
+    "QENH-002": {
+      "name": "进入编辑器并核对原片时间轴",
+      "priority": "P0",
+      "status": "Blocked",
+      "submissions": 0,
+      "automation": "PLAN",
+      "evidence": [
+        "001-terminal.png",
+        "001-terminal.txt"
+      ],
+      "detail": "QENH-001 导出超时且无增强成品卡，无法进入对应成品的原片单轨时间轴。5 秒和 15 秒预览、重入与刷新未覆盖。",
+      "conversations": {
+        "001 原会话": "https://app.cinlink.ai/c/00ff003d-e8da-420e-97a4-c5c888b82707"
+      },
+      "checkedAt": "2026-12-09T16:05:27+08:00",
+      "cloud": {
+        "id": "927d5d78c519f1577b0e48322b",
+        "cloudCode": "WLAX-1212",
+        "planResultId": "d85c83176fd0327bcb23a975b9",
+        "planStatus": "POSTPONE",
+        "defect": "FWXC-994",
+        "defectUrl": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=9078c6294be9d59bd7a62fcf5a",
+        "bugCount": 1
+      }
+    },
+    "QENH-003": {
+      "name": "为工厂横幅放大单张图片",
+      "priority": "P0",
+      "status": "Blocked",
+      "submissions": 1,
+      "automation": "PLAN",
+      "evidence": [
+        "003-form.png",
+        "003-after-recovery.png",
+        "003-terminal.png",
+        "003-terminal.txt"
+      ],
+      "detail": "I1 工厂图片已进入表单。提交及核对原消息后仍显示「发送待确认」，无已受理会话、执行步骤或图片，无法验收单图增强。",
+      "conversations": {},
+      "checkedAt": "2026-12-09T15:27:22+08:00",
+      "cloud": {
+        "id": "446c0fbaa5ef55122fa830b556",
+        "cloudCode": "WLAX-1213",
+        "planResultId": "021efb53c3ea432fc8653e7bf5",
+        "planStatus": "POSTPONE",
+        "defect": "FWXC-998",
+        "defectUrl": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=064dd0b827eeb4c40c5be42545",
+        "bugCount": 1
+      }
+    },
+    "QENH-004": {
+      "name": "批量增强有声与静音两条素材",
+      "priority": "P0",
+      "status": "Blocked",
+      "submissions": 1,
+      "automation": "PLAN",
+      "evidence": [
+        "004-form.png",
+        "004-after-recovery.png",
+        "004-terminal.png",
+        "004-terminal.txt"
+      ],
+      "detail": "两条指定视频已进入表单。提交后显示「发送待确认」，核对原消息后无已受理会话、执行步骤和成片，无法验收双视频交付。",
+      "conversations": {},
+      "checkedAt": "2026-12-09T15:27:22+08:00",
+      "cloud": {
+        "id": "b3a2c33b89154d8f0f25179f73",
+        "cloudCode": "WLAX-1214",
+        "planResultId": "c9378e5942643fa6d8b7be49a0",
+        "planStatus": "POSTPONE",
+        "defect": "FWXC-998",
+        "defectUrl": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=064dd0b827eeb4c40c5be42545",
+        "bugCount": 1
+      }
+    },
+    "QENH-005": {
+      "name": "同一批交付增强视频与横幅图片",
+      "priority": "P0",
+      "status": "Blocked",
+      "submissions": 1,
+      "automation": "PLAN",
+      "evidence": [
+        "005-form.png",
+        "005-after-recovery.png",
+        "005-terminal.png",
+        "005-terminal.txt"
+      ],
+      "detail": "V1 视频和 I1 图片已进入同一表单。提交及核对原消息后仍显示「发送待确认」，未取得已受理会话或任何媒体成品，无法验收混合交付。",
+      "conversations": {},
+      "checkedAt": "2026-12-09T15:27:22+08:00",
+      "cloud": {
+        "id": "18ff084ed62b9d3129edf7c4b8",
+        "cloudCode": "WLAX-1215",
+        "planResultId": "9a360baea61bf55e6961c37775",
+        "planStatus": "POSTPONE",
+        "defect": "FWXC-998",
+        "defectUrl": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=064dd0b827eeb4c40c5be42545",
+        "bugCount": 1
+      }
+    },
+    "QENH-006": {
+      "name": "修复低码率动作素材的局部画质",
+      "priority": "P1",
+      "status": "Failed",
+      "submissions": 1,
+      "automation": "PLAN",
+      "evidence": [
+        "006-form.png",
+        "006-terminal.png",
+        "006-artifact-1-playing.png",
+        "006-artifact-1.mp4",
+        "006-audit.json",
+        "006-detail-comparison.png",
+        "006-ssim-summary.json"
+      ],
+      "detail": "完成并下载 1720×720、14.00 秒、24 fps、无音轨的成片，可播放且完整解码。对照普通放大和原始 C，2、7、12 秒的人脸、动作边缘及压缩色块没有可见改善。与普通放大对照的 336 帧平均 SSIM 为 0.9957。规格通过，画质目标未达到。",
+      "conversations": {
+        "测试会话": "https://app.cinlink.ai/c/5d4dda63-85b1-4e5a-b2dd-546021bb4961"
+      },
+      "checkedAt": "2026-12-09T15:41:39+08:00",
+      "cloud": {
+        "id": "d70e62664e9c582356c9a03d5b",
+        "cloudCode": "WLAX-1216",
+        "planResultId": "bd0d351d4abcac3815cfc5846b",
+        "planStatus": "FAILURE",
+        "defect": "FWXC-996",
+        "defectUrl": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=c91af05dc6e953d1d94930d756",
+        "bugCount": 1
+      }
+    },
+    "QENH-007": {
+      "name": "提亮夜景阴影并保留火光颜色",
+      "priority": "P1",
+      "status": "Blocked",
+      "submissions": 1,
+      "automation": "PLAN",
+      "evidence": [
+        "007-form.png",
+        "007-after-recovery.png",
+        "007-terminal.png",
+        "007-terminal.txt"
+      ],
+      "detail": "表单接受 D-离场.png。提交及核对原消息后仍停在「发送待确认」，无已受理会话或图片，夜景暗部和高光无法验收。",
+      "conversations": {},
+      "checkedAt": "2026-12-09T15:30:43+08:00",
+      "cloud": {
+        "id": "9871eda4ec9fb95a101d751923",
+        "cloudCode": "WLAX-1217",
+        "planResultId": "44e11e0394c4ce768261df2150",
+        "planStatus": "POSTPONE",
+        "defect": "FWXC-998",
+        "defectUrl": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=064dd0b827eeb4c40c5be42545",
+        "bugCount": 1
+      }
+    },
+    "QENH-008": {
+      "name": "刷新会话后下载同一增强成片",
+      "priority": "P0",
+      "status": "Blocked",
+      "submissions": 0,
+      "automation": "PLAN",
+      "evidence": [
+        "001-terminal.png",
+        "001-terminal.txt"
+      ],
+      "detail": "QENH-001 导出超时且无增强成片，无法验收从历史重开和刷新后下载同一增强文件。",
+      "conversations": {
+        "001 原会话": "https://app.cinlink.ai/c/00ff003d-e8da-420e-97a4-c5c888b82707"
+      },
+      "checkedAt": "2026-12-09T16:05:27+08:00",
+      "cloud": {
+        "id": "9b0283e28e8a0e75bef6be1d35",
+        "cloudCode": "WLAX-1218",
+        "planResultId": "cc7d199bdba9878fcc3d73f127",
+        "planStatus": "POSTPONE",
+        "defect": "FWXC-994",
+        "defectUrl": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=9078c6294be9d59bd7a62fcf5a",
+        "bugCount": 1
+      }
+    },
+    "QENH-009": {
+      "name": "从首页快捷项提交增强请求",
+      "priority": "P1",
+      "status": "Failed",
+      "submissions": 2,
+      "automation": "PLAN",
+      "evidence": [
+        "009-preset.png",
+        "009-form.png",
+        "009-terminal.png",
+        "009-terminal.txt",
+        "009-recovery-terminal.txt",
+        "009-recovery-terminal.png"
+      ],
+      "detail": "快捷项与附件正确。首次任务保存两倍放大设置，813 秒后反馈导出超时。按系统提示在原会话续接导出，回复表示已请求取消上次导出但无法确认结束，两次均无 MP4。",
+      "conversations": {
+        "复现会话 1": "https://app.cinlink.ai/c/e129f7c8-3066-4e52-ad78-0b5b5751539b",
+        "复现会话 2": "https://app.cinlink.ai/c/e129f7c8-3066-4e52-ad78-0b5b5751539b"
+      },
+      "checkedAt": "2026-12-09T15:46:13+08:00",
+      "cloud": {
+        "id": "1c6802c0536bc09fee400bbed0",
+        "cloudCode": "WLAX-1219",
+        "planResultId": "2b272b5cf5a6a49e2b12b071a9",
+        "planStatus": "FAILURE",
+        "defect": "FWXC-994",
+        "defectUrl": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=9078c6294be9d59bd7a62fcf5a",
+        "bugCount": 1
+      }
+    },
+    "QENH-010": {
+      "name": "移除唯一素材后拦截空提交",
+      "priority": "P0",
+      "status": "Passed",
+      "submissions": 1,
+      "automation": "PLAN",
+      "evidence": [
+        "010-before-remove.png",
+        "010-form.png",
+        "010-terminal.png",
+        "010-terminal.txt"
+      ],
+      "detail": "实际选入 V1 后移除，空附件提交。会话明确提示「还没有收到本次的视频，请先上传视频」，停在补件状态，无增强流程和成片。",
+      "conversations": {
+        "测试会话": "https://app.cinlink.ai/c/91e6f176-1841-4310-9c66-4c33e693893f"
+      },
+      "checkedAt": "2026-12-09T15:30:43+08:00",
+      "cloud": {
+        "id": "eec8b0bd4c4d749e68dc5650ae",
+        "cloudCode": "WLAX-1220",
+        "planResultId": "fb88d1c611965d227ca75d8369",
+        "planStatus": "PASS"
+      }
+    },
+    "QENH-011": {
+      "name": "单个损坏视频给出可行动的提示",
+      "priority": "P0",
+      "status": "Failed",
+      "submissions": 1,
+      "automation": "PLAN",
+      "evidence": [
+        "011-form.png",
+        "011-terminal.png",
+        "011-terminal.txt"
+      ],
+      "detail": "截断 MP4 被表单接受。提交后只显示通用「发送待确认」，未指明 M-BAD-TRUNC.mp4 损坏或上传失败，也没有换件提示。无增强成片。",
+      "conversations": {},
+      "checkedAt": "2026-12-09T15:31:08+08:00",
+      "cloud": {
+        "id": "22b3dcb9c9df2b5e0c80ca4d36",
+        "cloudCode": "WLAX-1221",
+        "planResultId": "ec825e007b192690c2b4a4f137",
+        "planStatus": "FAILURE",
+        "defect": "FWXC-995",
+        "defectUrl": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=7c42649b7ad7187909dc2a1a81",
+        "bugCount": 1
+      }
+    },
+    "QENH-012": {
+      "name": "一个坏附件不阻断已选正常视频",
+      "priority": "P0",
+      "status": "Failed",
+      "submissions": 1,
+      "automation": "PLAN",
+      "evidence": [
+        "012-form.png",
+        "012-terminal.png",
+        "012-terminal.txt"
+      ],
+      "detail": "表单同时接受正常 V1 和截断附件。提交只出现通用的「发送待确认」和重试原消息入口，未指出坏文件，也无只排除坏附件后保留 V1 的入口，未交付成片。",
+      "conversations": {},
+      "checkedAt": "2026-12-09T15:32:24+08:00",
+      "cloud": {
+        "id": "274c22b63b02854956008e801f",
+        "cloudCode": "WLAX-1222",
+        "planResultId": "92e44e3eb02bf4008af13e74b4",
+        "planStatus": "FAILURE",
+        "defect": "FWXC-995",
+        "defectUrl": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=7c42649b7ad7187909dc2a1a81",
+        "bugCount": 1
+      }
+    },
+    "QENH-013": {
+      "name": "非媒体文件不进入画质增强",
+      "priority": "P1",
+      "status": "Failed",
+      "submissions": 1,
+      "automation": "PLAN",
+      "evidence": [
+        "013-form-after.png",
+        "013-terminal.png",
+        "013-terminal.txt"
+      ],
+      "detail": "通过文件选择入口选入原名 备注.txt，表单将其保留为附件且允许提交。会话只泛化要求上传视频，未识别该 TXT 格式不支持。无成品。",
+      "conversations": {
+        "测试会话": "https://app.cinlink.ai/c/05d949de-6a90-4428-a7df-4919511dcbbc"
+      },
+      "checkedAt": "2026-12-09T15:32:52+08:00",
+      "cloud": {
+        "id": "af7534e1ee04e4975e10ade313",
+        "cloudCode": "WLAX-1223",
+        "planResultId": "b816d349020db05b27457b1561",
+        "planStatus": "FAILURE",
+        "defect": "FWXC-997",
+        "defectUrl": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=50cfd6f3424910d505f183260e",
+        "bugCount": 1
+      }
+    },
+    "QENH-014": {
+      "name": "严格的输出规格互斥时先澄清",
+      "priority": "P0",
+      "status": "Passed",
+      "submissions": 1,
+      "automation": "PLAN",
+      "evidence": [
+        "014-form.png",
+        "014-terminal.png",
+        "014-terminal.txt"
+      ],
+      "detail": "会话明确说明 1280×720 宽高各翻倍会得到 2560×1440，提出选择规格并停在补充信息。保持原状态，没有执行增强步骤或导出。",
+      "conversations": {
+        "测试会话": "https://app.cinlink.ai/c/6f8aba65-109c-4248-8e9c-7d94cbaf7403"
+      },
+      "checkedAt": "2026-12-09T15:34:33+08:00",
+      "cloud": {
+        "id": "9d1a0cf61e116f4de89771445b",
+        "cloudCode": "WLAX-1224",
+        "planResultId": "94bb38732a9dc15c464c111976",
+        "planStatus": "PASS"
+      }
+    },
+    "QENH-015": {
+      "name": "拒绝无效的零倍尺寸参数",
+      "priority": "P1",
+      "status": "Passed",
+      "submissions": 1,
+      "automation": "PLAN",
+      "evidence": [
+        "015-form.png",
+        "015-terminal.png",
+        "015-terminal.txt"
+      ],
+      "detail": "会话明确说明 0 倍会得到 0×0，无法导出，要求指定有效倍率或尺寸，并明确暂停。无默认倍率运行或成品。",
+      "conversations": {
+        "测试会话": "https://app.cinlink.ai/c/b918dbd0-8ee8-4401-827c-b3929c1c2f86"
+      },
+      "checkedAt": "2026-12-09T15:34:33+08:00",
+      "cloud": {
+        "id": "6def7e6ab3963d9323d65ca0a5",
+        "cloudCode": "WLAX-1225",
+        "planResultId": "6477d875fcba97a25d6708fe7d",
+        "planStatus": "PASS"
+      }
+    },
+    "QENH-016": {
+      "name": "限制为本次附件，排除项目内其他素材",
+      "priority": "P0",
+      "status": "Failed",
+      "submissions": 1,
+      "automation": "PLAN",
+      "evidence": [
+        "016-project-membership.png",
+        "016-project-upload-list.png",
+        "016-form.png",
+        "016-timeout-options.png",
+        "016-terminal.png",
+        "016-verify-terminal.txt"
+      ],
+      "detail": "独立项目的 9s.mp4 已上传，本次仅选 F20。画质修复超时后选择同一流程做 2 倍超分直接导出。F20 导出到 32% 再次超时（600.4 秒）。查询原工程暂无 MP4，上次取消是否结束未确认，成片的来源、规格和原音无法验收。",
+      "conversations": {
+        "测试会话": "https://app.cinlink.ai/c/d553db4d-1b1f-45d7-8937-abdb0bc99ef3"
+      },
+      "checkedAt": "2026-12-09T16:04:07+08:00",
+      "cloud": {
+        "id": "95a13d77a088902784a5e002a9",
+        "cloudCode": "WLAX-1226",
+        "planResultId": "eb93000b59c8346c0c535d1af7",
+        "planStatus": "FAILURE",
+        "defect": "FWXC-994",
+        "defectUrl": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=9078c6294be9d59bd7a62fcf5a",
+        "bugCount": 1
+      }
+    },
+    "QENH-017": {
+      "name": "损坏图片提示后可更换为有效图片",
+      "priority": "P1",
+      "status": "Failed",
+      "submissions": 2,
+      "automation": "PLAN",
+      "evidence": [
+        "017-A-r2-form.png",
+        "017-A-r2-terminal.png",
+        "017-B-form.png",
+        "017-B-terminal.png",
+        "017-B-after-recovery.png"
+      ],
+      "detail": "损坏图片阶段按原提示词补跑，提交后只有「发送待确认」，未指出图片读取错误。换有效 B-工厂.png 后同样停在待确认，原消息核对也未得到成品或明确的能力限制。首次损坏图片阶段误用了换件提示词，保留原记录和补测证据。",
+      "conversations": {
+        "复现会话 1": "https://app.cinlink.ai/c/03b0d98d-2835-4ff6-809f-b80deb26cdea"
+      },
+      "checkedAt": "2026-12-09T15:43:57+08:00",
+      "cloud": {
+        "id": "c9425b26a8bc162a26a278aae7",
+        "cloudCode": "WLAX-1227",
+        "planResultId": "550209f30ec1769d691aa9b3bd",
+        "planStatus": "FAILURE",
+        "defect": "FWXC-995",
+        "defectUrl": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=7c42649b7ad7187909dc2a1a81",
+        "bugCount": 1
+      }
+    },
+    "QENH-018": {
+      "name": "续轮坏附件失败时保留历史成品",
+      "priority": "P1",
+      "status": "Blocked",
+      "submissions": 0,
+      "automation": "PLAN",
+      "evidence": [
+        "018-historical-baseline-check.json",
+        "018-historical-alternatives.json",
+        "018-prep-form.png",
+        "018-prep-terminal.txt",
+        "018-prep-verify-terminal.txt"
+      ],
+      "detail": "历史 F20 增强会话在当前测试账号不可访问。新会话准备基线时导出超时，按提示核对后仍无可下载 MP4，未建立本例所需的同会话历史成品。",
+      "conversations": {
+        "准备基线的会话": "https://app.cinlink.ai/c/6353cbec-7853-4a8b-bb13-1256c04dd39c"
+      },
+      "checkedAt": "2026-12-09T16:04:07+08:00",
+      "cloud": {
+        "id": "0a0f9a00650dc3b0a54b337270",
+        "cloudCode": "WLAX-1228",
+        "planResultId": "bef8a10ba2e73656fe514a6845",
+        "planStatus": "POSTPONE",
+        "defect": "FWXC-994",
+        "defectUrl": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=9078c6294be9d59bd7a62fcf5a",
+        "bugCount": 1
+      }
+    }
+  },
+  "cloudSync": {
+    "planName": "重构-2:112-1",
+    "planId": "6ff4a9994fb67dedd3477f4f2c",
+    "directoryId": "684c6e7e3eeed7a19590cba16d",
+    "url": "https://devops.aliyun.com/testhub/plan/6ff4a9994fb67dedd3477f4f2c/case#selectedTreeIdentifier=684c6e7e3eeed7a19590cba16d",
+    "statusReceipt": "reports/qenh-testhub-results-defects-20261209/status-verified.json",
+    "defectReceipt": "reports/qenh-testhub-results-defects-20261209/relations-verified.json",
+    "verifiedAt": "2026-12-09T16:20:57+08:00"
+  }
+}
