@@ -1,0 +1,48 @@
+[
+  {
+    "id": "LTS-003",
+    "title": "演示播放与表单隔离",
+    "status": "Passed",
+    "detail": "播放、暂停、拖至 5 秒正常。将窗口置于前台后，用播放器按钮进入并退出全屏，仍在同一表单，进度、素材区和参数保持不变。演示片无音轨，静音按钮禁用，该操作不适用。",
+    "conversation": "",
+    "evidence": [
+      "reports/lts-003-059-production-20261217-1540/003-active-before.png",
+      "reports/lts-003-059-production-20261217-1540/003-active-controls.png",
+      "reports/lts-003-059-production-20261217-1540/003-active-full.png",
+      "reports/lts-003-059-production-20261217-1540/003-active-exit.png",
+      "reports/lts-003-059-production-20261217-1540/003-active-exit.json",
+      "reports/lts-003-059-production-20261217-1540/003-tracks.json",
+      "reports/lts-003-059-production-20261217-1540/003-escape.png",
+      "reports/lts-003-059-production-20261217-1540/003-fullscreen.json"
+    ],
+    "automation": "PLAN",
+    "round": "lts-003-059-production-20261217-1540",
+    "date": "2026-12-17",
+    "planCaseId": "d53ecc1ef2d8d67fa8b62e7766",
+    "observation": "使用 Esc 退出全屏时弹窗也关闭。标准路径用播放器按钮退出后表单保留。"
+  },
+  {
+    "id": "LTS-059",
+    "title": "指定主题并排除相似画面",
+    "status": "Passed",
+    "detail": "确认选段后导出一条 15.019 秒视频。全片 360 帧逐帧匹配原片 60～75 秒，主体为漂浮的热气球，无飞机、卫星或新增字幕。原声匹配，四句旁白完整。",
+    "conversation": "https://app.cinlink.ai/c/1bf40fb9-2bfd-439e-adc3-b8d9a4cd02c8",
+    "evidence": [
+      "reports/lts-003-059-production-20261217-1540/059-before.png",
+      "reports/lts-003-059-production-20261217-1540/059-plan.png",
+      "reports/lts-003-059-production-20261217-1540/059-confirm-answer.png",
+      "reports/lts-003-059-production-20261217-1540/059-result.png",
+      "reports/lts-003-059-production-20261217-1540/059-1.mp4",
+      "reports/lts-003-059-production-20261217-1540/059-sheet.jpg",
+      "reports/lts-003-059-production-20261217-1540/059-check.json"
+    ],
+    "automation": "PLAN",
+    "round": "lts-003-059-production-20261217-1540",
+    "date": "2026-12-17",
+    "planCaseId": "697253b7f91c1e5f6295d8ead4",
+    "prompt": "只选热气球漂浮的画面，不要飞机或卫星，保留原音。",
+    "followups": [
+      "确认，按照上述选段方案进行剪辑，保留原音，导出成片。"
+    ]
+  }
+]

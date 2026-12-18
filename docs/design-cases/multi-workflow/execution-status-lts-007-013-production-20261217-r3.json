@@ -1,0 +1,52 @@
+[
+  {
+    "id": "LTS-007",
+    "title": "从文件夹拖入视频",
+    "status": "Failed",
+    "detail": "从框外将 7MB.mp4 拖到素材区中央，弹窗未添加视频，首页输入框出现一个视频。页面未跳转，剪辑数量可改为 3。",
+    "conversation": "",
+    "evidence": [
+      "reports/lts-007-013-production-20261217-r3/007-before.png",
+      "reports/lts-007-013-production-20261217-r3/007-drop.png",
+      "reports/lts-007-013-production-20261217-r3/007-home.png",
+      "reports/lts-007-013-production-20261217-r3/007-settings.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": 3,
+    "cloudDefect": {
+      "serialNumber": "FWXC-1091",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=876d675b9880dc4a4a5d514c30",
+      "statusAtSync": "🤔AI提缺陷",
+      "verifiedAt": "2026-12-17T11:20:41.6340649+08:00"
+    }
+  },
+  {
+    "id": "LTS-013",
+    "title": "拖入图片或纯音频",
+    "status": "Failed",
+    "detail": "图片和音频没有被当成可剪视频。两组在原弹窗换拖 7MB.mp4 后，视频都只进入首页输入框。改用弹窗文件选择框均能添加同一视频。",
+    "conversation": "",
+    "evidence": [
+      "reports/lts-007-013-production-20261217-r3/013-audio-before.png",
+      "reports/lts-007-013-production-20261217-r3/013-audio-home.png",
+      "reports/lts-007-013-production-20261217-r3/013-audio-picker.png",
+      "reports/lts-007-013-production-20261217-r3/013-audio-retry.png",
+      "reports/lts-007-013-production-20261217-r3/013-audio.png",
+      "reports/lts-007-013-production-20261217-r3/013-image-before.png",
+      "reports/lts-007-013-production-20261217-r3/013-image-home.png",
+      "reports/lts-007-013-production-20261217-r3/013-image-picker.png",
+      "reports/lts-007-013-production-20261217-r3/013-image-retry.png",
+      "reports/lts-007-013-production-20261217-r3/013-image.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": 3,
+    "cloudDefect": {
+      "serialNumber": "FWXC-1091",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=876d675b9880dc4a4a5d514c30",
+      "statusAtSync": "🤔AI提缺陷",
+      "verifiedAt": "2026-12-17T11:20:41.6340649+08:00"
+    }
+  }
+]

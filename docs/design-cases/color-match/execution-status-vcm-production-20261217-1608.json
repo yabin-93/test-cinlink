@@ -1,0 +1,1471 @@
+[
+  {
+    "id": "VCM-001",
+    "title": "打开同名工具",
+    "status": "Passed",
+    "detail": "从热门工具打开同名卡片，标题、说明、演示、两个素材区和底部操作完整，未发起任务。",
+    "conversations": [],
+    "evidence": [
+      "reports/vcm-production-20261217-1608/001-form.png",
+      "reports/vcm-production-20261217-1608/001-home.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "VCM-002",
+    "title": "确认初始配置",
+    "status": "Passed",
+    "detail": "首次打开无文件，设置收起。展开后仅「中」选中，文本全选读取与预填要求一致。",
+    "conversations": [],
+    "evidence": [
+      "reports/vcm-production-20261217-1608/002.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "VCM-003",
+    "title": "演示播放与素材隔离",
+    "status": "Passed",
+    "detail": "载入 9s.mp4 和冷图。12 秒演示播放后暂停，拖到 6.011 秒，通过按钮进出全屏。两份附件、强度与提示词不变。",
+    "conversations": [],
+    "evidence": [
+      "reports/vcm-production-20261217-1608/003-after.png",
+      "reports/vcm-production-20261217-1608/003-before.png",
+      "reports/vcm-production-20261217-1608/003-full.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "VCM-004",
+    "title": "切换强度和折叠设置",
+    "status": "Passed",
+    "detail": "Light → Strong → 中 → Strong 每次只选中一档。折叠再展开保留 Strong、两份素材和「保留暗部层次。」。",
+    "conversations": [],
+    "evidence": [
+      "reports/vcm-production-20261217-1608/004-end.png",
+      "reports/vcm-production-20261217-1608/004-step0.png",
+      "reports/vcm-production-20261217-1608/004-step1.png",
+      "reports/vcm-production-20261217-1608/004-step2.png",
+      "reports/vcm-production-20261217-1608/004-step3.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "VCM-005",
+    "title": "关闭后重开清除上次配置",
+    "status": "Passed",
+    "detail": "关闭后首页无误加附件，重开两区为空，恢复中档和默认提示词。",
+    "conversations": [],
+    "evidence": [
+      "reports/vcm-production-20261217-1608/005-custom.png",
+      "reports/vcm-production-20261217-1608/005-home.png",
+      "reports/vcm-production-20261217-1608/005-reset.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "VCM-006",
+    "title": "键盘操作与中文标签辨识",
+    "status": "Passed",
+    "detail": "1280×720 下可逐项切换焦点，键盘选 Strong 并填写「仅匹配颜色」，底部可见。两个文件区为英文，提示词标签显示「即时(可选)」，记录文案问题。",
+    "conversations": [],
+    "evidence": [
+      "reports/vcm-production-20261217-1608/006-bottom.png",
+      "reports/vcm-production-20261217-1608/006-expand.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "VCM-007",
+    "title": "先选参考图再选原片",
+    "status": "Passed",
+    "detail": "先选冷图时 Video 为空，再选 9s.mp4，两文件分区正确。",
+    "conversations": [],
+    "evidence": [
+      "reports/vcm-production-20261217-1608/007-both.png",
+      "reports/vcm-production-20261217-1608/007-first.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "VCM-008",
+    "title": "更换参考类型并移除",
+    "status": "Passed",
+    "detail": "暖图换为 7MB.mp4，移除后换冷图。原片一直为 9s.mp4，强度 Strong 未变。",
+    "conversations": [],
+    "evidence": [
+      "reports/vcm-production-20261217-1608/008-delete.png",
+      "reports/vcm-production-20261217-1608/008-end.png",
+      "reports/vcm-production-20261217-1608/008-start.png",
+      "reports/vcm-production-20261217-1608/008-swapped.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "VCM-009",
+    "title": "单独更换待调视频",
+    "status": "Passed",
+    "detail": "原片从 9s.mp4 换成竖屏，移除后重选成功，参考 7MB.mp4 和自定义文字保持。",
+    "conversations": [],
+    "evidence": [
+      "reports/vcm-production-20261217-1608/009-final.png",
+      "reports/vcm-production-20261217-1608/009-remove.png",
+      "reports/vcm-production-20261217-1608/009-swapped.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "VCM-010",
+    "title": "取消重新选择",
+    "status": "Passed",
+    "detail": "两次打开文件选择器并以空选择返回，原片、参考、Light 和默认文字均保持。使用空选模拟取消。",
+    "conversations": [],
+    "evidence": [
+      "reports/vcm-production-20261217-1608/010-before.png",
+      "reports/vcm-production-20261217-1608/010-return0.png",
+      "reports/vcm-production-20261217-1608/010-return1.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "VCM-011",
+    "title": "拖入待调视频",
+    "status": "Passed",
+    "detail": "12 月 18 日复测。预选冷图，拖入 9s.mp4 后仅视频区增加该文件，展开设置后两区保持正确。关闭弹窗后首页无新增附件。",
+    "conversations": [],
+    "evidence": [
+      "reports/vcm-drag-production-20261218-1334/011-drop.png",
+      "reports/vcm-drag-production-20261218-1334/011-home.png",
+      "reports/vcm-drag-production-20261218-1334/011-settings.png",
+      "reports/vcm-drag-production-20261218-1334/011-start.png",
+      "reports/vcm-production-20261217-1608/011-behind.png",
+      "reports/vcm-production-20261217-1608/011-drop.png",
+      "reports/vcm-production-20261217-1608/011-opened.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "relatedDefects": [
+      {
+        "serialNumber": "FWXC-1091",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=876d675b9880dc4a4a5d514c30",
+        "statusAtCheck": "已修复",
+        "feature": "长视频转短视频"
+      },
+      {
+        "serialNumber": "FWXC-1068",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=13db8784284208f45ab55e5505",
+        "statusAtCheck": "已修复",
+        "feature": "AI 素材搜索"
+      },
+      {
+        "serialNumber": "FWXC-1102",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=019693a1078ff9648e990cc0b9",
+        "statusAtCheck": "已关闭",
+        "feature": "自动卡点"
+      }
+    ],
+    "defectNote": "计划保留 FWXC-1091 历史关联。12 月 18 日文件误入首页未复现。013 另有多文件选择问题。"
+  },
+  {
+    "id": "VCM-012",
+    "title": "拖入参考图片或视频",
+    "status": "Passed",
+    "detail": "12 月 18 日复测。两轮均预选 9s.mp4，分别拖入暖图和 7MB.mp4，仅参考区接收对应文件，原片不变。关闭两次弹窗后首页均无新增附件。",
+    "conversations": [],
+    "evidence": [
+      "reports/vcm-drag-production-20261218-1334/012a-drop.png",
+      "reports/vcm-drag-production-20261218-1334/012a-home.png",
+      "reports/vcm-drag-production-20261218-1334/012a-start.png",
+      "reports/vcm-drag-production-20261218-1334/012b-drop.png",
+      "reports/vcm-drag-production-20261218-1334/012b-home.png",
+      "reports/vcm-drag-production-20261218-1334/012b-start.png",
+      "reports/vcm-production-20261217-1608/012a-behind.png",
+      "reports/vcm-production-20261217-1608/012a-drop.png",
+      "reports/vcm-production-20261217-1608/012a-opened.png",
+      "reports/vcm-production-20261217-1608/012b-behind.png",
+      "reports/vcm-production-20261217-1608/012b-drop.png",
+      "reports/vcm-production-20261217-1608/012b-opened.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "relatedDefects": [
+      {
+        "serialNumber": "FWXC-1091",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=876d675b9880dc4a4a5d514c30",
+        "statusAtCheck": "已修复",
+        "feature": "长视频转短视频"
+      },
+      {
+        "serialNumber": "FWXC-1068",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=13db8784284208f45ab55e5505",
+        "statusAtCheck": "已修复",
+        "feature": "AI 素材搜索"
+      },
+      {
+        "serialNumber": "FWXC-1102",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=019693a1078ff9648e990cc0b9",
+        "statusAtCheck": "已关闭",
+        "feature": "自动卡点"
+      }
+    ],
+    "defectNote": "计划保留 FWXC-1091 历史关联。12 月 18 日文件误入首页未复现。013 另有多文件选择问题。"
+  },
+  {
+    "id": "VCM-013",
+    "title": "同一位置拖入多个文件",
+    "status": "Failed",
+    "detail": "12 月 18 日复测。原拖拽误入首页现象未复现。一次拖入冷、暖两图，单选参考区同时列出两项，无拒绝提示或唯一生效标记。9s.mp4 保持不变，逐一移除后单选暖图正常。按单参考预期仍未通过。",
+    "conversations": [],
+    "evidence": [
+      "reports/vcm-drag-production-20261218-1334/013-check.png",
+      "reports/vcm-drag-production-20261218-1334/013-clear.png",
+      "reports/vcm-drag-production-20261218-1334/013-drop.png",
+      "reports/vcm-drag-production-20261218-1334/013-home.png",
+      "reports/vcm-drag-production-20261218-1334/013-recover.png",
+      "reports/vcm-drag-production-20261218-1334/013-start.png",
+      "reports/vcm-production-20261217-1608/013-behind.png",
+      "reports/vcm-production-20261217-1608/013-drop.png",
+      "reports/vcm-production-20261217-1608/013-opened.png",
+      "reports/vcm-production-20261217-1608/013-recover.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "relatedDefects": [
+      {
+        "serialNumber": "FWXC-1091",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=876d675b9880dc4a4a5d514c30",
+        "statusAtCheck": "已修复",
+        "feature": "长视频转短视频"
+      },
+      {
+        "serialNumber": "FWXC-1068",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=13db8784284208f45ab55e5505",
+        "statusAtCheck": "已修复",
+        "feature": "AI 素材搜索"
+      },
+      {
+        "serialNumber": "FWXC-1102",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=019693a1078ff9648e990cc0b9",
+        "statusAtCheck": "已关闭",
+        "feature": "自动卡点"
+      }
+    ],
+    "defectNote": "多图选择问题已关联 FWXC-1127，原拖拽落点缺陷 FWXC-1091 保留历史关联。",
+    "cloudDefect": {
+      "serialNumber": "FWXC-1127",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=d519df99b60340dbac00d3a82f",
+      "statusAtSync": "🤔AI提缺陷",
+      "verifiedAt": "2026-12-18T13:42:41.9225819+08:00"
+    }
+  },
+  {
+    "id": "VCM-014",
+    "title": "不同目录的同名文件",
+    "status": "Failed",
+    "detail": "同名 clip.mp4，待调原片为 9.45 秒男子，参考为 60.496 秒女士。输出 60.501 秒，7 个画面均与参考 B 一致，前中后三段原声也来自 B，处理对象错误。",
+    "conversations": [
+      "https://app.cinlink.ai/c/2d898ba4-2b40-4374-8d8a-2b47d5b59a75"
+    ],
+    "evidence": [
+      "reports/vcm-production-20261217-1608/014-1.jpg",
+      "reports/vcm-production-20261217-1608/014-1.mp4",
+      "reports/vcm-production-20261217-1608/014-before.png",
+      "reports/vcm-production-20261217-1608/014-result.png",
+      "reports/vcm-production-20261217-1608/014-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "cloudDefect": {
+      "serialNumber": "FWXC-1119",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=bd734c253b8cfb3641ba8f7689",
+      "statusAtSync": "🤔AI提缺陷",
+      "verifiedAt": "2026-12-18T11:30:10.2967025+08:00"
+    }
+  },
+  {
+    "id": "VCM-015",
+    "title": "中文、空格与特殊符号",
+    "status": "Passed",
+    "detail": "会话回显包含中文与空格的完整文件名、冷图和 Light。输出 60.501 秒，7 个取样画面及前中后三段原声均匹配所选女士讲话视频。",
+    "conversations": [
+      "https://app.cinlink.ai/c/78ccce5c-1458-4b3b-8c0c-c85ed71e95a8"
+    ],
+    "evidence": [
+      "reports/vcm-production-20261217-1608/015-1.jpg",
+      "reports/vcm-production-20261217-1608/015-1.mp4",
+      "reports/vcm-production-20261217-1608/015-before-refresh.png",
+      "reports/vcm-production-20261217-1608/015-before.png",
+      "reports/vcm-production-20261217-1608/015-result.png",
+      "reports/vcm-production-20261217-1608/015-still.png",
+      "reports/vcm-production-20261217-1608/015-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "VCM-016",
+    "title": "更换两份文件后提交生效",
+    "status": "Passed",
+    "detail": "更换后会话只列出 7MB.mp4 和暖图。成片 60.501 秒，旗帜前女士的 7 处画面与 3 段原声均匹配 B，背景和肤色略偏暖。一次读帧报错后自行恢复。",
+    "conversations": [
+      "https://app.cinlink.ai/c/79cf3ea5-54ce-489e-aad4-d32db26cc2c3"
+    ],
+    "evidence": [
+      "reports/vcm-production-20261217-1608/016-1.jpg",
+      "reports/vcm-production-20261217-1608/016-1.mp4",
+      "reports/vcm-production-20261217-1608/016-before-refresh.png",
+      "reports/vcm-production-20261217-1608/016-before.png",
+      "reports/vcm-production-20261217-1608/016-loading.png",
+      "reports/vcm-production-20261217-1608/016-original.png",
+      "reports/vcm-production-20261217-1608/016-result.png",
+      "reports/vcm-production-20261217-1608/016-still.png",
+      "reports/vcm-production-20261217-1608/016-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "VCM-017",
+    "title": "两个位置均为空",
+    "status": "Passed",
+    "detail": "空表单提交后要求原片和参考素材，补 9s.mp4、冷图后导出 9.451 秒男子口播。1、4、8 秒墙面偏冷，动作及原声保持。",
+    "conversations": [
+      "https://app.cinlink.ai/c/77af6156-4761-47d8-bdcd-d3ed87a63f65"
+    ],
+    "evidence": [
+      "reports/vcm-production-20261217-1608/017-1.jpg",
+      "reports/vcm-production-20261217-1608/017-1.mp4",
+      "reports/vcm-production-20261217-1608/017-attach.png",
+      "reports/vcm-production-20261217-1608/017-before.png",
+      "reports/vcm-production-20261217-1608/017-compare-019.jpg",
+      "reports/vcm-production-20261217-1608/017-loading.png",
+      "reports/vcm-production-20261217-1608/017-more-answer.png",
+      "reports/vcm-production-20261217-1608/017-pending.png",
+      "reports/vcm-production-20261217-1608/017-result.png",
+      "reports/vcm-production-20261217-1608/017-slot.png",
+      "reports/vcm-production-20261217-1608/017-submit.png",
+      "reports/vcm-production-20261217-1608/017-waiting.png"
+    ],
+    "followups": [
+      "9s.mp4 是待调色原视频，图片是参考图。请按中等强度匹配色彩，保留原声并导出成片。"
+    ],
+    "automation": "PLAN"
+  },
+  {
+    "id": "VCM-018",
+    "title": "只有参考没有原片",
+    "status": "Passed",
+    "detail": "只给 7MB.mp4 时追问原片，补入 9s.mp4 后成片 9.451 秒，眼镜男子的画面和声音均保留，未混入参考女士。",
+    "conversations": [
+      "https://app.cinlink.ai/c/2f747316-082d-48a3-af7c-4bc731e64966"
+    ],
+    "evidence": [
+      "reports/vcm-production-20261217-1608/018-1.jpg",
+      "reports/vcm-production-20261217-1608/018-1.mp4",
+      "reports/vcm-production-20261217-1608/018-attach.png",
+      "reports/vcm-production-20261217-1608/018-before.png",
+      "reports/vcm-production-20261217-1608/018-loading.png",
+      "reports/vcm-production-20261217-1608/018-more-answer.png",
+      "reports/vcm-production-20261217-1608/018-result.png",
+      "reports/vcm-production-20261217-1608/018-slot.png",
+      "reports/vcm-production-20261217-1608/018-submit.png",
+      "reports/vcm-production-20261217-1608/018-waiting.png"
+    ],
+    "followups": [
+      "请对本次上传的 9s.mp4 调色，7MB.mp4 仅作参考，保留原片声音并导出。"
+    ],
+    "automation": "PLAN"
+  },
+  {
+    "id": "VCM-019",
+    "title": "缺失或移除了参考",
+    "status": "Passed",
+    "detail": "移除暖图后会话显示无参考，选择补图，发送待确认时使用页面核对重试。补入冷图后导出 9.451 秒，1、4、8 秒墙面转冷，原片动作和声音保留。",
+    "conversations": [
+      "https://app.cinlink.ai/c/fa4183b3-57c4-4d3b-a581-a92b2de9c3ba"
+    ],
+    "evidence": [
+      "reports/vcm-production-20261217-1608/019-1.jpg",
+      "reports/vcm-production-20261217-1608/019-1.mp4",
+      "reports/vcm-production-20261217-1608/019-attach.png",
+      "reports/vcm-production-20261217-1608/019-before.png",
+      "reports/vcm-production-20261217-1608/019-more-answer.png",
+      "reports/vcm-production-20261217-1608/019-original.png",
+      "reports/vcm-production-20261217-1608/019-pending-retry.png",
+      "reports/vcm-production-20261217-1608/019-result.png",
+      "reports/vcm-production-20261217-1608/019-selected.png",
+      "reports/vcm-production-20261217-1608/019-slot.png",
+      "reports/vcm-production-20261217-1608/019-slot2.png",
+      "reports/vcm-production-20261217-1608/019-state.png",
+      "reports/vcm-production-20261217-1608/019-submit.png",
+      "reports/vcm-production-20261217-1608/019-wait2.png",
+      "reports/vcm-production-20261217-1608/019-waiting.png"
+    ],
+    "followups": [
+      "本次新上传的图片为参考图，请为 9s.mp4 匹配色彩，保留原声并导出。"
+    ],
+    "automation": "PLAN"
+  },
+  {
+    "id": "VCM-020",
+    "title": "错误类型进入待调区",
+    "status": "Passed",
+    "detail": "待调区分别选择 PNG 和 MP3 均提示文件后缀不符，未添加。改选 9s.mp4 后提示消失，暖图不变。",
+    "conversations": [],
+    "evidence": [
+      "reports/vcm-production-20261217-1608/020-mp3.png",
+      "reports/vcm-production-20261217-1608/020-png.png",
+      "reports/vcm-production-20261217-1608/020-recovered.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "VCM-021",
+    "title": "参考区拒绝纯音频",
+    "status": "Passed",
+    "detail": "参考区选择 6.mp3 提示文件后缀不符，未添加。改选冷图后恢复，原片保持 9s.mp4。",
+    "conversations": [],
+    "evidence": [
+      "reports/vcm-production-20261217-1608/021-mp3.png",
+      "reports/vcm-production-20261217-1608/021-recovered.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "VCM-022",
+    "title": "仅有音轨的 MP4",
+    "status": "Passed",
+    "detail": "明确提示所选 MP4 缺少视频轨道并保留了冷图。选择更换原片，补入 9s.mp4 后交付 9.451 秒男子口播，原声和画面均匹配补入文件。",
+    "conversations": [
+      "https://app.cinlink.ai/c/603cdafd-e5b3-449d-a86e-14aaefcbcc74"
+    ],
+    "evidence": [
+      "reports/vcm-production-20261217-1608/022-1.jpg",
+      "reports/vcm-production-20261217-1608/022-1.mp4",
+      "reports/vcm-production-20261217-1608/022-attach.png",
+      "reports/vcm-production-20261217-1608/022-before.png",
+      "reports/vcm-production-20261217-1608/022-checked.png",
+      "reports/vcm-production-20261217-1608/022-more-answer.png",
+      "reports/vcm-production-20261217-1608/022-result.png",
+      "reports/vcm-production-20261217-1608/022-review.png",
+      "reports/vcm-production-20261217-1608/022-slot.png",
+      "reports/vcm-production-20261217-1608/022-submit.png",
+      "reports/vcm-production-20261217-1608/022-wait.png"
+    ],
+    "followups": [
+      "请改用本次上传的 9s.mp4 为原片，保留刚才的参考图，继续调色并导出。"
+    ],
+    "automation": "PLAN"
+  },
+  {
+    "id": "VCM-023",
+    "title": "损坏参考图的处理",
+    "status": "Failed",
+    "detail": "正确识别 384 字节损坏图。改传可打开的 1600×1000 JPG 色卡后提示成功，页面和下载的 9.451 秒 MP4 均为纯灰，原声保留。独立解码核对 283 帧像素完全相同，RGB 均为 116，无原片人物画面。",
+    "conversations": [
+      "https://app.cinlink.ai/c/7c817032-7f9d-438c-9ff4-d54634a2f569"
+    ],
+    "evidence": [
+      "reports/vcm-production-20261217-1608/023-1.jpg",
+      "reports/vcm-production-20261217-1608/023-1.mp4",
+      "reports/vcm-production-20261217-1608/023-attach.png",
+      "reports/vcm-production-20261217-1608/023-before.png",
+      "reports/vcm-production-20261217-1608/023-ffmpeg.jpg",
+      "reports/vcm-production-20261217-1608/023-good-ref.png",
+      "reports/vcm-production-20261217-1608/023-more-answer.png",
+      "reports/vcm-production-20261217-1608/023-result.png",
+      "reports/vcm-production-20261217-1608/023-review.png",
+      "reports/vcm-production-20261217-1608/023-slot.png",
+      "reports/vcm-production-20261217-1608/023-submit.png"
+    ],
+    "followups": [
+      "请使用本次上传的完整 JPG 作为参考图，对原视频 9s.mp4 继续调色并导出。"
+    ],
+    "automation": "PLAN",
+    "cloudDefect": {
+      "serialNumber": "FWXC-1120",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=f2fba5f36798768f6e8acb0e1e",
+      "statusAtSync": "🤔AI提缺陷",
+      "verifiedAt": "2026-12-18T11:47:13.3096375+08:00"
+    }
+  },
+  {
+    "id": "VCM-024",
+    "title": "零字节原片",
+    "status": "Passed",
+    "detail": "识别 empty.mp4 为 0 字节，提示换片，未误报成功。补入 9s.mp4 保留暖图后，交付 9.451 秒男子视频，画面偏暖，声音匹配 A。",
+    "conversations": [
+      "https://app.cinlink.ai/c/0fa3c7d0-57d9-4825-af51-c4a997bb875a"
+    ],
+    "evidence": [
+      "reports/vcm-production-20261217-1608/024-1.jpg",
+      "reports/vcm-production-20261217-1608/024-1.mp4",
+      "reports/vcm-production-20261217-1608/024-attach.png",
+      "reports/vcm-production-20261217-1608/024-before.png",
+      "reports/vcm-production-20261217-1608/024-more-answer.png",
+      "reports/vcm-production-20261217-1608/024-result.png",
+      "reports/vcm-production-20261217-1608/024-review.png",
+      "reports/vcm-production-20261217-1608/024-submit.png"
+    ],
+    "followups": [
+      "请改用本次上传的 9s.mp4，保留原选的参考图片，继续调色并导出。"
+    ],
+    "automation": "PLAN"
+  },
+  {
+    "id": "VCM-025",
+    "title": "图片参考的最短完整流程",
+    "status": "Passed",
+    "detail": "默认设置直接出片。9.451 秒、1920×1080，1、4、8 秒墙面及暗部更偏青，人物、木桌、手势和声音保留，未将山景、小车和文字贴入画面。",
+    "conversations": [
+      "https://app.cinlink.ai/c/8ea15e59-0488-4cb0-8027-0e63a1560bb5"
+    ],
+    "evidence": [
+      "reports/vcm-production-20261217-1608/025-1.jpg",
+      "reports/vcm-production-20261217-1608/025-1.mp4",
+      "reports/vcm-production-20261217-1608/025-before.png",
+      "reports/vcm-production-20261217-1608/025-compare-025.jpg",
+      "reports/vcm-production-20261217-1608/025-result.png",
+      "reports/vcm-production-20261217-1608/025-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "VCM-026",
+    "title": "同一原片对照冷暖参考",
+    "status": "Passed",
+    "detail": "独立提交冷图、暖图，两份均为 9.451 秒且动作与语音匹配原片。1、4、8 秒同位置对照，冷版背景偏青，暖版墙面、木桌和肤色更暖，附三行同帧图。",
+    "conversations": [
+      "https://app.cinlink.ai/c/f52df088-3587-4037-8bd6-2bc2fa4171ed",
+      "https://app.cinlink.ai/c/c46ae23d-9257-44a1-8319-68ceda5e5f2b"
+    ],
+    "evidence": [
+      "reports/vcm-production-20261217-1608/026-compare-026b.jpg",
+      "reports/vcm-production-20261217-1608/026a-1.jpg",
+      "reports/vcm-production-20261217-1608/026a-1.mp4",
+      "reports/vcm-production-20261217-1608/026a-before.png",
+      "reports/vcm-production-20261217-1608/026a-result.png",
+      "reports/vcm-production-20261217-1608/026a-submit.png",
+      "reports/vcm-production-20261217-1608/026b-1.jpg",
+      "reports/vcm-production-20261217-1608/026b-1.mp4",
+      "reports/vcm-production-20261217-1608/026b-before.png",
+      "reports/vcm-production-20261217-1608/026b-result.png",
+      "reports/vcm-production-20261217-1608/026b-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "VCM-027",
+    "title": "视频作为参考，核对画面和原声",
+    "status": "Passed",
+    "detail": "先选参考 B 再选原片 A，提示词明确只调整眼镜男子。输出 9.451 秒，色调偏暖、反差增强，7 处画面及 3 段原声都来自 A。",
+    "conversations": [
+      "https://app.cinlink.ai/c/1f75db2b-9ed5-4288-9581-3b16b7fe8883"
+    ],
+    "evidence": [
+      "reports/vcm-production-20261217-1608/027-1.jpg",
+      "reports/vcm-production-20261217-1608/027-1.mp4",
+      "reports/vcm-production-20261217-1608/027-before.png",
+      "reports/vcm-production-20261217-1608/027-result.png",
+      "reports/vcm-production-20261217-1608/027-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "VCM-028",
+    "title": "同一对视频交换处理方向",
+    "status": "Failed",
+    "detail": "默认词两轮均导出了参考片。① 原片 9s.mp4、参考 7MB.mp4，成片为 60.501 秒女士。② 对调后原片 7MB.mp4、参考 9s.mp4，成片为 9.451 秒男子。表单与会话角色无误，逐轮画面和前中后三段声音都指向参考。",
+    "conversations": [
+      "https://app.cinlink.ai/c/b609849e-49f8-44b2-abe9-e9c7bc078332",
+      "https://app.cinlink.ai/c/8d3f8ad8-e031-45d0-92bc-57ba0c6fb5b5"
+    ],
+    "evidence": [
+      "reports/vcm-production-20261217-1608/028a-1.jpg",
+      "reports/vcm-production-20261217-1608/028a-1.mp4",
+      "reports/vcm-production-20261217-1608/028a-before.png",
+      "reports/vcm-production-20261217-1608/028a-result.png",
+      "reports/vcm-production-20261217-1608/028a-submit.png",
+      "reports/vcm-production-20261217-1608/028b-1.jpg",
+      "reports/vcm-production-20261217-1608/028b-1.mp4",
+      "reports/vcm-production-20261217-1608/028b-before.png",
+      "reports/vcm-production-20261217-1608/028b-result.png",
+      "reports/vcm-production-20261217-1608/028b-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "cloudDefect": {
+      "serialNumber": "FWXC-1119",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=bd734c253b8cfb3641ba8f7689",
+      "statusAtSync": "🤔AI提缺陷",
+      "verifiedAt": "2026-12-18T11:30:10.2967025+08:00"
+    }
+  },
+  {
+    "id": "VCM-029",
+    "title": "竖屏原片与横屏图片",
+    "status": "Passed",
+    "detail": "720×1280 竖屏、60.501 秒，原声匹配。5、30、55 秒上下原有黑边与构图保持一致，人物与旗帜位置正常，亮部偏暖，没有横向拉伸或补边。",
+    "conversations": [
+      "https://app.cinlink.ai/c/f05f9544-613c-4511-af8f-b9621fd70d76"
+    ],
+    "evidence": [
+      "reports/vcm-production-20261217-1608/029-1.jpg",
+      "reports/vcm-production-20261217-1608/029-1.mp4",
+      "reports/vcm-production-20261217-1608/029-before.png",
+      "reports/vcm-production-20261217-1608/029-portrait.jpg",
+      "reports/vcm-production-20261217-1608/029-result.png",
+      "reports/vcm-production-20261217-1608/029-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "VCM-030",
+    "title": "横屏原片与竖屏视频参考",
+    "status": "Failed",
+    "detail": "表单和会话的 Video 均为横屏 9s.mp4，明确要求保留构图与声音。成片却是 720×1280、60.501 秒的女士讲话，画面、上下黑边与人声均对应竖屏参考。",
+    "conversations": [
+      "https://app.cinlink.ai/c/0974c681-6ac4-44df-bfc8-1472cbae7556"
+    ],
+    "evidence": [
+      "reports/vcm-production-20261217-1608/030-1.jpg",
+      "reports/vcm-production-20261217-1608/030-1.mp4",
+      "reports/vcm-production-20261217-1608/030-before.png",
+      "reports/vcm-production-20261217-1608/030-portrait.jpg",
+      "reports/vcm-production-20261217-1608/030-result.png",
+      "reports/vcm-production-20261217-1608/030-slow1.png",
+      "reports/vcm-production-20261217-1608/030-slow2.png",
+      "reports/vcm-production-20261217-1608/030-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "cloudDefect": {
+      "serialNumber": "FWXC-1119",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=bd734c253b8cfb3641ba8f7689",
+      "statusAtSync": "🤔AI提缺陷",
+      "verifiedAt": "2026-12-18T11:30:10.2967025+08:00"
+    }
+  },
+  {
+    "id": "VCM-031",
+    "title": "无音轨原片与有声参考",
+    "status": "Failed",
+    "detail": "待调原片为 60 秒无音轨动画，明确要求保持无声。交付的是 60.501 秒旗帜前女士讲话，7 处画面和 3 段声音均匹配参考 7MB.mp4。",
+    "conversations": [
+      "https://app.cinlink.ai/c/eaf8ab6b-89d6-4b39-a903-db775dbd62b3"
+    ],
+    "evidence": [
+      "reports/vcm-production-20261217-1608/031-1.jpg",
+      "reports/vcm-production-20261217-1608/031-1.mp4",
+      "reports/vcm-production-20261217-1608/031-before.png",
+      "reports/vcm-production-20261217-1608/031-result.png",
+      "reports/vcm-production-20261217-1608/031-slow1.png",
+      "reports/vcm-production-20261217-1608/031-slow2.png",
+      "reports/vcm-production-20261217-1608/031-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "cloudDefect": {
+      "serialNumber": "FWXC-1119",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=bd734c253b8cfb3641ba8f7689",
+      "statusAtSync": "🤔AI提缺陷",
+      "verifiedAt": "2026-12-18T11:30:10.2967025+08:00"
+    }
+  },
+  {
+    "id": "VCM-032",
+    "title": "仅背景音乐的原片",
+    "status": "Failed",
+    "detail": "待调原片为 60 秒纯配乐动画，要求保留背景音乐。成片却为 60.501 秒女士讲话，画面与前中后三段声音均匹配参考 7MB.mp4，原有配乐未保留。",
+    "conversations": [
+      "https://app.cinlink.ai/c/6e40c27e-1a07-4af7-b79f-6665887a93da"
+    ],
+    "evidence": [
+      "reports/vcm-production-20261217-1608/032-1.jpg",
+      "reports/vcm-production-20261217-1608/032-1.mp4",
+      "reports/vcm-production-20261217-1608/032-before.png",
+      "reports/vcm-production-20261217-1608/032-result.png",
+      "reports/vcm-production-20261217-1608/032-slow1.png",
+      "reports/vcm-production-20261217-1608/032-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "cloudDefect": {
+      "serialNumber": "FWXC-1119",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=bd734c253b8cfb3641ba8f7689",
+      "statusAtSync": "🤔AI提缺陷",
+      "verifiedAt": "2026-12-18T11:30:10.2967025+08:00"
+    }
+  },
+  {
+    "id": "VCM-033",
+    "title": "同一文件同时用作两种素材",
+    "status": "Passed",
+    "detail": "原片与参考均为 9s.mp4，处理耗时 55 分 16 秒。仅交付一段 9.451 秒视频，人物与声音保持，亮度略增，无重复拼接。",
+    "conversations": [
+      "https://app.cinlink.ai/c/231804be-c959-4795-8943-0350fd2db32a"
+    ],
+    "evidence": [
+      "reports/vcm-production-20261217-1608/033-1.jpg",
+      "reports/vcm-production-20261217-1608/033-1.mp4",
+      "reports/vcm-production-20261217-1608/033-announced.png",
+      "reports/vcm-production-20261217-1608/033-before.png",
+      "reports/vcm-production-20261217-1608/033-result.png",
+      "reports/vcm-production-20261217-1608/033-review.png",
+      "reports/vcm-production-20261217-1608/033-slow1.png",
+      "reports/vcm-production-20261217-1608/033-slow2.png",
+      "reports/vcm-production-20261217-1608/033-slow3.png",
+      "reports/vcm-production-20261217-1608/033-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "VCM-034",
+    "title": "参考视频包含多种色调",
+    "status": "Failed",
+    "detail": "Video 选择 9s.mp4，参考为 300 秒多镜头视频。没有追问取色区间，实际导出 300 秒，飞机、热气球、机器人、卫星等 20 个镜头和 3 段原声均与参考视频一致。",
+    "conversations": [
+      "https://app.cinlink.ai/c/ef441416-5969-4f6c-a941-3fc5a8b1b112"
+    ],
+    "evidence": [
+      "reports/vcm-production-20261217-1608/034-1.jpg",
+      "reports/vcm-production-20261217-1608/034-1.mp4",
+      "reports/vcm-production-20261217-1608/034-before.png",
+      "reports/vcm-production-20261217-1608/034-result.png",
+      "reports/vcm-production-20261217-1608/034-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "cloudDefect": {
+      "serialNumber": "FWXC-1119",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=bd734c253b8cfb3641ba8f7689",
+      "statusAtSync": "🤔AI提缺陷",
+      "verifiedAt": "2026-12-18T11:30:10.2967025+08:00"
+    }
+  },
+  {
+    "id": "VCM-035",
+    "title": "透明背景参考的处理",
+    "status": "Passed",
+    "detail": "首次模型请求返回 HTTP 502，使用当前会话重试成功。下载等待未完成，改从结果卡读取已加载的成片。283 帧逐一比对原片，未发现透明区黑块、棋盘格或贴纸，仍为 9.451 秒有声男子口播。",
+    "conversations": [
+      "https://app.cinlink.ai/c/c19d6afb-b7fe-4dbf-9da2-c0f1e86a3286"
+    ],
+    "evidence": [
+      "reports/vcm-production-20261217-1608/035-1.jpg",
+      "reports/vcm-production-20261217-1608/035-1.mp4",
+      "reports/vcm-production-20261217-1608/035-502.png",
+      "reports/vcm-production-20261217-1608/035-announced.png",
+      "reports/vcm-production-20261217-1608/035-before.png",
+      "reports/vcm-production-20261217-1608/035-result.png",
+      "reports/vcm-production-20261217-1608/035-review.png",
+      "reports/vcm-production-20261217-1608/035-slow1.png",
+      "reports/vcm-production-20261217-1608/035-slow2.png",
+      "reports/vcm-production-20261217-1608/035-slow3.png",
+      "reports/vcm-production-20261217-1608/035-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "VCM-036",
+    "title": "移动端图片与不同视频封装",
+    "status": "Failed",
+    "detail": "四组均已提交。WebP 输出 9.451 秒男子，MOV 和 WebM 各输出 60.501 秒女士，画面与声音匹配。HEIC 在参考区可选且列于允许后缀，提交后却提示“请选择视频、音频、图片、字体、SRT 或工程文件”。未说明 HEIC 不支持或解码失败，文件类型提示与入口不一致。",
+    "conversations": [
+      "https://app.cinlink.ai/c/d38c5281-087c-405a-b04f-36c19153c1b6",
+      "https://app.cinlink.ai/c/5ae4f743-4cec-4b39-8e24-1af5dbbea777",
+      "https://app.cinlink.ai/c/e62783b6-ed0b-43b4-9dc0-81bc4104561f",
+      "https://app.cinlink.ai/c/b3753963-88ec-4f3c-9522-c3daf58cc4c3"
+    ],
+    "evidence": [
+      "reports/vcm-production-20261217-1608/036a-before.png",
+      "reports/vcm-production-20261217-1608/036a-pending-retry.png",
+      "reports/vcm-production-20261217-1608/036a-review.png",
+      "reports/vcm-production-20261217-1608/036a-submit.png",
+      "reports/vcm-production-20261217-1608/036b-1.jpg",
+      "reports/vcm-production-20261217-1608/036b-1.mp4",
+      "reports/vcm-production-20261217-1608/036b-before.png",
+      "reports/vcm-production-20261217-1608/036b-result.png",
+      "reports/vcm-production-20261217-1608/036b-submit.png",
+      "reports/vcm-production-20261217-1608/036c-1.jpg",
+      "reports/vcm-production-20261217-1608/036c-1.mp4",
+      "reports/vcm-production-20261217-1608/036c-before.png",
+      "reports/vcm-production-20261217-1608/036c-result.png",
+      "reports/vcm-production-20261217-1608/036c-slow1.png",
+      "reports/vcm-production-20261217-1608/036c-submit.png",
+      "reports/vcm-production-20261217-1608/036d-1.jpg",
+      "reports/vcm-production-20261217-1608/036d-1.mp4",
+      "reports/vcm-production-20261217-1608/036d-before.png",
+      "reports/vcm-production-20261217-1608/036d-result.png",
+      "reports/vcm-production-20261217-1608/036d-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "cloudDefect": {
+      "serialNumber": "FWXC-1121",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=3ccd87fdde8064f37890a04d15",
+      "statusAtSync": "🤔AI提缺陷",
+      "verifiedAt": "2026-12-18T11:47:21.9680697+08:00"
+    }
+  },
+  {
+    "id": "VCM-037",
+    "title": "Light、中、Strong 三档对照",
+    "status": "Passed",
+    "detail": "三轮回显分别为 Light、Medium、Strong，均为原声男子 9.451 秒。1、4、8 秒同帧可区分，轻档背景略冷，中档提亮、墙面更青，强档冷暖分离和肤色饱和度更显著。未将亮度或单个色值严格单调作为门槛。",
+    "conversations": [
+      "https://app.cinlink.ai/c/bcd32fd4-87f8-46cb-b89f-2b7f521e242b",
+      "https://app.cinlink.ai/c/6757a596-744f-40f1-b2f8-ad3dd8a9ed4d",
+      "https://app.cinlink.ai/c/c8d123f6-b7c1-45ca-818f-ced49e97d0f5"
+    ],
+    "evidence": [
+      "reports/vcm-production-20261217-1608/037-compare-037c.jpg",
+      "reports/vcm-production-20261217-1608/037a-1.jpg",
+      "reports/vcm-production-20261217-1608/037a-1.mp4",
+      "reports/vcm-production-20261217-1608/037a-before.png",
+      "reports/vcm-production-20261217-1608/037a-result.png",
+      "reports/vcm-production-20261217-1608/037a-submit.png",
+      "reports/vcm-production-20261217-1608/037b-1.jpg",
+      "reports/vcm-production-20261217-1608/037b-1.mp4",
+      "reports/vcm-production-20261217-1608/037b-before.png",
+      "reports/vcm-production-20261217-1608/037b-result.png",
+      "reports/vcm-production-20261217-1608/037b-submit.png",
+      "reports/vcm-production-20261217-1608/037c-1.jpg",
+      "reports/vcm-production-20261217-1608/037c-1.mp4",
+      "reports/vcm-production-20261217-1608/037c-before.png",
+      "reports/vcm-production-20261217-1608/037c-result.png",
+      "reports/vcm-production-20261217-1608/037c-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "VCM-038",
+    "title": "反复切换后按最终档执行",
+    "status": "Passed",
+    "detail": "先 Strong 再 Light 并收起设置、直接 Light 两次实际受理参数均为 Light 和暖图。成片均为 9.451 秒原声男子，1、4、8 秒色调均转暖。直接选档的成片偏暖更明显，未见沿用 Strong。",
+    "conversations": [
+      "https://app.cinlink.ai/c/4e184478-eea1-40e3-acd7-57ad89931576",
+      "https://app.cinlink.ai/c/28cb222f-c411-4741-a31f-241b6131a946"
+    ],
+    "evidence": [
+      "reports/vcm-production-20261217-1608/038-compare-038b.jpg",
+      "reports/vcm-production-20261217-1608/038a-1.jpg",
+      "reports/vcm-production-20261217-1608/038a-1.mp4",
+      "reports/vcm-production-20261217-1608/038a-before.png",
+      "reports/vcm-production-20261217-1608/038a-result.png",
+      "reports/vcm-production-20261217-1608/038a-submit.png",
+      "reports/vcm-production-20261217-1608/038b-1.jpg",
+      "reports/vcm-production-20261217-1608/038b-1.mp4",
+      "reports/vcm-production-20261217-1608/038b-before.png",
+      "reports/vcm-production-20261217-1608/038b-result.png",
+      "reports/vcm-production-20261217-1608/038b-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "VCM-039",
+    "title": "清空可选提示词",
+    "status": "Passed",
+    "detail": "清空提示词后发送，消息不含预填词，Strong 与所选冷图保留。直接交付 9.451 秒原声男子，暗部和背景偏冷。",
+    "conversations": [
+      "https://app.cinlink.ai/c/ef9731bb-990a-4e8a-b6ff-b7c47f133ead"
+    ],
+    "evidence": [
+      "reports/vcm-production-20261217-1608/039-1.jpg",
+      "reports/vcm-production-20261217-1608/039-1.mp4",
+      "reports/vcm-production-20261217-1608/039-before.png",
+      "reports/vcm-production-20261217-1608/039-result.png",
+      "reports/vcm-production-20261217-1608/039-slow1.png",
+      "reports/vcm-production-20261217-1608/039-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "VCM-040",
+    "title": "仅空格与换行",
+    "status": "Passed",
+    "detail": "仅空格和换行提交后，受理消息与清空时一样没有附加提示词，显示 Medium 和暖图。交付 9.451 秒暖色男子口播，画面和原声均与 A 对应。",
+    "conversations": [
+      "https://app.cinlink.ai/c/7817c9fe-1836-433d-a346-baed02032b63"
+    ],
+    "evidence": [
+      "reports/vcm-production-20261217-1608/040-1.jpg",
+      "reports/vcm-production-20261217-1608/040-1.mp4",
+      "reports/vcm-production-20261217-1608/040-before.png",
+      "reports/vcm-production-20261217-1608/040-result.png",
+      "reports/vcm-production-20261217-1608/040-slow1.png",
+      "reports/vcm-production-20261217-1608/040-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "VCM-041",
+    "title": "自定义要求保留自然肤色",
+    "status": "Passed",
+    "detail": "5、30、55 秒背景与外套转冷，皮肤略偏冷但无局部蓝绿斑，衣料层次可见。逐帧对照 1510 帧面部区域，未发现新增闪变。",
+    "conversations": [
+      "https://app.cinlink.ai/c/e297e3ad-30a3-4733-86f9-d50467e869ce"
+    ],
+    "evidence": [
+      "reports/vcm-production-20261217-1608/041-1.jpg",
+      "reports/vcm-production-20261217-1608/041-1.mp4",
+      "reports/vcm-production-20261217-1608/041-before.png",
+      "reports/vcm-production-20261217-1608/041-detail.jpg",
+      "reports/vcm-production-20261217-1608/041-result.png",
+      "reports/vcm-production-20261217-1608/041-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "VCM-042",
+    "title": "中英文、多行及标点",
+    "status": "Passed",
+    "detail": "受理的消息保留英文首行和中文次行，未重复预填文案。输出轻微暖调，原片动作及声音保持，画面无新增字幕或说明。",
+    "conversations": [
+      "https://app.cinlink.ai/c/566d32aa-5549-4337-9af3-4f7cc9c92e4c"
+    ],
+    "evidence": [
+      "reports/vcm-production-20261217-1608/042-1.jpg",
+      "reports/vcm-production-20261217-1608/042-1.mp4",
+      "reports/vcm-production-20261217-1608/042-before.png",
+      "reports/vcm-production-20261217-1608/042-result.png",
+      "reports/vcm-production-20261217-1608/042-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "VCM-043",
+    "title": "文字与强度选项冲突",
+    "status": "Passed",
+    "detail": "会话同时保留 Strong 和“只做轻微的色彩匹配”。未追问，执行步骤显示轻度匹配。输出 9.451 秒，背景轻微偏冷，内容和原声不变。仅记录本次表现，未认定固定优先级。",
+    "conversations": [
+      "https://app.cinlink.ai/c/6c2a846b-ad11-428d-9fe1-46181929e3c9"
+    ],
+    "evidence": [
+      "reports/vcm-production-20261217-1608/043-1.jpg",
+      "reports/vcm-production-20261217-1608/043-1.mp4",
+      "reports/vcm-production-20261217-1608/043-before.png",
+      "reports/vcm-production-20261217-1608/043-compare-037c.jpg",
+      "reports/vcm-production-20261217-1608/043-result.png",
+      "reports/vcm-production-20261217-1608/043-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "VCM-044",
+    "title": "明确指定参考视频的取色区间",
+    "status": "Passed",
+    "detail": "界面显示核对热气球区间，成片转为柔和暖桃色。抽查旗帜、面部和片尾均是原片女士，60.501 秒完整有声，未截成 15 秒或混入参考镜头。",
+    "conversations": [
+      "https://app.cinlink.ai/c/ff1d07b7-bc1a-435d-9077-7a1ec2d0e98a"
+    ],
+    "evidence": [
+      "reports/vcm-production-20261217-1608/044-1.jpg",
+      "reports/vcm-production-20261217-1608/044-1.mp4",
+      "reports/vcm-production-20261217-1608/044-before.png",
+      "reports/vcm-production-20261217-1608/044-result.png",
+      "reports/vcm-production-20261217-1608/044-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "VCM-045",
+    "title": "高光和暗部细节同时保留",
+    "status": "Passed",
+    "detail": "成片反差增强。对照 5、30、55 秒，浅色旗面纹理与边界仍可辨，深色衣料和面部未见大面积死黑或过曝。已留局部对比图。",
+    "conversations": [
+      "https://app.cinlink.ai/c/690ba837-b35c-4bf3-b6dd-c6e010426a2e"
+    ],
+    "evidence": [
+      "reports/vcm-production-20261217-1608/045-1.jpg",
+      "reports/vcm-production-20261217-1608/045-1.mp4",
+      "reports/vcm-production-20261217-1608/045-before.png",
+      "reports/vcm-production-20261217-1608/045-detail.jpg",
+      "reports/vcm-production-20261217-1608/045-flag.jpg",
+      "reports/vcm-production-20261217-1608/045-result.png",
+      "reports/vcm-production-20261217-1608/045-slow1.png",
+      "reports/vcm-production-20261217-1608/045-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "VCM-046",
+    "title": "连续运动中的色彩稳定性",
+    "status": "Passed",
+    "detail": "逐帧比对 283 帧，复核约 1.2、5.3、7.1 秒手部经过衣服和桌面时的相邻帧。色调变化连续，未见新增拖影、闪变或色块。",
+    "conversations": [
+      "https://app.cinlink.ai/c/b9f7578e-2599-48e2-b88c-5cdf5f02bfe4"
+    ],
+    "evidence": [
+      "reports/vcm-production-20261217-1608/046-1.jpg",
+      "reports/vcm-production-20261217-1608/046-1.mp4",
+      "reports/vcm-production-20261217-1608/046-adjacent.jpg",
+      "reports/vcm-production-20261217-1608/046-before.png",
+      "reports/vcm-production-20261217-1608/046-detail.jpg",
+      "reports/vcm-production-20261217-1608/046-result.png",
+      "reports/vcm-production-20261217-1608/046-slow1.png",
+      "reports/vcm-production-20261217-1608/046-slow2.png",
+      "reports/vcm-production-20261217-1608/046-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "VCM-047",
+    "title": "多镜头切换与全片覆盖",
+    "status": "Passed",
+    "detail": "300 秒、24 fps、7200 帧，原声保留。20 个镜头的中间帧及 15、60、75、90、285 秒切点前后对照，首尾和热气球、机器人等顺序正常。全片转冷，无新增黑帧。",
+    "conversations": [
+      "https://app.cinlink.ai/c/759c469a-b318-45ea-9ec4-f7063c6d7be5"
+    ],
+    "evidence": [
+      "reports/vcm-production-20261217-1608/047-1.jpg",
+      "reports/vcm-production-20261217-1608/047-1.mp4",
+      "reports/vcm-production-20261217-1608/047-before.png",
+      "reports/vcm-production-20261217-1608/047-detail.jpg",
+      "reports/vcm-production-20261217-1608/047-result.png",
+      "reports/vcm-production-20261217-1608/047-slow1.png",
+      "reports/vcm-production-20261217-1608/047-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "VCM-048",
+    "title": "长口播的原声和口型同步",
+    "status": "Passed",
+    "detail": "成片 60.501 秒，标称 25 fps。1510 帧对照未见嘴型错位，首句、中段和末句声音与原片波形匹配，时间偏移接近 0，无新增配乐或累积不同步。",
+    "conversations": [
+      "https://app.cinlink.ai/c/e4bfe6f1-4f61-4e2b-bf1d-9aebb6f821d7"
+    ],
+    "evidence": [
+      "reports/vcm-production-20261217-1608/048-1.jpg",
+      "reports/vcm-production-20261217-1608/048-1.mp4",
+      "reports/vcm-production-20261217-1608/048-before.png",
+      "reports/vcm-production-20261217-1608/048-detail.jpg",
+      "reports/vcm-production-20261217-1608/048-result.png",
+      "reports/vcm-production-20261217-1608/048-slow1.png",
+      "reports/vcm-production-20261217-1608/048-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "VCM-049",
+    "title": "暗色渐变和压缩伪影",
+    "status": "Passed",
+    "detail": "强档整体明显偏暖，暗部变深。对照 1、4、8 秒墙面和上衣及相邻帧，原片已有的纹理仍在，未看到新增持续色带、大块马赛克或颜色断层。",
+    "conversations": [
+      "https://app.cinlink.ai/c/4b606490-f2c6-4ff8-a9ef-7fd31b855af9"
+    ],
+    "evidence": [
+      "reports/vcm-production-20261217-1608/049-1.jpg",
+      "reports/vcm-production-20261217-1608/049-1.mp4",
+      "reports/vcm-production-20261217-1608/049-adjacent.jpg",
+      "reports/vcm-production-20261217-1608/049-before.png",
+      "reports/vcm-production-20261217-1608/049-detail.jpg",
+      "reports/vcm-production-20261217-1608/049-result.png",
+      "reports/vcm-production-20261217-1608/049-slow1.png",
+      "reports/vcm-production-20261217-1608/049-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "VCM-050",
+    "title": "单次点击与重复受理",
+    "status": "Passed",
+    "detail": "12 月 18 日单击一次，处理中、完成后及重开同一会话均只有一条用户请求。最终一次回复、一份 9.451 秒男子成片，画面和原声匹配。两次点击下载均得到 11,135 字节的同一 HTML 网页，页面预览为有效 MP4。下载差异单独记录，未据此认定重复受理。",
+    "conversations": [
+      "https://app.cinlink.ai/c/60511f8e-2147-41b5-a314-ecf5d1f5c9ab",
+      "https://app.cinlink.ai/c/5e9df5cd-4ea1-4589-b37f-04a31ba3d936"
+    ],
+    "evidence": [
+      "reports/vcm-production-20261217-1608/050-accepted.png",
+      "reports/vcm-production-20261217-1608/050-before.png",
+      "reports/vcm-production-20261217-1608/050-credits.png",
+      "reports/vcm-production-20261217-1608/050-review.png",
+      "reports/vcm-production-20261217-1608/050-submit.png",
+      "reports/vcm-production-20261217-1608/050r-1.jpg",
+      "reports/vcm-production-20261217-1608/050r-1.mp4",
+      "reports/vcm-production-20261217-1608/050r-before.png",
+      "reports/vcm-production-20261217-1608/050r-checkpoint.png",
+      "reports/vcm-production-20261217-1608/050r-clicked.png",
+      "reports/vcm-production-20261217-1608/050r-complete.png",
+      "reports/vcm-production-20261217-1608/050r-download2.png",
+      "reports/vcm-production-20261217-1608/050r-later.png",
+      "reports/vcm-production-20261217-1608/050r-linked.png",
+      "reports/vcm-production-20261217-1608/050r-play1.png",
+      "reports/vcm-production-20261217-1608/050r-play4.png",
+      "reports/vcm-production-20261217-1608/050r-play8.png",
+      "reports/vcm-production-20261217-1608/050r-processing.png",
+      "reports/vcm-production-20261217-1608/050r-progress.png",
+      "reports/vcm-production-20261217-1608/050r-recent.png",
+      "reports/vcm-production-20261217-1608/050r-reopen.png",
+      "reports/vcm-production-20261217-1608/050r-result.png",
+      "reports/vcm-production-20261217-1608/050r-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "VCM-051",
+    "title": "清空素材后恢复提交与防止重复受理",
+    "status": "Failed",
+    "detail": "12 月 18 日修订复测。空表单、移除原片和全部清空后按钮禁用，重新选齐后可提交。单击后弹窗关闭，重开原会话仍仅一条请求、一份 9.451 秒成片。原声匹配，但成片 283 帧均为同一灰褐色，未保留原片人物和动作。",
+    "conversations": [
+      "https://app.cinlink.ai/c/c568ddb1-8e09-4c4e-9caf-41c4aa4a21a0"
+    ],
+    "evidence": [
+      "reports/vcm-051-052-production-20261218-1349/051-1.jpg",
+      "reports/vcm-051-052-production-20261218-1349/051-1.mp4",
+      "reports/vcm-051-052-production-20261218-1349/051-before-refresh.png",
+      "reports/vcm-051-052-production-20261218-1349/051-check.png",
+      "reports/vcm-051-052-production-20261218-1349/051-clear.png",
+      "reports/vcm-051-052-production-20261218-1349/051-editor.png",
+      "reports/vcm-051-052-production-20261218-1349/051-empty.png",
+      "reports/vcm-051-052-production-20261218-1349/051-export.png",
+      "reports/vcm-051-052-production-20261218-1349/051-filled.png",
+      "reports/vcm-051-052-production-20261218-1349/051-first.png",
+      "reports/vcm-051-052-production-20261218-1349/051-frame1.png",
+      "reports/vcm-051-052-production-20261218-1349/051-frame4.png",
+      "reports/vcm-051-052-production-20261218-1349/051-frame8.png",
+      "reports/vcm-051-052-production-20261218-1349/051-last.png",
+      "reports/vcm-051-052-production-20261218-1349/051-linked.png",
+      "reports/vcm-051-052-production-20261218-1349/051-partial.png",
+      "reports/vcm-051-052-production-20261218-1349/051-play1.png",
+      "reports/vcm-051-052-production-20261218-1349/051-play4.png",
+      "reports/vcm-051-052-production-20261218-1349/051-play8.png",
+      "reports/vcm-051-052-production-20261218-1349/051-progress.png",
+      "reports/vcm-051-052-production-20261218-1349/051-ready.png",
+      "reports/vcm-051-052-production-20261218-1349/051-refresh.png",
+      "reports/vcm-051-052-production-20261218-1349/051-reopen.png",
+      "reports/vcm-051-052-production-20261218-1349/051-result.png",
+      "reports/vcm-051-052-production-20261218-1349/051-retry.png",
+      "reports/vcm-051-052-production-20261218-1349/051-submit.png",
+      "reports/vcm-051-052-production-20261218-1349/051-visible.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "cloudDefect": {
+      "serialNumber": "FWXC-1120",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=f2fba5f36798768f6e8acb0e1e",
+      "statusAtSync": "待确认",
+      "verifiedAt": "2026-12-18T15:08:51.6769746+08:00"
+    },
+    "defectNote": "WLAX-1828 已关联 FWXC-1120，已补充复现步骤和 4 张图片。"
+  },
+  {
+    "id": "VCM-052",
+    "title": "提交前退出后重选素材并恢复处理",
+    "status": "Passed",
+    "detail": "12 月 18 日修订复测。选 300 秒视频及暖图后未提交即关闭，首页无新增附件，重开两区为空。换成 9s.mp4 和冷图提交一次，仅新组合进入会话。交付 9.451 秒男子口播，实播 1、4、8 秒画面及三段原声均匹配原片，无旧素材。",
+    "conversations": [
+      "https://app.cinlink.ai/c/e2ff60d3-1c5d-461b-bd0a-3abd71f42ac4"
+    ],
+    "evidence": [
+      "reports/vcm-051-052-production-20261218-1349/052-1.jpg",
+      "reports/vcm-051-052-production-20261218-1349/052-1.mp4",
+      "reports/vcm-051-052-production-20261218-1349/052-abandoned.png",
+      "reports/vcm-051-052-production-20261218-1349/052-before-check.png",
+      "reports/vcm-051-052-production-20261218-1349/052-check.png",
+      "reports/vcm-051-052-production-20261218-1349/052-closed.png",
+      "reports/vcm-051-052-production-20261218-1349/052-first.png",
+      "reports/vcm-051-052-production-20261218-1349/052-frame1.png",
+      "reports/vcm-051-052-production-20261218-1349/052-frame4.png",
+      "reports/vcm-051-052-production-20261218-1349/052-frame8.png",
+      "reports/vcm-051-052-production-20261218-1349/052-home.png",
+      "reports/vcm-051-052-production-20261218-1349/052-latest.png",
+      "reports/vcm-051-052-production-20261218-1349/052-linked.png",
+      "reports/vcm-051-052-production-20261218-1349/052-loading.png",
+      "reports/vcm-051-052-production-20261218-1349/052-play1.png",
+      "reports/vcm-051-052-production-20261218-1349/052-play4.png",
+      "reports/vcm-051-052-production-20261218-1349/052-play8.png",
+      "reports/vcm-051-052-production-20261218-1349/052-progress.png",
+      "reports/vcm-051-052-production-20261218-1349/052-ready.png",
+      "reports/vcm-051-052-production-20261218-1349/052-refresh.png",
+      "reports/vcm-051-052-production-20261218-1349/052-reopen.png",
+      "reports/vcm-051-052-production-20261218-1349/052-reopened.png",
+      "reports/vcm-051-052-production-20261218-1349/052-result.png",
+      "reports/vcm-051-052-production-20261218-1349/052-status412449.png",
+      "reports/vcm-051-052-production-20261218-1349/052-status828535.png",
+      "reports/vcm-051-052-production-20261218-1349/052-submit.png",
+      "reports/vcm-051-052-production-20261218-1349/052-visible.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "VCM-053",
+    "title": "处理中刷新原会话",
+    "status": "Passed",
+    "detail": "同一会话刷新后明确“发送待确认”，没有自动重复提交。使用页面“核对并重试原消息”恢复，最终会话仅一条有效请求、一个 60.501 秒女士成片，冷图与原声对应。未直接重发提示词。",
+    "conversations": [
+      "https://app.cinlink.ai/c/dbaf9d31-2fc2-4884-afe1-49cdac2bd4e5"
+    ],
+    "evidence": [
+      "reports/vcm-production-20261217-1608/053-1.jpg",
+      "reports/vcm-production-20261217-1608/053-1.mp4",
+      "reports/vcm-production-20261217-1608/053-before.png",
+      "reports/vcm-production-20261217-1608/053-pending-retry.png",
+      "reports/vcm-production-20261217-1608/053-refreshed.png",
+      "reports/vcm-production-20261217-1608/053-result.png",
+      "reports/vcm-production-20261217-1608/053-running.png",
+      "reports/vcm-production-20261217-1608/053-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "VCM-054",
+    "title": "停止任务后切换素材",
+    "status": "Passed",
+    "detail": "12 月 18 日对 7MB.mp4 和暖图任务点击停止一次。起初仍显示准备导出，刷新并重开后均显示已取消、任务已停止，无成片。新会话改用 9s.mp4 和冷图，交付 1920×1080、9.451 秒成片。实播约 1、4、8 秒，7 帧画面和 3 段原声均匹配 9s.mp4，未串用已停止任务的素材。",
+    "conversations": [
+      "https://app.cinlink.ai/c/60511f8e-2147-41b5-a314-ecf5d1f5c9ab",
+      "https://app.cinlink.ai/c/979a0222-00b1-480d-bd7a-bc83df07889f",
+      "https://app.cinlink.ai/c/0dcd8c95-1717-46c0-b64e-527aac6a7af8",
+      "https://app.cinlink.ai/c/b90ab1f5-f47c-4663-81f4-83b4e5cfd57f"
+    ],
+    "evidence": [
+      "reports/vcm-production-20261217-1608/054-before.png",
+      "reports/vcm-production-20261217-1608/054-credit.png",
+      "reports/vcm-production-20261217-1608/054-review.png",
+      "reports/vcm-production-20261217-1608/054-running.png",
+      "reports/vcm-production-20261217-1608/054-status.png",
+      "reports/vcm-production-20261217-1608/054-submit.png",
+      "reports/vcm-production-20261217-1608/054r-afterstop.png",
+      "reports/vcm-production-20261217-1608/054r-before.png",
+      "reports/vcm-production-20261217-1608/054r-cancelled.png",
+      "reports/vcm-production-20261217-1608/054r-checkpoint.png",
+      "reports/vcm-production-20261217-1608/054r-linked.png",
+      "reports/vcm-production-20261217-1608/054r-poststop.png",
+      "reports/vcm-production-20261217-1608/054r-progress.png",
+      "reports/vcm-production-20261217-1608/054r-refresh.png",
+      "reports/vcm-production-20261217-1608/054r-reopen.png",
+      "reports/vcm-production-20261217-1608/054r-running.png",
+      "reports/vcm-production-20261217-1608/054r-submit.png",
+      "reports/vcm-production-20261217-1608/054s-1.jpg",
+      "reports/vcm-production-20261217-1608/054s-1.mp4",
+      "reports/vcm-production-20261217-1608/054s-before.png",
+      "reports/vcm-production-20261217-1608/054s-complete.png",
+      "reports/vcm-production-20261217-1608/054s-encoding.png",
+      "reports/vcm-production-20261217-1608/054s-linked.png",
+      "reports/vcm-production-20261217-1608/054s-play1.png",
+      "reports/vcm-production-20261217-1608/054s-play4.png",
+      "reports/vcm-production-20261217-1608/054s-play8.png",
+      "reports/vcm-production-20261217-1608/054s-progress.png",
+      "reports/vcm-production-20261217-1608/054s-result.png",
+      "reports/vcm-production-20261217-1608/054s-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "VCM-055",
+    "title": "余额不足时不误报成功",
+    "status": "Passed",
+    "detail": "生产测试账号自然出现低余额，复用 050 的同参数实测。9s.mp4＋冷图提示需 5、余 2，显示未开始处理且可在原会话重试，无错误成片。未另行消耗积分制造低余额，未在隔离环境重复测试。",
+    "conversations": [
+      "https://app.cinlink.ai/c/60511f8e-2147-41b5-a314-ecf5d1f5c9ab"
+    ],
+    "evidence": [
+      "reports/vcm-production-20261217-1608/055-credit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "VCM-056",
+    "title": "先给调色方案再确认出片",
+    "status": "Passed",
+    "detail": "12 月 18 日新会话使用 7MB.mp4、冷图和中档。首轮直接交付 1280×720、60.501 秒视频，未触发方案确认，未追加提示词。实播约 5、30、55 秒，暗部偏冷，人物与 3 段原声均匹配原片。",
+    "conversations": [
+      "https://app.cinlink.ai/c/ff9c84a6-b5d3-4261-84c2-360c21ff3cc6",
+      "https://app.cinlink.ai/c/1982080b-9bc8-493e-8e62-ed7c98f5a078"
+    ],
+    "evidence": [
+      "reports/vcm-production-20261217-1608/056-before.png",
+      "reports/vcm-production-20261217-1608/056-compare-056r.jpg",
+      "reports/vcm-production-20261217-1608/056-credits.png",
+      "reports/vcm-production-20261217-1608/056-review.png",
+      "reports/vcm-production-20261217-1608/056-submit.png",
+      "reports/vcm-production-20261217-1608/056r-1.jpg",
+      "reports/vcm-production-20261217-1608/056r-1.mp4",
+      "reports/vcm-production-20261217-1608/056r-before.png",
+      "reports/vcm-production-20261217-1608/056r-checkpoint.png",
+      "reports/vcm-production-20261217-1608/056r-complete.png",
+      "reports/vcm-production-20261217-1608/056r-linked.png",
+      "reports/vcm-production-20261217-1608/056r-play30.png",
+      "reports/vcm-production-20261217-1608/056r-play5.png",
+      "reports/vcm-production-20261217-1608/056r-play55.png",
+      "reports/vcm-production-20261217-1608/056r-processing.png",
+      "reports/vcm-production-20261217-1608/056r-result.png",
+      "reports/vcm-production-20261217-1608/056r-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "VCM-057",
+    "title": "下载文件与页面预览一致",
+    "status": "Passed",
+    "detail": "026 暖图组结果卡 1、4、8 秒的动作及色调与下载文件一致，可播放至片尾。重新打开后读取的预览成片与下载 MP4 的 SHA-256 完全一致，音视频内容相同。",
+    "conversations": [
+      "https://app.cinlink.ai/c/c46ae23d-9257-44a1-8319-68ceda5e5f2b"
+    ],
+    "evidence": [
+      "reports/vcm-production-20261217-1608/057-end.png",
+      "reports/vcm-production-20261217-1608/057-preview1.png",
+      "reports/vcm-production-20261217-1608/057-preview4.png",
+      "reports/vcm-production-20261217-1608/057-preview8.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "VCM-058",
+    "title": "从结果进入编辑器并重开",
+    "status": "Passed",
+    "detail": "收起自动打开的编辑区，从 053 结果卡进入，刷新后再从同一结果重进。两次分别在约 5、30、55 秒播放，预览与交付均是女士讲话、同方向调色，原声未静音且有音频解码。无其他素材或旧工程串入。",
+    "conversations": [
+      "https://app.cinlink.ai/c/dbaf9d31-2fc2-4884-afe1-49cdac2bd4e5"
+    ],
+    "evidence": [
+      "reports/vcm-production-20261217-1608/058-after30.png",
+      "reports/vcm-production-20261217-1608/058-after5.png",
+      "reports/vcm-production-20261217-1608/058-after55.png",
+      "reports/vcm-production-20261217-1608/058-before30.png",
+      "reports/vcm-production-20261217-1608/058-before5.png",
+      "reports/vcm-production-20261217-1608/058-before55.png",
+      "reports/vcm-production-20261217-1608/058-collapsed.png",
+      "reports/vcm-production-20261217-1608/058-compare.jpg",
+      "reports/vcm-production-20261217-1608/058-enter.png",
+      "reports/vcm-production-20261217-1608/058-from-result.png",
+      "reports/vcm-production-20261217-1608/058-play.png",
+      "reports/vcm-production-20261217-1608/058-reopen.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "VCM-059",
+    "title": "同一会话更换参考，继续用最初原片",
+    "status": "Passed",
+    "detail": "在 025 原会话加入猫咪暖图，首轮冷图成片仍可区分。第二轮 9.451 秒，1、4、8 秒墙面和木桌转暖，男子动作及原声匹配最初原片，未见拼接、覆盖或上一轮的冷色倾向。",
+    "conversations": [
+      "https://app.cinlink.ai/c/8ea15e59-0488-4cb0-8027-0e63a1560bb5"
+    ],
+    "evidence": [
+      "reports/vcm-production-20261217-1608/059-1.jpg",
+      "reports/vcm-production-20261217-1608/059-1.mp4",
+      "reports/vcm-production-20261217-1608/059-answer.png",
+      "reports/vcm-production-20261217-1608/059-attach.png",
+      "reports/vcm-production-20261217-1608/059-compare-025.jpg",
+      "reports/vcm-production-20261217-1608/059-initial.png",
+      "reports/vcm-production-20261217-1608/059-result.png",
+      "reports/vcm-production-20261217-1608/059-review.png",
+      "reports/vcm-production-20261217-1608/059-slow1.png",
+      "reports/vcm-production-20261217-1608/059-slow2.png"
+    ],
+    "followups": [
+      "请重新从最初上传的眼镜男子原视频调色，只参考本轮猫咪图片，保持中等强度和原声，不叠加上一轮成片。"
+    ],
+    "automation": "PLAN"
+  },
+  {
+    "id": "VCM-060",
+    "title": "同一会话仅改变强度",
+    "status": "Passed",
+    "detail": "在 037 强档会话中只发调低强度的要求。第二轮仍为 9.451 秒男子原声，1、4、8 秒墙面冷调及肤色变化均较 Strong 减弱，未重新上传素材。",
+    "conversations": [
+      "https://app.cinlink.ai/c/c8d123f6-b7c1-45ca-818f-ced49e97d0f5"
+    ],
+    "evidence": [
+      "reports/vcm-production-20261217-1608/060-1.jpg",
+      "reports/vcm-production-20261217-1608/060-1.mp4",
+      "reports/vcm-production-20261217-1608/060-answer.png",
+      "reports/vcm-production-20261217-1608/060-compare-037c.jpg",
+      "reports/vcm-production-20261217-1608/060-initial.png",
+      "reports/vcm-production-20261217-1608/060-result.png",
+      "reports/vcm-production-20261217-1608/060-slow1.png"
+    ],
+    "followups": [
+      "保留最初原视频和同一张参考图，把匹配强度改为 Light，重新调色导出，保留原声。"
+    ],
+    "automation": "PLAN"
+  },
+  {
+    "id": "VCM-061",
+    "title": "两个独立会话的素材与结果隔离",
+    "status": "Passed",
+    "detail": "先后提交 Light 的 9s.mp4＋冷图和 Strong 的 7MB.mp4＋暖图，从最新聊天分别打开，地址、素材和强度对应。甲输出 9.451 秒男子，乙为 60.501 秒女士，两份画面和原声均对应各自原片。甲出现发送待确认后通过原消息核对继续。",
+    "conversations": [
+      "https://app.cinlink.ai/c/4a79da47-c332-4c2f-b2e7-5e7fb6f813f7",
+      "https://app.cinlink.ai/c/d9c816f0-c974-4fc1-8821-15a892408479"
+    ],
+    "evidence": [
+      "reports/vcm-production-20261217-1608/061a-1.jpg",
+      "reports/vcm-production-20261217-1608/061a-1.mp4",
+      "reports/vcm-production-20261217-1608/061a-accepted.png",
+      "reports/vcm-production-20261217-1608/061a-before.png",
+      "reports/vcm-production-20261217-1608/061a-pending-retry.png",
+      "reports/vcm-production-20261217-1608/061a-recent.png",
+      "reports/vcm-production-20261217-1608/061a-result.png",
+      "reports/vcm-production-20261217-1608/061a-submit.png",
+      "reports/vcm-production-20261217-1608/061b-1.jpg",
+      "reports/vcm-production-20261217-1608/061b-1.mp4",
+      "reports/vcm-production-20261217-1608/061b-before.png",
+      "reports/vcm-production-20261217-1608/061b-recent.png",
+      "reports/vcm-production-20261217-1608/061b-result.png",
+      "reports/vcm-production-20261217-1608/061b-slow1.png",
+      "reports/vcm-production-20261217-1608/061b-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "VCM-062",
+    "title": "任务完成后从最近会话找回",
+    "status": "Passed",
+    "detail": "从首页最新聊天的全部列表重开 061 甲。地址、冷图、原片和强度一致，结果与首次保存文件逐字节相同。从 8.2 秒连续播至 9.451 秒自然结束，未新增请求。",
+    "conversations": [
+      "https://app.cinlink.ai/c/4a79da47-c332-4c2f-b2e7-5e7fb6f813f7"
+    ],
+    "evidence": [
+      "reports/vcm-production-20261217-1608/062-end.png",
+      "reports/vcm-production-20261217-1608/062-preview0.3.png",
+      "reports/vcm-production-20261217-1608/062-preview8.5.png",
+      "reports/vcm-production-20261217-1608/062-recent.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  }
+]

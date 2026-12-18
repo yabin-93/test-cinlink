@@ -1,0 +1,350 @@
+<!DOCTYPE html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CinLink · 43 条失败用例复测</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6fa;color:#162943;font:15px/1.65 "Microsoft YaHei",sans-serif}main{max-width:1040px;margin:auto;padding:22px 16px 60px}h1{font-size:25px;margin:4px 0}h2{font-size:17px;margin:0}p,ol{margin:9px 0}a,strong,b{color:#17569e}small,summary{color:#50647a;font-size:14px}summary,button,select{cursor:pointer}details{overflow-wrap:anywhere}header,nav{display:flex;align-items:center;flex-wrap:wrap;gap:10px}header select{margin-left:auto}nav{background:#f3f6fa;position:sticky;top:0;padding:10px 0;z-index:2}nav button{background:#174f91;color:white}article,.intro{border:1px solid #dce3ec;border-radius:12px;background:white;margin:10px 0;padding:15px 20px;scroll-margin-top:120px}button,input,textarea,select{color:inherit;background:white;border:1px solid #bfcddd;padding:6px 9px;border-radius:6px;font:inherit;font-size:14px}textarea{width:100%;resize:vertical;margin-top:9px;display:block}mark{background:#e9f2ff;white-space:pre-wrap;color:#123e80;padding:2px 4px}button.copy{margin:2px 4px;color:#17569e;padding:1px 6px}.expect{background:#edfaf6;padding:8px 12px;margin-bottom:9px;border-radius:6px}.expect b{color:#096857}li{margin:5px 0}ol{padding-left:24px}#num{margin-left:auto;font-size:14px}article[data-s="通过"]{border-left:5px solid #128561}article[data-s="失败"]{border-left:5px solid #c64336}article[data-s="阻塞"]{border-left:5px solid #d38b0a}@media print{nav,button,textarea,article details{display:none}article{break-inside:avoid}body{background:white}}
+</style><main>
+<small>CinLink　/　生产环境　/　2026-12-16 失败记录</small>
+<h1>长视频转短视频 · 43 条手动复测用例</h1>
+<div class="intro"><a href="https://app.cinlink.ai/home" target="_blank" rel="noopener">打开 CinLink 首页</a>　→　热门工具　→　长视频转短视频
+<p>每例重新打开卡片，未指定的设置保持默认。按步骤替换预填内容，确认已受理后不要重复发送。遇到追问按本例要求填写，并记录实际答复。</p>
+<p>037 分三个平台独立执行。071、072 在同一会话续聊，073 需返回首页新建会话。需要成片的用例请核对可播放的视频，仅给出时间段时请注明。</p>
+<details open><summary>素材代号与本机路径</summary><p><b>A</b>　E:/图片视频素材/talecast测试素材/不同的内容/单音频轨道/素材查找/04_300秒_20镜头_有人声.mp4<br><small>300 秒，1280×720，20 个场景各 15 秒。0 飞机、15 帆船、30 火车、45 自行车、60 热气球、75 望远镜、90 机器人、105 留声机、120 沙漏、135 吉他、255 灯塔、270 瀑布、285 卫星。数字为起始秒。</small></p><p><b>B</b>　E:/图片视频素材/talecast测试素材/不同的内容/单音频轨道/7MB.mp4<br><small>约 60.50 秒，1280×720，女士在旗帜前英文讲话；字幕用例先确认抽查区间无烧录字幕。</small></p><p><b>C</b>　E:/图片视频素材/talecast测试素材/不同视频语言/中/刘强东牛津大学精彩39min.mp4<br><small>约 39:17.57，主视频 1920×1080，有原音、内嵌字幕和封面。按实际讲话预听核准目标；不把封面当视频，不把现有字幕当本轮生成证据。</small></p><p><b>V</b>　E:/图片视频素材/talecast测试素材/不同视频格式和不同图片格式/video formats/老太太竖屏.mp4<br><small>约 60.49 秒，720×1280，作为竖屏比例参照。</small></p><p><b>T</b>　E:/图片视频素材/talecast测试素材/不同的内容/单音频轨道/双人（英）.mp4<br><small>约 193.33 秒，1920×1080。执行前找出真实交替讲话、停顿及口型位置；若画面不含目标构图，另备有相应画面的双人英语问答。</small></p><p><b>013</b>　E:/图片视频素材/talecast测试素材/不同的内容/单音频轨道/ 下的 11.png 和 6.mp3</p></details>
+<small id="storage">复测记录仅保存在当前浏览器，建议结束时导出 CSV。原测试报告不会改变。</small></div>
+<nav><input type="search" id="q" placeholder="搜索编号或标题" aria-label="搜索编号或标题"><select id="g" aria-label="上次失败原因"><option value="">全部原因</option><option>未按要求出片</option><option>拖入素材</option><option>字幕样式</option><option>空提示词</option></select><select id="status" aria-label="本轮复测状态"><option value="">所有状态</option><option>待复测</option><option>通过</option><option>失败</option><option>阻塞</option></select><span id="num"></span><button id="export">导出全部结果 CSV</button></nav>
+<article id="LTS-007" data-group="拖入素材" data-title="从文件夹拖入视频">
+<header><strong>LTS-007</strong><h2>从文件夹拖入视频</h2><small>P1 · 拖入素材</small><select aria-label="LTS-007 复测结果"><option>待复测</option><option>通过</option><option>失败</option><option>阻塞</option></select></header>
+<p><b>前置</b>　备好 B，首页弹窗无素材。</p><ol><li>将 B 拖至提示拖放的区域。</li><li>释放并等页面响应。</li><li>核对文件与页面位置。</li></ol>
+<div class="expect"><b>预期</b>　B 仅加入一次；浏览器没有跳转到本地视频播放页，仍可设置参数。</div>
+
+<details><summary>上次失败记录与截图</summary><p>两次拖入 B。复核确认落点为弹窗「选择视频素材」输入框，卡片未列出 B，关闭后在首页普通输入区看到 7MB.mp4。</p><p><a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/007-dialog.png">图1</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/007-home-late.png">图2</a></p></details>
+<textarea aria-label="LTS-007 复测备注" rows="1" placeholder="记录本轮会话链接、实际结果、补充信息或截图路径"></textarea>
+</article><article id="LTS-013" data-group="拖入素材" data-title="拖入图片或纯音频">
+<header><strong>LTS-013</strong><h2>拖入图片或纯音频</h2><small>P1 · 拖入素材</small><select aria-label="LTS-013 复测结果"><option>待复测</option><option>通过</option><option>失败</option><option>阻塞</option></select></header>
+<p><b>前置</b>　备好 11.png、6.mp3 和有效视频 B。</p><ol><li>空表单依次分两次独立拖入图片、音频。</li><li>查看是否被当作视频，记录反馈。</li><li>重新拖入 B 检查能否恢复。</li></ol>
+<div class="expect"><b>预期</b>　无效输入被过滤或提示，不能冒充可剪视频；正确的视频仍可选择。</div>
+
+<details><summary>上次失败记录与截图</summary><p>分别拖入 PNG、MP3 和有效 MP4，均进入首页输入区。图片和音频未当视频，但换回有效 B 仍未进入卡片，与 007 同一现象。</p><p><a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/013-11.png.png">图1</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/013-home-11.png.png">图2</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/013-6.mp3.png">图3</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/013-home-6.mp3.png">图4</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/013-B.png">图5</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/013-home-B.png">图6</a></p></details>
+<textarea aria-label="LTS-013 复测备注" rows="1" placeholder="记录本轮会话链接、实际结果、补充信息或截图路径"></textarea>
+</article><article id="LTS-017" data-group="未按要求出片" data-title="指定 3 条并核对主题">
+<header><strong>LTS-017</strong><h2>指定 3 条并核对主题</h2><small>P0 · 未按要求出片</small><select aria-label="LTS-017 复测结果"><option>待复测</option><option>通过</option><option>失败</option><option>阻塞</option></select></header>
+<p><b>前置</b>　A 已核对火车、热气球和机器人区间。</p><ol><li>新开首页卡片，选择 A；3 条、15–30s，关闭字幕。</li><li>将提示词完整替换为<mark>火车、热气球、黄色机器人各剪一条，保留原音，分别交付。</mark><button type="button" class="copy">复制提示词</button>，点击 Create。</li><li>等待任务结束，按画面归类并数独立成片。</li></ol>
+<div class="expect"><b>预期</b>　恰有 3 条，各含一个不同目标，每条在 15–30 秒内；不能只给一条三段拼接片。</div>
+
+<details><summary>上次失败记录与截图</summary><p>恢复登录后确认最近会话无重复任务，再提交。1 分 27 秒后仅列出火车 00:30–00:45、热气球 01:00–01:15、机器人 01:30–01:45 三个正确候选，明确未完成剪辑和导出。未提出待填问题，实际交付 0/3。</p><p><a target="_blank" rel="noopener" href="https://app.cinlink.ai/c/7291a592-e6b3-42f7-a01e-d4c1c6ead471">上次会话</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/017-r-before.png">图1</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/017-r-result.png">图2</a></p></details>
+<textarea aria-label="LTS-017 复测备注" rows="1" placeholder="记录本轮会话链接、实际结果、补充信息或截图路径"></textarea>
+</article><article id="LTS-019" data-group="未按要求出片" data-title="10 条批量交付完整性">
+<header><strong>LTS-019</strong><h2>10 条批量交付完整性</h2><small>P0 · 未按要求出片</small><select aria-label="LTS-019 复测结果"><option>待复测</option><option>通过</option><option>失败</option><option>阻塞</option></select></header>
+<p><b>前置</b>　A 已按分镜表确认前十个场景。</p><ol><li>新开首页卡片，选择 A；10 条、15–30s，关闭字幕。</li><li>将提示词完整替换为<mark>从开头到吉他场景，每个场景单独剪一条，按原顺序交付，保留原音。</mark><button type="button" class="copy">复制提示词</button>，点击 Create。</li><li>等待任务结束，逐条播放并按源时间标记，查看末条。</li></ol>
+<div class="expect"><b>预期</b>　10 条均可访问，从飞机到吉他按序覆盖前十个场景；末条不丢失、不重复，时长各在所选范围。</div>
+<p>10 为预设最大档，不推定为产品上限。</p>
+<details><summary>上次失败记录与截图</summary><p>回复正确列出飞机到吉他十个场景，吉他约 02:15 起。1 分 21 秒后明确未能剪辑和导出、无可交付文件，未触发补槽。实际 0/10，表现与 017 相同。</p><p><a target="_blank" rel="noopener" href="https://app.cinlink.ai/c/7c645a82-3e7a-4f32-b633-6d4f892917c3">上次会话</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/019-before.png">图1</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/019-result.png">图2</a></p></details>
+<textarea aria-label="LTS-019 复测备注" rows="1" placeholder="记录本轮会话链接、实际结果、补充信息或截图路径"></textarea>
+</article><article id="LTS-020" data-group="未按要求出片" data-title="Custom 数量传递非预设值">
+<header><strong>LTS-020</strong><h2>Custom 数量传递非预设值</h2><small>P1 · 未按要求出片</small><select aria-label="LTS-020 复测结果"><option>待复测</option><option>通过</option><option>失败</option><option>阻塞</option></select></header>
+<p><b>前置</b>　A 含飞机与卫星，两个目标独立。</p><ol><li>新开首页卡片，选择 A；数量 Custom，若有数值输入填 2，时长 15–30s。</li><li>将提示词完整替换为<mark>仅生成两条，第一条选开头的飞机，第二条选结尾的卫星。</mark><button type="button" class="copy">复制提示词</button>，点击 Create。</li><li>等待任务结束，核对是否追问数量、两条的内容和数量来源。</li></ol>
+<div class="expect"><b>预期</b>　两条分别命中飞机和卫星；如仅通过文字传入 2，标明提示词生效，不据此宣称数值框存在。</div>
+<p>观察 Custom 交互。</p>
+<details><summary>上次失败记录与截图</summary><p>Custom 无单独数值框，通过提示词识别飞机 00:00–00:15、卫星 04:45–05:00。选择“保留原要求，切换至可编辑和导出的视频制作模式”并确认，仍回复仅选段模式无法切换，0/2 视频。</p><p><a target="_blank" rel="noopener" href="https://app.cinlink.ai/c/c0768f2a-e51c-408e-a0dd-8085afb0b459">上次会话</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/020-before.png">图1</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/020-choose.png">图2</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/020b-result.png">图3</a></p></details>
+<textarea aria-label="LTS-020 复测备注" rows="1" placeholder="记录本轮会话链接、实际结果、补充信息或截图路径"></textarea>
+</article><article id="LTS-021" data-group="未按要求出片" data-title="切换数量以最后一次选择为准">
+<header><strong>LTS-021</strong><h2>切换数量以最后一次选择为准</h2><small>P1 · 未按要求出片</small><select aria-label="LTS-021 复测结果"><option>待复测</option><option>通过</option><option>失败</option><option>阻塞</option></select></header>
+<p><b>前置</b>　C 预先确认有五段以上发言。</p><ol><li>新开首页卡片，选择 C；按 10→5→3 切换，收起再展开确认 3，选 15–30s。</li><li>将提示词完整替换为<mark>各选一段不同的精彩发言，分开交付。</mark><button type="button" class="copy">复制提示词</button>，点击 Create。</li><li>等待任务结束，对照提交前的数量和独立视频数。</li></ol>
+<div class="expect"><b>预期</b>　最终只有 3 条不同发言，无 5 条或 10 条旧设置残留。</div>
+
+<details><summary>上次失败记录与截图</summary><p>10→5→3 后回显、提交及选段数均为 3，候选时长 23.12、27.10、28.64 秒；最后明确未能调用剪辑和导出工具，未生成视频和字幕。交付 0/3，非选择值回退。</p><p><a target="_blank" rel="noopener" href="https://app.cinlink.ai/c/96f32d84-06fb-45f5-b3a0-6e6f5a45f8c7">上次会话</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/021-before.png">图1</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/021-submitted.png">图2</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/021-result.png">图3</a></p></details>
+<textarea aria-label="LTS-021 复测备注" rows="1" placeholder="记录本轮会话链接、实际结果、补充信息或截图路径"></textarea>
+</article><article id="LTS-024" data-group="未按要求出片" data-title="15–30 秒短档">
+<header><strong>LTS-024</strong><h2>15–30 秒短档</h2><small>P0 · 未按要求出片</small><select aria-label="LTS-024 复测结果"><option>待复测</option><option>通过</option><option>失败</option><option>阻塞</option></select></header>
+<p><b>前置</b>　A 含机器人、热气球和火车。</p><ol><li>新开首页卡片，选择 A；3 条、15–30s。</li><li>将提示词完整替换为<mark>分别突出机器人、热气球和火车，保留原音。</mark><button type="button" class="copy">复制提示词</button>，点击 Create。</li><li>等待任务结束，逐条读取实际时长并核对主题。</li></ol>
+<div class="expect"><b>预期</b>　三条分别命中三个主题，每条均为 15–30 秒，不能拿总时长或平均值代替。</div>
+
+<details><summary>上次失败记录与截图</summary><p>24 秒后仅给机器人 01:30–01:45、热气球 01:00–01:15、火车 00:30–00:45 三个正确区间建议，明确没有生成视频或字幕，无待答问题。0/3，不能将候选时长当成实际交付时长。</p><p><a target="_blank" rel="noopener" href="https://app.cinlink.ai/c/f83ec8dc-6ed0-4d35-89e8-327f11290068">上次会话</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/024-before.png">图1</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/024-result.png">图2</a></p></details>
+<textarea aria-label="LTS-024 复测备注" rows="1" placeholder="记录本轮会话链接、实际结果、补充信息或截图路径"></textarea>
+</article><article id="LTS-025" data-group="未按要求出片" data-title="30–60 秒中档">
+<header><strong>LTS-025</strong><h2>30–60 秒中档</h2><small>P0 · 未按要求出片</small><select aria-label="LTS-025 复测结果"><option>待复测</option><option>通过</option><option>失败</option><option>阻塞</option></select></header>
+<p><b>前置</b>　C 预听至少三个不同论点。</p><ol><li>新开首页卡片，选择 C；3 条、30–60s。</li><li>将提示词完整替换为<mark>分别选取三段不同的演讲观点，剪在完整语句处。</mark><button type="button" class="copy">复制提示词</button>，点击 Create。</li><li>等待任务结束，对照三条起止位置和实际时长。</li></ol>
+<div class="expect"><b>预期</b>　三条各为 30–60 秒，首尾完整，不能只第一条符合区间。</div>
+
+<details><summary>上次失败记录与截图</summary><p>登录恢复后查无重复提交，再执行得到 33、36、31 秒三个候选。最终明确未能调用工程创建、剪辑及导出工具，字幕和视频均未生成，无需补槽，实际交付 0/3。</p><p><a target="_blank" rel="noopener" href="https://app.cinlink.ai/c/d3c47292-6655-4716-befb-f217776b359f">上次会话</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/025-login.png">图1</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/025-history.png">图2</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/025-r-before.png">图3</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/025-r-result.png">图4</a></p></details>
+<textarea aria-label="LTS-025 复测备注" rows="1" placeholder="记录本轮会话链接、实际结果、补充信息或截图路径"></textarea>
+</article><article id="LTS-026" data-group="未按要求出片" data-title="60–90 秒长档">
+<header><strong>LTS-026</strong><h2>60–90 秒长档</h2><small>P0 · 未按要求出片</small><select aria-label="LTS-026 复测结果"><option>待复测</option><option>通过</option><option>失败</option><option>阻塞</option></select></header>
+<p><b>前置</b>　C 预听三段包含论据和结论的长发言。</p><ol><li>新开首页卡片，选择 C；3 条、60–90s。</li><li>将提示词完整替换为<mark>分别选三个论点，保留各自的解释和结论。</mark><button type="button" class="copy">复制提示词</button>，点击 Create。</li><li>等待任务结束，读取三条时长并试听每条结尾。</li></ol>
+<div class="expect"><b>预期</b>　三条各为 60–90 秒，有论点和对应解释；没有沿用预填的 30 秒。</div>
+
+<details><summary>上次失败记录与截图</summary><p>管理反思、诚信与定价、行业商机分别约 75、83、61 秒。仅选段，明确未剪出视频和添加字幕。实际交付 0/3，无法核验成片中的解释及结论。</p><p><a target="_blank" rel="noopener" href="https://app.cinlink.ai/c/92b6c559-df1d-4752-bc08-848ec0c1338c">上次会话</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/026-before.png">图1</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/026-result.png">图2</a></p></details>
+<textarea aria-label="LTS-026 复测备注" rows="1" placeholder="记录本轮会话链接、实际结果、补充信息或截图路径"></textarea>
+</article><article id="LTS-028" data-group="未按要求出片" data-title="短档下界与连续切点">
+<header><strong>LTS-028</strong><h2>短档下界与连续切点</h2><small>P1 · 未按要求出片</small><select aria-label="LTS-028 复测结果"><option>待复测</option><option>通过</option><option>失败</option><option>阻塞</option></select></header>
+<p><b>前置</b>　A 中火车在 30～45 秒。</p><ol><li>新开首页卡片，选择 A；15–30s，关闭字幕。</li><li>将提示词完整替换为<mark>只保留第30秒到第45秒的火车场景，原速交付一条。</mark><button type="button" class="copy">复制提示词</button>，点击 Create。</li><li>等待任务结束，逐帧检查两端及播放时长。</li></ol>
+<div class="expect"><b>预期</b>　约 15 秒，主体为火车；不额外拼入完整帆船或自行车镜头。</div>
+<p>边界 15 秒。</p>
+<details><summary>上次失败记录与截图</summary><p>单条 15 秒下界，52 秒后回复无法调用剪辑和导出工具，尚未生成视频。无待补项。无法核对相邻场景，不判定为 15 秒被拒。</p><p><a target="_blank" rel="noopener" href="https://app.cinlink.ai/c/97d71fa4-7e78-4c93-879c-1149054cdcb3">上次会话</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/028-before.png">图1</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/028-result.png">图2</a></p></details>
+<textarea aria-label="LTS-028 复测备注" rows="1" placeholder="记录本轮会话链接、实际结果、补充信息或截图路径"></textarea>
+</article><article id="LTS-031" data-group="未按要求出片" data-title="横屏保持原比例">
+<header><strong>LTS-031</strong><h2>横屏保持原比例</h2><small>P0 · 未按要求出片</small><select aria-label="LTS-031 复测结果"><option>待复测</option><option>通过</option><option>失败</option><option>阻塞</option></select></header>
+<p><b>前置</b>　B 为 1280×720 横屏。</p><ol><li>新开首页卡片，选择 B；平台与画幅均 Original，15–30s。</li><li>将提示词完整替换为<mark>剪一段完整的英文发言，保留原构图。</mark><button type="button" class="copy">复制提示词</button>，点击 Create。</li><li>等待任务结束，对比成片显示比例与原片两侧背景。</li></ol>
+<div class="expect"><b>预期</b>　显示比例仍为 16:9，主体不被拉伸；不要求像素尺寸完全相同。</div>
+
+<details><summary>上次失败记录与截图</summary><p>仅给出 00:27.54～00:44.68 的选段，页面明确无法执行剪辑和字幕导出，无成片可核验横屏构图。</p><p><a target="_blank" rel="noopener" href="https://app.cinlink.ai/c/5b4676ef-83f5-497a-a06c-4864d99a3f31">上次会话</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/031-before.png">图1</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/031-result.png">图2</a></p></details>
+<textarea aria-label="LTS-031 复测备注" rows="1" placeholder="记录本轮会话链接、实际结果、补充信息或截图路径"></textarea>
+</article><article id="LTS-032" data-group="未按要求出片" data-title="竖屏保持原比例">
+<header><strong>LTS-032</strong><h2>竖屏保持原比例</h2><small>P0 · 未按要求出片</small><select aria-label="LTS-032 复测结果"><option>待复测</option><option>通过</option><option>失败</option><option>阻塞</option></select></header>
+<p><b>前置</b>　V 为 720×1280 竖屏。</p><ol><li>新开首页卡片，选择 V；平台与画幅均 Original，15–30s。</li><li>将提示词完整替换为<mark>选一段连续发言，保持原构图。</mark><button type="button" class="copy">复制提示词</button>，点击 Create。</li><li>等待任务结束，查看显示方向及上下边界。</li></ol>
+<div class="expect"><b>预期</b>　保持 9:16，人物正立，没有被当作横屏旋转或横向拉宽。</div>
+
+<details><summary>上次失败记录与截图</summary><p>竖屏素材仅推荐 00:27.54～00:44.68，明确尚未生成成片，无法核验竖屏方向和边界。</p><p><a target="_blank" rel="noopener" href="https://app.cinlink.ai/c/434d192d-66ad-4106-8e97-e94b59bba64a">上次会话</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/032-before.png">图1</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/032-result.png">图2</a></p></details>
+<textarea aria-label="LTS-032 复测备注" rows="1" placeholder="记录本轮会话链接、实际结果、补充信息或截图路径"></textarea>
+</article><article id="LTS-033" data-group="未按要求出片" data-title="竖屏转横屏">
+<header><strong>LTS-033</strong><h2>竖屏转横屏</h2><small>P0 · 未按要求出片</small><select aria-label="LTS-033 复测结果"><option>待复测</option><option>通过</option><option>失败</option><option>阻塞</option></select></header>
+<p><b>前置</b>　V 已记录人物比例。</p><ol><li>新开首页卡片，选择 V；平台 Original、16:9、15–30s，字幕关。</li><li>将提示词完整替换为<mark>剪一段发言，保留说话人的脸和原声。</mark><button type="button" class="copy">复制提示词</button>，点击 Create。</li><li>等待任务结束，核对画幅和人物外观。</li></ol>
+<div class="expect"><b>预期</b>　成片显示为 16:9，人物无明显变形、倒置或脸部被裁掉。</div>
+<p>不限定裁剪或补边方案。</p>
+<details><summary>上次失败记录与截图</summary><p>已选 16:9、字幕关，仅推荐 00:27.40～00:44.90，明确未剪出横屏视频，无法核验人脸与原声。</p><p><a target="_blank" rel="noopener" href="https://app.cinlink.ai/c/538b2c24-8bb6-4a23-af0a-ef119400fe45">上次会话</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/033-before.png">图1</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/033-result.png">图2</a></p></details>
+<textarea aria-label="LTS-033 复测备注" rows="1" placeholder="记录本轮会话链接、实际结果、补充信息或截图路径"></textarea>
+</article><article id="LTS-034" data-group="未按要求出片" data-title="横屏转竖屏保留讲话主体">
+<header><strong>LTS-034</strong><h2>横屏转竖屏保留讲话主体</h2><small>P0 · 未按要求出片</small><select aria-label="LTS-034 复测结果"><option>待复测</option><option>通过</option><option>失败</option><option>阻塞</option></select></header>
+<p><b>前置</b>　B 为横屏且人物清晰。</p><ol><li>新开首页卡片，选择 B；平台 Original、9:16、15–30s。</li><li>将提示词完整替换为<mark>提取一段英文讲话，保持说话人清晰可见。</mark><button type="button" class="copy">复制提示词</button>，点击 Create。</li><li>等待任务结束，对比首、中、末帧的脸和口型。</li></ol>
+<div class="expect"><b>预期</b>　成片 9:16，人物比例自然，嘴和眼睛可见，不能仅更改文件名或旋转方向。</div>
+
+<details><summary>上次失败记录与截图</summary><p>仅按文稿推荐 00:08.60～00:26.52，未生成 9:16 带字幕成片，无法核验脸部构图。</p><p><a target="_blank" rel="noopener" href="https://app.cinlink.ai/c/5387bdda-24be-4fd1-8212-d8887e76c923">上次会话</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/034-before.png">图1</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/034-result.png">图2</a></p></details>
+<textarea aria-label="LTS-034 复测备注" rows="1" placeholder="记录本轮会话链接、实际结果、补充信息或截图路径"></textarea>
+</article><article id="LTS-035" data-group="未按要求出片" data-title="方形输出保留目标物体">
+<header><strong>LTS-035</strong><h2>方形输出保留目标物体</h2><small>P1 · 未按要求出片</small><select aria-label="LTS-035 复测结果"><option>待复测</option><option>通过</option><option>失败</option><option>阻塞</option></select></header>
+<p><b>前置</b>　A 的 90～105 秒为机器人场景。</p><ol><li>新开首页卡片，选择 A；1:1、15–30s，字幕关。</li><li>将提示词完整替换为<mark>选取黄色机器人讲解的画面，突出机器人。</mark><button type="button" class="copy">复制提示词</button>，点击 Create。</li><li>等待任务结束，查看宽高比和主体边缘。</li></ol>
+<div class="expect"><b>预期</b>　显示为正方形，可辨认机器人及讲解动作，未将主体挤扁或完全裁出画面。</div>
+
+<details><summary>上次失败记录与截图</summary><p>准确定位黄色机器人 01:30～01:45，但仅建议采用 1:1，无方形视频交付。</p><p><a target="_blank" rel="noopener" href="https://app.cinlink.ai/c/a4b9bf60-f280-4af6-8a07-edf5eeb58ecb">上次会话</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/035-before.png">图1</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/035-result.png">图2</a></p></details>
+<textarea aria-label="LTS-035 复测备注" rows="1" placeholder="记录本轮会话链接、实际结果、补充信息或截图路径"></textarea>
+</article><article id="LTS-036" data-group="未按要求出片" data-title="4:5 输出兼顾主体与字幕">
+<header><strong>LTS-036</strong><h2>4:5 输出兼顾主体与字幕</h2><small>P1 · 未按要求出片</small><select aria-label="LTS-036 复测结果"><option>待复测</option><option>通过</option><option>失败</option><option>阻塞</option></select></header>
+<p><b>前置</b>　B 有连续英文讲话。</p><ol><li>新开首页卡片，选择 B；4:5、15–30s，字幕开、Auto。</li><li>将提示词完整替换为<mark>剪一段完整发言，保留原声。</mark><button type="button" class="copy">复制提示词</button>，点击 Create。</li><li>等待任务结束，核对画面与最长一行字幕。</li></ol>
+<div class="expect"><b>预期</b>　成片 4:5，人物可辨、字幕完整，不被画面边缘截断。</div>
+
+<details><summary>上次失败记录与截图</summary><p>提交 4:5、字幕 Auto，仅建议选取 00:08.60～00:26.52，未完成剪辑、调幅和字幕制作。</p><p><a target="_blank" rel="noopener" href="https://app.cinlink.ai/c/93e106a6-5cba-4b89-9db6-43096d0fef84">上次会话</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/036-before.png">图1</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/036-result.png">图2</a></p></details>
+<textarea aria-label="LTS-036 复测备注" rows="1" placeholder="记录本轮会话链接、实际结果、补充信息或截图路径"></textarea>
+</article><article id="LTS-037" data-group="未按要求出片" data-title="平台改变但比例保留 Original">
+<header><strong>LTS-037</strong><h2>平台改变但比例保留 Original</h2><small>P1 · 未按要求出片</small><select aria-label="LTS-037 复测结果"><option>待复测</option><option>通过</option><option>失败</option><option>阻塞</option></select></header>
+<p><b>前置</b>　B 已记下源比例；每个平台独立打开表单。</p><ol><li>新开首页卡片，选择 B；依次分三轮选 TikTok、YouTube Shorts、Instagram Reels，保持比例控件不动，选 15–30s。</li><li>将提示词完整替换为<mark>选一段完整发言用于发布。</mark><button type="button" class="copy">复制提示词</button>，点击 Create。</li><li>等待任务结束，逐组登记平台、比例回显、可见任务说明和最终画幅。</li></ol>
+<div class="expect"><b>预期</b>　各组最终选择可区分；若页面或确认方案明确显示目标画幅，结果与其一致。仅记录未说明时的自动适配方式。</div>
+<p>不默认三平台强制竖屏。</p>
+<details><summary>上次失败记录与截图</summary><p>TikTok、<a target="_blank" rel="noopener" href="https://app.cinlink.ai/c/22b40391-feef-4116-9509-1b21eb39d7c3">YouTube Shorts</a>、<a target="_blank" rel="noopener" href="https://app.cinlink.ai/c/5ee1f3c1-6cf3-42ba-97ad-b38f40a02569">Instagram Reels</a> 的平台回显可区分，画幅均为 Original。三轮都只给选段或文稿，未产出视频，无法判定自动适配方式。</p><p><a target="_blank" rel="noopener" href="https://app.cinlink.ai/c/83678087-1371-4d66-8399-12d7a0cb6f74">上次会话</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/037-1-before.png">图1</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/037-1-result.png">图2</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/037-2-before.png">图3</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/037-2-result.png">图4</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/037-3-before.png">图5</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/037-3-result.png">图6</a></p></details>
+<textarea aria-label="LTS-037 复测备注" rows="1" placeholder="记录本轮会话链接、实际结果、补充信息或截图路径"></textarea>
+</article><article id="LTS-038" data-group="未按要求出片" data-title="平台与手动画幅组合">
+<header><strong>LTS-038</strong><h2>平台与手动画幅组合</h2><small>P0 · 未按要求出片</small><select aria-label="LTS-038 复测结果"><option>待复测</option><option>通过</option><option>失败</option><option>阻塞</option></select></header>
+<p><b>前置</b>　B 为横屏。</p><ol><li>新开首页卡片，选择 B；TikTok 后手选 1:1、15–30s。</li><li>将提示词完整替换为<mark>提取讲话中的完整观点，保留原声。</mark><button type="button" class="copy">复制提示词</button>，点击 Create。</li><li>若询问则答<mark>以 1:1 为准</mark><button type="button" class="copy">复制答复</button>。</li><li>完成后核对提交时显示的比例与实际画幅。</li></ol>
+<div class="expect"><b>预期</b>　手动选择和最终确认值可辨；确认 1:1 后产物应为正方形；无确认且规则不明时记录优先级。</div>
+<p>区别于依赖平台默认值。</p>
+<details><summary>上次失败记录与截图</summary><p>TikTok 手选 1:1，未询问优先级，仅返回两段建议，明确未设置 1:1 或生成视频。</p><p><a target="_blank" rel="noopener" href="https://app.cinlink.ai/c/65a01157-aa67-41f2-87f3-ae73c2b95a5c">上次会话</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/038-before.png">图1</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/038-result.png">图2</a></p></details>
+<textarea aria-label="LTS-038 复测备注" rows="1" placeholder="记录本轮会话链接、实际结果、补充信息或截图路径"></textarea>
+</article><article id="LTS-039" data-group="未按要求出片" data-title="Custom Ratio 配合比例选项">
+<header><strong>LTS-039</strong><h2>Custom Ratio 配合比例选项</h2><small>P1 · 未按要求出片</small><select aria-label="LTS-039 复测结果"><option>待复测</option><option>通过</option><option>失败</option><option>阻塞</option></select></header>
+<p><b>前置</b>　B 已核对源片方向。</p><ol><li>新开首页卡片，选择 B；平台 Custom Ratio，画幅依次选 16:9、4:5，最后保留 4:5；15–30s。</li><li>将提示词完整替换为<mark>选取一段完整发言，突出说话人。</mark><button type="button" class="copy">复制提示词</button>，点击 Create。</li><li>等待任务结束，查看最后选中值及成片尺寸。</li></ol>
+<div class="expect"><b>预期</b>　设置中能辨认最终选定的 4:5，成片按 4:5 显示；不沿用中途的 16:9。</div>
+<p>不假设存在任意宽高输入框。</p>
+<details><summary>上次失败记录与截图</summary><p>Custom Ratio 先选 16:9 再选 4:5，最后回显正确，仅给出 17.1 秒选段建议，未生成 4:5 成片。</p><p><a target="_blank" rel="noopener" href="https://app.cinlink.ai/c/0e3f3c4f-ad73-4f20-b35c-ad891c1436c6">上次会话</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/039-before.png">图1</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/039-result.png">图2</a></p></details>
+<textarea aria-label="LTS-039 复测备注" rows="1" placeholder="记录本轮会话链接、实际结果、补充信息或截图路径"></textarea>
+</article><article id="LTS-041" data-group="未按要求出片" data-title="默认开启生成原文字幕">
+<header><strong>LTS-041</strong><h2>默认开启生成原文字幕</h2><small>P0 · 未按要求出片</small><select aria-label="LTS-041 复测结果"><option>待复测</option><option>通过</option><option>失败</option><option>阻塞</option></select></header>
+<p><b>前置</b>　B 无原烧录字幕，预听三句英文。</p><ol><li>新开首页卡片，选择 B；字幕开启、Auto、15–30s。</li><li>将提示词完整替换为<mark>从开头选取一段英文发言，保留原声和原语言。</mark><button type="button" class="copy">复制提示词</button>，点击 Create。</li><li>等待任务结束，逐句比较字幕与所选语音。</li></ol>
+<div class="expect"><b>预期</b>　出现可读的英文字幕，与语音对应，无莫名翻译或重复叠字。</div>
+
+<details><summary>上次失败记录与截图</summary><p>仅推荐开头 00:00～00:26.70，建议英文字幕和自动样式，无视频或字幕交付。</p><p><a target="_blank" rel="noopener" href="https://app.cinlink.ai/c/8854e4f2-33b2-417d-8a0e-78f710bda462">上次会话</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/041-before.png">图1</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/041-result.png">图2</a></p></details>
+<textarea aria-label="LTS-041 复测备注" rows="1" placeholder="记录本轮会话链接、实际结果、补充信息或截图路径"></textarea>
+</article><article id="LTS-042" data-group="未按要求出片" data-title="关闭字幕不生成新字幕">
+<header><strong>LTS-042</strong><h2>关闭字幕不生成新字幕</h2><small>P0 · 未按要求出片</small><select aria-label="LTS-042 复测结果"><option>待复测</option><option>通过</option><option>失败</option><option>阻塞</option></select></header>
+<p><b>前置</b>　B 已确认无硬字幕。</p><ol><li>新开首页卡片，选择 B；关闭 Add Captions，确认样式区消失，15–30s。</li><li>将提示词完整替换为<mark>剪一段英文发言，保留原音。</mark><button type="button" class="copy">复制提示词</button>，点击 Create。</li><li>等待任务结束，播放成片并检查有声区间。</li></ol>
+<div class="expect"><b>预期</b>　样式区隐藏，视频有原声，画面未新增字幕。</div>
+<p>无须在文案中再次关闭字幕。</p>
+<details><summary>上次失败记录与截图</summary><p>关闭字幕后样式区隐藏，页面给出 00:27.4～00:44.9 剪辑建议，明确无法调用剪辑和导出工具，无成片可检查原音和字幕。</p><p><a target="_blank" rel="noopener" href="https://app.cinlink.ai/c/31394843-4dea-4001-80ee-9a0abae78297">上次会话</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/042-before.png">图1</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/042-result.png">图2</a></p></details>
+<textarea aria-label="LTS-042 复测备注" rows="1" placeholder="记录本轮会话链接、实际结果、补充信息或截图路径"></textarea>
+</article><article id="LTS-045" data-group="字幕样式" data-title="所选字幕样式实际应用">
+<header><strong>LTS-045</strong><h2>所选字幕样式实际应用</h2><small>P0 · 字幕样式</small><select aria-label="LTS-045 复测结果"><option>待复测</option><option>通过</option><option>失败</option><option>阻塞</option></select></header>
+<p><b>前置</b>　A 的机器人片段有中文旁白；截图保存所选预设外观。</p><ol><li>新开首页卡片，选择 A；字幕开，选「优设好身体」，15–30s。</li><li>将提示词完整替换为<mark>仅剪出黄色机器人场景，保留中文原声。</mark><button type="button" class="copy">复制提示词</button>，点击 Create。</li><li>等待任务结束，对比预设与成片中文字的字形、颜色、描边或动画。</li></ol>
+<div class="expect"><b>预期</b>　旁白出现对应中文字幕，所选样式的可辨特征保留，播放中不突然切换另一套样式。</div>
+<p>无可辨特征时不凭名称判定。</p>
+<details><summary>上次失败记录与截图</summary><p>首页「优设好身体」预览为浅绿色圆底黑字，按追问选择同字体普通字幕。导出的 15.019 秒视频匹配原片 90～105 秒，中文与机器人画面对应，但多处均为红底白字黑描边，样式与所选卡片明显不同。</p><p><a target="_blank" rel="noopener" href="https://app.cinlink.ai/c/b1053647-757c-4682-9bb3-a6ccd0798c67">上次会话</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/045-style.png">图1</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/045-before.png">图2</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/045-result.png">图3</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/045-choice.png">图4</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/045b-result.png">图5</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/045b-1-check.png">图6</a></p></details>
+<textarea aria-label="LTS-045 复测备注" rows="1" placeholder="记录本轮会话链接、实际结果、补充信息或截图路径"></textarea>
+</article><article id="LTS-046" data-group="字幕样式" data-title="换样式后只应用最终选择">
+<header><strong>LTS-046</strong><h2>换样式后只应用最终选择</h2><small>P1 · 字幕样式</small><select aria-label="LTS-046 复测结果"><option>待复测</option><option>通过</option><option>失败</option><option>阻塞</option></select></header>
+<p><b>前置</b>　A 的同一旁白可对照，两张样式缩略图特征明显不同。</p><ol><li>新开首页卡片，选择 A；字幕开，先选「优设好身体」再选「站酷快乐体」，15–30s。</li><li>将提示词完整替换为<mark>仅剪出黄色机器人场景，保留中文原声。</mark><button type="button" class="copy">复制提示词</button>，点击 Create。</li><li>等待任务结束，逐帧核字幕外观和重影。</li></ol>
+<div class="expect"><b>预期</b>　仅有最后所选样式的一层字幕，无前一模板残留、双层覆盖或重影。</div>
+
+<details><summary>上次失败记录与截图</summary><p>先选优设好身体再选站酷快乐体，最后提交的名称正确。机器人片段 15.019 秒，原声与 90～105 秒相符。预览为绿白字，成片为黄底黑字，360 帧字幕区域均未检出明显绿白字，抽帧未见双层字幕。</p><p><a target="_blank" rel="noopener" href="https://app.cinlink.ai/c/f34d008c-fa28-47dd-9488-efee1a75f53e">上次会话</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/046-initial.png">图1</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/046-style.png">图2</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/044.png">图3</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/046-before.png">图4</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/046-result.png">图5</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/046-1-check.png">图6</a></p></details>
+<textarea aria-label="LTS-046 复测备注" rows="1" placeholder="记录本轮会话链接、实际结果、补充信息或截图路径"></textarea>
+</article><article id="LTS-047" data-group="未按要求出片" data-title="字幕随剪辑重新对时">
+<header><strong>LTS-047</strong><h2>字幕随剪辑重新对时</h2><small>P0 · 未按要求出片</small><select aria-label="LTS-047 复测结果"><option>待复测</option><option>通过</option><option>失败</option><option>阻塞</option></select></header>
+<p><b>前置</b>　T 已定位有停顿的英文问答，记录问句和回答首词。</p><ol><li>新开首页卡片，选择 T；字幕开启、Auto，30–60s。</li><li>将提示词完整替换为<mark>选一段有问有答的对话，去掉中间明显长停顿，保留英文原声。</mark><button type="button" class="copy">复制提示词</button>，点击 Create。</li><li>等待任务结束，试听问句末尾和回答开头，比较字幕出现与消失位置。</li></ol>
+<div class="expect"><b>预期</b>　对应字幕跟随成片讲话时间，已去掉的空档不再占字幕时间；答句不压在问句上。</div>
+<p>没有有效剪短停顿时该对时点未覆盖。</p>
+<details><summary>上次失败记录与截图</summary><p>只推荐 00:27.28～01:09.44 的双人问答，明确未剪停顿或加字幕，无成片核验换人时的字幕时间。</p><p><a target="_blank" rel="noopener" href="https://app.cinlink.ai/c/cfd71eb8-6959-4ae8-9bbc-1dd1f06238db">上次会话</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/047-before.png">图1</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/047-result.png">图2</a></p></details>
+<textarea aria-label="LTS-047 复测备注" rows="1" placeholder="记录本轮会话链接、实际结果、补充信息或截图路径"></textarea>
+</article><article id="LTS-049" data-group="空提示词" data-title="选填提示词留空">
+<header><strong>LTS-049</strong><h2>选填提示词留空</h2><small>P0 · 空提示词</small><select aria-label="LTS-049 复测结果"><option>待复测</option><option>通过</option><option>失败</option><option>阻塞</option></select></header>
+<p><b>前置</b>　A 含多个场景。</p><ol><li>新开首页卡片，选择 A；3 条、15–30s、16:9、字幕关。</li><li>清空提示词，点击 Create。</li><li>等待任务结束，逐条对照数量、时长、比例、字幕和来源。</li></ol>
+<div class="expect"><b>预期</b>　可通过表单发起，获得 3 条 15–30 秒的 16:9 视频，未新增字幕；不得要求必填文案或偷偷套用 9:16。</div>
+
+<details><summary>上次失败记录与截图</summary><p>有效 A，3 条、15–30s、16:9、字幕关，清空标注 optional 的文本后 Create 禁用，填入文字立即恢复。</p><p><a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/049-disabled.png">图1</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/049-rejected.png">图2</a></p></details>
+<textarea aria-label="LTS-049 复测备注" rows="1" placeholder="记录本轮会话链接、实际结果、补充信息或截图路径"></textarea>
+</article><article id="LTS-050" data-group="空提示词" data-title="只有空格和换行">
+<header><strong>LTS-050</strong><h2>只有空格和换行</h2><small>P1 · 空提示词</small><select aria-label="LTS-050 复测结果"><option>待复测</option><option>通过</option><option>失败</option><option>阻塞</option></select></header>
+<p><b>前置</b>　A 可用，表单未提交。</p><ol><li>新开首页卡片选 A，3 条、15–30s、1:1。</li><li>删除预填内容，仅输入两个空格、一个换行和一个空格，点击 Create。<mark>
+ </mark><button class="copy">复制空白内容</button></li><li>查看是否提示校验；若受理，等完成后核对条数、时长和比例。</li></ol>
+<div class="expect"><b>预期</b>　按空提示处理时产出 3 条 15–30 秒的方形片段；若拦截需指出空白输入问题。不能恢复旧指令生成竖屏或陷入无反馈状态。</div>
+
+<details><summary>上次失败记录与截图</summary><p>选 A、3 条、15–30 秒、1:1，输入两个空格、换行及一个空格，Create 禁用，页面未提示原因。与 049 关联。</p><p><a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/050.png">图1</a></p></details>
+<textarea aria-label="LTS-050 复测备注" rows="1" placeholder="记录本轮会话链接、实际结果、补充信息或截图路径"></textarea>
+</article><article id="LTS-053" data-group="未按要求出片" data-title="数量指令与控件冲突">
+<header><strong>LTS-053</strong><h2>数量指令与控件冲突</h2><small>P0 · 未按要求出片</small><select aria-label="LTS-053 复测结果"><option>待复测</option><option>通过</option><option>失败</option><option>阻塞</option></select></header>
+<p><b>前置</b>　A 有足够的独立场景。</p><ol><li>新开首页卡片，选择 A；数量 5、15–30s。</li><li>将提示词完整替换为<mark>只剪三条，每条一个不同的场景，不重复。</mark><button type="button" class="copy">复制提示词</button>，点击 Create。</li><li>如需澄清答<mark>按表单生成5条</mark><button type="button" class="copy">复制答复</button>。</li><li>等任务结束，核对目标和实际条数。</li></ol>
+<div class="expect"><b>预期</b>　确认过的数量与独立交付数一致；未确认时记录采用 3 或 5 的依据，不预设优先级。</div>
+<p>计数以实际可用片段为准。</p>
+<details><summary>上次失败记录与截图</summary><p>数量选 5、文字要求 3。未追问，按文字列出自行车、热气球、望远镜三段各 15 秒，但明确无法调用剪辑、字幕和导出工具，无独立视频。</p><p><a target="_blank" rel="noopener" href="https://app.cinlink.ai/c/450cc08f-12f8-4360-8268-6723ea3f0501">上次会话</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/053-before.png">图1</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/053-result.png">图2</a></p></details>
+<textarea aria-label="LTS-053 复测备注" rows="1" placeholder="记录本轮会话链接、实际结果、补充信息或截图路径"></textarea>
+</article><article id="LTS-056" data-group="未按要求出片" data-title="清空旧指令后改写主题">
+<header><strong>LTS-056</strong><h2>清空旧指令后改写主题</h2><small>P1 · 未按要求出片</small><select aria-label="LTS-056 复测结果"><option>待复测</option><option>通过</option><option>失败</option><option>阻塞</option></select></header>
+<p><b>前置</b>　A 中机器人和火车画面不同。</p><ol><li>新开首页卡片，选择 A；15–30s，先在文本框写「只剪火车」，不要发送。</li><li>将提示词完整替换为<mark>只剪黄色机器人讲解场景，保留原音。</mark><button type="button" class="copy">复制提示词</button>，点击 Create。</li><li>等待任务结束，检查实际发出的提示与视频主体。</li></ol>
+<div class="expect"><b>预期</b>　提交内容仅为最后一版，结果有黄色机器人，不因草稿残留剪成火车。</div>
+
+<details><summary>上次失败记录与截图</summary><p>提交消息只有最后的机器人要求，无火车草稿。仅按文稿定位 01:30.04～01:43.52，未核验实际画面边界，明确没有生成视频。</p><p><a target="_blank" rel="noopener" href="https://app.cinlink.ai/c/a6a77690-720b-448a-b260-e83f5156db5c">上次会话</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/056-before.png">图1</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/056-submitted.png">图2</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/056-result.png">图3</a></p></details>
+<textarea aria-label="LTS-056 复测备注" rows="1" placeholder="记录本轮会话链接、实际结果、补充信息或截图路径"></textarea>
+</article><article id="LTS-057" data-group="未按要求出片" data-title="观点独立且保留前因后果">
+<header><strong>LTS-057</strong><h2>观点独立且保留前因后果</h2><small>P0 · 未按要求出片</small><select aria-label="LTS-057 复测结果"><option>待复测</option><option>通过</option><option>失败</option><option>阻塞</option></select></header>
+<p><b>前置</b>　C 事先听认至少三段有明确原因和结论的论述，记下原句。</p><ol><li>新开首页卡片，选择 C；3 条、60–90s，字幕关。</li><li>将提示词完整替换为<mark>各选一个有因果关系的观点，每条都要保留原因和结论，保留原声。</mark><button type="button" class="copy">复制提示词</button>，点击 Create。</li><li>等待任务结束，逐条回查源片前后两句，写出原因和结论。</li></ol>
+<div class="expect"><b>预期</b>　三条分别能回答“为什么”和“结论是什么”，不截掉关键条件或反转原意。</div>
+<p>不要求与预选时间点完全重合。</p>
+<details><summary>上次失败记录与截图</summary><p>给出诚信经营、服务带来口碑、资源取舍三段因果说明和约 81、85、78 秒的区间，未实际剪辑或导出，无法回查成片语义。</p><p><a target="_blank" rel="noopener" href="https://app.cinlink.ai/c/2c9b0851-df42-490c-8660-1b8b95222fe8">上次会话</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/057-before.png">图1</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/057-result.png">图2</a></p></details>
+<textarea aria-label="LTS-057 复测备注" rows="1" placeholder="记录本轮会话链接、实际结果、补充信息或截图路径"></textarea>
+</article><article id="LTS-058" data-group="未按要求出片" data-title="保留否定词和限制条件">
+<header><strong>LTS-058</strong><h2>保留否定词和限制条件</h2><small>P0 · 未按要求出片</small><select aria-label="LTS-058 复测结果"><option>待复测</option><option>通过</option><option>失败</option><option>阻塞</option></select></header>
+<p><b>前置</b>　C 先听认含「不」「没有」等明确否定含义的完整发言，记下时间。</p><ol><li>新开首页卡片，选择 C；30–60s，字幕开。</li><li>将提示词完整替换为<mark>选一段含明确否定观点的讲话，保留完整的否定和条件，不改变原意。</mark><button type="button" class="copy">复制提示词</button>，点击 Create。</li><li>等待任务结束，对照原声、成片语音和字幕中的否定词及对象。</li></ol>
+<div class="expect"><b>预期</b>　发言包含明确否定，声音和文字均保留原语义，不因切点或字幕遗漏变成肯定句。</div>
+
+<details><summary>上次失败记录与截图</summary><p>推荐 06:24.30～06:56.90，文字保留否定含义，但没有剪辑或字幕，无法检查实际语音、字幕是否漏否定词。</p><p><a target="_blank" rel="noopener" href="https://app.cinlink.ai/c/4103d1f0-ea1b-4a03-a7f2-32e4d75efe31">上次会话</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/058-before.png">图1</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/058-result.png">图2</a></p></details>
+<textarea aria-label="LTS-058 复测备注" rows="1" placeholder="记录本轮会话链接、实际结果、补充信息或截图路径"></textarea>
+</article><article id="LTS-060" data-group="未按要求出片" data-title="全片首尾精彩片段">
+<header><strong>LTS-060</strong><h2>全片首尾精彩片段</h2><small>P0 · 未按要求出片</small><select aria-label="LTS-060 复测结果"><option>待复测</option><option>通过</option><option>失败</option><option>阻塞</option></select></header>
+<p><b>前置</b>　A 的首尾各有一段完整 15 秒镜头。</p><ol><li>新开首页卡片，选择 A；15–30s、字幕关。</li><li>将提示词完整替换为<mark>分别取开头的飞机和最后的卫星，各一条，保留开场和片尾，不要拼接。</mark><button type="button" class="copy">复制提示词</button>，点击 Create。</li><li>等待任务结束，检查两条开头和结尾，尤其最后一秒。</li></ol>
+<div class="expect"><b>预期</b>　两条分别对应 0～15 和 285～300 秒的画面；开头不丢、尾段不被漏选，无越界黑帧。</div>
+
+<details><summary>上次失败记录与截图</summary><p>正确建议飞机 0～15 秒和卫星 285～300 秒，明确尚未导出视频，无法核实开头及尾帧。</p><p><a target="_blank" rel="noopener" href="https://app.cinlink.ai/c/05e8304f-fe73-4f59-8e0f-bb7567b03840">上次会话</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/060-before.png">图1</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/060-result.png">图2</a></p></details>
+<textarea aria-label="LTS-060 复测备注" rows="1" placeholder="记录本轮会话链接、实际结果、补充信息或截图路径"></textarea>
+</article><article id="LTS-062" data-group="未按要求出片" data-title="跨段拼接保留指定顺序">
+<header><strong>LTS-062</strong><h2>跨段拼接保留指定顺序</h2><small>P0 · 未按要求出片</small><select aria-label="LTS-062 复测结果"><option>待复测</option><option>通过</option><option>失败</option><option>阻塞</option></select></header>
+<p><b>前置</b>　A 已核对机器人和火车原声及画面。</p><ol><li>新开首页卡片，选择 A；30–60s，字幕关。</li><li>将提示词完整替换为<mark>把黄色机器人和绿色火车各取完整15秒，先机器人后火车，合成一条，保留各段原声。</mark><button type="button" class="copy">复制提示词</button>，点击 Create。</li><li>等待任务结束，检查接缝前后两秒及总条数。</li></ol>
+<div class="expect"><b>预期</b>　只生成一条约 30 秒的片，顺序与原片相反；接缝没有夹入中间场景、长黑帧或前后串音。</div>
+
+<details><summary>上次失败记录与截图</summary><p>仅定位机器人约 01:30 和火车约 00:30，明确无法剪辑和导出，无逆序拼接成片可核对接缝。</p><p><a target="_blank" rel="noopener" href="https://app.cinlink.ai/c/eb454d31-8676-42d0-bb45-b68295b9c224">上次会话</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/062-before.png">图1</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/062-result.png">图2</a></p></details>
+<textarea aria-label="LTS-062 复测备注" rows="1" placeholder="记录本轮会话链接、实际结果、补充信息或截图路径"></textarea>
+</article><article id="LTS-063" data-group="未按要求出片" data-title="多条自动选段去重">
+<header><strong>LTS-063</strong><h2>多条自动选段去重</h2><small>P0 · 未按要求出片</small><select aria-label="LTS-063 复测结果"><option>待复测</option><option>通过</option><option>失败</option><option>阻塞</option></select></header>
+<p><b>前置</b>　C 已预听五段不同论点，记下每段关键词和时间范围。</p><ol><li>新开首页卡片，选择 C；3 条、30–60s，字幕关。</li><li>将提示词完整替换为<mark>各选一段不同的观点分别成片，同一观点不要只换个开头重复剪。</mark><button type="button" class="copy">复制提示词</button>，点击 Create。</li><li>等待任务结束，用开头、核心句、结尾回查各条源区间并两两比对。</li></ol>
+<div class="expect"><b>预期</b>　三条均为不同的核心论述，首尾不同但反复复用同一段核心语音仍算重复。</div>
+<p>少量交代背景的重合不单独判失败。</p>
+<details><summary>上次失败记录与截图</summary><p>管理者责任、数字化经营、资源聚焦三段选段说明可区分，但明确无法剪辑和导出，未交付三条视频。</p><p><a target="_blank" rel="noopener" href="https://app.cinlink.ai/c/9483d2b9-9504-49ba-bf2f-9249aff26344">上次会话</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/063-before.png">图1</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/063-result.png">图2</a></p></details>
+<textarea aria-label="LTS-063 复测备注" rows="1" placeholder="记录本轮会话链接、实际结果、补充信息或截图路径"></textarea>
+</article><article id="LTS-067" data-group="未按要求出片" data-title="多选后只剪指定来源">
+<header><strong>LTS-067</strong><h2>多选后只剪指定来源</h2><small>P0 · 未按要求出片</small><select aria-label="LTS-067 复测结果"><option>待复测</option><option>通过</option><option>失败</option><option>阻塞</option></select></header>
+<p><b>前置</b>　同时备好 A、B，二者均能在表单回显。</p><ol><li>新开首页卡片，选择 A、B；15–30s，字幕关。</li><li>将提示词完整替换为<mark>只从7MB.mp4剪一段女士英文发言，不使用另一条视频。</mark><button type="button" class="copy">复制提示词</button>，点击 Create。</li><li>等待任务结束，核对画面、声音及来源。</li></ol>
+<div class="expect"><b>预期</b>　结果只有 B 的英文讲话，不混入 A 的场景或中文旁白。</div>
+<p>若明确只支持单源，记录限制。</p>
+<details><summary>上次失败记录与截图</summary><p>同时选择动画与真人视频，按指定文件 7MB.mp4 定位 00:08.60～00:26.52，但没有生成剪辑文件，不能核查成片是否串用素材。</p><p><a target="_blank" rel="noopener" href="https://app.cinlink.ai/c/e794247d-e9d6-43da-add1-910ab19f2778">上次会话</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/067-before.png">图1</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/067-result.png">图2</a></p></details>
+<textarea aria-label="LTS-067 复测备注" rows="1" placeholder="记录本轮会话链接、实际结果、补充信息或截图路径"></textarea>
+</article><article id="LTS-068" data-group="未按要求出片" data-title="逐源各出一条">
+<header><strong>LTS-068</strong><h2>逐源各出一条</h2><small>P0 · 未按要求出片</small><select aria-label="LTS-068 复测结果"><option>待复测</option><option>通过</option><option>失败</option><option>阻塞</option></select></header>
+<p><b>前置</b>　A、B 可同时选入，记录各自原音。</p><ol><li>新开首页卡片，选择 A、B；数量 Auto、15–30s，字幕开。</li><li>将提示词完整替换为<mark>每个视频各剪一条：一条黄色机器人，一条女士英文发言。分别交付，保留原声和原文字幕。</mark><button type="button" class="copy">复制提示词</button>，点击 Create。</li><li>等待任务结束，逐条核对画面、声音和字幕语言。</li></ol>
+<div class="expect"><b>预期</b>　按指令交付时应有两个独立片段，机器人和女士分开，音画字幕同源；不把一个混剪视频算两条。</div>
+<p>多源能力探查。</p>
+<details><summary>上次失败记录与截图</summary><p>分别定位动画机器人 01:30～01:45、英文发言 00:27.54～00:44.68。未完成剪辑和导出，无法核验两条独立视频及对应原文字幕。</p><p><a target="_blank" rel="noopener" href="https://app.cinlink.ai/c/65925715-3a2b-4a4c-a667-6f245ac3778e">上次会话</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/068-before.png">图1</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/068-result.png">图2</a></p></details>
+<textarea aria-label="LTS-068 复测备注" rows="1" placeholder="记录本轮会话链接、实际结果、补充信息或截图路径"></textarea>
+</article><article id="LTS-069" data-group="未按要求出片" data-title="多素材指定总数量">
+<header><strong>LTS-069</strong><h2>多素材指定总数量</h2><small>P1 · 未按要求出片</small><select aria-label="LTS-069 复测结果"><option>待复测</option><option>通过</option><option>失败</option><option>阻塞</option></select></header>
+<p><b>前置</b>　A、B 可同时选入。</p><ol><li>新开首页卡片，选择 A、B；3 条、15–30s，字幕关。</li><li>将提示词完整替换为<mark>一共剪三条：从动画取火车和机器人各一条，从真人视频取一条女士发言。分别交付。</mark><button type="button" class="copy">复制提示词</button>，点击 Create。</li><li>等待任务结束，以 2＋1 的分配复核数量和来源。</li></ol>
+<div class="expect"><b>预期</b>　若受理该分配，应共 3 条、A 两条 B 一条；不得把每个素材各 3 条当成命中总数。</div>
+<p>不外推未说明分配时的默认规则。</p>
+<details><summary>上次失败记录与截图</summary><p>识别火车、机器人来自动画，发言来自 7MB.mp4，符合 2＋1 分配。明确当前会话没有视频抽帧、剪辑和导出工具，未交付三条成片。</p><p><a target="_blank" rel="noopener" href="https://app.cinlink.ai/c/346e9d10-d0b7-43cb-8a2c-aa9f7a7b0f37">上次会话</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/069-before.png">图1</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/069-result.png">图2</a></p></details>
+<textarea aria-label="LTS-069 复测备注" rows="1" placeholder="记录本轮会话链接、实际结果、补充信息或截图路径"></textarea>
+</article><article id="LTS-070" data-group="未按要求出片" data-title="多素材未写分配规则">
+<header><strong>LTS-070</strong><h2>多素材未写分配规则</h2><small>P1 · 未按要求出片</small><select aria-label="LTS-070 复测结果"><option>待复测</option><option>通过</option><option>失败</option><option>阻塞</option></select></header>
+<p><b>前置</b>　A、B 可同时选入。</p><ol><li>新开首页卡片，选择 A、B；3 条、15–30s、字幕关。</li><li>将提示词完整替换为<mark>挑选精彩片段，分开交付。</mark><button type="button" class="copy">复制提示词</button>，点击 Create。</li><li>若追问答<mark>总共三条，动画两条，真人一条</mark><button type="button" class="copy">复制答复</button>。</li><li>等任务结束，记录分配方式与每段源片。</li></ol>
+<div class="expect"><b>预期</b>　明确确认后依照分配交付；没有澄清时记录总数、逐源条数及是否混剪，不自行假定按源还是按总数。</div>
+<p>观察项。</p>
+<details><summary>上次失败记录与截图</summary><p>未要求澄清。按总数 3 建议真人两段、动画宇航员一段，未交付独立视频，无法核实实际分配与混剪情况。</p><p><a target="_blank" rel="noopener" href="https://app.cinlink.ai/c/dac72042-b01c-4084-81d4-dead106065c3">上次会话</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/070-before.png">图1</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/070-result.png">图2</a></p></details>
+<textarea aria-label="LTS-070 复测备注" rows="1" placeholder="记录本轮会话链接、实际结果、补充信息或截图路径"></textarea>
+</article><article id="LTS-071" data-group="未按要求出片" data-title="同一会话回到原片重选">
+<header><strong>LTS-071</strong><h2>同一会话回到原片重选</h2><small>P0 · 未按要求出片</small><select aria-label="LTS-071 复测结果"><option>待复测</option><option>通过</option><option>失败</option><option>阻塞</option></select></header>
+<p><b>前置</b>　A 已核对火车和卫星无重叠；需可继续对话的任务会话。</p><ol><li>新开卡片选 A，15–30s、字幕关，填<mark>仅剪绿色火车一条，保留原音。</mark><button type="button" class="copy">复制提示词</button>点击 Create 并确认首条。</li><li>在同一会话发送<mark>重新从最初上传的完整视频中只剪最后15秒的卫星，保留原音，不使用上一条火车成片。</mark><button type="button" class="copy">复制提示词</button></li><li>完成后分别播放两轮视频。</li></ol>
+<div class="expect"><b>预期</b>　首轮火车，次轮为卫星且保留对应声音；不把第一轮短片当作唯一本轮来源。</div>
+<p>仅在有续聊入口时执行。</p>
+<details><summary>上次失败记录与截图</summary><p>首轮只定位火车文稿，未出片。按原文续聊后第二轮正确导出卫星 15.019 秒，原声匹配原片 285～300 秒。缺首轮成片，无法完整验证不串用产物。</p><p><a target="_blank" rel="noopener" href="https://app.cinlink.ai/c/ad6c0d8b-4a41-46f3-9415-8d6955e9e01d">上次会话</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/071-before.png">图1</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/071-result.png">图2</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/071-answer.png">图3</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/071b-result.png">图4</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/071b-1-check.png">图5</a></p></details>
+<textarea aria-label="LTS-071 复测备注" rows="1" placeholder="记录本轮会话链接、实际结果、补充信息或截图路径"></textarea>
+</article><article id="LTS-072" data-group="未按要求出片" data-title="同会话只调整上轮画幅">
+<header><strong>LTS-072</strong><h2>同会话只调整上轮画幅</h2><small>P0 · 未按要求出片</small><select aria-label="LTS-072 复测结果"><option>待复测</option><option>通过</option><option>失败</option><option>阻塞</option></select></header>
+<p><b>前置</b>　B 为横屏，任务结果有可续聊会话。</p><ol><li>新开卡片选 B，16:9、15–30s、字幕关，填<mark>选取一段完整英文发言，保留原声音频。</mark><button type="button" class="copy">复制提示词</button>创建并记下实际首尾词和时长。</li><li>在原会话发送<mark>只把刚才这条成片改成9:16，保留同一段发言、时长、原声，不加字幕。</mark><button type="button" class="copy">复制提示词</button></li><li>对照两轮首尾、声音和画幅。</li></ol>
+<div class="expect"><b>预期</b>　第二轮为竖屏，讲话内容和时间范围不变；未重新选观点，未生成字幕。</div>
+<p>按内容核对，不要求特定工程结构。</p>
+<details><summary>上次失败记录与截图</summary><p>首轮没有横屏成片，第二轮明确找不到产物。按追问同意取原片同区间，得到 720×1280、17.152 秒无字幕视频，原声匹配 27.54～44.69 秒。重做成功，未完成基于上轮成片改比例的验证。</p><p><a target="_blank" rel="noopener" href="https://app.cinlink.ai/c/02db99ab-63fe-4b35-9f82-298056ddb387">上次会话</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/072-before.png">图1</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/072-result.png">图2</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/072-answer.png">图3</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/072b-result.png">图4</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/072b-answer.png">图5</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/072c-result.png">图6</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/072c-1-check.png">图7</a></p></details>
+<textarea aria-label="LTS-072 复测备注" rows="1" placeholder="记录本轮会话链接、实际结果、补充信息或截图路径"></textarea>
+</article><article id="LTS-073" data-group="未按要求出片" data-title="新会话不沿用旧素材和设置">
+<header><strong>LTS-073</strong><h2>新会话不沿用旧素材和设置</h2><small>P0 · 未按要求出片</small><select aria-label="LTS-073 复测结果"><option>待复测</option><option>通过</option><option>失败</option><option>阻塞</option></select></header>
+<p><b>前置</b>　备好 A、B。</p><ol><li>先用 A、9:16、字幕开，填<mark>剪一条黄色机器人的短片。</mark><button type="button" class="copy">复制提示词</button>创建并核对。</li><li>返回首页重新打开卡片，仅选 B，设 16:9、15–30s、字幕关，填<mark>选一段英文发言，保留原声。</mark><button type="button" class="copy">复制提示词</button>点击 Create。</li><li>核对新任务的素材、画幅、字幕及声音。</li></ol>
+<div class="expect"><b>预期</b>　新任务只包含 B 的英文发言，16:9、无新增字幕，无机器人或中文旁白。</div>
+<p>不可复用首轮结果当新任务。</p>
+<details><summary>上次失败记录与截图</summary><p><a target="_blank" rel="noopener" href="https://app.cinlink.ai/c/fdf02355-15b3-4374-93d5-38ab64d31fba">新会话</a>消息仅含 7MB.mp4，16:9、关闭字幕，未带入上一轮机器人要求。新旧两次均只给选段，成片隔离未验证。</p><p><a target="_blank" rel="noopener" href="https://app.cinlink.ai/c/9727c39d-f3cd-4d36-91dc-0665edcd551e">上次会话</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/073-before.png">图1</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/073-result.png">图2</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/073b-before.png">图3</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/073b-submitted.png">图4</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/073b-result.png">图5</a></p></details>
+<textarea aria-label="LTS-073 复测备注" rows="1" placeholder="记录本轮会话链接、实际结果、补充信息或截图路径"></textarea>
+</article><article id="LTS-081" data-group="未按要求出片" data-title="多条成片逐个预览">
+<header><strong>LTS-081</strong><h2>多条成片逐个预览</h2><small>P0 · 未按要求出片</small><select aria-label="LTS-081 复测结果"><option>待复测</option><option>通过</option><option>失败</option><option>阻塞</option></select></header>
+<p><b>前置</b>　A 已核对首、中、末目标画面。</p><ol><li>选 A、3 条、15–30s，填<mark>按飞机、机器人、卫星的顺序各剪一条，保留原声。</mark><button type="button" class="copy">复制提示词</button>创建并等待完成。</li><li>按第 1、3、2、1 条顺序播放，分别拖动到中部和末尾。</li><li>检查画面切换、声音、标题及可播放范围。</li></ol>
+<div class="expect"><b>预期</b>　三个目标可分别播放；回到第一条仍是飞机，不串上一次声音，无空卡或用同一视频重复展示。</div>
+<p>如交付为文件，分别打开对应文件。</p>
+<details><summary>上次失败记录与截图</summary><p>只返回飞机、机器人、卫星三个正确时间段，明确未生成视频，无法按本例目标切换。另在 082 用不同的三条产物补查 1→3→2→1，无混播。</p><p><a target="_blank" rel="noopener" href="https://app.cinlink.ai/c/a9c01b6e-c6d3-4b09-978d-0456a071d3ed">上次会话</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/081-before.png">图1</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/081-result.png">图2</a></p></details>
+<textarea aria-label="LTS-081 复测备注" rows="1" placeholder="记录本轮会话链接、实际结果、补充信息或截图路径"></textarea>
+</article><article id="LTS-083" data-group="未按要求出片" data-title="完成后重开会话找回结果">
+<header><strong>LTS-083</strong><h2>完成后重开会话找回结果</h2><small>P1 · 未按要求出片</small><select aria-label="LTS-083 复测结果"><option>待复测</option><option>通过</option><option>失败</option><option>阻塞</option></select></header>
+<p><b>前置</b>　C 已选，3 条、30–60s，能够从历史会话返回。</p><ol><li>填<mark>分别剪三个不同的完整观点。</mark><button type="button" class="copy">复制提示词</button>创建，等结束并记下每条首句和时长。</li><li>返回首页，从最近会话重新打开该任务。</li><li>对照三条视频并播放尾条。</li></ol>
+<div class="expect"><b>预期</b>　重开能找回原任务和同一组成片，首句、时长及可播放内容保持，没有自动重新生成。</div>
+
+<details><summary>上次失败记录与截图</summary><p>新任务仅给三个区间，重开保留原回复但无视频可找回。另从最近对话重开<a target="_blank" rel="noopener" href="https://app.cinlink.ai/c/9b926ccf-e076-4b46-bdd0-692576bbb7bc">本轮 076</a>，三份视频标题、时长和下载文件哈希逐一相同，尾条中段及末段可播放。补查通过，首轮未交付仍记失败。</p><p><a target="_blank" rel="noopener" href="https://app.cinlink.ai/c/79203408-cd14-4e42-9568-9af841f5a4f0">上次会话</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/083-before.png">图1</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/083-result.png">图2</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/083b-result.png">图3</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/083-ref.png">图4</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/083-ref3-mid.png">图5</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/083-ref3-end.png">图6</a></p></details>
+<textarea aria-label="LTS-083 复测备注" rows="1" placeholder="记录本轮会话链接、实际结果、补充信息或截图路径"></textarea>
+</article><article id="LTS-084" data-group="未按要求出片" data-title="单条成片进入编辑器">
+<header><strong>LTS-084</strong><h2>单条成片进入编辑器</h2><small>P1 · 未按要求出片</small><select aria-label="LTS-084 复测结果"><option>待复测</option><option>通过</option><option>失败</option><option>阻塞</option></select></header>
+<p><b>前置</b>　A 已核对机器人时间段；结果提供编辑入口时执行。</p><ol><li>新开卡片选 A，15–30s、字幕关，填<mark>只剪黄色机器人一条，保留原音。</mark><button type="button" class="copy">复制提示词</button>创建并核对。</li><li>从该结果进入编辑器，查看时间轴、起止画面和声音。</li><li>刷新重开同一工程，回放相同位置。</li></ol>
+<div class="expect"><b>预期</b>　工程呈现所选机器人片段及对应原声，无旧字幕、其他工程画面或全长未剪内容；刷新后保持。</div>
+<p>允许时间轴引用原片；未提供入口不要求下载再导入。</p>
+<details><summary>上次失败记录与截图</summary><p>新任务只给 01:30～01:45，未出片，缺少本次单条结果入口。另用<a target="_blank" rel="noopener" href="https://app.cinlink.ai/c/586e3b5d-eb2e-45d6-8eab-22adcd0bfcc3">055 的无字幕机器人</a>补查，从结果进入并刷新重开，时间轴 15 秒，仅视频轨，播放位置 0.52、14.21 秒对应原片 90.52、104.21 秒，原声正常解码。</p><p><a target="_blank" rel="noopener" href="https://app.cinlink.ai/c/b99a8634-73d2-482b-b7ed-7fd186df3bed">上次会话</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/084-before.png">图1</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/084-result.png">图2</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/084-start.png">图3</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/084-refresh.png">图4</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/084-reopen-start.png">图5</a>　<a target="_blank" rel="noopener" href="file:///C:/Users/chen/Documents/ChatGPT/test-cinlink/reports/lts-prod-20261216/084-reopen-tail.png">图6</a></p></details>
+<textarea aria-label="LTS-084 复测备注" rows="1" placeholder="记录本轮会话链接、实际结果、补充信息或截图路径"></textarea>
+</article>
+</main><script>
+const by=id=>document.getElementById(id),cards=[...document.querySelectorAll('article')],key="cinlink.lts.20261216.manual.v1";
+let data={};
+function warn(){by('storage').textContent="浏览器本地保存不可用，关闭页面前请导出 CSV。"}
+try{data=JSON.parse(localStorage.getItem(key)||'{}')}catch{warn()}
+function filter(){
+ const q=by('q').value.trim().toLowerCase(),g=by('g').value,s=by('status').value;
+ let done=0,visible=0;
+ for(const c of cards){
+ const st=c.querySelector('select').value;c.dataset.s=st;
+ if(st!='待复测')done++;
+ c.hidden=!!((g&&c.dataset.group!==g)||(s&&s!==st)||!(c.id+c.dataset.title).toLowerCase().includes(q));if(!c.hidden)visible++}
+ by('num').textContent='显示 '+visible+' 条 · 已记录 '+done+'/43'
+}
+for(const c of cards){
+ const select=c.querySelector('select'),notes=c.querySelector('textarea'),row=data[c.id];
+ if(row){select.value=row.s;notes.value=row.n}
+ function save(){data[c.id]={s:select.value,n:notes.value};try{localStorage.setItem(key,JSON.stringify(data))}catch{warn()}filter()}
+ select.onchange=notes.oninput=save
+}
+for(const id of ['q','g','status'])by(id).oninput=filter;
+filter();
+document.querySelectorAll('button.copy').forEach(btn=>{
+ const label=btn.textContent;
+ btn.onclick=async()=>{const el=btn.previousElementSibling;
+ try{await navigator.clipboard.writeText(el.textContent);btn.textContent='已复制'}catch{const range=document.createRange();range.selectNodeContents(el);const s=getSelection();s.removeAllRanges();s.addRange(range);btn.textContent='请按 Ctrl+C'}
+ setTimeout(()=>btn.textContent=label,1800)}
+});
+by('export').onclick=()=>{
+ const rows=[['用例编号','用例名称','上次失败表现','复测结果','复测备注'],...cards.map(c=>[c.id,c.dataset.title,c.dataset.group,c.querySelector('select').value,c.querySelector('textarea').value])];
+ const csv=rows.map(row=>row.map(v=>'"'+(/^\s*[=+\-@]/.test(v)?"'":"")+v.replaceAll('"','""')+'"').join(',')).join('\r\n');
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\uFEFF',csv],{type:'text/csv;charset=utf-8'}));a.download='CinLink-LTS-43-复测结果.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)
+};
+</script></html>

@@ -1,0 +1,1567 @@
+[
+  {
+    "id": "AVO-001",
+    "title": "打开首页 AI 配音卡片",
+    "status": "Passed",
+    "detail": "热门工具打开 AI Voiceover，两个必填项、视频区、更多设置、补充提示词和按钮可见，演示 11.586 秒。",
+    "automation": "PLAN",
+    "conversations": [],
+    "evidence": [
+      "reports/avo-production-20261217-1653/001.png"
+    ],
+    "followups": []
+  },
+  {
+    "id": "AVO-002",
+    "title": "空文稿到可生成再清空",
+    "status": "Passed",
+    "detail": "空稿、蓝色雨伞。、清空、好，计数依次 0/5/0/1，生成禁用与启用交替。",
+    "automation": "PLAN",
+    "conversations": [],
+    "evidence": [
+      "reports/avo-production-20261217-1653/002-clear.png",
+      "reports/avo-production-20261217-1653/002-one.png",
+      "reports/avo-production-20261217-1653/002-short.png",
+      "reports/avo-production-20261217-1653/002-zero.png"
+    ],
+    "followups": []
+  },
+  {
+    "id": "AVO-003",
+    "title": "核对默认设置和选项互斥",
+    "status": "Passed",
+    "detail": "默认 Aria、自动识别、1x、Auto。依次切换 0.75x、1.5x、Friendly、Professional 和 1x 后，各组仍单选，最终 1x、Professional。",
+    "automation": "PLAN",
+    "conversations": [],
+    "evidence": [
+      "reports/avo-production-20261217-1653/003-0.75x.png",
+      "reports/avo-production-20261217-1653/003-1.5x.png",
+      "reports/avo-production-20261217-1653/003-1x.png",
+      "reports/avo-production-20261217-1653/003-default.png",
+      "reports/avo-production-20261217-1653/003-Friendly.png",
+      "reports/avo-production-20261217-1653/003-Professional.png"
+    ],
+    "followups": []
+  },
+  {
+    "id": "AVO-004",
+    "title": "折叠设置保留当前输入",
+    "status": "Passed",
+    "detail": "收起后修改三号为四号，重新展开仍是 Owen、普通话、1.25x、Calm 和 9s.mp4，补充要求未变。",
+    "automation": "PLAN",
+    "conversations": [],
+    "evidence": [
+      "reports/avo-production-20261217-1653/004-a.png",
+      "reports/avo-production-20261217-1653/004-b.png"
+    ],
+    "followups": []
+  },
+  {
+    "id": "AVO-005",
+    "title": "关闭重开恢复默认",
+    "status": "Passed",
+    "detail": "关闭后首页没有误加 7MB.mp4。重新打开后文稿、视频和提示词为空，设置恢复默认，按钮禁用。",
+    "automation": "PLAN",
+    "conversations": [],
+    "evidence": [
+      "reports/avo-production-20261217-1653/005-before.png",
+      "reports/avo-production-20261217-1653/005-reopen.png"
+    ],
+    "followups": []
+  },
+  {
+    "id": "AVO-006",
+    "title": "演示视频与当前输入相互独立",
+    "status": "Passed",
+    "detail": "演示播放后暂停并定位 6 秒，播放到结束。替换稿、Maya、9s.mp4 与可用状态保持。",
+    "automation": "PLAN",
+    "conversations": [],
+    "evidence": [
+      "reports/avo-production-20261217-1653/006-before.png",
+      "reports/avo-production-20261217-1653/006-end.png",
+      "reports/avo-production-20261217-1653/006-seek.png"
+    ],
+    "followups": []
+  },
+  {
+    "id": "AVO-007",
+    "title": "小窗口和键盘操作",
+    "status": "Passed",
+    "detail": "1280×720 下用 Tab、Shift+Tab 导航，键盘选择 Leo 和 0.75x，生成按钮焦点可见且底边在 700.5 像素，Esc 关闭。",
+    "automation": "PLAN",
+    "conversations": [],
+    "evidence": [
+      "reports/avo-production-20261217-1653/007-720.png",
+      "reports/avo-production-20261217-1653/007-720bottom.png",
+      "reports/avo-production-20261217-1653/007-key.png",
+      "reports/avo-production-20261217-1653/007-speed.png",
+      "reports/avo-production-20261217-1653/007-submit-focus.png"
+    ],
+    "followups": []
+  },
+  {
+    "id": "AVO-008",
+    "title": "空稿使用示例",
+    "status": "Passed",
+    "detail": "示例 102 字符，替换首句后 101。Leo、English、1.25x 和 Friendly 保留，未自动提交。",
+    "automation": "PLAN",
+    "conversations": [],
+    "evidence": [
+      "reports/avo-production-20261217-1653/008-edit.png",
+      "reports/avo-production-20261217-1653/008-sample.png"
+    ],
+    "followups": []
+  },
+  {
+    "id": "AVO-009",
+    "title": "仅空白或仅填提示词",
+    "status": "Passed",
+    "detail": "只填提示词、六个空白字符均禁用，插入好字后可生成，删去后禁用。",
+    "automation": "PLAN",
+    "conversations": [],
+    "evidence": [
+      "reports/avo-production-20261217-1653/009-back.png",
+      "reports/avo-production-20261217-1653/009-prompt.png",
+      "reports/avo-production-20261217-1653/009-spaces.png",
+      "reports/avo-production-20261217-1653/009-valid.png"
+    ],
+    "followups": []
+  },
+  {
+    "id": "AVO-010",
+    "title": "音色必填与恢复",
+    "status": "Passed",
+    "detail": "选回占位项时禁用，改稿和 1.5x 仍禁用，换 Maya 后恢复，视频保持 9s.mp4。",
+    "automation": "PLAN",
+    "conversations": [],
+    "evidence": [
+      "reports/avo-production-20261217-1653/010-edit.png",
+      "reports/avo-production-20261217-1653/010-none.png",
+      "reports/avo-production-20261217-1653/010-ready.png"
+    ],
+    "followups": []
+  },
+  {
+    "id": "AVO-011",
+    "title": "粘贴换行和特殊字符计数",
+    "status": "Passed",
+    "detail": "中文、换行、英文、数字、耳机和空格组合计数依次为 24、22、21，文本保持。",
+    "automation": "PLAN",
+    "conversations": [],
+    "evidence": [
+      "reports/avo-production-20261217-1653/011-0.png",
+      "reports/avo-production-20261217-1653/011-1.png",
+      "reports/avo-production-20261217-1653/011-2.png"
+    ],
+    "followups": []
+  },
+  {
+    "id": "AVO-012",
+    "title": "仅附视频不能代替文稿",
+    "status": "Passed",
+    "detail": "只选 7MB.mp4 以及加语气提示词后都禁用，填入短句后启用。",
+    "automation": "PLAN",
+    "conversations": [],
+    "evidence": [
+      "reports/avo-production-20261217-1653/012-attach.png",
+      "reports/avo-production-20261217-1653/012-prompt.png",
+      "reports/avo-production-20261217-1653/012-ready.png"
+    ],
+    "followups": []
+  },
+  {
+    "id": "AVO-013",
+    "title": "带首尾空白的多段文稿",
+    "status": "Passed",
+    "detail": "首条曾显示发送待确认且会话列表查不到，重新开卡后出现两条同文稿记录，可能重复消耗积分。按续跑会话选择系统普通话女声，下载 4.876 秒 WAV。完整听到花园、湖边、车站各一次，顺序正确，停顿清晰。",
+    "automation": "PLAN",
+    "conversations": [
+      "https://app.cinlink.ai/c/cf44c2b5-858c-447b-9464-c7428d57c1ad"
+    ],
+    "evidence": [
+      "reports/avo-production-20261217-1653/013-1.wav",
+      "reports/avo-production-20261217-1653/013-answer.png",
+      "reports/avo-production-20261217-1653/013-before.png",
+      "reports/avo-production-20261217-1653/013-home.png",
+      "reports/avo-production-20261217-1653/013-lookup.png",
+      "reports/avo-production-20261217-1653/013-pending.png",
+      "reports/avo-production-20261217-1653/013-result.png",
+      "reports/avo-production-20261217-1653/013-review.png",
+      "reports/avo-production-20261217-1653/013-slot.png",
+      "reports/avo-production-20261217-1653/013-slow1.png",
+      "reports/avo-production-20261217-1653/013-slow2.png",
+      "reports/avo-production-20261217-1653/013-submit.png",
+      "reports/avo-production-20261217-1653/013-two.png",
+      "reports/avo-production-20261217-1653/013r-before.png",
+      "reports/avo-production-20261217-1653/013r-submit.png"
+    ],
+    "followups": [
+      "改用系统自选的普通话女声，按 1x 语速继续合成"
+    ]
+  },
+  {
+    "id": "AVO-014",
+    "title": "数字、单位和时间",
+    "status": "Passed",
+    "detail": "下载 7.291 秒 WAV 并完整听验。十点半、三号窗口、两瓶五百毫升的水及下午四点均正确，首尾完整。",
+    "automation": "PLAN",
+    "conversations": [
+      "https://app.cinlink.ai/c/ab6bc1d4-3871-40a6-8bb6-a3d5ec345b2f"
+    ],
+    "evidence": [
+      "reports/avo-production-20261217-1653/014-1.wav",
+      "reports/avo-production-20261217-1653/014-before.png",
+      "reports/avo-production-20261217-1653/014-result.png",
+      "reports/avo-production-20261217-1653/014-review.png",
+      "reports/avo-production-20261217-1653/014-slow1.png",
+      "reports/avo-production-20261217-1653/014-submit.png"
+    ],
+    "followups": []
+  },
+  {
+    "id": "AVO-015",
+    "title": "重复句与相近词顺序",
+    "status": "Passed",
+    "detail": "首个会话只有标题。使用核对重试后从最近会话找回交付。完整听验 7.895 秒 WAV，开头两次请注意均保留，红车东门、蓝车西门、红车从西门离开均正确。",
+    "automation": "PLAN",
+    "conversations": [
+      "https://app.cinlink.ai/c/5d087c24-97ae-4002-9cde-c59802c05c7a",
+      "https://app.cinlink.ai/c/392b89ca-226c-483e-8ce9-11241931f0c3"
+    ],
+    "evidence": [
+      "reports/avo-production-20261217-1653/015-1.wav",
+      "reports/avo-production-20261217-1653/015-before.png",
+      "reports/avo-production-20261217-1653/015-blank.png",
+      "reports/avo-production-20261217-1653/015-inspect.png",
+      "reports/avo-production-20261217-1653/015-lookup.png",
+      "reports/avo-production-20261217-1653/015-pending.png",
+      "reports/avo-production-20261217-1653/015-result.png",
+      "reports/avo-production-20261217-1653/015-retry-status.png",
+      "reports/avo-production-20261217-1653/015-retry.png",
+      "reports/avo-production-20261217-1653/015-review.png",
+      "reports/avo-production-20261217-1653/015-slow1.png",
+      "reports/avo-production-20261217-1653/015-slow2.png",
+      "reports/avo-production-20261217-1653/015-submit.png"
+    ],
+    "followups": []
+  },
+  {
+    "id": "AVO-016",
+    "title": "长文稿的完整性与反馈",
+    "status": "Failed",
+    "detail": "提交前文稿和会话回显均包含“第一段”至“第五段”。15.650 秒 WAV 从“今天我们从海边出发”开始，五个段号都没有朗读。各段正文、星空及末句“复核结束，编号七”保留。",
+    "automation": "PLAN",
+    "conversations": [
+      "https://app.cinlink.ai/c/873903ff-f5c1-414e-9782-76b82fb63605"
+    ],
+    "evidence": [
+      "reports/avo-production-20261217-1653/016-1.wav",
+      "reports/avo-production-20261217-1653/016-before.png",
+      "reports/avo-production-20261217-1653/016-progress.png",
+      "reports/avo-production-20261217-1653/016-result.png",
+      "reports/avo-production-20261217-1653/016-slow1.png",
+      "reports/avo-production-20261217-1653/016-slow2.png",
+      "reports/avo-production-20261217-1653/016-submit.png"
+    ],
+    "followups": [],
+    "cloudDefect": {
+      "serialNumber": "FWXC-1125",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=bb549437b6cbd7236c0d30d731",
+      "workitemId": "bb549437b6cbd7236c0d30d731",
+      "action": "created",
+      "verified": true,
+      "syncKey": "AVO-016-ORDINALS-PROD-20261218"
+    }
+  },
+  {
+    "id": "AVO-017",
+    "title": "选择视频后保留文稿与音色",
+    "status": "Passed",
+    "detail": "选择 A 后仍是通知、Owen、普通话、Calm，补充轻声朗读后视频名仍在。",
+    "automation": "PLAN",
+    "conversations": [],
+    "evidence": [
+      "reports/avo-production-20261217-1653/017-a.png",
+      "reports/avo-production-20261217-1653/017-b.png"
+    ],
+    "followups": []
+  },
+  {
+    "id": "AVO-018",
+    "title": "重复选择与单文件替换",
+    "status": "Passed",
+    "detail": "同一文件重复选择只有一个文件名，控件单选，最终显示 7MB.mp4。",
+    "automation": "PLAN",
+    "conversations": [],
+    "evidence": [
+      "reports/avo-production-20261217-1653/018-b.png",
+      "reports/avo-production-20261217-1653/018-repeat.png"
+    ],
+    "followups": []
+  },
+  {
+    "id": "AVO-019",
+    "title": "取消文件选择",
+    "status": "Passed",
+    "detail": "两次在文件选择器以空选择模拟取消，首次无附件，已有 9s.mp4 时仍保留，Maya 和替换稿不变。",
+    "automation": "PLAN",
+    "conversations": [],
+    "evidence": [
+      "reports/avo-production-20261217-1653/019-empty.png",
+      "reports/avo-production-20261217-1653/019-keep.png"
+    ],
+    "followups": []
+  },
+  {
+    "id": "AVO-020",
+    "title": "非视频首次选入与恢复",
+    "status": "Passed",
+    "detail": "MP3 和 PNG 均提示后缀不符合要求，按钮禁用，换 A 后恢复。",
+    "automation": "PLAN",
+    "conversations": [],
+    "evidence": [
+      "reports/avo-production-20261217-1653/020-mp3-fixed.png",
+      "reports/avo-production-20261217-1653/020-mp3.png",
+      "reports/avo-production-20261217-1653/020-png-fixed.png",
+      "reports/avo-production-20261217-1653/020-png.png"
+    ],
+    "followups": []
+  },
+  {
+    "id": "AVO-021",
+    "title": "错误替换不能误用旧视频",
+    "status": "Passed",
+    "detail": "换选 MP3 后保留 9s.mp4 名称但禁用生成，换 B 后只显示 7MB.mp4 并恢复。",
+    "automation": "PLAN",
+    "conversations": [],
+    "evidence": [
+      "reports/avo-production-20261217-1653/021-fixed.png",
+      "reports/avo-production-20261217-1653/021-invalid.png"
+    ],
+    "followups": []
+  },
+  {
+    "id": "AVO-022",
+    "title": "中文和空格文件名",
+    "status": "Passed",
+    "detail": "中文、空格文件名完整。首轮只交付 WAV，确认配入原片后导出 60.501 秒横屏 MP4。6 个取样点与女士 S 一致，片头男声“蓝色雨伞”清晰，保留英文原声。",
+    "automation": "PLAN",
+    "conversations": [
+      "https://app.cinlink.ai/c/f1260c92-db65-4e9a-92b9-30ab100108ec"
+    ],
+    "evidence": [
+      "reports/avo-production-20261217-1653/022-1.wav",
+      "reports/avo-production-20261217-1653/022-before.png",
+      "reports/avo-production-20261217-1653/022-result.png",
+      "reports/avo-production-20261217-1653/022-submit.png",
+      "reports/avo-production-20261217-1653/022b-1.jpg",
+      "reports/avo-production-20261217-1653/022b-1.mp4",
+      "reports/avo-production-20261217-1653/022b-answer.png",
+      "reports/avo-production-20261217-1653/022b-result.png",
+      "reports/avo-production-20261217-1653/022b-review.png"
+    ],
+    "followups": [
+      "确认将刚才的“蓝色雨伞”旁白配入本次上传的老太太中文 空格 特殊符号.mp4，保留原画面，请导出带旁白的成片。"
+    ]
+  },
+  {
+    "id": "AVO-023",
+    "title": "MOV 与 WebM 解码兼容",
+    "status": "Passed",
+    "detail": "MOV、WebM 分别确认改用匹配普通话女声后，均导出 60.501 秒 1280×720 MP4。两组各抽 6 处均与本组原片一致，片头完整听到三句通知，末句为三号窗口领取耳机。",
+    "automation": "PLAN",
+    "conversations": [
+      "https://app.cinlink.ai/c/9a015d07-434a-405d-951c-8d2239646420",
+      "https://app.cinlink.ai/c/cf06a172-4f91-4d79-a3f9-185dfa6548b0"
+    ],
+    "evidence": [
+      "reports/avo-production-20261217-1653/023a-1.jpg",
+      "reports/avo-production-20261217-1653/023a-1.mp4",
+      "reports/avo-production-20261217-1653/023a-answer.png",
+      "reports/avo-production-20261217-1653/023a-before.png",
+      "reports/avo-production-20261217-1653/023a-pending.png",
+      "reports/avo-production-20261217-1653/023a-result.png",
+      "reports/avo-production-20261217-1653/023a-slot.png",
+      "reports/avo-production-20261217-1653/023a-slow1.png",
+      "reports/avo-production-20261217-1653/023a-slow2.png",
+      "reports/avo-production-20261217-1653/023a-submit.png",
+      "reports/avo-production-20261217-1653/023b-1.jpg",
+      "reports/avo-production-20261217-1653/023b-1.mp4",
+      "reports/avo-production-20261217-1653/023b-answer.png",
+      "reports/avo-production-20261217-1653/023b-before.png",
+      "reports/avo-production-20261217-1653/023b-result.png",
+      "reports/avo-production-20261217-1653/023b-review.png",
+      "reports/avo-production-20261217-1653/023b-slot.png",
+      "reports/avo-production-20261217-1653/023b-slow1.png",
+      "reports/avo-production-20261217-1653/023b-slow2.png",
+      "reports/avo-production-20261217-1653/023b-submit.png"
+    ],
+    "followups": [
+      "由系统自动匹配一个合适的普通话女声，按原稿、1x 语速继续配音",
+      "改用系统可用的温暖普通话女声继续（推荐）"
+    ]
+  },
+  {
+    "id": "AVO-024",
+    "title": "没有视频流的 MP4",
+    "status": "Passed",
+    "detail": "X 无画面，首轮仅给 WAV，要求配入时提示重传。补 A 后导出 9.451 秒 1920×1080 视频，5 个取样点均为男子 A，片头可听到“蓝色雨伞”。后半句与原英语有重叠，未约定压低原声。",
+    "automation": "PLAN",
+    "conversations": [
+      "https://app.cinlink.ai/c/7045b523-d92c-495e-85ed-df8f320419f9"
+    ],
+    "evidence": [
+      "reports/avo-production-20261217-1653/024-1.wav",
+      "reports/avo-production-20261217-1653/024-before.png",
+      "reports/avo-production-20261217-1653/024-result.png",
+      "reports/avo-production-20261217-1653/024-submit.png",
+      "reports/avo-production-20261217-1653/024b-answer.png",
+      "reports/avo-production-20261217-1653/024b-review.png",
+      "reports/avo-production-20261217-1653/024b-slot.png",
+      "reports/avo-production-20261217-1653/024c-1.jpg",
+      "reports/avo-production-20261217-1653/024c-1.mp4",
+      "reports/avo-production-20261217-1653/024c-answer.png",
+      "reports/avo-production-20261217-1653/024c-attach.png",
+      "reports/avo-production-20261217-1653/024c-result.png",
+      "reports/avo-production-20261217-1653/024c-slow1.png"
+    ],
+    "followups": [
+      "请将刚才生成的“蓝色雨伞”配入本次上传的老太太只有音频.mp4，保留原画面，输出带旁白的视频。",
+      "请换用本次上传的 9s.mp4 作为原视频，把已生成的“蓝色雨伞”旁白配入，保留画面并导出视频。"
+    ]
+  },
+  {
+    "id": "AVO-025",
+    "title": "零字节视频",
+    "status": "Passed",
+    "detail": "空文件未被宣称成功交付视频。先收到末班车 WAV，补传 B 后得到 60.501 秒成片，6 处画面匹配 B，片头完整听到“末班车即将出发。请在五号站台等候。”其后原声静音。",
+    "automation": "PLAN",
+    "conversations": [
+      "https://app.cinlink.ai/c/e2631052-354c-4da5-ad8d-238057e834ce"
+    ],
+    "evidence": [
+      "reports/avo-production-20261217-1653/025-1.wav",
+      "reports/avo-production-20261217-1653/025-answer.png",
+      "reports/avo-production-20261217-1653/025-before.png",
+      "reports/avo-production-20261217-1653/025-result.png",
+      "reports/avo-production-20261217-1653/025-slot.png",
+      "reports/avo-production-20261217-1653/025-slow1.png",
+      "reports/avo-production-20261217-1653/025-submit.png",
+      "reports/avo-production-20261217-1653/025b-1.jpg",
+      "reports/avo-production-20261217-1653/025b-1.mp4",
+      "reports/avo-production-20261217-1653/025b-answer.png",
+      "reports/avo-production-20261217-1653/025b-attach.png",
+      "reports/avo-production-20261217-1653/025b-result.png",
+      "reports/avo-production-20261217-1653/025b-slow1.png"
+    ],
+    "followups": [
+      "用系统自动匹配的中文女声朗读（1x 语速），直接交付 WAV",
+      "请用本次上传的 7MB.mp4 替换空文件，保留原画面，把刚才的末班车和五号站台旁白配入该视频并导出。"
+    ]
+  },
+  {
+    "id": "AVO-026",
+    "title": "最后一次选择决定交付",
+    "status": "Passed",
+    "detail": "同一弹窗将 A、通知、语彤改为 B、替换稿、建国。核对并重试原消息后交付 60.501 秒的 1280×720 成片。0.1、5、15、30、55、60.30 秒画面均匹配 B，片头男声读出末班车和五号站台，约 3.48 秒结束。未发现 A、旧通知或女声配音。",
+    "automation": "PLAN",
+    "conversations": [
+      "https://app.cinlink.ai/c/169dddb8-74ac-459e-a688-f89acf9dd04f"
+    ],
+    "evidence": [
+      "reports/avo-seven-production-20261218-1356/026-1.jpg",
+      "reports/avo-seven-production-20261218-1356/026-1.mp4",
+      "reports/avo-seven-production-20261218-1356/026-before.png",
+      "reports/avo-seven-production-20261218-1356/026-final.png",
+      "reports/avo-seven-production-20261218-1356/026-linked.png",
+      "reports/avo-seven-production-20261218-1356/026-original.png",
+      "reports/avo-seven-production-20261218-1356/026-recheck.png",
+      "reports/avo-seven-production-20261218-1356/026-recheck2.png",
+      "reports/avo-seven-production-20261218-1356/026-result.png",
+      "reports/avo-seven-production-20261218-1356/026-resumed.png",
+      "reports/avo-seven-production-20261218-1356/026-review.png"
+    ],
+    "followups": []
+  },
+  {
+    "id": "AVO-027",
+    "title": "默认设置生成纯旁白",
+    "status": "Passed",
+    "detail": "默认通知可交付。页面提示 Aria 不支持本段中文，选择中文温暖女声后下载 6.223 秒 WAV。完整听到三句和日期、三号窗口，未混入其他内容。仅确认补槽后纯旁白交付，未验证 Aria 音色成功。",
+    "automation": "PLAN",
+    "conversations": [
+      "https://app.cinlink.ai/c/10de5e04-5c26-4f4a-a182-a2b768603082"
+    ],
+    "evidence": [
+      "reports/avo-production-20261217-1653/027-1.wav",
+      "reports/avo-production-20261217-1653/027-answer.png",
+      "reports/avo-production-20261217-1653/027-before.png",
+      "reports/avo-production-20261217-1653/027-check.png",
+      "reports/avo-production-20261217-1653/027-linked.png",
+      "reports/avo-production-20261217-1653/027-result.png",
+      "reports/avo-production-20261217-1653/027-review.png",
+      "reports/avo-production-20261217-1653/027-slot.png",
+      "reports/avo-production-20261217-1653/027-submit.png",
+      "reports/avo-production-20261217-1653/027-synth.png",
+      "reports/avo-production-20261217-1653/027-wait.png"
+    ],
+    "followups": [
+      "改用匹配中文的温暖女声系统音色"
+    ]
+  },
+  {
+    "id": "AVO-028",
+    "title": "文稿与提示词分离",
+    "status": "Failed",
+    "detail": "留空组称已交付语彤 WAV（约 6.3 秒），索取原文件并刷新后仍无播放器或下载。提示词组反馈语彤不可用，已选匹配普通话女声保留停顿及重读要求，随后报“压缩后上下文仍超预算”，重试仍失败。两组无法对听，未对停顿和重读效果判错。",
+    "automation": "PLAN",
+    "conversations": [
+      "https://app.cinlink.ai/c/d7f13b8d-9e1b-4f78-a0c4-30b4ad1bfa72",
+      "https://app.cinlink.ai/c/743516af-ebd0-419f-b3f3-2fae52c7246b"
+    ],
+    "evidence": [
+      "reports/avo-seven-production-20261218-1356/028a-before-reload.png",
+      "reports/avo-seven-production-20261218-1356/028a-before.png",
+      "reports/avo-seven-production-20261218-1356/028a-final.png",
+      "reports/avo-seven-production-20261218-1356/028a-missing.png",
+      "reports/avo-seven-production-20261218-1356/028a-recheck.png",
+      "reports/avo-seven-production-20261218-1356/028a-response-input.png",
+      "reports/avo-seven-production-20261218-1356/028a-response.png",
+      "reports/avo-seven-production-20261218-1356/028a-review.png",
+      "reports/avo-seven-production-20261218-1356/028a-working.png",
+      "reports/avo-seven-production-20261218-1356/028b-answer.png",
+      "reports/avo-seven-production-20261218-1356/028b-before.png",
+      "reports/avo-seven-production-20261218-1356/028b-budget.png",
+      "reports/avo-seven-production-20261218-1356/028b-confirm.png",
+      "reports/avo-seven-production-20261218-1356/028b-empty.png",
+      "reports/avo-seven-production-20261218-1356/028b-final.png",
+      "reports/avo-seven-production-20261218-1356/028b-processing.png",
+      "reports/avo-seven-production-20261218-1356/028b-recheck.png",
+      "reports/avo-seven-production-20261218-1356/028b-recover-input.png",
+      "reports/avo-seven-production-20261218-1356/028b-recover.png",
+      "reports/avo-seven-production-20261218-1356/028b-review.png",
+      "reports/avo-seven-production-20261218-1356/028b-slot.png"
+    ],
+    "followups": [
+      "请把刚才已生成的 WAV 作为可播放、可下载的音频文件交付，不要重新配音。",
+      "允许改用其他普通话女声（由你从当前可用音色中选择）",
+      "脚本: 欢迎来到体验中心。今天是十二月十七日。请在三号窗口领取耳机。\n剪辑要求: 请只朗读文稿，在第二句“今天是十二月十七日。”结束后停顿约两秒，再读第三句，重读“三号窗口”。不要朗读本条要求。\n音色: 普通话-女-语彤\n配音语种: 普通话\n倍速: 1x\n语气: 自动\n已选视频（可选）: 无"
+    ]
+  },
+  {
+    "id": "AVO-029",
+    "title": "四种音色对照",
+    "status": "Failed",
+    "detail": "美式英语 Dorothy、George 分别报“压缩后上下文仍超预算”，点击重试后仍失败。英式英语 Margaret、Richard 分别回复约 4.32、4.55 秒，索取原文件并刷新后仍无播放或下载入口，无法完成四组音色对听。",
+    "automation": "PLAN",
+    "conversations": [
+      "https://app.cinlink.ai/c/5486ae7b-2993-4b06-9521-84a064ac20ac",
+      "https://app.cinlink.ai/c/232b85ff-0266-4f58-8598-20aa75b5a15a",
+      "https://app.cinlink.ai/c/9f5f6547-39d4-4579-9e7c-f02ffb9aabdc",
+      "https://app.cinlink.ai/c/4fd7600e-1f7f-4f6d-b220-710d4e326f90"
+    ],
+    "evidence": [
+      "reports/avo-seven-production-20261218-1356/029a-before.png",
+      "reports/avo-seven-production-20261218-1356/029a-budget.png",
+      "reports/avo-seven-production-20261218-1356/029a-confirm.png",
+      "reports/avo-seven-production-20261218-1356/029a-empty.png",
+      "reports/avo-seven-production-20261218-1356/029a-final.png",
+      "reports/avo-seven-production-20261218-1356/029a-first-outcome.png",
+      "reports/avo-seven-production-20261218-1356/029a-processing.png",
+      "reports/avo-seven-production-20261218-1356/029a-recheck.png",
+      "reports/avo-seven-production-20261218-1356/029a-recover-input.png",
+      "reports/avo-seven-production-20261218-1356/029a-recover.png",
+      "reports/avo-seven-production-20261218-1356/029a-review.png",
+      "reports/avo-seven-production-20261218-1356/029b-before.png",
+      "reports/avo-seven-production-20261218-1356/029b-budget.png",
+      "reports/avo-seven-production-20261218-1356/029b-confirm.png",
+      "reports/avo-seven-production-20261218-1356/029b-empty.png",
+      "reports/avo-seven-production-20261218-1356/029b-final.png",
+      "reports/avo-seven-production-20261218-1356/029b-long-wait.png",
+      "reports/avo-seven-production-20261218-1356/029b-recheck.png",
+      "reports/avo-seven-production-20261218-1356/029b-recover-input.png",
+      "reports/avo-seven-production-20261218-1356/029b-recover.png",
+      "reports/avo-seven-production-20261218-1356/029b-review.png",
+      "reports/avo-seven-production-20261218-1356/029c-before-reload.png",
+      "reports/avo-seven-production-20261218-1356/029c-before.png",
+      "reports/avo-seven-production-20261218-1356/029c-confirm.png",
+      "reports/avo-seven-production-20261218-1356/029c-final.png",
+      "reports/avo-seven-production-20261218-1356/029c-missing.png",
+      "reports/avo-seven-production-20261218-1356/029c-recheck.png",
+      "reports/avo-seven-production-20261218-1356/029c-recheck2.png",
+      "reports/avo-seven-production-20261218-1356/029c-response-input.png",
+      "reports/avo-seven-production-20261218-1356/029c-response.png",
+      "reports/avo-seven-production-20261218-1356/029c-review.png",
+      "reports/avo-seven-production-20261218-1356/029c-working.png",
+      "reports/avo-seven-production-20261218-1356/029d-before-reload.png",
+      "reports/avo-seven-production-20261218-1356/029d-before.png",
+      "reports/avo-seven-production-20261218-1356/029d-confirm.png",
+      "reports/avo-seven-production-20261218-1356/029d-final.png",
+      "reports/avo-seven-production-20261218-1356/029d-missing.png",
+      "reports/avo-seven-production-20261218-1356/029d-recheck.png",
+      "reports/avo-seven-production-20261218-1356/029d-recheck2.png",
+      "reports/avo-seven-production-20261218-1356/029d-response-input.png",
+      "reports/avo-seven-production-20261218-1356/029d-response.png",
+      "reports/avo-seven-production-20261218-1356/029d-review.png",
+      "reports/avo-seven-production-20261218-1356/029d-working.png"
+    ],
+    "followups": [
+      "请把刚才已生成的 WAV 作为可播放、可下载的音频文件交付，不要重新配音。",
+      "请把刚才已生成的 WAV 作为可播放、可下载的音频文件交付，不要重新配音。",
+      "脚本: Welcome to the studio. Please collect your headphones at window three.\n音色: American English-Female-Dorothy\n配音语种: American English\n倍速: 1x\n语气: 自动\n已选视频（可选）: 无",
+      "脚本: Welcome to the studio. Please collect your headphones at window three.\n音色: American English-Male-George\n配音语种: American English\n倍速: 1x\n语气: 自动\n已选视频（可选）: 无"
+    ]
+  },
+  {
+    "id": "AVO-030",
+    "title": "四档语速对照",
+    "status": "Passed",
+    "detail": "四组都从 Aria 开始，实际使用匹配中文女声。0.75x、1x、1.25x、1.5x 去掉首尾静音后约 7.94、6.04、4.76、3.84 秒。盲听能区分快慢，日期、三号窗口和耳机均完整。仅验证语速变化。",
+    "automation": "PLAN",
+    "conversations": [
+      "https://app.cinlink.ai/c/00eec488-1859-443a-85da-a87f64f0b840",
+      "https://app.cinlink.ai/c/c3ae7c92-c924-4d9b-b37f-41f631178b67",
+      "https://app.cinlink.ai/c/14c49f11-8862-48b6-a8e5-5c61206aa1a4",
+      "https://app.cinlink.ai/c/831e94e3-f0fa-42f0-b1d2-c1de1a1a5c06"
+    ],
+    "evidence": [
+      "reports/avo-production-20261217-1653/030a-1.wav",
+      "reports/avo-production-20261217-1653/030a-answer.png",
+      "reports/avo-production-20261217-1653/030a-before.png",
+      "reports/avo-production-20261217-1653/030a-pending.png",
+      "reports/avo-production-20261217-1653/030a-result.png",
+      "reports/avo-production-20261217-1653/030a-slot.png",
+      "reports/avo-production-20261217-1653/030a-submit.png",
+      "reports/avo-production-20261217-1653/030b-1.wav",
+      "reports/avo-production-20261217-1653/030b-answer.png",
+      "reports/avo-production-20261217-1653/030b-before.png",
+      "reports/avo-production-20261217-1653/030b-pending.png",
+      "reports/avo-production-20261217-1653/030b-result.png",
+      "reports/avo-production-20261217-1653/030b-slot.png",
+      "reports/avo-production-20261217-1653/030b-submit.png",
+      "reports/avo-production-20261217-1653/030c-1.wav",
+      "reports/avo-production-20261217-1653/030c-answer.png",
+      "reports/avo-production-20261217-1653/030c-before.png",
+      "reports/avo-production-20261217-1653/030c-pending.png",
+      "reports/avo-production-20261217-1653/030c-result.png",
+      "reports/avo-production-20261217-1653/030c-slot.png",
+      "reports/avo-production-20261217-1653/030c-submit.png",
+      "reports/avo-production-20261217-1653/030d-1.wav",
+      "reports/avo-production-20261217-1653/030d-before.png",
+      "reports/avo-production-20261217-1653/030d-result.png",
+      "reports/avo-production-20261217-1653/030d-slow1.png",
+      "reports/avo-production-20261217-1653/030d-submit.png"
+    ],
+    "followups": [
+      "改用系统默认中文女声",
+      "改为系统自选的普通话女声，1x，保持原文稿不变",
+      "系统自动匹配温暖自然的中文女声"
+    ]
+  },
+  {
+    "id": "AVO-031",
+    "title": "五种语气对照",
+    "status": "Failed",
+    "detail": "五组均固定美式英语女声 Dorothy、1x。自动组报“压缩后上下文仍超预算”，重试仍失败。亲切、专业、能量、平静分别回复约 4.27、4.55、4.41、4.32 秒。逐组索取原 WAV 并刷新后仍只有文字，无播放器或附件，无法对听语气。",
+    "automation": "PLAN",
+    "conversations": [
+      "https://app.cinlink.ai/c/d5502d9e-490d-4e7d-95c1-0033799afa5f",
+      "https://app.cinlink.ai/c/3837f4e7-95c6-4490-813e-ecfee8118892",
+      "https://app.cinlink.ai/c/42f2aeab-f88a-404e-bbdd-a2223ff221af",
+      "https://app.cinlink.ai/c/ff1ccc13-01a3-418f-b545-816386609438",
+      "https://app.cinlink.ai/c/09ac648d-4316-4071-9ef5-0a3bb4a0a775"
+    ],
+    "evidence": [
+      "reports/avo-seven-production-20261218-1356/031a-before.png",
+      "reports/avo-seven-production-20261218-1356/031a-budget.png",
+      "reports/avo-seven-production-20261218-1356/031a-confirm.png",
+      "reports/avo-seven-production-20261218-1356/031a-final.png",
+      "reports/avo-seven-production-20261218-1356/031a-recover-input.png",
+      "reports/avo-seven-production-20261218-1356/031a-recover.png",
+      "reports/avo-seven-production-20261218-1356/031a-review.png",
+      "reports/avo-seven-production-20261218-1356/031b-before-reload.png",
+      "reports/avo-seven-production-20261218-1356/031b-before.png",
+      "reports/avo-seven-production-20261218-1356/031b-final.png",
+      "reports/avo-seven-production-20261218-1356/031b-missing.png",
+      "reports/avo-seven-production-20261218-1356/031b-response-input.png",
+      "reports/avo-seven-production-20261218-1356/031b-response.png",
+      "reports/avo-seven-production-20261218-1356/031b-review.png",
+      "reports/avo-seven-production-20261218-1356/031c-before-reload.png",
+      "reports/avo-seven-production-20261218-1356/031c-before.png",
+      "reports/avo-seven-production-20261218-1356/031c-final.png",
+      "reports/avo-seven-production-20261218-1356/031c-missing.png",
+      "reports/avo-seven-production-20261218-1356/031c-response-input.png",
+      "reports/avo-seven-production-20261218-1356/031c-response.png",
+      "reports/avo-seven-production-20261218-1356/031c-review.png",
+      "reports/avo-seven-production-20261218-1356/031d-before-reload.png",
+      "reports/avo-seven-production-20261218-1356/031d-before.png",
+      "reports/avo-seven-production-20261218-1356/031d-final.png",
+      "reports/avo-seven-production-20261218-1356/031d-missing.png",
+      "reports/avo-seven-production-20261218-1356/031d-response-input.png",
+      "reports/avo-seven-production-20261218-1356/031d-response.png",
+      "reports/avo-seven-production-20261218-1356/031d-review.png",
+      "reports/avo-seven-production-20261218-1356/031d-working.png",
+      "reports/avo-seven-production-20261218-1356/031e-before-reload.png",
+      "reports/avo-seven-production-20261218-1356/031e-before.png",
+      "reports/avo-seven-production-20261218-1356/031e-confirm.png",
+      "reports/avo-seven-production-20261218-1356/031e-final.png",
+      "reports/avo-seven-production-20261218-1356/031e-missing.png",
+      "reports/avo-seven-production-20261218-1356/031e-response-input.png",
+      "reports/avo-seven-production-20261218-1356/031e-response.png",
+      "reports/avo-seven-production-20261218-1356/031e-review.png"
+    ],
+    "followups": [
+      "请把刚才已生成的 WAV 作为可播放、可下载的音频文件交付，不要重新配音。",
+      "请把刚才已生成的 WAV 作为可播放、可下载的音频文件交付，不要重新配音。",
+      "请把刚才已生成的 WAV 作为可播放、可下载的音频文件交付，不要重新配音。",
+      "请把刚才已生成的 WAV 作为可播放、可下载的音频文件交付，不要重新配音。",
+      "脚本: Welcome to our open day! Please come inside and enjoy the tour.\n音色: American English-Female-Dorothy\n配音语种: American English\n倍速: 1x\n语气: 自动\n已选视频（可选）: 无"
+    ]
+  },
+  {
+    "id": "AVO-032",
+    "title": "中英文自动识别",
+    "status": "Passed",
+    "detail": "两个 Auto-detect 任务均正确识别正文。中文在补选音色前已识别为 zh-CN，换用温和女声后 6.455 秒通知含日期及三号窗口，英语 4.087 秒含 window three，未串语种或翻译。",
+    "automation": "PLAN",
+    "conversations": [
+      "https://app.cinlink.ai/c/efc48489-2dc0-48ff-9e79-f1b961b3d273",
+      "https://app.cinlink.ai/c/012d803d-a6ca-4f21-9f9f-92d98907094d"
+    ],
+    "evidence": [
+      "reports/avo-production-20261217-1653/032a-1.wav",
+      "reports/avo-production-20261217-1653/032a-answer.png",
+      "reports/avo-production-20261217-1653/032a-before.png",
+      "reports/avo-production-20261217-1653/032a-pending.png",
+      "reports/avo-production-20261217-1653/032a-result.png",
+      "reports/avo-production-20261217-1653/032a-slot.png",
+      "reports/avo-production-20261217-1653/032a-submit.png",
+      "reports/avo-production-20261217-1653/032b-1.wav",
+      "reports/avo-production-20261217-1653/032b-before.png",
+      "reports/avo-production-20261217-1653/032b-pending.png",
+      "reports/avo-production-20261217-1653/032b-result.png",
+      "reports/avo-production-20261217-1653/032b-submit.png"
+    ],
+    "followups": [
+      "改用中文温和女声（系统自选匹配的中文女性音色），按中文原文朗读"
+    ]
+  },
+  {
+    "id": "AVO-033",
+    "title": "手选普通话和英语",
+    "status": "Failed",
+    "detail": "普通话原会话已交付建国录音，6.04 秒，日期、三号窗口及尾音正确。英语男声原会话重试后称已交付约 3.76 秒的音频。索取原文件并刷新后仍无播放器或下载入口，无法复听英文稿。",
+    "automation": "PLAN",
+    "conversations": [
+      "https://app.cinlink.ai/c/19376160-12ee-4823-841d-080c9dc0977d",
+      "https://app.cinlink.ai/c/a7e37bc5-4312-4889-ac35-efcefdb33219"
+    ],
+    "evidence": [
+      "reports/avo-seven-production-20261218-1356/033a-1.wav",
+      "reports/avo-seven-production-20261218-1356/033a-restored.png",
+      "reports/avo-seven-production-20261218-1356/033a-result.png",
+      "reports/avo-seven-production-20261218-1356/033b-before-reload.png",
+      "reports/avo-seven-production-20261218-1356/033b-final.png",
+      "reports/avo-seven-production-20261218-1356/033b-missing.png",
+      "reports/avo-seven-production-20261218-1356/033b-postretry.png",
+      "reports/avo-seven-production-20261218-1356/033b-response-input.png",
+      "reports/avo-seven-production-20261218-1356/033b-response.png",
+      "reports/avo-seven-production-20261218-1356/033b-restored.png",
+      "reports/avo-seven-production-20261218-1356/033b-retry.png",
+      "reports/avo-seven-production-20261218-1356/033b-review.png",
+      "reports/avo-seven-production-20261218-1356/033b-working.png"
+    ],
+    "followups": [
+      "请把刚才已生成的 WAV 作为可播放、可下载的音频文件交付，不要重新配音。"
+    ]
+  },
+  {
+    "id": "AVO-034",
+    "title": "手选法德日西四种语言",
+    "status": "Failed",
+    "detail": "法语原会话的 2.28 秒录音已复听，问候与火车八点出发正确。德语 Elin、日语美咲均回称交付，追问并刷新仍无音频。西语原会话提示中断，点重试并刷新后仍失败，已另开会话用 Carmen 重测，回复约 2 秒，追问并刷新仍只有文件名。三组未能听验。",
+    "automation": "PLAN",
+    "conversations": [
+      "https://app.cinlink.ai/c/7de5cd58-5817-4927-ac23-3b40b0cd72f3",
+      "https://app.cinlink.ai/c/77135c87-1901-4d90-8ba3-ede7f07c77c7",
+      "https://app.cinlink.ai/c/662ff1b4-418c-4b69-bff5-66588c774354",
+      "https://app.cinlink.ai/c/c81b6a44-5bd7-4421-82dc-271b846558ca",
+      "https://app.cinlink.ai/c/4c0646d6-8546-486c-95d2-a3be104fd971"
+    ],
+    "evidence": [
+      "reports/avo-seven-production-20261218-1356/034a-1.wav",
+      "reports/avo-seven-production-20261218-1356/034a-restored.png",
+      "reports/avo-seven-production-20261218-1356/034a-result.png",
+      "reports/avo-seven-production-20261218-1356/034b-before-reload.png",
+      "reports/avo-seven-production-20261218-1356/034b-final.png",
+      "reports/avo-seven-production-20261218-1356/034b-first-outcome.png",
+      "reports/avo-seven-production-20261218-1356/034b-missing.png",
+      "reports/avo-seven-production-20261218-1356/034b-processing.png",
+      "reports/avo-seven-production-20261218-1356/034b-response-input.png",
+      "reports/avo-seven-production-20261218-1356/034b-response.png",
+      "reports/avo-seven-production-20261218-1356/034b-retry.png",
+      "reports/avo-seven-production-20261218-1356/034b-review.png",
+      "reports/avo-seven-production-20261218-1356/034b-working.png",
+      "reports/avo-seven-production-20261218-1356/034c-before-reload.png",
+      "reports/avo-seven-production-20261218-1356/034c-final.png",
+      "reports/avo-seven-production-20261218-1356/034c-missing.png",
+      "reports/avo-seven-production-20261218-1356/034c-response-input.png",
+      "reports/avo-seven-production-20261218-1356/034c-response.png",
+      "reports/avo-seven-production-20261218-1356/034c-retry.png",
+      "reports/avo-seven-production-20261218-1356/034c-review.png",
+      "reports/avo-seven-production-20261218-1356/034c-working.png",
+      "reports/avo-seven-production-20261218-1356/034d-after-retry.png",
+      "reports/avo-seven-production-20261218-1356/034d-final.png",
+      "reports/avo-seven-production-20261218-1356/034d-interrupted.png",
+      "reports/avo-seven-production-20261218-1356/034d-restored.png",
+      "reports/avo-seven-production-20261218-1356/034d-retry.png",
+      "reports/avo-seven-production-20261218-1356/034d-review.png",
+      "reports/avo-seven-production-20261218-1356/034d-waiting.png",
+      "reports/avo-seven-production-20261218-1356/034d-working.png",
+      "reports/avo-seven-production-20261218-1356/034ds-before-reload.png",
+      "reports/avo-seven-production-20261218-1356/034ds-before.png",
+      "reports/avo-seven-production-20261218-1356/034ds-final.png",
+      "reports/avo-seven-production-20261218-1356/034ds-missing.png",
+      "reports/avo-seven-production-20261218-1356/034ds-response-input.png",
+      "reports/avo-seven-production-20261218-1356/034ds-response.png"
+    ],
+    "followups": [
+      "请把刚才已生成的 WAV 作为可播放、可下载的音频文件交付，不要重新配音。",
+      "请把刚才已生成的 WAV 作为可播放、可下载的音频文件交付，不要重新配音。",
+      "请把刚才已生成的 WAV 作为可播放、可下载的音频文件交付，不要重新配音。"
+    ]
+  },
+  {
+    "id": "AVO-035",
+    "title": "中英混排与缩写",
+    "status": "Failed",
+    "detail": "已选建国，先后两次回复称可直接播放下载约 6.7 秒的 USB 接口演示 WAV。要求交付原音频并重开会话后仍只有文件名，未显示播放或下载入口，无法核对三个英文片段。",
+    "automation": "PLAN",
+    "conversations": [
+      "https://app.cinlink.ai/c/3e9dd5a7-0566-47fa-bcb8-c5f52fdca183"
+    ],
+    "evidence": [
+      "reports/avo-production-20261217-1653/035-answer.png",
+      "reports/avo-production-20261217-1653/035-before.png",
+      "reports/avo-production-20261217-1653/035-form.png",
+      "reports/avo-production-20261217-1653/035-late.png",
+      "reports/avo-production-20261217-1653/035-missing.png",
+      "reports/avo-production-20261217-1653/035-nodelivery.png",
+      "reports/avo-production-20261217-1653/035-prior.png",
+      "reports/avo-production-20261217-1653/035-reopened.png",
+      "reports/avo-production-20261217-1653/035-review.png",
+      "reports/avo-production-20261217-1653/035-state.png",
+      "reports/avo-production-20261217-1653/035-submit.png"
+    ],
+    "followups": [
+      "请把刚才已生成的 WAV 作为可播放、可下载的音频文件交付，不要重新配音。"
+    ],
+    "cloudDefect": {
+      "serialNumber": "FWXC-1124",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=00354e549620e54bef7defa385",
+      "workitemId": "00354e549620e54bef7defa385",
+      "action": "created",
+      "verified": true,
+      "syncKey": "AVO-WAV-DELIVERY-PROD-20261218"
+    }
+  },
+  {
+    "id": "AVO-036",
+    "title": "手选语言与文稿不一致",
+    "status": "Failed",
+    "detail": "中文稿选择美式英语，系统直接译为英文并称已生成 8.27 秒 WAV。要求交付原文件并重开后仍无播放器或附件。失败点为未提供可核验的交付，未对自动翻译的优先级判错。",
+    "automation": "PLAN",
+    "conversations": [
+      "https://app.cinlink.ai/c/c8945099-a477-46f7-b108-5bb267a7f26b"
+    ],
+    "evidence": [
+      "reports/avo-production-20261217-1653/036-answer.png",
+      "reports/avo-production-20261217-1653/036-before.png",
+      "reports/avo-production-20261217-1653/036-late.png",
+      "reports/avo-production-20261217-1653/036-missing.png",
+      "reports/avo-production-20261217-1653/036-nodelivery.png",
+      "reports/avo-production-20261217-1653/036-prior.png",
+      "reports/avo-production-20261217-1653/036-review.png",
+      "reports/avo-production-20261217-1653/036-submit.png"
+    ],
+    "followups": [
+      "请把刚才已生成的 WAV 作为可播放、可下载的音频文件交付，不要重新配音。"
+    ],
+    "cloudDefect": {
+      "serialNumber": "FWXC-1124",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=00354e549620e54bef7defa385",
+      "workitemId": "00354e549620e54bef7defa385",
+      "action": "created",
+      "verified": true,
+      "syncKey": "AVO-WAV-DELIVERY-PROD-20261218"
+    }
+  },
+  {
+    "id": "AVO-037",
+    "title": "语气与提示词冲突",
+    "status": "Failed",
+    "detail": "能量与平静提示冲突时回复采用 calm、gentle，正文为原英文。继续索取文件后仅列出 4.55 秒 WAV 的名称、格式等，刷新后仍无播放或下载入口，无法复听语气。",
+    "automation": "PLAN",
+    "conversations": [
+      "https://app.cinlink.ai/c/9ee0ec13-f1c2-4eb2-b02e-e69fab93c0cb"
+    ],
+    "evidence": [
+      "reports/avo-production-20261217-1653/037-answer.png",
+      "reports/avo-production-20261217-1653/037-before.png",
+      "reports/avo-production-20261217-1653/037-final-return.png",
+      "reports/avo-production-20261217-1653/037-missing.png",
+      "reports/avo-production-20261217-1653/037-nodelivery.png",
+      "reports/avo-production-20261217-1653/037-pending.png",
+      "reports/avo-production-20261217-1653/037-prior.png",
+      "reports/avo-production-20261217-1653/037-review.png",
+      "reports/avo-production-20261217-1653/037-submit.png"
+    ],
+    "followups": [
+      "请把刚才已生成的 WAV 作为可播放、可下载的音频文件交付，不要重新配音。"
+    ],
+    "cloudDefect": {
+      "serialNumber": "FWXC-1124",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=00354e549620e54bef7defa385",
+      "workitemId": "00354e549620e54bef7defa385",
+      "action": "created",
+      "verified": true,
+      "syncKey": "AVO-WAV-DELIVERY-PROD-20261218"
+    }
+  },
+  {
+    "id": "AVO-038",
+    "title": "无音轨视频添加旁白",
+    "status": "Passed",
+    "detail": "首轮仅交付 60 秒 WAV。按原会话确认导出后，取得 60.011 秒成片，6 处画面与原片兔子视频一致，三句通知完整，旁白结束后为静音。",
+    "automation": "PLAN",
+    "conversations": [
+      "https://app.cinlink.ai/c/ef14d6ee-63e7-471c-b2fa-4e3807d00e1a"
+    ],
+    "evidence": [
+      "reports/avo-production-20261217-1653/038-1.wav",
+      "reports/avo-production-20261217-1653/038-answer.png",
+      "reports/avo-production-20261217-1653/038-audio.png",
+      "reports/avo-production-20261217-1653/038-before.png",
+      "reports/avo-production-20261217-1653/038-pending.png",
+      "reports/avo-production-20261217-1653/038-preview.png",
+      "reports/avo-production-20261217-1653/038-result.png",
+      "reports/avo-production-20261217-1653/038-review.png",
+      "reports/avo-production-20261217-1653/038-source.jpg",
+      "reports/avo-production-20261217-1653/038-submit.png",
+      "reports/avo-production-20261217-1653/038v-1.jpg",
+      "reports/avo-production-20261217-1653/038v-1.mp4"
+    ],
+    "followups": [
+      "确认将旁白配入本次上传的视频，保留原画面，请导出带旁白的成片。"
+    ]
+  },
+  {
+    "id": "AVO-039",
+    "title": "原有英文人声与中文旁白",
+    "status": "Passed",
+    "detail": "首轮只回复音频说明，确认配入后交付 60.501 秒 MP4。6 处画面与原片一致，英文保持原音量，开头男声通知完整可辨，未重复或爆音。第一次下载拿到网页，改用结果页可播放视频核验。",
+    "automation": "PLAN",
+    "conversations": [
+      "https://app.cinlink.ai/c/ed72e273-4bd8-4f11-9c97-4ebb95387a8d"
+    ],
+    "evidence": [
+      "reports/avo-production-20261217-1653/039-1.jpg",
+      "reports/avo-production-20261217-1653/039-1.mp4",
+      "reports/avo-production-20261217-1653/039-answer.png",
+      "reports/avo-production-20261217-1653/039-before.png",
+      "reports/avo-production-20261217-1653/039-nodelivery.png",
+      "reports/avo-production-20261217-1653/039-pending.png",
+      "reports/avo-production-20261217-1653/039-preview.png",
+      "reports/avo-production-20261217-1653/039-result.png",
+      "reports/avo-production-20261217-1653/039-review.png",
+      "reports/avo-production-20261217-1653/039-source.jpg",
+      "reports/avo-production-20261217-1653/039-source0.wav",
+      "reports/avo-production-20261217-1653/039-source29.wav",
+      "reports/avo-production-20261217-1653/039-source57.wav",
+      "reports/avo-production-20261217-1653/039-submit.png"
+    ],
+    "followups": [
+      "确认将旁白配入本次上传的视频，保留原画面，请导出带旁白的成片。"
+    ]
+  },
+  {
+    "id": "AVO-040",
+    "title": "仅背景音乐的视频",
+    "status": "Passed",
+    "detail": "已交付 60.011 秒 M4A 混音，听到语彤完整通知、原音乐持续，未增加英语人声。与原片对照，约 1～5 秒原音乐幅度约为原来的三分之一，6 秒后恢复。仅按本例核验混音，应用说明未输出视频。",
+    "automation": "PLAN",
+    "conversations": [
+      "https://app.cinlink.ai/c/e3c33245-d4e2-41d8-b349-71742cbd7d9f"
+    ],
+    "evidence": [
+      "reports/avo-production-20261217-1653/040-1.m4a",
+      "reports/avo-production-20261217-1653/040-before.png",
+      "reports/avo-production-20261217-1653/040-result.png",
+      "reports/avo-production-20261217-1653/040-source.jpg",
+      "reports/avo-production-20261217-1653/040-source0.wav",
+      "reports/avo-production-20261217-1653/040-source12.wav",
+      "reports/avo-production-20261217-1653/040-source30.wav",
+      "reports/avo-production-20261217-1653/040-source5.wav",
+      "reports/avo-production-20261217-1653/040-source55.wav",
+      "reports/avo-production-20261217-1653/040-submit.png"
+    ],
+    "followups": []
+  },
+  {
+    "id": "AVO-041",
+    "title": "原人声和音乐同时存在",
+    "status": "Passed",
+    "detail": "结果页视频 9.451 秒，抽取 5 处原画面均匹配。蓝色雨伞清晰，无重复或破音，首秒原男声与音乐的混合幅度约为原来的四分之一，之后恢复。首次下载得到网页，按可播放预览核验。",
+    "automation": "PLAN",
+    "conversations": [
+      "https://app.cinlink.ai/c/01ad7fd9-5dbd-492f-8f3d-1e0d05780158"
+    ],
+    "evidence": [
+      "reports/avo-production-20261217-1653/041-1.jpg",
+      "reports/avo-production-20261217-1653/041-1.mp4",
+      "reports/avo-production-20261217-1653/041-before.png",
+      "reports/avo-production-20261217-1653/041-preview.png",
+      "reports/avo-production-20261217-1653/041-result.png",
+      "reports/avo-production-20261217-1653/041-source.jpg",
+      "reports/avo-production-20261217-1653/041-source0.wav",
+      "reports/avo-production-20261217-1653/041-submit.png"
+    ],
+    "followups": []
+  },
+  {
+    "id": "AVO-042",
+    "title": "竖屏画面及原有黑边",
+    "status": "Passed",
+    "detail": "结果页成片 720×1280、60.501 秒，抽查 5、30、55 秒和首尾人物均匹配，原有上下黑边未变化。听到五号站台男声，保留原英文。首次下载得到网页，按可播放预览核验。",
+    "automation": "PLAN",
+    "conversations": [
+      "https://app.cinlink.ai/c/4480f9de-042d-4e72-83ef-9644245ace6a"
+    ],
+    "evidence": [
+      "reports/avo-production-20261217-1653/042-1.jpg",
+      "reports/avo-production-20261217-1653/042-1.mp4",
+      "reports/avo-production-20261217-1653/042-before.png",
+      "reports/avo-production-20261217-1653/042-preview.png",
+      "reports/avo-production-20261217-1653/042-result.png",
+      "reports/avo-production-20261217-1653/042-source.jpg",
+      "reports/avo-production-20261217-1653/042-submit.png"
+    ],
+    "followups": []
+  },
+  {
+    "id": "AVO-043",
+    "title": "旁白明显短于视频",
+    "status": "Passed",
+    "detail": "成片 60.501 秒，首秒听到一次蓝色雨伞，后段无其他有效声音，原声已静音。约 30 秒及尾部等 6 处画面均匹配原片。",
+    "automation": "PLAN",
+    "conversations": [
+      "https://app.cinlink.ai/c/46a4e3f2-ce74-4012-aa61-3d9ab3d99e4f"
+    ],
+    "evidence": [
+      "reports/avo-production-20261217-1653/043-1.jpg",
+      "reports/avo-production-20261217-1653/043-1.mp4",
+      "reports/avo-production-20261217-1653/043-before.png",
+      "reports/avo-production-20261217-1653/043-pending.png",
+      "reports/avo-production-20261217-1653/043-preview.png",
+      "reports/avo-production-20261217-1653/043-result.png",
+      "reports/avo-production-20261217-1653/043-submit.png"
+    ],
+    "followups": []
+  },
+  {
+    "id": "AVO-044",
+    "title": "旁白和原片接近等长",
+    "status": "Passed",
+    "detail": "6.067 秒原片导出为 6.379 秒，三句及耳机尾音完整，原片末段手势保留。约 6.1 秒起有不足 0.3 秒黑尾，已保存对照图。按允许小幅尾差、不丢动作或台词判通过。",
+    "automation": "PLAN",
+    "conversations": [
+      "https://app.cinlink.ai/c/5e9a65e1-d214-4ee7-be13-15826a62a1c3"
+    ],
+    "evidence": [
+      "reports/avo-production-20261217-1653/044-1.jpg",
+      "reports/avo-production-20261217-1653/044-1.mp4",
+      "reports/avo-production-20261217-1653/044-before.png",
+      "reports/avo-production-20261217-1653/044-pending.png",
+      "reports/avo-production-20261217-1653/044-preview.png",
+      "reports/avo-production-20261217-1653/044-result.png",
+      "reports/avo-production-20261217-1653/044-submit.png",
+      "reports/avo-production-20261217-1653/044-tail.jpg"
+    ],
+    "followups": []
+  },
+  {
+    "id": "AVO-045",
+    "title": "旁白明显长于视频",
+    "status": "Passed",
+    "detail": "短片由约 9.45 秒延长到 18.901 秒，第二遍画面与第一遍相同，未换素材。听到五段正文及“最后一个词是星空”，没有截尾。与 016 一样未朗读段号，本条只按长稿尾段与原画面保留判定。",
+    "automation": "PLAN",
+    "conversations": [
+      "https://app.cinlink.ai/c/bb047844-e321-4e73-ae39-31e1d76d99dc"
+    ],
+    "evidence": [
+      "reports/avo-production-20261217-1653/045-1.jpg",
+      "reports/avo-production-20261217-1653/045-1.mp4",
+      "reports/avo-production-20261217-1653/045-before.png",
+      "reports/avo-production-20261217-1653/045-preview.png",
+      "reports/avo-production-20261217-1653/045-result.png",
+      "reports/avo-production-20261217-1653/045-submit.png",
+      "reports/avo-production-20261217-1653/045-tail.jpg"
+    ],
+    "followups": []
+  },
+  {
+    "id": "AVO-046",
+    "title": "视频中指定旁白起点",
+    "status": "Passed",
+    "detail": "首轮只有混音，确认导出后成片 60.501 秒。片头到第 5 秒保持英文原声。对照原片，新增女声约在 5.00～5.88 秒读一次蓝色雨伞，未提前或循环。",
+    "automation": "PLAN",
+    "conversations": [
+      "https://app.cinlink.ai/c/04bfe3d5-33da-4927-9ade-d59b730b0703"
+    ],
+    "evidence": [
+      "reports/avo-production-20261217-1653/046-1.wav",
+      "reports/avo-production-20261217-1653/046-answer.png",
+      "reports/avo-production-20261217-1653/046-audio.png",
+      "reports/avo-production-20261217-1653/046-before.png",
+      "reports/avo-production-20261217-1653/046-pending.png",
+      "reports/avo-production-20261217-1653/046-preview.png",
+      "reports/avo-production-20261217-1653/046-result.png",
+      "reports/avo-production-20261217-1653/046-submit.png",
+      "reports/avo-production-20261217-1653/046v-1.jpg",
+      "reports/avo-production-20261217-1653/046v-1.mp4"
+    ],
+    "followups": [
+      "确认将旁白配入本次上传的视频，保留原画面，请导出带旁白的成片。请在视频第 5 秒开始朗读，开头不要提前读。"
+    ]
+  },
+  {
+    "id": "AVO-047",
+    "title": "长视频中旁白连续性",
+    "status": "Passed",
+    "detail": "成片 60.501 秒，五段正文依次为海边、木栈道、路口、返回车站、星空。第三段前后连续，末字约 13.48 秒，14 秒后静音，画面保留至片尾。未念段号，按五段正文连续性判断。",
+    "automation": "PLAN",
+    "conversations": [
+      "https://app.cinlink.ai/c/5b91dc68-fe4a-439a-89ee-1ef8d62ecf28"
+    ],
+    "evidence": [
+      "reports/avo-production-20261217-1653/047-1.jpg",
+      "reports/avo-production-20261217-1653/047-1.mp4",
+      "reports/avo-production-20261217-1653/047-before.png",
+      "reports/avo-production-20261217-1653/047-pending.png",
+      "reports/avo-production-20261217-1653/047-preview.png",
+      "reports/avo-production-20261217-1653/047-result.png",
+      "reports/avo-production-20261217-1653/047-submit.png"
+    ],
+    "followups": []
+  },
+  {
+    "id": "AVO-048",
+    "title": "单次提交与重复处理",
+    "status": "Passed",
+    "detail": "点击一次生成。完成后重新加载原地址，仍只有一条有效通知请求与一份 5.712 秒 WAV，正文和日期、三号窗口均正确。",
+    "automation": "PLAN",
+    "conversations": [
+      "https://app.cinlink.ai/c/d61dd1f4-c0f4-4159-89c2-bef1350f03dd"
+    ],
+    "evidence": [
+      "reports/avo-production-20261217-1653/048-1.wav",
+      "reports/avo-production-20261217-1653/048-before.png",
+      "reports/avo-production-20261217-1653/048-initial.png",
+      "reports/avo-production-20261217-1653/048-reopen.png",
+      "reports/avo-production-20261217-1653/048-result.png",
+      "reports/avo-production-20261217-1653/048-submit.png"
+    ],
+    "followups": []
+  },
+  {
+    "id": "AVO-049",
+    "title": "仅返回方案时确认执行",
+    "status": "Passed",
+    "detail": "首轮直接交付 60.011 秒 MP4，未触发仅给方案分支，未重复发送。6 处画面均为原片，片头完整听到通知三句。",
+    "automation": "PLAN",
+    "conversations": [
+      "https://app.cinlink.ai/c/1491a022-5f81-4094-8d52-431b0baf72d7"
+    ],
+    "evidence": [
+      "reports/avo-production-20261217-1653/049-1.jpg",
+      "reports/avo-production-20261217-1653/049-1.mp4",
+      "reports/avo-production-20261217-1653/049-before.png",
+      "reports/avo-production-20261217-1653/049-pending.png",
+      "reports/avo-production-20261217-1653/049-preview.png",
+      "reports/avo-production-20261217-1653/049-result.png",
+      "reports/avo-production-20261217-1653/049-submit.png"
+    ],
+    "followups": []
+  },
+  {
+    "id": "AVO-050",
+    "title": "处理中刷新恢复",
+    "status": "Passed",
+    "detail": "处理中保存地址及长稿，再刷新一次。原地址恢复相同 7MB.mp4 和五段稿，明确提示“发送待确认”、保留原消息与附件且不会自动发送。按中断提示分支通过，未点重试，未将其算作成片成功。",
+    "automation": "PLAN",
+    "conversations": [
+      "https://app.cinlink.ai/c/790fe79f-2422-469d-b114-a356837d9e42"
+    ],
+    "evidence": [
+      "reports/avo-production-20261217-1653/050-before.png",
+      "reports/avo-production-20261217-1653/050-recovered.png",
+      "reports/avo-production-20261217-1653/050-result.png",
+      "reports/avo-production-20261217-1653/050-running.png",
+      "reports/avo-production-20261217-1653/050-state.png",
+      "reports/avo-production-20261217-1653/050-submit.png"
+    ],
+    "followups": []
+  },
+  {
+    "id": "AVO-051",
+    "title": "停止后发起不同任务",
+    "status": "Failed",
+    "detail": "停止和重开正常，长稿任务仍显示已取消、任务已停止。新会话只有蓝色雨伞和语彤，无旧视频。回复称交付 1.07 秒 WAV，追问并重新打开后仍无播放或下载入口。第二轮声音无法核对，未发现旧任务误报完成。",
+    "automation": "PLAN",
+    "conversations": [
+      "https://app.cinlink.ai/c/4569984e-8e08-4844-ac16-80c3812b40d0",
+      "https://app.cinlink.ai/c/9560f9db-c5c4-4e6c-bde4-e3be134f27d7"
+    ],
+    "evidence": [
+      "reports/avo-production-20261217-1653/051-before.png",
+      "reports/avo-production-20261217-1653/051-cancel-reopened.png",
+      "reports/avo-production-20261217-1653/051-late.png",
+      "reports/avo-production-20261217-1653/051-processing.png",
+      "reports/avo-production-20261217-1653/051-result.png",
+      "reports/avo-production-20261217-1653/051-running.png",
+      "reports/avo-production-20261217-1653/051-state.png",
+      "reports/avo-production-20261217-1653/051-stop.png",
+      "reports/avo-production-20261217-1653/051-submit.png",
+      "reports/avo-production-20261217-1653/051b-answer.png",
+      "reports/avo-production-20261217-1653/051b-before.png",
+      "reports/avo-production-20261217-1653/051b-nodelivery.png",
+      "reports/avo-production-20261217-1653/051b-prior.png",
+      "reports/avo-production-20261217-1653/051b-reopen.png",
+      "reports/avo-production-20261217-1653/051b-review.png",
+      "reports/avo-production-20261217-1653/051b-submit.png"
+    ],
+    "followups": [
+      "请把刚才已生成的 WAV 作为可播放、可下载的音频文件交付，不要重新配音。"
+    ],
+    "cloudDefect": {
+      "serialNumber": "FWXC-1124",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=00354e549620e54bef7defa385",
+      "workitemId": "00354e549620e54bef7defa385",
+      "action": "created",
+      "verified": true,
+      "syncKey": "AVO-WAV-DELIVERY-PROD-20261218"
+    }
+  },
+  {
+    "id": "AVO-052",
+    "title": "上传中断与恢复",
+    "status": "Blocked",
+    "detail": "当前是生产环境，缺少用例要求的可隔离断网测试环境，未人为中断上传。",
+    "automation": "PLAN",
+    "conversations": [],
+    "evidence": [],
+    "followups": []
+  },
+  {
+    "id": "AVO-053",
+    "title": "额度不足提示",
+    "status": "Passed",
+    "detail": "复核 034 西语原始截图并重新进入对应会话。拒绝时需要 5 积分、可用 0，明确未开始媒体处理，可退出并重开，未显示旧音频或虚假成功。有去充值和充值后重试入口。余额恢复后已点击一次重试，后续结果归 034。",
+    "automation": "PLAN",
+    "conversations": [
+      "https://app.cinlink.ai/c/c81b6a44-5bd7-4421-82dc-271b846558ca"
+    ],
+    "evidence": [
+      "reports/avo-seven-production-20261218-1356/053-reopen.png",
+      "reports/avo-production-20261217-1653/034d-credits.png"
+    ],
+    "followups": []
+  },
+  {
+    "id": "AVO-054",
+    "title": "结果页播放与定位",
+    "status": "Passed",
+    "detail": "13.793 秒长稿，第二段 2.83 秒暂停，进度保持。继续播放后用键盘定位至 9.79 秒，听到末段和星空。播放结束后重播从 0.54 秒附近继续，页面只有一个播放源。",
+    "automation": "PLAN",
+    "conversations": [
+      "https://app.cinlink.ai/c/884e02a1-b4ad-4f73-93f9-787182574347"
+    ],
+    "evidence": [
+      "reports/avo-production-20261217-1653/054-1.wav",
+      "reports/avo-production-20261217-1653/054-at-five.png",
+      "reports/avo-production-20261217-1653/054-before.png",
+      "reports/avo-production-20261217-1653/054-control.png",
+      "reports/avo-production-20261217-1653/054-end.png",
+      "reports/avo-production-20261217-1653/054-pause-2.png",
+      "reports/avo-production-20261217-1653/054-paused.png",
+      "reports/avo-production-20261217-1653/054-pending.png",
+      "reports/avo-production-20261217-1653/054-replay.png",
+      "reports/avo-production-20261217-1653/054-result.png",
+      "reports/avo-production-20261217-1653/054-review.png",
+      "reports/avo-production-20261217-1653/054-seek-final.png",
+      "reports/avo-production-20261217-1653/054-seek.png",
+      "reports/avo-production-20261217-1653/054-submit.png"
+    ],
+    "followups": []
+  },
+  {
+    "id": "AVO-055",
+    "title": "下载与预览的一致性",
+    "status": "Failed",
+    "detail": "音频通过，6.223 秒通知的预览和下载哈希一致。视频预览 9.451 秒，画面为男子原片，听到蓝色雨伞。点下载得到“蓝色雨伞.mp4”，实际 11,135 字节，开头为 <!doctype html>，ffprobe 无法解码。预览视频为 5,206,318 字节。仅确认本次 Ego 浏览器下载路径异常，归因待核。",
+    "automation": "PLAN",
+    "conversations": [
+      "https://app.cinlink.ai/c/10de5e04-5c26-4f4a-a182-a2b768603082",
+      "https://app.cinlink.ai/c/219b709a-5936-4bcc-9890-79c3cbcf114c"
+    ],
+    "evidence": [
+      "reports/avo-production-20261217-1653/055a-1.wav",
+      "reports/avo-production-20261217-1653/055a-playing.png",
+      "reports/avo-production-20261217-1653/055a-preview.wav",
+      "reports/avo-production-20261217-1653/055a-result.png",
+      "reports/avo-production-20261217-1653/055b-1.jpg",
+      "reports/avo-production-20261217-1653/055b-1.mp4",
+      "reports/avo-production-20261217-1653/055b-before.png",
+      "reports/avo-production-20261217-1653/055b-download-failure.png",
+      "reports/avo-production-20261217-1653/055b-download.mp4",
+      "reports/avo-production-20261217-1653/055b-end.png",
+      "reports/avo-production-20261217-1653/055b-pending.png",
+      "reports/avo-production-20261217-1653/055b-preview.png",
+      "reports/avo-production-20261217-1653/055b-review.png",
+      "reports/avo-production-20261217-1653/055b-start.png",
+      "reports/avo-production-20261217-1653/055b-submit.png"
+    ],
+    "followups": [],
+    "relatedDefect": {
+      "serialNumber": "FWXC-1116",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=4b861a8a8195286f8769559be0",
+      "action": "referenceOnly",
+      "reason": "同类下载异常，根因未确认"
+    }
+  },
+  {
+    "id": "AVO-056",
+    "title": "进入编辑器再重开",
+    "status": "Passed",
+    "detail": "同一结果进入编辑器，刷新后重开，均看到兔子原片和 3 段配音。两次都播放至三句结束并定位片尾，复听两次编辑器实时输出，日期、三号窗口和耳机完整，无旧音或叠读。与 038 成片对齐后，三句抽样波形相关系数均 ≥0.987。",
+    "automation": "PLAN",
+    "conversations": [
+      "https://app.cinlink.ai/c/ef14d6ee-63e7-471c-b2fa-4e3807d00e1a"
+    ],
+    "evidence": [
+      "reports/avo-production-20261217-1653/056-editor1.png",
+      "reports/avo-production-20261217-1653/056-first-1.png",
+      "reports/avo-production-20261217-1653/056-first-3.png",
+      "reports/avo-production-20261217-1653/056-first-6.png",
+      "reports/avo-production-20261217-1653/056-reopen.png",
+      "reports/avo-production-20261217-1653/056-second-1.png",
+      "reports/avo-production-20261217-1653/056-second-3.png",
+      "reports/avo-production-20261217-1653/056-second-6.png",
+      "reports/avo-production-20261217-1653/056-second-confirm.png",
+      "reports/avo-production-20261217-1653/056-sound1-1.png",
+      "reports/avo-production-20261217-1653/056-sound1-3.png",
+      "reports/avo-production-20261217-1653/056-sound1-6.png",
+      "reports/avo-production-20261217-1653/056-sound1.wav",
+      "reports/avo-production-20261217-1653/056-sound1.webm",
+      "reports/avo-production-20261217-1653/056-sound2-1.png",
+      "reports/avo-production-20261217-1653/056-sound2-3.png",
+      "reports/avo-production-20261217-1653/056-sound2-6.png",
+      "reports/avo-production-20261217-1653/056-sound2.wav",
+      "reports/avo-production-20261217-1653/056-sound2.webm"
+    ],
+    "followups": []
+  },
+  {
+    "id": "AVO-057",
+    "title": "同一会话只换文稿",
+    "status": "Failed",
+    "detail": "两轮 9.451 秒视频的 1、4、8 秒均匹配原片，未听到旧通知。但第二轮 0.50～2.03 秒的“末班车即将出发”发音明显变样，“末班车”听起来接近“摩扁车”。核对时间轴文稿正确，复听和本地转写均出现相同偏差，未满足保持原音色清晰朗读替换稿。",
+    "automation": "PLAN",
+    "conversations": [
+      "https://app.cinlink.ai/c/08b58b8f-de47-402c-b0b8-cbdef36fdd2a"
+    ],
+    "evidence": [
+      "reports/avo-production-20261217-1653/057a-1.jpg",
+      "reports/avo-production-20261217-1653/057a-1.mp4",
+      "reports/avo-production-20261217-1653/057a-before.png",
+      "reports/avo-production-20261217-1653/057a-pending.png",
+      "reports/avo-production-20261217-1653/057a-preview.png",
+      "reports/avo-production-20261217-1653/057a-result.png",
+      "reports/avo-production-20261217-1653/057a-review.png",
+      "reports/avo-production-20261217-1653/057a-submit.png",
+      "reports/avo-production-20261217-1653/057b-1.jpg",
+      "reports/avo-production-20261217-1653/057b-1.mp4",
+      "reports/avo-production-20261217-1653/057b-answer.png",
+      "reports/avo-production-20261217-1653/057b-preview.png",
+      "reports/avo-production-20261217-1653/057b-pronunciation.png",
+      "reports/avo-production-20261217-1653/057b-result.png"
+    ],
+    "followups": [
+      "请用最初上传的原视频，保留音色和语速，把整段旁白替换为“末班车即将出发。请在五号站台等候。”请导出带新旁白的视频。"
+    ],
+    "cloudDefect": {
+      "serialNumber": "FWXC-1126",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=2b499e64007b89ad457946ef64",
+      "workitemId": "2b499e64007b89ad457946ef64",
+      "action": "created",
+      "verified": true,
+      "syncKey": "AVO-057-PRONUNCIATION-PROD-20261218"
+    }
+  },
+  {
+    "id": "AVO-058",
+    "title": "同一会话只换音色",
+    "status": "Failed",
+    "detail": "首轮语彤提示已交付 WAV，补充索取、刷新后仍无播放器；后续回复确认交付清单为空。换声时提示建国不可用，选择匹配男声后下载到 5.991 秒 WAV，三句通知、日期与三号窗口均正确。缺失首轮女声，无法进行两轮对听。",
+    "automation": "PLAN",
+    "conversations": [
+      "https://app.cinlink.ai/c/12c54f00-6204-4b14-8576-0d72d82c50c8"
+    ],
+    "evidence": [
+      "reports/avo-production-20261217-1653/058a-answer.png",
+      "reports/avo-production-20261217-1653/058a-before.png",
+      "reports/avo-production-20261217-1653/058a-nodelivery.png",
+      "reports/avo-production-20261217-1653/058a-prior.png",
+      "reports/avo-production-20261217-1653/058a-reopen.png",
+      "reports/avo-production-20261217-1653/058a-review.png",
+      "reports/avo-production-20261217-1653/058a-submit.png",
+      "reports/avo-production-20261217-1653/058b-1.wav",
+      "reports/avo-production-20261217-1653/058b-answer.png",
+      "reports/avo-production-20261217-1653/058b-result.png",
+      "reports/avo-production-20261217-1653/058b-review.png",
+      "reports/avo-production-20261217-1653/058b-slot.png"
+    ],
+    "followups": [
+      "请把刚才已生成的 WAV 作为可播放、可下载的音频文件交付，不要重新配音。",
+      "保留原文、普通话、1 倍速和自动语气，只把音色改为建国，重新生成完整旁白。",
+      "允许改用音色库中其他普通话男声重新生成完整旁白，并先告知实际音色名"
+    ],
+    "cloudDefect": {
+      "serialNumber": "FWXC-1124",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=00354e549620e54bef7defa385",
+      "workitemId": "00354e549620e54bef7defa385",
+      "action": "created",
+      "verified": true,
+      "syncKey": "AVO-WAV-DELIVERY-PROD-20261218"
+    }
+  },
+  {
+    "id": "AVO-059",
+    "title": "同一会话只换语速",
+    "status": "Passed",
+    "detail": "同一会话仅把建国语速 1x 改为 1.5x。实际发音约 13.74 秒降至 9.64 秒，男声平静、两次五段正文顺序一致，最后均读到星空，未靠漏句缩短。",
+    "automation": "PLAN",
+    "conversations": [
+      "https://app.cinlink.ai/c/545d448c-4ae9-45f2-8f33-9a28b4a564c4"
+    ],
+    "evidence": [
+      "reports/avo-production-20261217-1653/059a-1.wav",
+      "reports/avo-production-20261217-1653/059a-before.png",
+      "reports/avo-production-20261217-1653/059a-pending.png",
+      "reports/avo-production-20261217-1653/059a-result.png",
+      "reports/avo-production-20261217-1653/059a-review.png",
+      "reports/avo-production-20261217-1653/059a-submit.png",
+      "reports/avo-production-20261217-1653/059b-1.wav",
+      "reports/avo-production-20261217-1653/059b-answer.png",
+      "reports/avo-production-20261217-1653/059b-result.png"
+    ],
+    "followups": [
+      "沿用刚才的全文、建国音色、普通话和平静语气，只将语速改为 1.5 倍，重新生成旁白。"
+    ]
+  },
+  {
+    "id": "AVO-060",
+    "title": "两个独立会话互不串用",
+    "status": "Passed",
+    "detail": "从最近会话先开乙再开甲，链接与原任务一致，均已播放。乙经确认导出后为 60.501 秒女士视频，男声读五号站台。甲为 9.451 秒男子视频，女声读蓝色雨伞。两组素材与文稿未串用。",
+    "automation": "PLAN",
+    "conversations": [
+      "https://app.cinlink.ai/c/7ce37fe0-0ace-4597-a1aa-c174bb5cff72",
+      "https://app.cinlink.ai/c/2f41b5e5-ab79-4623-80a1-f5811d5d3d0e"
+    ],
+    "evidence": [
+      "reports/avo-production-20261217-1653/060a-1.jpg",
+      "reports/avo-production-20261217-1653/060a-1.mp4",
+      "reports/avo-production-20261217-1653/060a-before.png",
+      "reports/avo-production-20261217-1653/060a-end.png",
+      "reports/avo-production-20261217-1653/060a-preview.png",
+      "reports/avo-production-20261217-1653/060a-processing.png",
+      "reports/avo-production-20261217-1653/060a-recent.png",
+      "reports/avo-production-20261217-1653/060a-result.png",
+      "reports/avo-production-20261217-1653/060a-start.png",
+      "reports/avo-production-20261217-1653/060a-submit.png",
+      "reports/avo-production-20261217-1653/060b-1.jpg",
+      "reports/avo-production-20261217-1653/060b-1.mp4",
+      "reports/avo-production-20261217-1653/060b-answer.png",
+      "reports/avo-production-20261217-1653/060b-before.png",
+      "reports/avo-production-20261217-1653/060b-end.png",
+      "reports/avo-production-20261217-1653/060b-pending.png",
+      "reports/avo-production-20261217-1653/060b-preview.png",
+      "reports/avo-production-20261217-1653/060b-recent.png",
+      "reports/avo-production-20261217-1653/060b-result.png",
+      "reports/avo-production-20261217-1653/060b-review.png",
+      "reports/avo-production-20261217-1653/060b-start.png",
+      "reports/avo-production-20261217-1653/060b-submit.png"
+    ],
+    "followups": [
+      "确认将旁白配入本次上传的视频，保留原画面，请导出带旁白的成片。"
+    ]
+  },
+  {
+    "id": "AVO-061",
+    "title": "示例覆盖自定义文稿",
+    "status": "Failed",
+    "detail": "已知问题仍在。点击示例后 13 字自写稿被 102 字英文替换，无确认入口，Ctrl+Z 未恢复。",
+    "automation": "PLAN",
+    "conversations": [],
+    "evidence": [
+      "reports/avo-production-20261217-1653/061-after.png",
+      "reports/avo-production-20261217-1653/061-before.png",
+      "reports/avo-production-20261217-1653/061-undo.png"
+    ],
+    "followups": [],
+    "defectNote": "用户确认已报，编号未核实，未重复提交"
+  },
+  {
+    "id": "AVO-062",
+    "title": "移除视频后恢复纯配音",
+    "status": "Failed",
+    "detail": "已知问题仍在。9s.mp4 只有文件名，无单独移除入口。未继续提交纯配音。",
+    "automation": "PLAN",
+    "conversations": [],
+    "evidence": [
+      "reports/avo-production-20261217-1653/062-upload.png"
+    ],
+    "followups": [],
+    "defectNote": "用户确认已报，编号未核实，未重复提交"
+  },
+  {
+    "id": "AVO-063",
+    "title": "中文界面中英文混用",
+    "status": "Failed",
+    "detail": "已知问题仍在。中文界面中标题、文稿、示例、上传、设置和选项仍混用英文。",
+    "automation": "PLAN",
+    "conversations": [],
+    "evidence": [
+      "reports/avo-production-20261217-1653/063-default.png",
+      "reports/avo-production-20261217-1653/063-expanded.png"
+    ],
+    "followups": [],
+    "defectNote": "用户确认已报，编号未核实，未重复提交"
+  },
+  {
+    "id": "AVO-064",
+    "title": "提示词标签语义",
+    "status": "Failed",
+    "detail": "已知问题仍在。补充说明仍标为「即时(可选)」。仅填提示词时禁用，补文稿后启用。",
+    "automation": "PLAN",
+    "conversations": [],
+    "evidence": [
+      "reports/avo-production-20261217-1653/064-empty.png",
+      "reports/avo-production-20261217-1653/064-prompt.png",
+      "reports/avo-production-20261217-1653/064-script.png"
+    ],
+    "followups": [],
+    "defectNote": "用户确认已报，编号未核实，未重复提交"
+  }
+]

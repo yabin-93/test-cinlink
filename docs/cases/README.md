@@ -35,9 +35,15 @@
 | 本地素材查找 | [LF用例及素材](../design-cases/multi-workflow/local-footage-p0-cases.md) | [素材查找脚本](../../tests/local-footage/local-footage.spec.ts) · [运行说明](../../tools/local-footage/README.md) |
 | 音乐踩点 MBEAT-001～100 | [用例正文](../design-cases/music-beat/cases.md) | — |
 | 风格复刻 STYLE-001～021 | [用例正文](../design-cases/style-replication/cases.md) | — |
-| 音频处理 APROC-001～020 | [用例正文](../design-cases/audio-processing/cases.md) | — |
+| 首页去除背景噪音 BNR-001～048 | [用例正文](../design-cases/audio-processing/noise-removal-cases.md) · [测试素材](../design-cases/audio-processing/noise-removal-cases.md#materials) · [功能分析](../design-cases/audio-processing/noise-removal-analysis.md) | [准备对照素材](../../tools/design-cases/prepare-bnr.py) |
+| 音频处理 APROC-001～020（旧版） | [用例正文](../design-cases/audio-processing/cases.md) | — |
 | AI 素材搜索（智能找片）SFIND-001～140 | [用例正文](../design-cases/smart-find/cases.md) · [More Settings](../design-cases/smart-find/cases.md#sfind-settings) · [筛选用例](../design-cases/smart-find/sfind-browser.html) | — |
 | AI 粗剪（智能粗剪）RCUT-001～100 | [用例正文](../design-cases/smart-rough-cut/cases.md) | — |
+| 首页长视频转短视频 LTS-001～085 | [用例正文](../design-cases/multi-workflow/long-to-short-cases.md) · [测试素材](../design-cases/multi-workflow/long-to-short-cases.md#materials) | — |
+| 首页匹配视频色彩 VCM-001～062 | [用例正文](../design-cases/color-match/cases.md) · [测试素材](../design-cases/color-match/cases.md#materials) · [功能分析](../design-cases/color-match/analysis.md) | — |
+| 首页匹配字幕样式 CSM-001～066 | [用例正文](../design-cases/caption-style-match/cases.md) · [测试素材](../design-cases/caption-style-match/cases.md#materials) · [功能分析](../design-cases/caption-style-match/analysis.md) | [素材准备](../design-cases/caption-style-match/prepare_materials.py) |
+| 首页 AI 配音 AVO-001～064 | [用例正文](../design-cases/ai-voiceover/cases.md) · [素材和文稿](../design-cases/ai-voiceover/cases.md#materials) · [功能分析](../design-cases/ai-voiceover/analysis.md) | — |
+| 首页去除口误和重复片段 RBT-001～064 | [用例正文](../design-cases/remove-bad-takes/cases.md) · [测试素材与录制稿](../design-cases/remove-bad-takes/materials.md) · [功能分析](../design-cases/remove-bad-takes/analysis.md) | — |
 | 首页视频翻译与配音 VTD-001～048 | [用例正文](../design-cases/video-translation-dubbing/cases.md) · [筛选用例](../design-cases/video-translation-dubbing/vtd-browser.html) | — |
 | 画质增强 QENH-001～066 | [用例正文](../design-cases/quality-enhancement/cases.md) | — |
 | 跨工作流链路与上下文 | [工作流矩阵](../design-cases/14-workflow-material-paths.md) | [链路脚本](../../tests/staging/g3-g7-chains.spec.ts) |

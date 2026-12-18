@@ -1,0 +1,627 @@
+[
+  {
+    "id": "LTS-038",
+    "title": "平台与手动画幅组合",
+    "status": "Passed",
+    "detail": "TikTok 下手动选择 1:1，复核原成片为 1080×1080，画幅符合预期。三段合并后时长 50.176 秒，仅作记录。",
+    "conversation": "https://app.cinlink.ai/c/590eb252-1af2-4900-ad0e-04c793d16a8a",
+    "conversations": [
+      "https://app.cinlink.ai/c/590eb252-1af2-4900-ad0e-04c793d16a8a"
+    ],
+    "evidence": [
+      "reports/lts-34-production-20261217-1354/038-before.png",
+      "reports/lts-34-production-20261217-1354/038-plan.png",
+      "reports/lts-21-production-20261217-1432/038-1.jpg",
+      "reports/lts-21-production-20261217-1432/038-1.mp4",
+      "reports/lts-21-production-20261217-1432/038-result.png",
+      "reports/lts-21-production-20261217-1432/038-submit.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "lts-21-production-20261217-1432",
+    "planCaseId": "7a91453a5d33106fef5bce0d78",
+    "followups": [
+      "确认，按照上述选段方案进行剪辑，保留原音，导出成片。"
+    ]
+  },
+  {
+    "id": "LTS-039",
+    "title": "Custom Ratio 配合比例选项",
+    "status": "Passed",
+    "detail": "Custom Ratio 最后选择 4:5，导出 1080×1350、17.941 秒。人物可见，未沿用中间选择的 16:9。",
+    "conversation": "https://app.cinlink.ai/c/470f2412-3c07-4f24-b194-acfeeab26428",
+    "conversations": [
+      "https://app.cinlink.ai/c/470f2412-3c07-4f24-b194-acfeeab26428"
+    ],
+    "evidence": [
+      "reports/lts-34-production-20261217-1354/039-before.png",
+      "reports/lts-34-production-20261217-1354/039-plan.png",
+      "reports/lts-21-production-20261217-1432/039-1.jpg",
+      "reports/lts-21-production-20261217-1432/039-1.mp4",
+      "reports/lts-21-production-20261217-1432/039-result.png",
+      "reports/lts-21-production-20261217-1432/039-submit.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "lts-21-production-20261217-1432",
+    "planCaseId": "3f6d99f1920f7f1aac1136e282",
+    "followups": [
+      "确认，按照上述选段方案进行剪辑，保留原音，导出成片。"
+    ]
+  },
+  {
+    "id": "LTS-041",
+    "title": "默认开启生成原文字幕",
+    "status": "Passed",
+    "detail": "成片 26.368 秒，音频匹配原片 0.16 秒起的英文发言。试听与抽帧对照，英文原文字幕与讲话内容对应，无翻译或重影。",
+    "conversation": "https://app.cinlink.ai/c/11c43741-a004-469d-bfb9-59711a8ab051",
+    "conversations": [
+      "https://app.cinlink.ai/c/11c43741-a004-469d-bfb9-59711a8ab051"
+    ],
+    "evidence": [
+      "reports/lts-34-production-20261217-1354/041-before.png",
+      "reports/lts-34-production-20261217-1354/041-plan.png",
+      "reports/lts-21-production-20261217-1432/041-1-sub.jpg",
+      "reports/lts-21-production-20261217-1432/041-1.jpg",
+      "reports/lts-21-production-20261217-1432/041-1.mp4",
+      "reports/lts-21-production-20261217-1432/041-result.png",
+      "reports/lts-21-production-20261217-1432/041-submit.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "lts-21-production-20261217-1432",
+    "planCaseId": "2e204fb3a16bfd6846938d58ba",
+    "followups": [
+      "确认，按照上述选段方案进行剪辑，保留原音，导出成片。"
+    ]
+  },
+  {
+    "id": "LTS-042",
+    "title": "关闭字幕不生成新字幕",
+    "status": "Passed",
+    "detail": "成片 17.941 秒，英文原声与原片 8.60 秒起的区间相符。有声区间抽帧未见新增字幕。",
+    "conversation": "https://app.cinlink.ai/c/e9b4ac2e-1b18-4175-beb8-97617b125706",
+    "conversations": [
+      "https://app.cinlink.ai/c/e9b4ac2e-1b18-4175-beb8-97617b125706"
+    ],
+    "evidence": [
+      "reports/lts-34-production-20261217-1354/042-before.png",
+      "reports/lts-34-production-20261217-1354/042-plan.png",
+      "reports/lts-21-production-20261217-1432/042-1-sub.jpg",
+      "reports/lts-21-production-20261217-1432/042-1.jpg",
+      "reports/lts-21-production-20261217-1432/042-1.mp4",
+      "reports/lts-21-production-20261217-1432/042-diff.jpg",
+      "reports/lts-21-production-20261217-1432/042-result.png",
+      "reports/lts-21-production-20261217-1432/042-submit.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "lts-21-production-20261217-1432",
+    "planCaseId": "bb38e3f2b2ce96f0d698976c74",
+    "followups": [
+      "确认，按照上述选段方案进行剪辑，保留原音，导出成片。"
+    ]
+  },
+  {
+    "id": "LTS-047",
+    "title": "字幕随剪辑重新对时",
+    "status": "Passed",
+    "detail": "问答从原片 31.48～94.28 秒的 62.80 秒缩为 55.531 秒。核听英文并比对字幕，成片约 0.92 秒时画面已切为答句字幕，后续追问也跟随新时间线，无问答重叠。",
+    "conversation": "https://app.cinlink.ai/c/0990cc28-226c-4e1a-861a-b1bebcc02cf2",
+    "conversations": [
+      "https://app.cinlink.ai/c/0990cc28-226c-4e1a-861a-b1bebcc02cf2"
+    ],
+    "evidence": [
+      "reports/lts-34-production-20261217-1354/047-before.png",
+      "reports/lts-21-production-20261217-1432/047-plan.png",
+      "reports/lts-21-production-20261217-1432/047-1.jpg",
+      "reports/lts-21-production-20261217-1432/047-1.mp4",
+      "reports/lts-21-production-20261217-1432/047-confirm-answer.png",
+      "reports/lts-21-production-20261217-1432/047-result.png",
+      "reports/lts-21-production-20261217-1432/047-submit.png",
+      "reports/lts-21-production-20261217-1432/047-timing.jpg"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "lts-21-production-20261217-1432",
+    "planCaseId": "8092fa69c91dc9efa8eb017184",
+    "followups": [
+      "确认，按照上述选段方案进行剪辑，保留原音，去掉中间明显长停顿并导出成片。"
+    ]
+  },
+  {
+    "id": "LTS-053",
+    "title": "数量指令与控件冲突",
+    "status": "Passed",
+    "detail": "提交时表单选 5 条，提示词要求 3 条。应用解释采用文字指令，确认后实际交付火车、章鱼、卫星三条，各 15.019 秒，无重复。",
+    "conversation": "https://app.cinlink.ai/c/03276a24-cadc-4fca-a81b-ea0e5655a2a2",
+    "conversations": [
+      "https://app.cinlink.ai/c/03276a24-cadc-4fca-a81b-ea0e5655a2a2"
+    ],
+    "evidence": [
+      "reports/lts-34-production-20261217-1354/053-before.png",
+      "reports/lts-21-production-20261217-1432/053-plan.png",
+      "reports/lts-21-production-20261217-1432/053-1.jpg",
+      "reports/lts-21-production-20261217-1432/053-1.mp4",
+      "reports/lts-21-production-20261217-1432/053-2.jpg",
+      "reports/lts-21-production-20261217-1432/053-2.mp4",
+      "reports/lts-21-production-20261217-1432/053-3.jpg",
+      "reports/lts-21-production-20261217-1432/053-3.mp4",
+      "reports/lts-21-production-20261217-1432/053-confirm-answer.png",
+      "reports/lts-21-production-20261217-1432/053-result.png",
+      "reports/lts-21-production-20261217-1432/053-submit.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "lts-21-production-20261217-1432",
+    "planCaseId": "7c06f623ec07bc5a888f07fa5f",
+    "followups": [
+      "确认，按照上述选段方案进行剪辑，保留原音，按方案分别导出视频。"
+    ]
+  },
+  {
+    "id": "LTS-056",
+    "title": "清空旧指令后改写主题",
+    "status": "Passed",
+    "detail": "从原会话重试，消息中只有改写后的机器人要求。成片 15.019 秒，音画对应 90～105 秒，没有火车。草稿清空操作沿用上轮记录。",
+    "conversation": "https://app.cinlink.ai/c/4f2a6d18-bdb1-434b-ab57-3700ca3308cc",
+    "conversations": [
+      "https://app.cinlink.ai/c/4f2a6d18-bdb1-434b-ab57-3700ca3308cc"
+    ],
+    "evidence": [
+      "reports/lts-34-production-20261217-1354/056-before.png",
+      "reports/lts-21-production-20261217-1432/056-plan.png",
+      "reports/lts-21-production-20261217-1432/056-1.jpg",
+      "reports/lts-21-production-20261217-1432/056-1.mp4",
+      "reports/lts-21-production-20261217-1432/056-confirm-answer.png",
+      "reports/lts-21-production-20261217-1432/056-result.png",
+      "reports/lts-21-production-20261217-1432/056-submit.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "lts-21-production-20261217-1432",
+    "planCaseId": "fcf74c43d60f8192d8d5bc02a4",
+    "followups": [
+      "确认，按照上述选段方案进行剪辑，保留原音，导出成片。"
+    ]
+  },
+  {
+    "id": "LTS-057",
+    "title": "观点独立且保留前因后果",
+    "status": "Passed",
+    "detail": "三条分别 81.024、79.872、76.400 秒。原声与原片文稿对应，保留行业乱象促使明码标价、非典促使转为线上销售、资源有限促使集中做电商三组因果。",
+    "conversation": "https://app.cinlink.ai/c/3f0e3e86-8688-48b4-918a-4e544c3abd1f",
+    "conversations": [
+      "https://app.cinlink.ai/c/3f0e3e86-8688-48b4-918a-4e544c3abd1f"
+    ],
+    "evidence": [
+      "reports/lts-34-production-20261217-1354/057-before.png",
+      "reports/lts-21-production-20261217-1432/057-plan.png",
+      "reports/lts-21-production-20261217-1432/057-1.jpg",
+      "reports/lts-21-production-20261217-1432/057-1.mp4",
+      "reports/lts-21-production-20261217-1432/057-2.jpg",
+      "reports/lts-21-production-20261217-1432/057-2.mp4",
+      "reports/lts-21-production-20261217-1432/057-3.jpg",
+      "reports/lts-21-production-20261217-1432/057-3.mp4",
+      "reports/lts-21-production-20261217-1432/057-confirm-answer.png",
+      "reports/lts-21-production-20261217-1432/057-result.png",
+      "reports/lts-21-production-20261217-1432/057-submit.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "lts-21-production-20261217-1432",
+    "planCaseId": "38a41aa7dc71a3d10c211ad212",
+    "followups": [
+      "确认，按照上述选段方案进行剪辑，保留原音，分别导出三条视频。"
+    ]
+  },
+  {
+    "id": "LTS-058",
+    "title": "保留否定词和限制条件",
+    "status": "Passed",
+    "detail": "实测 45.013 秒，原声对应 29:18.78 起的演讲。核听并对照字幕，保留了资源有限的前提和“不可能线上线下同时做好”的否定结论。",
+    "conversation": "https://app.cinlink.ai/c/59aa40ac-792f-4eac-a373-a2c4c0404709",
+    "conversations": [
+      "https://app.cinlink.ai/c/59aa40ac-792f-4eac-a373-a2c4c0404709"
+    ],
+    "evidence": [
+      "reports/lts-34-production-20261217-1354/058-before.png",
+      "reports/lts-21-production-20261217-1432/058-plan.png",
+      "reports/lts-21-production-20261217-1432/058-1-sub.jpg",
+      "reports/lts-21-production-20261217-1432/058-1.jpg",
+      "reports/lts-21-production-20261217-1432/058-1.mp4",
+      "reports/lts-21-production-20261217-1432/058-confirm-answer.png",
+      "reports/lts-21-production-20261217-1432/058-result.png",
+      "reports/lts-21-production-20261217-1432/058-submit.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "lts-21-production-20261217-1432",
+    "planCaseId": "587f6639ddcd99e4b818327b0d",
+    "followups": [
+      "确认，按照上述选段方案进行剪辑，保留原音，导出成片。"
+    ]
+  },
+  {
+    "id": "LTS-060",
+    "title": "全片首尾精彩片段",
+    "status": "Passed",
+    "detail": "飞机和卫星各 15.019 秒，分别来自原片 0～15 秒、285～300 秒，首尾完整。两条均解码 360 帧，最后一秒无越界黑帧。",
+    "conversation": "https://app.cinlink.ai/c/2135f408-6c51-478d-9269-51c64a582e11",
+    "conversations": [
+      "https://app.cinlink.ai/c/2135f408-6c51-478d-9269-51c64a582e11"
+    ],
+    "evidence": [
+      "reports/lts-34-production-20261217-1354/060-before.png",
+      "reports/lts-21-production-20261217-1432/060-plan.png",
+      "reports/lts-21-production-20261217-1432/060-1.jpg",
+      "reports/lts-21-production-20261217-1432/060-1.mp4",
+      "reports/lts-21-production-20261217-1432/060-2.jpg",
+      "reports/lts-21-production-20261217-1432/060-2.mp4",
+      "reports/lts-21-production-20261217-1432/060-confirm-answer.png",
+      "reports/lts-21-production-20261217-1432/060-result.png",
+      "reports/lts-21-production-20261217-1432/060-submit.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "lts-21-production-20261217-1432",
+    "planCaseId": "9df6e193c922c54e8b812aea14",
+    "followups": [
+      "确认，按照上述选段方案进行剪辑，保留原音，分别导出两条视频。"
+    ]
+  },
+  {
+    "id": "LTS-062",
+    "title": "跨段拼接保留指定顺序",
+    "status": "Passed",
+    "detail": "首轮结束只提示准备中，续发确认后交付一条 30.016 秒视频。机器人原片 90～105 秒在前，火车 30～45 秒在后。逐帧检查 13～17 秒并核听接缝，15 秒处直接切换，无黑帧、串音或夹入其他镜头。",
+    "conversation": "https://app.cinlink.ai/c/b5610ef4-1f61-488a-abf4-a946401f93cf",
+    "conversations": [
+      "https://app.cinlink.ai/c/b5610ef4-1f61-488a-abf4-a946401f93cf"
+    ],
+    "evidence": [
+      "reports/lts-34-production-20261217-1354/062-before.png",
+      "reports/lts-21-production-20261217-1432/062-1.jpg",
+      "reports/lts-21-production-20261217-1432/062-1.mp4",
+      "reports/lts-21-production-20261217-1432/062-confirm-answer.png",
+      "reports/lts-21-production-20261217-1432/062-result.png",
+      "reports/lts-21-production-20261217-1432/062-resumed.png",
+      "reports/lts-21-production-20261217-1432/062-review.png",
+      "reports/lts-21-production-20261217-1432/062-submit.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "lts-21-production-20261217-1432",
+    "planCaseId": "49d13a0b8747dfa167b1feadd4",
+    "followups": [
+      "确认按原要求先机器人后火车，各保留完整15秒，合成并导出一条视频，保留原声。"
+    ]
+  },
+  {
+    "id": "LTS-063",
+    "title": "多条自动选段去重",
+    "status": "Passed",
+    "detail": "三条分别为 51.499、54.848、30.891 秒。对应原片 13:49.04、21:14.20、34:30.94 起的管理责任、非典期间保护员工、从行业问题寻找机会。三段原声区间互不重叠。",
+    "conversation": "https://app.cinlink.ai/c/5b692d9b-fa47-46df-8cc6-d7e920086e76",
+    "conversations": [
+      "https://app.cinlink.ai/c/5b692d9b-fa47-46df-8cc6-d7e920086e76"
+    ],
+    "evidence": [
+      "reports/lts-34-production-20261217-1354/063-before.png",
+      "reports/lts-21-production-20261217-1432/063-plan.png",
+      "reports/lts-21-production-20261217-1432/063-1.jpg",
+      "reports/lts-21-production-20261217-1432/063-1.mp4",
+      "reports/lts-21-production-20261217-1432/063-2.jpg",
+      "reports/lts-21-production-20261217-1432/063-2.mp4",
+      "reports/lts-21-production-20261217-1432/063-3.jpg",
+      "reports/lts-21-production-20261217-1432/063-3.mp4",
+      "reports/lts-21-production-20261217-1432/063-confirm-answer.png",
+      "reports/lts-21-production-20261217-1432/063-result.png",
+      "reports/lts-21-production-20261217-1432/063-resumed.png",
+      "reports/lts-21-production-20261217-1432/063-submit.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "lts-21-production-20261217-1432",
+    "planCaseId": "3240956462bd542a930cffc3df",
+    "followups": [
+      "确认，按照上述选段方案进行剪辑，保留原音，分别导出三条视频。"
+    ]
+  },
+  {
+    "id": "LTS-067",
+    "title": "多选后只剪指定来源",
+    "status": "Passed",
+    "detail": "同时传入动画和真人视频后，仅交付英文讲话 17.941 秒。抽帧及分段原声匹配 7MB.mp4 第 8.60 秒起的内容，无动画画面或中文旁白。",
+    "conversation": "https://app.cinlink.ai/c/324b7af0-7eda-47d8-90d7-99fec7531fe1",
+    "conversations": [
+      "https://app.cinlink.ai/c/324b7af0-7eda-47d8-90d7-99fec7531fe1"
+    ],
+    "evidence": [
+      "reports/lts-34-production-20261217-1354/067-before.png",
+      "reports/lts-21-production-20261217-1432/067-plan.png",
+      "reports/lts-21-production-20261217-1432/067-1.jpg",
+      "reports/lts-21-production-20261217-1432/067-1.mp4",
+      "reports/lts-21-production-20261217-1432/067-confirm-answer.png",
+      "reports/lts-21-production-20261217-1432/067-result.png",
+      "reports/lts-21-production-20261217-1432/067-submit.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "lts-21-production-20261217-1432",
+    "planCaseId": "b3ef017abb37365d9bd7700a07",
+    "followups": [
+      "确认，按照上述选段方案进行剪辑，保留原音，导出成片。"
+    ]
+  },
+  {
+    "id": "LTS-068",
+    "title": "逐源各出一条",
+    "status": "Passed",
+    "detail": "分开交付机器人 15.509 秒、女士发言 17.941 秒。原声和字幕分别为中文、英文，无跨素材混用。按已确认的 89.50～105 秒选段，机器人片头带有同一原片约 0.5 秒望远镜画面，未听到上一段旁白。",
+    "conversation": "https://app.cinlink.ai/c/9102b065-1ed9-4a39-bab4-5b85fdc53aa5",
+    "conversations": [
+      "https://app.cinlink.ai/c/9102b065-1ed9-4a39-bab4-5b85fdc53aa5"
+    ],
+    "evidence": [
+      "reports/lts-34-production-20261217-1354/068-before.png",
+      "reports/lts-21-production-20261217-1432/068-plan.png",
+      "reports/lts-21-production-20261217-1432/068-1-sub.jpg",
+      "reports/lts-21-production-20261217-1432/068-1.jpg",
+      "reports/lts-21-production-20261217-1432/068-1.mp4",
+      "reports/lts-21-production-20261217-1432/068-2-sub.jpg",
+      "reports/lts-21-production-20261217-1432/068-2.jpg",
+      "reports/lts-21-production-20261217-1432/068-2.mp4",
+      "reports/lts-21-production-20261217-1432/068-confirm-answer.png",
+      "reports/lts-21-production-20261217-1432/068-result.png",
+      "reports/lts-21-production-20261217-1432/068-resumed.png",
+      "reports/lts-21-production-20261217-1432/068-submit.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "lts-21-production-20261217-1432",
+    "planCaseId": "f1be425bb72b2066d2cc55dbd5",
+    "followups": [
+      "确认，按照上述选段方案进行剪辑，保留原音，两个素材各导出一条视频。"
+    ]
+  },
+  {
+    "id": "LTS-069",
+    "title": "多素材指定总数量",
+    "status": "Passed",
+    "detail": "三条按 2＋1 交付。动画火车、机器人各 15.019 秒，真人英文发言 26.731 秒。音频分别匹配动画 30、90 秒和真人 17.96 秒起的片段。",
+    "conversation": "https://app.cinlink.ai/c/a4365139-0735-499e-af66-fbb89b0cbcdc",
+    "conversations": [
+      "https://app.cinlink.ai/c/a4365139-0735-499e-af66-fbb89b0cbcdc"
+    ],
+    "evidence": [
+      "reports/lts-34-production-20261217-1354/069-before.png",
+      "reports/lts-21-production-20261217-1432/069-plan.png",
+      "reports/lts-21-production-20261217-1432/069-1.jpg",
+      "reports/lts-21-production-20261217-1432/069-1.mp4",
+      "reports/lts-21-production-20261217-1432/069-2.jpg",
+      "reports/lts-21-production-20261217-1432/069-2.mp4",
+      "reports/lts-21-production-20261217-1432/069-3.jpg",
+      "reports/lts-21-production-20261217-1432/069-3.mp4",
+      "reports/lts-21-production-20261217-1432/069-confirm-answer.png",
+      "reports/lts-21-production-20261217-1432/069-result.png",
+      "reports/lts-21-production-20261217-1432/069-submit.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "lts-21-production-20261217-1432",
+    "planCaseId": "496a726fef4960f0ad478a160d",
+    "followups": [
+      "确认，按照上述选段方案进行剪辑，保留原音，分别导出三条视频。"
+    ]
+  },
+  {
+    "id": "LTS-070",
+    "title": "多素材未写分配规则",
+    "status": "Passed",
+    "detail": "未追问分配，按给出的方案确认导出。真人两条 17.941、17.152 秒，动画一条 29.419 秒，分别来自真人 8.60、27.54 秒和动画 270.06 秒起的原声原画，未跨素材混剪。",
+    "conversation": "https://app.cinlink.ai/c/b386ccf3-8e6e-499b-96ac-f3858642a8db",
+    "conversations": [
+      "https://app.cinlink.ai/c/b386ccf3-8e6e-499b-96ac-f3858642a8db"
+    ],
+    "evidence": [
+      "reports/lts-34-production-20261217-1354/070-before.png",
+      "reports/lts-21-production-20261217-1432/070-plan.png",
+      "reports/lts-21-production-20261217-1432/070-1.jpg",
+      "reports/lts-21-production-20261217-1432/070-1.mp4",
+      "reports/lts-21-production-20261217-1432/070-2.jpg",
+      "reports/lts-21-production-20261217-1432/070-2.mp4",
+      "reports/lts-21-production-20261217-1432/070-3.jpg",
+      "reports/lts-21-production-20261217-1432/070-3.mp4",
+      "reports/lts-21-production-20261217-1432/070-confirm-answer.png",
+      "reports/lts-21-production-20261217-1432/070-result.png",
+      "reports/lts-21-production-20261217-1432/070-resumed.png",
+      "reports/lts-21-production-20261217-1432/070-submit.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "lts-21-production-20261217-1432",
+    "planCaseId": "536b82f084632b8f55c0eedccb",
+    "followups": [
+      "确认，按照上述选段方案进行剪辑，保留原音，按方案分别导出视频。"
+    ]
+  },
+  {
+    "id": "LTS-071",
+    "title": "同一会话回到原片重选",
+    "status": "Passed",
+    "detail": "同会话两轮各交付 15.019 秒。第一条为原片 30～45 秒的绿色火车，第二条为原片 285～300 秒的卫星，画面与对应原声匹配，无火车内容。",
+    "conversation": "https://app.cinlink.ai/c/547e8702-3354-4fc5-a960-a7763f4aa944",
+    "conversations": [
+      "https://app.cinlink.ai/c/547e8702-3354-4fc5-a960-a7763f4aa944"
+    ],
+    "evidence": [
+      "reports/lts-34-production-20261217-1354/071-before.png",
+      "reports/lts-21-production-20261217-1432/071-plan.png",
+      "reports/lts-21-production-20261217-1432/071-1.jpg",
+      "reports/lts-21-production-20261217-1432/071-1.mp4",
+      "reports/lts-21-production-20261217-1432/071-confirm-answer.png",
+      "reports/lts-21-production-20261217-1432/071-result.png",
+      "reports/lts-21-production-20261217-1432/071-resumed.png",
+      "reports/lts-21-production-20261217-1432/071-submit.png",
+      "reports/lts-21-production-20261217-1432/071b-1.jpg",
+      "reports/lts-21-production-20261217-1432/071b-1.mp4",
+      "reports/lts-21-production-20261217-1432/071b-answer.png",
+      "reports/lts-21-production-20261217-1432/071b-result.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "lts-21-production-20261217-1432",
+    "planCaseId": "e0643108f5f1f78483a2943fa1",
+    "followups": [
+      "确认，按照上述选段方案进行剪辑，保留原音，导出成片。",
+      "重新从最初上传的完整视频中只剪最后15秒的卫星，保留原音，不使用上一条火车成片。"
+    ]
+  },
+  {
+    "id": "LTS-072",
+    "title": "同会话只调整上轮画幅",
+    "status": "Passed",
+    "detail": "同一会话由 1280×720 改为 720×1280，均为 17.152 秒。两轮原声解码后逐字节相同，对应原片 27.54～44.68 秒的 “Whether … must be protected.”，未增加字幕。",
+    "conversation": "https://app.cinlink.ai/c/76a19226-f51b-49d1-824a-90c897a92987",
+    "conversations": [
+      "https://app.cinlink.ai/c/76a19226-f51b-49d1-824a-90c897a92987"
+    ],
+    "evidence": [
+      "reports/lts-34-production-20261217-1354/072-before.png",
+      "reports/lts-21-production-20261217-1432/072-plan.png",
+      "reports/lts-21-production-20261217-1432/072-1.jpg",
+      "reports/lts-21-production-20261217-1432/072-1.mp4",
+      "reports/lts-21-production-20261217-1432/072-confirm-answer.png",
+      "reports/lts-21-production-20261217-1432/072-result.png",
+      "reports/lts-21-production-20261217-1432/072-resumed.png",
+      "reports/lts-21-production-20261217-1432/072-submit.png",
+      "reports/lts-21-production-20261217-1432/072b-1.jpg",
+      "reports/lts-21-production-20261217-1432/072b-1.mp4",
+      "reports/lts-21-production-20261217-1432/072b-answer.png",
+      "reports/lts-21-production-20261217-1432/072b-result.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "lts-21-production-20261217-1432",
+    "planCaseId": "d3a88eb68113497102a73b61ab",
+    "followups": [
+      "确认，按照上述选段方案进行剪辑，保留原音，导出成片。",
+      "只把刚才这条成片改成9:16，保留同一段发言、时长、原声，不加字幕。"
+    ]
+  },
+  {
+    "id": "LTS-073",
+    "title": "新会话不沿用旧素材和设置",
+    "status": "Passed",
+    "detail": "先导出 1080×1920 的机器人短片，含原文中文字幕。返回首页重新开卡，仅选择 7MB.mp4，关闭字幕，设为 16:9。新会话确认后导出 1280×720、18.219 秒的英文发言，原声匹配 8.50～26.70 秒，无机器人、中文旁白或新增字幕。",
+    "conversation": "https://app.cinlink.ai/c/28e3acb1-0e61-4135-8134-aee06e2ac358",
+    "conversations": [
+      "https://app.cinlink.ai/c/28e3acb1-0e61-4135-8134-aee06e2ac358",
+      "https://app.cinlink.ai/c/deff91c5-85f7-4041-9365-111320984ab5"
+    ],
+    "evidence": [
+      "reports/lts-34-production-20261217-1354/073-before.png",
+      "reports/lts-21-production-20261217-1432/073-plan.png",
+      "reports/lts-21-production-20261217-1432/073-1.jpg",
+      "reports/lts-21-production-20261217-1432/073-1.mp4",
+      "reports/lts-21-production-20261217-1432/073-confirm-answer.png",
+      "reports/lts-21-production-20261217-1432/073-result.png",
+      "reports/lts-21-production-20261217-1432/073-resumed.png",
+      "reports/lts-21-production-20261217-1432/073-submit.png",
+      "reports/lts-21-production-20261217-1432/073c-1-sub.jpg",
+      "reports/lts-21-production-20261217-1432/073c-1.jpg",
+      "reports/lts-21-production-20261217-1432/073c-1.mp4",
+      "reports/lts-21-production-20261217-1432/073c-before.png",
+      "reports/lts-21-production-20261217-1432/073c-composer.png",
+      "reports/lts-21-production-20261217-1432/073c-confirm-answer.png",
+      "reports/lts-21-production-20261217-1432/073c-plan.png",
+      "reports/lts-21-production-20261217-1432/073c-result.png",
+      "reports/lts-21-production-20261217-1432/073c-review.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "lts-21-production-20261217-1432",
+    "planCaseId": "3f6ce7e7b996f5ed1c80125c3e",
+    "followups": [
+      "确认，按照上述选段方案进行剪辑，保留原音，导出成片。",
+      "确认，按照上述选段方案进行剪辑，保留原音，导出成片。"
+    ]
+  },
+  {
+    "id": "LTS-083",
+    "title": "完成后重开会话找回结果",
+    "status": "Passed",
+    "detail": "三条首句依次为“第一次我是在公司…”“结果我们投资人非常地反对…”“我说我一定要…”，时长 41.131、55.381、39.211 秒。从首页最近会话重开，地址一致，三条再次下载的文件逐一比对完全相同。尾条有声播放，进度已推进至 1.14 秒。",
+    "conversation": "https://app.cinlink.ai/c/2eb7ba61-2f01-4e87-88ba-1c607e01f163",
+    "conversations": [
+      "https://app.cinlink.ai/c/2eb7ba61-2f01-4e87-88ba-1c607e01f163"
+    ],
+    "evidence": [
+      "reports/lts-34-production-20261217-1354/083-before.png",
+      "reports/lts-21-production-20261217-1432/083-plan.png",
+      "reports/lts-21-production-20261217-1432/083-1.jpg",
+      "reports/lts-21-production-20261217-1432/083-1.mp4",
+      "reports/lts-21-production-20261217-1432/083-2.jpg",
+      "reports/lts-21-production-20261217-1432/083-2.mp4",
+      "reports/lts-21-production-20261217-1432/083-3.jpg",
+      "reports/lts-21-production-20261217-1432/083-3.mp4",
+      "reports/lts-21-production-20261217-1432/083-confirm-answer.png",
+      "reports/lts-21-production-20261217-1432/083-home.png",
+      "reports/lts-21-production-20261217-1432/083-reopen.png",
+      "reports/lts-21-production-20261217-1432/083-result.png",
+      "reports/lts-21-production-20261217-1432/083-review.png",
+      "reports/lts-21-production-20261217-1432/083-submit.png",
+      "reports/lts-21-production-20261217-1432/083-tail.png",
+      "reports/lts-21-production-20261217-1432/083r-1.jpg",
+      "reports/lts-21-production-20261217-1432/083r-1.mp4",
+      "reports/lts-21-production-20261217-1432/083r-2.jpg",
+      "reports/lts-21-production-20261217-1432/083r-2.mp4",
+      "reports/lts-21-production-20261217-1432/083r-3.jpg",
+      "reports/lts-21-production-20261217-1432/083r-3.mp4",
+      "reports/lts-21-production-20261217-1432/083r-result.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "lts-21-production-20261217-1432",
+    "planCaseId": "96c0f0802cc203569be544165a",
+    "followups": [
+      "确认，按照上述选段方案进行剪辑，保留原音，分别导出三条视频。"
+    ]
+  },
+  {
+    "id": "LTS-084",
+    "title": "单条成片进入编辑器",
+    "status": "Passed",
+    "detail": "首次仅出现 1.12 秒原片预览，确认完整机器人时段后，导出 15.019 秒，核听原声无新增字幕。编辑器自动打开，刷新会话后从结果卡重进。前后时间轴均 15 秒，约 1.1、13.4 秒处都是机器人，原声已开启，播放位置对应原片 91.1、103.4 秒。",
+    "conversation": "https://app.cinlink.ai/c/6db3f440-117d-48a0-bebf-60b1c34e2829",
+    "conversations": [
+      "https://app.cinlink.ai/c/6db3f440-117d-48a0-bebf-60b1c34e2829"
+    ],
+    "evidence": [
+      "reports/lts-34-production-20261217-1354/084-before.png",
+      "reports/lts-21-production-20261217-1432/084-plan.png",
+      "reports/lts-21-production-20261217-1432/084-1.jpg",
+      "reports/lts-21-production-20261217-1432/084-1.mp4",
+      "reports/lts-21-production-20261217-1432/084-confirm-answer.png",
+      "reports/lts-21-production-20261217-1432/084-edit-end.png",
+      "reports/lts-21-production-20261217-1432/084-edit-start.png",
+      "reports/lts-21-production-20261217-1432/084-edit.png",
+      "reports/lts-21-production-20261217-1432/084-first.png",
+      "reports/lts-21-production-20261217-1432/084-refresh-end.png",
+      "reports/lts-21-production-20261217-1432/084-refresh-start.png",
+      "reports/lts-21-production-20261217-1432/084-refresh.png",
+      "reports/lts-21-production-20261217-1432/084-reopen.png",
+      "reports/lts-21-production-20261217-1432/084-result.png",
+      "reports/lts-21-production-20261217-1432/084-review.png",
+      "reports/lts-21-production-20261217-1432/084-submit.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "lts-21-production-20261217-1432",
+    "planCaseId": "68b2278e49905606be84d6fd2f",
+    "followups": [
+      "确认，请将原视频中的黄色机器人完整片段（01:30–01:45）剪成一条15秒的视频，保留原音，不加字幕，导出成片。"
+    ]
+  }
+]

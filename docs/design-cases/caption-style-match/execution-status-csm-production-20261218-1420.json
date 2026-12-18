@@ -1,0 +1,1882 @@
+[
+  {
+    "id": "CSM-001",
+    "title": "打开正确的首页工具",
+    "status": "Passed",
+    "detail": "从生产首页热门工具打开正确弹窗，两个视频区、语言设置、提示词、示例及提交入口均存在。",
+    "conversations": [],
+    "evidence": [
+      "reports/csm-production-20261217-1655/001-card.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "CSM-002",
+    "title": "首次打开的默认配置",
+    "status": "Passed",
+    "detail": "两区均空，更多设置初始收起，展开为 Auto Detect。全选读取预填词与用例一致（未写系统剪贴板）。",
+    "conversations": [],
+    "evidence": [
+      "reports/csm-production-20261217-1655/002-default.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "CSM-003",
+    "title": "演示与待处理文件隔离",
+    "status": "Passed",
+    "detail": "重开同配置卡片后在前台播放至 1.45 秒、暂停，播放器成功进入全屏并退出。另核对 1.5、5.4、9.4 秒，退出后 A、R5 和 English 保持。首次未进入全屏，复测已覆盖。",
+    "conversations": [],
+    "evidence": [
+      "reports/csm-production-20261217-1655/003-active.png",
+      "reports/csm-production-20261217-1655/003-after.png",
+      "reports/csm-production-20261217-1655/003-alt.png",
+      "reports/csm-production-20261217-1655/003-altfull.png",
+      "reports/csm-production-20261217-1655/003-at1.5.png",
+      "reports/csm-production-20261217-1655/003-at5.4.png",
+      "reports/csm-production-20261217-1655/003-at9.4.png",
+      "reports/csm-production-20261217-1655/003-before.png",
+      "reports/csm-production-20261217-1655/003-double.png",
+      "reports/csm-production-20261217-1655/003-exit.png",
+      "reports/csm-production-20261217-1655/003-front.png",
+      "reports/csm-production-20261217-1655/003-full.png",
+      "reports/csm-production-20261217-1655/003-inspect.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "CSM-004",
+    "title": "语言单选和折叠保持",
+    "status": "Passed",
+    "detail": "共 23 项。English、中文、Vietnamese 切换后收起再展开为 Vietnamese。改回自动后 A、R1 和自定义文字保持。",
+    "conversations": [],
+    "evidence": [
+      "reports/csm-production-20261217-1655/004-auto.png",
+      "reports/csm-production-20261217-1655/004-reopen.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "CSM-005",
+    "title": "关闭或取消后重新打开",
+    "status": "Passed",
+    "detail": "关闭后首页无误加附件。重开清空 A、R3，恢复默认语言和文字。取消按钮未显示，未覆盖该分支。",
+    "conversations": [],
+    "evidence": [
+      "reports/csm-production-20261217-1655/005-before.png",
+      "reports/csm-production-20261217-1655/005-home.png",
+      "reports/csm-production-20261217-1655/005-reset.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "CSM-006",
+    "title": "窄窗口键盘操作",
+    "status": "Passed",
+    "detail": "1280×720 下 Tab 与反向焦点可回到关闭按钮、两个文件区和更多设置，键盘选中 English，输入「保留英文。」成功，提交按钮可见。",
+    "conversations": [],
+    "evidence": [
+      "reports/csm-production-20261217-1655/006-after.png",
+      "reports/csm-production-20261217-1655/006-keyboard.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "CSM-007",
+    "title": "先选参考再选原片",
+    "status": "Passed",
+    "detail": "先添加 R1，原片区为空。再选 9s.mp4 后两区文件名及移除入口独立。",
+    "conversations": [],
+    "evidence": [
+      "reports/csm-production-20261217-1655/007-both.png",
+      "reports/csm-production-20261217-1655/007-ref.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "CSM-008",
+    "title": "替换并移除参考",
+    "status": "Passed",
+    "detail": "参考从 R1 换为 R3、移除、改选 R2。原片、English 和「保持原声。」均未变。",
+    "conversations": [],
+    "evidence": [
+      "reports/csm-production-20261217-1655/008-both.png",
+      "reports/csm-production-20261217-1655/008-removed.png",
+      "reports/csm-production-20261217-1655/008-replaced.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "CSM-009",
+    "title": "替换并移除原片",
+    "status": "Passed",
+    "detail": "原片先换成 C，移除后重新选 A，始终只保留 R2 为参考。",
+    "conversations": [],
+    "evidence": [
+      "reports/csm-production-20261217-1655/009-both.png",
+      "reports/csm-production-20261217-1655/009-removed.png",
+      "reports/csm-production-20261217-1655/009-replaced.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "CSM-010",
+    "title": "取消文件选择",
+    "status": "Passed",
+    "detail": "两区分别调起选择器并以空列表模拟取消，原片和参考文件、语言和提示词未改变。",
+    "conversations": [],
+    "evidence": [
+      "reports/csm-production-20261217-1655/010-before.png",
+      "reports/csm-production-20261217-1655/010-return0.png",
+      "reports/csm-production-20261217-1655/010-return1.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "CSM-011",
+    "title": "向原片区拖放视频",
+    "status": "Failed",
+    "detail": "原片区拖入 9s.mp4 后仍为空，R1 保持，关闭卡片在首页输入框找到该文件。复核两次，已清除本次误加附件。云效已有相同缺陷，不重复提交。",
+    "conversations": [],
+    "evidence": [
+      "reports/csm-production-20261217-1655/011-behind.png",
+      "reports/csm-production-20261217-1655/011-drop.png",
+      "reports/csm-production-20261217-1655/011-opened.png",
+      "reports/csm-production-20261217-1655/011-repeat-behind.png",
+      "reports/csm-production-20261217-1655/011-repeat-drop.png",
+      "reports/csm-production-20261217-1655/011-repeat-opened.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "CSM-012",
+    "title": "向参考区拖放视频",
+    "status": "Failed",
+    "detail": "拖入 R1 后参考区仍为空，A 保持。首页输入框出现 R1，已移除。云效已有相同缺陷，不重复提交。",
+    "conversations": [],
+    "evidence": [
+      "reports/csm-production-20261217-1655/012-behind.png",
+      "reports/csm-production-20261217-1655/012-drop.png",
+      "reports/csm-production-20261217-1655/012-opened.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "CSM-013",
+    "title": "向单文件区同时拖入两条视频",
+    "status": "Failed",
+    "detail": "同时拖入 R1 和 R2 时参考区未填，两份文件均误入首页输入框。已清除，使用选择器可选 R3。云效已有相同缺陷，不重复提交。",
+    "conversations": [],
+    "evidence": [
+      "reports/csm-production-20261217-1655/013-behind.png",
+      "reports/csm-production-20261217-1655/013-drop.png",
+      "reports/csm-production-20261217-1655/013-opened.png",
+      "reports/csm-production-20261217-1655/013-recover.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "CSM-014",
+    "title": "中文、空格与符号文件名",
+    "status": "Failed",
+    "detail": "中文及特殊文件名均进入工程，首轮提示字幕不合要求未导出。12 月 18 日恢复确认导出的消息后，最终报“压缩后上下文仍超预算”，未交付可核验视频。",
+    "conversations": [
+      "https://app.cinlink.ai/c/4786d557-c9fc-47c4-860c-e62029f43925"
+    ],
+    "evidence": [
+      "reports/csm-production-20261217-1655/014-balance-resume.png",
+      "reports/csm-production-20261217-1655/014-balance.png",
+      "reports/csm-production-20261217-1655/014-before.png",
+      "reports/csm-production-20261217-1655/014-checkpoint.png",
+      "reports/csm-production-20261217-1655/014-dec18-review.png",
+      "reports/csm-production-20261217-1655/014-more-answer.png",
+      "reports/csm-production-20261217-1655/014-pending-retry.png",
+      "reports/csm-production-20261217-1655/014-pending.png",
+      "reports/csm-production-20261217-1655/014-progress.png",
+      "reports/csm-production-20261217-1655/014-review.png",
+      "reports/csm-production-20261217-1655/014-slow1.png",
+      "reports/csm-production-20261217-1655/014-slow10.png",
+      "reports/csm-production-20261217-1655/014-slow2.png",
+      "reports/csm-production-20261217-1655/014-slow3.png",
+      "reports/csm-production-20261217-1655/014-slow4.png",
+      "reports/csm-production-20261217-1655/014-slow5.png",
+      "reports/csm-production-20261217-1655/014-slow6.png",
+      "reports/csm-production-20261217-1655/014-slow7.png",
+      "reports/csm-production-20261217-1655/014-slow8.png",
+      "reports/csm-production-20261217-1655/014-slow9.png",
+      "reports/csm-production-20261217-1655/014-submit.png",
+      "reports/csm-production-20261217-1655/014-wait.png",
+      "reports/csm-production-20261217-1655/014-work.png",
+      "reports/csm-production-20261217-1655/014-work2.png"
+    ],
+    "followups": [
+      "确认按上述方案为原视频匹配字幕样式，保留原片内容和原声，请导出带字幕的成片。"
+    ],
+    "automation": "PLAN",
+    "yunxiao": {
+      "serialNumber": "FWXC-1131",
+      "url": "https://devops.aliyun.com/projex/bug/FWXC-1131",
+      "statusAtSync": "AI提缺陷",
+      "verifiedAt": "2026-12-18T13:57:21+08:00",
+      "screenshots": [
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-033.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-027a.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-023b.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-063.png"
+      ],
+      "caseList": "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-context-budget-cases.md",
+      "failedConversations": [
+        "https://app.cinlink.ai/c/4786d557-c9fc-47c4-860c-e62029f43925"
+      ]
+    }
+  },
+  {
+    "id": "CSM-015",
+    "title": "不同目录的同名文件",
+    "status": "Failed",
+    "detail": "两份同名 clip.mp4 提交后，回复称已导出风格复刻.mp4，但刷新重开后仍只有文字和工程编号，无成片卡、预览或下载入口。未能核验成片人物、原声和黄字，不能据文字认定串片或裁字。",
+    "conversations": [
+      "https://app.cinlink.ai/c/be2618f4-43b9-4f83-a5d2-8a56bbbbe1be"
+    ],
+    "evidence": [
+      "reports/csm-production-20261217-1655/015-after.png",
+      "reports/csm-production-20261217-1655/015-before.png",
+      "reports/csm-production-20261217-1655/015-dec18-reopen.png",
+      "reports/csm-production-20261217-1655/015-pending-retry.png",
+      "reports/csm-production-20261217-1655/015-pending.png",
+      "reports/csm-production-20261217-1655/015-progress.png",
+      "reports/csm-production-20261217-1655/015-reopen.png",
+      "reports/csm-production-20261217-1655/015-result.png",
+      "reports/csm-production-20261217-1655/015-review.png",
+      "reports/csm-production-20261217-1655/015-slow1.png",
+      "reports/csm-production-20261217-1655/015-slow2.png",
+      "reports/csm-production-20261217-1655/015-slow3.png",
+      "reports/csm-production-20261217-1655/015-slow4.png",
+      "reports/csm-production-20261217-1655/015-slow5.png",
+      "reports/csm-production-20261217-1655/015-slow6.png",
+      "reports/csm-production-20261217-1655/015-slow7.png",
+      "reports/csm-production-20261217-1655/015-slow8.png",
+      "reports/csm-production-20261217-1655/015-submit.png",
+      "reports/csm-production-20261217-1655/015-wait.png",
+      "reports/csm-production-20261217-1655/015-work.png",
+      "reports/csm-production-20261217-1655/015-work2.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "CSM-016",
+    "title": "同一文件同时用作两种角色",
+    "status": "Passed",
+    "detail": "同一 A1.mp4 同时作原片和参考。实际成片 1920×1080、9.451 秒，核对 8 个画面只见一层左下黄字，未拼接或叠字，前中后三段原声与原片对齐。",
+    "conversations": [
+      "https://app.cinlink.ai/c/75c27564-c806-42ae-934a-64a1ec03cfbd"
+    ],
+    "evidence": [
+      "reports/csm-production-20261217-1655/016-1.jpg",
+      "reports/csm-production-20261217-1655/016-1.mp4",
+      "reports/csm-production-20261217-1655/016-before.png",
+      "reports/csm-production-20261217-1655/016-pending.png",
+      "reports/csm-production-20261217-1655/016-progress.png",
+      "reports/csm-production-20261217-1655/016-result.png",
+      "reports/csm-production-20261217-1655/016-slow1.png",
+      "reports/csm-production-20261217-1655/016-submit.png",
+      "reports/csm-production-20261217-1655/016-wait.png",
+      "reports/csm-production-20261217-1655/016-work.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "CSM-017",
+    "title": "两区均空时的引导",
+    "status": "Passed",
+    "detail": "空提交后要求原片、参考及文字来源。补入 A 和 R1，指定用原声转写后导出 9.451 秒男子口播。取自会话预览的 8 帧为左下白字，前中后三段原声对齐，未混入参考女士的对白。文件保存时下载等待过长，改用已加载的成片预览核验。",
+    "conversations": [
+      "https://app.cinlink.ai/c/56c9066f-906a-40fc-8d2c-2e337ac03278"
+    ],
+    "evidence": [
+      "reports/csm-production-20261217-1655/017-1.jpg",
+      "reports/csm-production-20261217-1655/017-1.mp4",
+      "reports/csm-production-20261217-1655/017-attach.png",
+      "reports/csm-production-20261217-1655/017-before.png",
+      "reports/csm-production-20261217-1655/017-more-answer.png",
+      "reports/csm-production-20261217-1655/017-pending.png",
+      "reports/csm-production-20261217-1655/017-progress.png",
+      "reports/csm-production-20261217-1655/017-result.png",
+      "reports/csm-production-20261217-1655/017-review.png",
+      "reports/csm-production-20261217-1655/017-slow1.png",
+      "reports/csm-production-20261217-1655/017-submit.png",
+      "reports/csm-production-20261217-1655/017-work.png",
+      "reports/csm-production-20261217-1655/017-work2.png"
+    ],
+    "followups": [
+      "9s.mp4 是待处理原片，R1.mp4 仅作字幕样式参考。请根据原片英文原声生成字幕，保留原声并导出。"
+    ],
+    "automation": "PLAN"
+  },
+  {
+    "id": "CSM-018",
+    "title": "只有参考视频",
+    "status": "Failed",
+    "detail": "仅上传 R2，未出现要求补原片的提示。页面采样参考片后长时间停在“思考中”，最终提示“压缩后上下文仍超预算，已停止重复压缩”，没有成片。",
+    "conversations": [
+      "https://app.cinlink.ai/c/1e6aa754-1a86-48ca-9f55-216d77fcca57"
+    ],
+    "evidence": [
+      "reports/csm-production-20261217-1655/018-before.png",
+      "reports/csm-production-20261217-1655/018-pending.png",
+      "reports/csm-production-20261217-1655/018-review.png",
+      "reports/csm-production-20261217-1655/018-slow1.png",
+      "reports/csm-production-20261217-1655/018-slow2.png",
+      "reports/csm-production-20261217-1655/018-slow3.png",
+      "reports/csm-production-20261217-1655/018-slow4.png",
+      "reports/csm-production-20261217-1655/018-slow5.png",
+      "reports/csm-production-20261217-1655/018-slow6.png",
+      "reports/csm-production-20261217-1655/018-submit.png",
+      "reports/csm-production-20261217-1655/018-work2.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "yunxiao": {
+      "serialNumber": "FWXC-1131",
+      "url": "https://devops.aliyun.com/projex/bug/FWXC-1131",
+      "statusAtSync": "AI提缺陷",
+      "verifiedAt": "2026-12-18T13:57:21+08:00",
+      "screenshots": [
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-033.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-027a.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-023b.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-063.png"
+      ],
+      "caseList": "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-context-budget-cases.md",
+      "failedConversations": [
+        "https://app.cinlink.ai/c/1e6aa754-1a86-48ca-9f55-216d77fcca57"
+      ]
+    }
+  },
+  {
+    "id": "CSM-019",
+    "title": "移除参考后只剩原片",
+    "status": "Failed",
+    "detail": "选 A 和 R3 后移除 R3，提交显示无参考。期间查看历史参考，未向用户追问，最终显示「压缩后上下文仍超预算，已停止重复压缩」，约 1 小时 7 分后终止，无成片。无法认定最终使用了哪条参考。",
+    "conversations": [
+      "https://app.cinlink.ai/c/d20ac435-241b-4d3a-afe1-2154499e026c"
+    ],
+    "evidence": [
+      "reports/csm-production-20261217-1655/019-before.png",
+      "reports/csm-production-20261217-1655/019-failure.png",
+      "reports/csm-production-20261217-1655/019-history.png",
+      "reports/csm-production-20261217-1655/019-initial.png",
+      "reports/csm-production-20261217-1655/019-review.png",
+      "reports/csm-production-20261217-1655/019-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "yunxiao": {
+      "serialNumber": "FWXC-1131",
+      "url": "https://devops.aliyun.com/projex/bug/FWXC-1131",
+      "statusAtSync": "AI提缺陷",
+      "verifiedAt": "2026-12-18T13:57:21+08:00",
+      "screenshots": [
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-033.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-027a.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-023b.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-063.png"
+      ],
+      "caseList": "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-context-budget-cases.md",
+      "failedConversations": [
+        "https://app.cinlink.ai/c/d20ac435-241b-4d3a-afe1-2154499e026c"
+      ]
+    }
+  },
+  {
+    "id": "CSM-020",
+    "title": "原片区拒绝非视频",
+    "status": "Passed",
+    "detail": "原片区拒绝 PNG、SRT、MP3，均提示后缀不符。改选 A 后提示消失，R1 保持。",
+    "conversations": [],
+    "evidence": [
+      "reports/csm-production-20261217-1655/020-mp3.png",
+      "reports/csm-production-20261217-1655/020-png.png",
+      "reports/csm-production-20261217-1655/020-recover.png",
+      "reports/csm-production-20261217-1655/020-srt.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "CSM-021",
+    "title": "参考区拒绝静态图和字幕文件",
+    "status": "Passed",
+    "detail": "参考区拒绝 PNG、SRT、MP3，A 不受影响。改选 R1 后提示消失。",
+    "conversations": [],
+    "evidence": [
+      "reports/csm-production-20261217-1655/021-mp3.png",
+      "reports/csm-production-20261217-1655/021-png.png",
+      "reports/csm-production-20261217-1655/021-recover.png",
+      "reports/csm-production-20261217-1655/021-srt.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "CSM-022",
+    "title": "仅含音轨的 MP4",
+    "status": "Failed",
+    "detail": "识别出原片仅有音频并给出处理选项。按追问补 9s.mp4 并保留 R1 后已转写和查看参考帧，但约 68 分钟后报“压缩后上下文仍超预算，已停止重复压缩”，无成片。",
+    "conversations": [
+      "https://app.cinlink.ai/c/0ec7c59c-8ceb-4f00-9870-63526ab74890"
+    ],
+    "evidence": [
+      "reports/csm-production-20261217-1655/022-attach.png",
+      "reports/csm-production-20261217-1655/022-before.png",
+      "reports/csm-production-20261217-1655/022-more-answer.png",
+      "reports/csm-production-20261217-1655/022-review.png",
+      "reports/csm-production-20261217-1655/022-slot.png",
+      "reports/csm-production-20261217-1655/022-submit.png"
+    ],
+    "followups": [
+      "请改用本次上传的 9s.mp4 为原片，按英文原声生成字幕，继续使用 R1.mp4 作样式参考，保留原声并导出成片。"
+    ],
+    "automation": "PLAN",
+    "yunxiao": {
+      "serialNumber": "FWXC-1131",
+      "url": "https://devops.aliyun.com/projex/bug/FWXC-1131",
+      "statusAtSync": "AI提缺陷",
+      "verifiedAt": "2026-12-18T13:57:21+08:00",
+      "screenshots": [
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-033.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-027a.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-023b.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-063.png"
+      ],
+      "caseList": "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-context-budget-cases.md",
+      "failedConversations": [
+        "https://app.cinlink.ai/c/0ec7c59c-8ceb-4f00-9870-63526ab74890"
+      ]
+    }
+  },
+  {
+    "id": "CSM-023",
+    "title": "空文件和损坏的参考",
+    "status": "Failed",
+    "detail": "零字节和 256 字节的参考均提示损坏，且仍保留 9s.mp4。两次均选择重新上传并按追问补了完整 R2。进入采样后分别用时约 16 分钟和 1 小时 52 分钟，均报“压缩后上下文仍超预算”，未出片。",
+    "conversations": [
+      "https://app.cinlink.ai/c/72571468-7a32-4bb0-8b11-d7866b3e8683",
+      "https://app.cinlink.ai/c/5aba1a46-c9a7-4972-9d4a-be31448eaa32"
+    ],
+    "evidence": [
+      "reports/csm-production-20261217-1655/023a-attach.png",
+      "reports/csm-production-20261217-1655/023a-before.png",
+      "reports/csm-production-20261217-1655/023a-first-slot.png",
+      "reports/csm-production-20261217-1655/023a-more-answer.png",
+      "reports/csm-production-20261217-1655/023a-review.png",
+      "reports/csm-production-20261217-1655/023a-slot.png",
+      "reports/csm-production-20261217-1655/023a-slow1.png",
+      "reports/csm-production-20261217-1655/023a-submit.png",
+      "reports/csm-production-20261217-1655/023b-attach.png",
+      "reports/csm-production-20261217-1655/023b-balance-resume.png",
+      "reports/csm-production-20261217-1655/023b-before.png",
+      "reports/csm-production-20261217-1655/023b-checkpoint.png",
+      "reports/csm-production-20261217-1655/023b-dec18-review.png",
+      "reports/csm-production-20261217-1655/023b-failure-review.png",
+      "reports/csm-production-20261217-1655/023b-more-answer.png",
+      "reports/csm-production-20261217-1655/023b-resume-check.png",
+      "reports/csm-production-20261217-1655/023b-review.png",
+      "reports/csm-production-20261217-1655/023b-slot.png",
+      "reports/csm-production-20261217-1655/023b-slot2.png",
+      "reports/csm-production-20261217-1655/023b-submit.png"
+    ],
+    "followups": [
+      "请改用这份完整的 R2.mp4 作为参考，为原片 9s.mp4 匹配字幕样式并导出。",
+      "请改用这份完整的 R2.mp4 作为参考，为原片 9s.mp4 匹配字幕样式并导出。"
+    ],
+    "automation": "PLAN",
+    "yunxiao": {
+      "serialNumber": "FWXC-1131",
+      "url": "https://devops.aliyun.com/projex/bug/FWXC-1131",
+      "statusAtSync": "AI提缺陷",
+      "verifiedAt": "2026-12-18T13:57:21+08:00",
+      "screenshots": [
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-033.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-027a.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-023b.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-063.png"
+      ],
+      "caseList": "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-context-budget-cases.md",
+      "failedConversations": [
+        "https://app.cinlink.ai/c/72571468-7a32-4bb0-8b11-d7866b3e8683",
+        "https://app.cinlink.ai/c/5aba1a46-c9a7-4972-9d4a-be31448eaa32"
+      ]
+    }
+  },
+  {
+    "id": "CSM-024",
+    "title": "MOV 和 WebM 作为原片",
+    "status": "Failed",
+    "detail": "MOV 组和 WebM 组分别处理约 56、50 分钟后报“压缩后上下文仍超预算”，均未交付。WebM 消息还出现“无法加载此视频”。未能核验两种封装的字幕效果。",
+    "conversations": [
+      "https://app.cinlink.ai/c/0dda6517-5a9e-4901-b21e-36ac35bd88b4",
+      "https://app.cinlink.ai/c/c306c543-8b49-478f-9793-f999bd140449"
+    ],
+    "evidence": [
+      "reports/csm-production-20261217-1655/024a-balance-resume.png",
+      "reports/csm-production-20261217-1655/024a-before.png",
+      "reports/csm-production-20261217-1655/024a-checkpoint.png",
+      "reports/csm-production-20261217-1655/024a-dec18-review.png",
+      "reports/csm-production-20261217-1655/024a-failure-review.png",
+      "reports/csm-production-20261217-1655/024a-resume-check.png",
+      "reports/csm-production-20261217-1655/024a-submit.png",
+      "reports/csm-production-20261217-1655/024b-balance-resume.png",
+      "reports/csm-production-20261217-1655/024b-before.png",
+      "reports/csm-production-20261217-1655/024b-checkpoint.png",
+      "reports/csm-production-20261217-1655/024b-dec18-review.png",
+      "reports/csm-production-20261217-1655/024b-failure-review.png",
+      "reports/csm-production-20261217-1655/024b-load.png",
+      "reports/csm-production-20261217-1655/024b-resume-check.png",
+      "reports/csm-production-20261217-1655/024b-review.png",
+      "reports/csm-production-20261217-1655/024b-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "yunxiao": {
+      "serialNumber": "FWXC-1131",
+      "url": "https://devops.aliyun.com/projex/bug/FWXC-1131",
+      "statusAtSync": "AI提缺陷",
+      "verifiedAt": "2026-12-18T13:57:21+08:00",
+      "screenshots": [
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-033.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-027a.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-023b.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-063.png"
+      ],
+      "caseList": "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-context-budget-cases.md",
+      "failedConversations": [
+        "https://app.cinlink.ai/c/0dda6517-5a9e-4901-b21e-36ac35bd88b4",
+        "https://app.cinlink.ai/c/c306c543-8b49-478f-9793-f999bd140449"
+      ]
+    }
+  },
+  {
+    "id": "CSM-025",
+    "title": "默认设置完成一次匹配",
+    "status": "Failed",
+    "detail": "导出男子口播，预览 9.133 秒，三段原声都与原片晚 0.30 秒的位置对齐。R1 是固定左下白色粗体、清晰黑边，成片多句没有相应黑边，2.8 秒单词 pro 明显右移，4.22 秒字幕紧贴左边界，6 秒后字号又变小。保留参考与成片对比。已提交云效 FWXC-1130，3 张截图已上传并嵌入正文。",
+    "conversations": [
+      "https://app.cinlink.ai/c/91fd306c-892a-4805-bfa7-44324f9df20c"
+    ],
+    "evidence": [
+      "reports/csm-production-20261217-1655/025-1.jpg",
+      "reports/csm-production-20261217-1655/025-1.mp4",
+      "reports/csm-production-20261217-1655/025-before.png",
+      "reports/csm-production-20261217-1655/025-difference.png",
+      "reports/csm-production-20261217-1655/025-progress.png",
+      "reports/csm-production-20261217-1655/025-result.png",
+      "reports/csm-production-20261217-1655/025-review.png",
+      "reports/csm-production-20261217-1655/025-slow1.png",
+      "reports/csm-production-20261217-1655/025-slow2.png",
+      "reports/csm-production-20261217-1655/025-slow3.png",
+      "reports/csm-production-20261217-1655/025-slow4.png",
+      "reports/csm-production-20261217-1655/025-style.jpg",
+      "reports/csm-production-20261217-1655/025-submit.png",
+      "reports/csm-production-20261217-1655/025-work.png",
+      "reports/csm-production-20261217-1655/025-work2.png",
+      "reports/csm-production-20261217-1655/yunxiao-CSM-025/CSM-025-comparison.jpg",
+      "reports/csm-production-20261217-1655/yunxiao-CSM-025/CSM-025-R1-1.60s.png",
+      "reports/csm-production-20261217-1655/yunxiao-CSM-025/CSM-025-output-4.22s.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "yunxiao": {
+      "serialNumber": "FWXC-1130",
+      "url": "https://devops.aliyun.com/projex/bug/FWXC-1130",
+      "statusAtSync": "AI提缺陷",
+      "verifiedAt": "2026-12-18T13:51:25+08:00",
+      "screenshots": [
+        "reports/csm-production-20261217-1655/yunxiao-CSM-025/CSM-025-comparison.jpg",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-025/CSM-025-R1-1.60s.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-025/CSM-025-output-4.22s.png"
+      ]
+    }
+  },
+  {
+    "id": "CSM-026",
+    "title": "只改变字幕颜色",
+    "status": "Failed",
+    "detail": "R1 白字组交付 1920×1080、9.467 秒男子口播，八个时点均为白字，三段原声对齐。R2 黄字组约 17 分钟后报“压缩后上下文仍超预算”，无成片，无法比较字色。",
+    "conversations": [
+      "https://app.cinlink.ai/c/76328315-a012-408f-882d-db49e4a11253",
+      "https://app.cinlink.ai/c/ca7e4b3d-5882-49fd-84ae-a93f6af847d4"
+    ],
+    "evidence": [
+      "reports/csm-production-20261217-1655/026a-1.jpg",
+      "reports/csm-production-20261217-1655/026a-1.mp4",
+      "reports/csm-production-20261217-1655/026a-balance-resume.png",
+      "reports/csm-production-20261217-1655/026a-before.png",
+      "reports/csm-production-20261217-1655/026a-checkpoint.png",
+      "reports/csm-production-20261217-1655/026a-dec18-review.png",
+      "reports/csm-production-20261217-1655/026a-result.png",
+      "reports/csm-production-20261217-1655/026a-resume-check.png",
+      "reports/csm-production-20261217-1655/026a-review.png",
+      "reports/csm-production-20261217-1655/026a-submit.png",
+      "reports/csm-production-20261217-1655/026b-before.png",
+      "reports/csm-production-20261217-1655/026b-failure-review.png",
+      "reports/csm-production-20261217-1655/026b-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "yunxiao": {
+      "serialNumber": "FWXC-1131",
+      "url": "https://devops.aliyun.com/projex/bug/FWXC-1131",
+      "statusAtSync": "AI提缺陷",
+      "verifiedAt": "2026-12-18T13:57:21+08:00",
+      "screenshots": [
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-033.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-027a.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-023b.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-063.png"
+      ],
+      "caseList": "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-context-budget-cases.md",
+      "failedConversations": [
+        "https://app.cinlink.ai/c/ca7e4b3d-5882-49fd-84ae-a93f6af847d4"
+      ]
+    }
+  },
+  {
+    "id": "CSM-027",
+    "title": "只改变字幕位置",
+    "status": "Failed",
+    "detail": "A + R1（5分钟 30秒）、A + R3（5分钟 13秒）在处理时提示“压缩后上下文仍超预算，已停止重复压缩”，无成片。无法核验只改变字幕位置的最终效果。",
+    "conversations": [
+      "https://app.cinlink.ai/c/56f241ef-7414-4396-a72f-7b1465e01731",
+      "https://app.cinlink.ai/c/46eda030-5056-4444-a340-666858e80e93"
+    ],
+    "evidence": [
+      "reports/csm-production-20261217-1655/027a-before.png",
+      "reports/csm-production-20261217-1655/027a-failure-review.png",
+      "reports/csm-production-20261217-1655/027a-submit.png",
+      "reports/csm-production-20261217-1655/027b-before.png",
+      "reports/csm-production-20261217-1655/027b-failure-review.png",
+      "reports/csm-production-20261217-1655/027b-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "yunxiao": {
+      "serialNumber": "FWXC-1131",
+      "url": "https://devops.aliyun.com/projex/bug/FWXC-1131",
+      "statusAtSync": "AI提缺陷",
+      "verifiedAt": "2026-12-18T13:57:21+08:00",
+      "screenshots": [
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-033.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-027a.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-023b.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-063.png"
+      ],
+      "caseList": "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-context-budget-cases.md",
+      "failedConversations": [
+        "https://app.cinlink.ai/c/56f241ef-7414-4396-a72f-7b1465e01731",
+        "https://app.cinlink.ai/c/46eda030-5056-4444-a340-666858e80e93"
+      ]
+    }
+  },
+  {
+    "id": "CSM-028",
+    "title": "只改变字体与字重",
+    "status": "Failed",
+    "detail": "A + R1（4分钟 17秒）、A + R4（9分钟 10秒）在处理时提示“压缩后上下文仍超预算，已停止重复压缩”，无成片。无法核验只改变字体与字重的最终效果。",
+    "conversations": [
+      "https://app.cinlink.ai/c/d8efc2f3-3335-47e2-9235-0f399357fb43",
+      "https://app.cinlink.ai/c/ef0647e2-50cb-4774-872d-25704e303996"
+    ],
+    "evidence": [
+      "reports/csm-production-20261217-1655/028a-before.png",
+      "reports/csm-production-20261217-1655/028a-failure-review.png",
+      "reports/csm-production-20261217-1655/028a-submit.png",
+      "reports/csm-production-20261217-1655/028b-before.png",
+      "reports/csm-production-20261217-1655/028b-failure-review.png",
+      "reports/csm-production-20261217-1655/028b-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "yunxiao": {
+      "serialNumber": "FWXC-1131",
+      "url": "https://devops.aliyun.com/projex/bug/FWXC-1131",
+      "statusAtSync": "AI提缺陷",
+      "verifiedAt": "2026-12-18T13:57:21+08:00",
+      "screenshots": [
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-033.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-027a.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-023b.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-063.png"
+      ],
+      "caseList": "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-context-budget-cases.md",
+      "failedConversations": [
+        "https://app.cinlink.ai/c/d8efc2f3-3335-47e2-9235-0f399357fb43",
+        "https://app.cinlink.ai/c/ef0647e2-50cb-4774-872d-25704e303996"
+      ]
+    }
+  },
+  {
+    "id": "CSM-029",
+    "title": "普通短语与橙底强调交替",
+    "status": "Failed",
+    "detail": "A + R5（4分钟 41秒）在处理时提示“压缩后上下文仍超预算，已停止重复压缩”，无成片。无法核验普通短语与橙底强调交替的最终效果。",
+    "conversations": [
+      "https://app.cinlink.ai/c/2dfaea1e-14dd-4e6f-b988-15db94710ea5"
+    ],
+    "evidence": [
+      "reports/csm-production-20261217-1655/029-before.png",
+      "reports/csm-production-20261217-1655/029-failure-review.png",
+      "reports/csm-production-20261217-1655/029-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "yunxiao": {
+      "serialNumber": "FWXC-1131",
+      "url": "https://devops.aliyun.com/projex/bug/FWXC-1131",
+      "statusAtSync": "AI提缺陷",
+      "verifiedAt": "2026-12-18T13:57:21+08:00",
+      "screenshots": [
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-033.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-027a.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-023b.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-063.png"
+      ],
+      "caseList": "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-context-budget-cases.md",
+      "failedConversations": [
+        "https://app.cinlink.ai/c/2dfaea1e-14dd-4e6f-b988-15db94710ea5"
+      ]
+    }
+  },
+  {
+    "id": "CSM-030",
+    "title": "整句与逐词出场的节奏",
+    "status": "Failed",
+    "detail": "A + R1（8分钟 15秒）、A + R6（4分钟）在处理时提示“压缩后上下文仍超预算，已停止重复压缩”，无成片。无法核验整句与逐词出场的节奏的最终效果。",
+    "conversations": [
+      "https://app.cinlink.ai/c/fed38cd7-a028-4e8a-aa7f-995d19446b33",
+      "https://app.cinlink.ai/c/c52575f7-61f7-4a1a-bbaf-10aa33b578ee"
+    ],
+    "evidence": [
+      "reports/csm-production-20261217-1655/030a-before.png",
+      "reports/csm-production-20261217-1655/030a-failure-review.png",
+      "reports/csm-production-20261217-1655/030a-submit.png",
+      "reports/csm-production-20261217-1655/030b-before.png",
+      "reports/csm-production-20261217-1655/030b-failure-review.png",
+      "reports/csm-production-20261217-1655/030b-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "yunxiao": {
+      "serialNumber": "FWXC-1131",
+      "url": "https://devops.aliyun.com/projex/bug/FWXC-1131",
+      "statusAtSync": "AI提缺陷",
+      "verifiedAt": "2026-12-18T13:57:21+08:00",
+      "screenshots": [
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-033.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-027a.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-023b.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-063.png"
+      ],
+      "caseList": "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-context-budget-cases.md",
+      "failedConversations": [
+        "https://app.cinlink.ai/c/fed38cd7-a028-4e8a-aa7f-995d19446b33",
+        "https://app.cinlink.ai/c/c52575f7-61f7-4a1a-bbaf-10aa33b578ee"
+      ]
+    }
+  },
+  {
+    "id": "CSM-031",
+    "title": "参考时间码与原声不同",
+    "status": "Failed",
+    "detail": "A + R1（4分钟 36秒）在处理时提示“压缩后上下文仍超预算，已停止重复压缩”，无成片。无法核验参考时间码与原声不同的最终效果。",
+    "conversations": [
+      "https://app.cinlink.ai/c/304176e9-d609-4cd7-86f3-ede374224f87"
+    ],
+    "evidence": [
+      "reports/csm-production-20261217-1655/031-before.png",
+      "reports/csm-production-20261217-1655/031-failure-review.png",
+      "reports/csm-production-20261217-1655/031-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "yunxiao": {
+      "serialNumber": "FWXC-1131",
+      "url": "https://devops.aliyun.com/projex/bug/FWXC-1131",
+      "statusAtSync": "AI提缺陷",
+      "verifiedAt": "2026-12-18T13:57:21+08:00",
+      "screenshots": [
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-033.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-027a.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-023b.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-063.png"
+      ],
+      "caseList": "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-context-budget-cases.md",
+      "failedConversations": [
+        "https://app.cinlink.ai/c/304176e9-d609-4cd7-86f3-ede374224f87"
+      ]
+    }
+  },
+  {
+    "id": "CSM-032",
+    "title": "两条有字幕视频交换角色",
+    "status": "Failed",
+    "detail": "A1 + R3（3分钟 45秒）、R3 + A1（3分钟 32秒）在处理时提示“压缩后上下文仍超预算，已停止重复压缩”，无成片。无法核验两条有字幕视频交换角色的最终效果。",
+    "conversations": [
+      "https://app.cinlink.ai/c/799adca3-197e-41e3-a381-8742c91f3a50",
+      "https://app.cinlink.ai/c/3d620824-31f2-4b1b-bcc5-4a699d23b425"
+    ],
+    "evidence": [
+      "reports/csm-production-20261217-1655/032a-before.png",
+      "reports/csm-production-20261217-1655/032a-failure-review.png",
+      "reports/csm-production-20261217-1655/032a-submit.png",
+      "reports/csm-production-20261217-1655/032b-before.png",
+      "reports/csm-production-20261217-1655/032b-failure-review.png",
+      "reports/csm-production-20261217-1655/032b-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "yunxiao": {
+      "serialNumber": "FWXC-1131",
+      "url": "https://devops.aliyun.com/projex/bug/FWXC-1131",
+      "statusAtSync": "AI提缺陷",
+      "verifiedAt": "2026-12-18T13:57:21+08:00",
+      "screenshots": [
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-033.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-027a.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-023b.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-063.png"
+      ],
+      "caseList": "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-context-budget-cases.md",
+      "failedConversations": [
+        "https://app.cinlink.ai/c/799adca3-197e-41e3-a381-8742c91f3a50",
+        "https://app.cinlink.ai/c/3d620824-31f2-4b1b-bcc5-4a699d23b425"
+      ]
+    }
+  },
+  {
+    "id": "CSM-033",
+    "title": "提交时只采用最后一次选择",
+    "status": "Failed",
+    "detail": "换片后消息仅有 9s.mp4、R2.mp4 和 English。页面显示用时 3 分 19 秒，报“压缩后上下文仍超预算，已停止重复压缩”，无成片，无法核对画幅与字幕。",
+    "conversations": [
+      "https://app.cinlink.ai/c/462d9085-a09f-41d9-9913-6c20631ad3b4"
+    ],
+    "evidence": [
+      "reports/csm-production-20261217-1655/033-before.png",
+      "reports/csm-production-20261217-1655/033-dec18-check.png",
+      "reports/csm-production-20261217-1655/033-home.png",
+      "reports/csm-production-20261217-1655/033-initial.png",
+      "reports/csm-production-20261217-1655/033-resume-check.png",
+      "reports/csm-production-20261217-1655/033-review.png",
+      "reports/csm-production-20261217-1655/033-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "yunxiao": {
+      "serialNumber": "FWXC-1131",
+      "url": "https://devops.aliyun.com/projex/bug/FWXC-1131",
+      "statusAtSync": "AI提缺陷",
+      "verifiedAt": "2026-12-18T13:57:21+08:00",
+      "screenshots": [
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-033.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-027a.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-023b.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-063.png"
+      ],
+      "caseList": "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-context-budget-cases.md",
+      "failedConversations": [
+        "https://app.cinlink.ai/c/462d9085-a09f-41d9-9913-6c20631ad3b4"
+      ]
+    }
+  },
+  {
+    "id": "CSM-034",
+    "title": "参考前段无字幕",
+    "status": "Failed",
+    "detail": "A + R9（3分钟 54秒）在处理时提示“压缩后上下文仍超预算，已停止重复压缩”，无成片。无法核验参考前段无字幕的最终效果。",
+    "conversations": [
+      "https://app.cinlink.ai/c/51ba86cc-d748-4262-8b0f-10126898bdf6"
+    ],
+    "evidence": [
+      "reports/csm-production-20261217-1655/034-before.png",
+      "reports/csm-production-20261217-1655/034-failure-review.png",
+      "reports/csm-production-20261217-1655/034-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "yunxiao": {
+      "serialNumber": "FWXC-1131",
+      "url": "https://devops.aliyun.com/projex/bug/FWXC-1131",
+      "statusAtSync": "AI提缺陷",
+      "verifiedAt": "2026-12-18T13:57:21+08:00",
+      "screenshots": [
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-033.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-027a.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-023b.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-063.png"
+      ],
+      "caseList": "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-context-budget-cases.md",
+      "failedConversations": [
+        "https://app.cinlink.ai/c/51ba86cc-d748-4262-8b0f-10126898bdf6"
+      ]
+    }
+  },
+  {
+    "id": "CSM-035",
+    "title": "同一参考含两种位置",
+    "status": "Failed",
+    "detail": "A + R7（8分钟 19秒）在处理时提示“压缩后上下文仍超预算，已停止重复压缩”，无成片。无法核验同一参考含两种位置的最终效果。",
+    "conversations": [
+      "https://app.cinlink.ai/c/df5d6660-4d4b-4b2f-9847-1473e76279f9"
+    ],
+    "evidence": [
+      "reports/csm-production-20261217-1655/035-before.png",
+      "reports/csm-production-20261217-1655/035-failure-review.png",
+      "reports/csm-production-20261217-1655/035-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "yunxiao": {
+      "serialNumber": "FWXC-1131",
+      "url": "https://devops.aliyun.com/projex/bug/FWXC-1131",
+      "statusAtSync": "AI提缺陷",
+      "verifiedAt": "2026-12-18T13:57:21+08:00",
+      "screenshots": [
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-033.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-027a.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-023b.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-063.png"
+      ],
+      "caseList": "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-context-budget-cases.md",
+      "failedConversations": [
+        "https://app.cinlink.ai/c/df5d6660-4d4b-4b2f-9847-1473e76279f9"
+      ]
+    }
+  },
+  {
+    "id": "CSM-036",
+    "title": "参考没有任何字幕",
+    "status": "Failed",
+    "detail": "A + R0（4分钟 12秒）在处理时提示“压缩后上下文仍超预算，已停止重复压缩”，无成片。无法核验参考没有任何字幕的最终效果。",
+    "conversations": [
+      "https://app.cinlink.ai/c/ca35e1e7-fc8a-48d9-8968-5cfd05d6bc9b"
+    ],
+    "evidence": [
+      "reports/csm-production-20261217-1655/036-before.png",
+      "reports/csm-production-20261217-1655/036-failure-review.png",
+      "reports/csm-production-20261217-1655/036-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "yunxiao": {
+      "serialNumber": "FWXC-1131",
+      "url": "https://devops.aliyun.com/projex/bug/FWXC-1131",
+      "statusAtSync": "AI提缺陷",
+      "verifiedAt": "2026-12-18T13:57:21+08:00",
+      "screenshots": [
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-033.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-027a.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-023b.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-063.png"
+      ],
+      "caseList": "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-context-budget-cases.md",
+      "failedConversations": [
+        "https://app.cinlink.ai/c/ca35e1e7-fc8a-48d9-8968-5cfd05d6bc9b"
+      ]
+    }
+  },
+  {
+    "id": "CSM-037",
+    "title": "参考只有固定水印",
+    "status": "Failed",
+    "detail": "A + R8（7分钟 40秒）在处理时提示“压缩后上下文仍超预算，已停止重复压缩”，无成片。无法核验参考只有固定水印的最终效果。",
+    "conversations": [
+      "https://app.cinlink.ai/c/08e0f235-af97-4865-ac4a-0a6cce381f3f"
+    ],
+    "evidence": [
+      "reports/csm-production-20261217-1655/037-before.png",
+      "reports/csm-production-20261217-1655/037-failure-review.png",
+      "reports/csm-production-20261217-1655/037-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "yunxiao": {
+      "serialNumber": "FWXC-1131",
+      "url": "https://devops.aliyun.com/projex/bug/FWXC-1131",
+      "statusAtSync": "AI提缺陷",
+      "verifiedAt": "2026-12-18T13:57:21+08:00",
+      "screenshots": [
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-033.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-027a.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-023b.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-063.png"
+      ],
+      "caseList": "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-context-budget-cases.md",
+      "failedConversations": [
+        "https://app.cinlink.ai/c/08e0f235-af97-4865-ac4a-0a6cce381f3f"
+      ]
+    }
+  },
+  {
+    "id": "CSM-038",
+    "title": "自动检测以原片语音为准",
+    "status": "Failed",
+    "detail": "C + R1（4分钟 40秒）在处理时提示“压缩后上下文仍超预算，已停止重复压缩”，无成片。无法核验自动检测以原片语音为准的最终效果。",
+    "conversations": [
+      "https://app.cinlink.ai/c/0ced2e17-932c-4d73-a4bc-bcbc7a0256fb"
+    ],
+    "evidence": [
+      "reports/csm-production-20261217-1655/038-before.png",
+      "reports/csm-production-20261217-1655/038-failure-review.png",
+      "reports/csm-production-20261217-1655/038-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "yunxiao": {
+      "serialNumber": "FWXC-1131",
+      "url": "https://devops.aliyun.com/projex/bug/FWXC-1131",
+      "statusAtSync": "AI提缺陷",
+      "verifiedAt": "2026-12-18T13:57:21+08:00",
+      "screenshots": [
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-033.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-027a.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-023b.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-063.png"
+      ],
+      "caseList": "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-context-budget-cases.md",
+      "failedConversations": [
+        "https://app.cinlink.ai/c/0ced2e17-932c-4d73-a4bc-bcbc7a0256fb"
+      ]
+    }
+  },
+  {
+    "id": "CSM-039",
+    "title": "手动指定中文与中文字体显示",
+    "status": "Failed",
+    "detail": "C + R3（6分钟 12秒）在处理时提示“压缩后上下文仍超预算，已停止重复压缩”，无成片。无法核验手动指定中文与中文字体显示的最终效果。",
+    "conversations": [
+      "https://app.cinlink.ai/c/d952267c-7a9f-49e9-adec-a8ad6abbc024"
+    ],
+    "evidence": [
+      "reports/csm-production-20261217-1655/039-before.png",
+      "reports/csm-production-20261217-1655/039-failure-review.png",
+      "reports/csm-production-20261217-1655/039-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "yunxiao": {
+      "serialNumber": "FWXC-1131",
+      "url": "https://devops.aliyun.com/projex/bug/FWXC-1131",
+      "statusAtSync": "AI提缺陷",
+      "verifiedAt": "2026-12-18T13:57:21+08:00",
+      "screenshots": [
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-033.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-027a.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-023b.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-063.png"
+      ],
+      "caseList": "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-context-budget-cases.md",
+      "failedConversations": [
+        "https://app.cinlink.ai/c/d952267c-7a9f-49e9-adec-a8ad6abbc024"
+      ]
+    }
+  },
+  {
+    "id": "CSM-040",
+    "title": "所选语言与原声不同",
+    "status": "Failed",
+    "detail": "A + R1（6分钟 36秒）、A + R1（5分钟 34秒）在处理时提示“压缩后上下文仍超预算，已停止重复压缩”，无成片。无法核验所选语言与原声不同的最终效果。",
+    "conversations": [
+      "https://app.cinlink.ai/c/aea5bdb3-28dd-4946-8a5d-817929a1daa3",
+      "https://app.cinlink.ai/c/6935ba8b-20ae-443f-bec1-e109abeae945"
+    ],
+    "evidence": [
+      "reports/csm-production-20261217-1655/040a-before.png",
+      "reports/csm-production-20261217-1655/040a-failure-review.png",
+      "reports/csm-production-20261217-1655/040a-submit.png",
+      "reports/csm-production-20261217-1655/040b-before.png",
+      "reports/csm-production-20261217-1655/040b-failure-review.png",
+      "reports/csm-production-20261217-1655/040b-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "yunxiao": {
+      "serialNumber": "FWXC-1131",
+      "url": "https://devops.aliyun.com/projex/bug/FWXC-1131",
+      "statusAtSync": "AI提缺陷",
+      "verifiedAt": "2026-12-18T13:57:21+08:00",
+      "screenshots": [
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-033.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-027a.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-023b.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-063.png"
+      ],
+      "caseList": "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-context-budget-cases.md",
+      "failedConversations": [
+        "https://app.cinlink.ai/c/aea5bdb3-28dd-4946-8a5d-817929a1daa3",
+        "https://app.cinlink.ai/c/6935ba8b-20ae-443f-bec1-e109abeae945"
+      ]
+    }
+  },
+  {
+    "id": "CSM-041",
+    "title": "先选语言再换原片",
+    "status": "Failed",
+    "detail": "换片并重开设置后是 English，提交只带 A、R2 和 English。约 6 分钟后报上下文超预算，未交付。",
+    "conversations": [
+      "https://app.cinlink.ai/c/e4344c69-e45e-42e2-b239-884633b6cb62"
+    ],
+    "evidence": [
+      "reports/csm-production-20261217-1655/041-before.png",
+      "reports/csm-production-20261217-1655/041-failure-review.png",
+      "reports/csm-production-20261217-1655/041-form.png",
+      "reports/csm-production-20261217-1655/041-initial.png",
+      "reports/csm-production-20261217-1655/041-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "yunxiao": {
+      "serialNumber": "FWXC-1131",
+      "url": "https://devops.aliyun.com/projex/bug/FWXC-1131",
+      "statusAtSync": "AI提缺陷",
+      "verifiedAt": "2026-12-18T13:57:21+08:00",
+      "screenshots": [
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-033.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-027a.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-023b.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-063.png"
+      ],
+      "caseList": "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-context-budget-cases.md",
+      "failedConversations": [
+        "https://app.cinlink.ai/c/e4344c69-e45e-42e2-b239-884633b6cb62"
+      ]
+    }
+  },
+  {
+    "id": "CSM-042",
+    "title": "清空可选提示词",
+    "status": "Failed",
+    "detail": "空提示词可提交，消息仅保留 English、A 和 R2，无多余文字。约 6 分钟后报上下文超预算，未交付。",
+    "conversations": [
+      "https://app.cinlink.ai/c/86abe781-0197-4f3b-929f-e446cf832ab0"
+    ],
+    "evidence": [
+      "reports/csm-production-20261217-1655/042-before.png",
+      "reports/csm-production-20261217-1655/042-failure-review.png",
+      "reports/csm-production-20261217-1655/042-form.png",
+      "reports/csm-production-20261217-1655/042-initial.png",
+      "reports/csm-production-20261217-1655/042-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "yunxiao": {
+      "serialNumber": "FWXC-1131",
+      "url": "https://devops.aliyun.com/projex/bug/FWXC-1131",
+      "statusAtSync": "AI提缺陷",
+      "verifiedAt": "2026-12-18T13:57:21+08:00",
+      "screenshots": [
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-033.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-027a.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-023b.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-063.png"
+      ],
+      "caseList": "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-context-budget-cases.md",
+      "failedConversations": [
+        "https://app.cinlink.ai/c/86abe781-0197-4f3b-929f-e446cf832ab0"
+      ]
+    }
+  },
+  {
+    "id": "CSM-043",
+    "title": "只有空格和换行",
+    "status": "Failed",
+    "detail": "失焦时保留原空白。提交后没有剪辑要求字段，只带 English、A 和 R1。约 5 分钟后报上下文超预算，未交付。",
+    "conversations": [
+      "https://app.cinlink.ai/c/62b8f5ad-f383-4cbc-b246-87d04a08cab6"
+    ],
+    "evidence": [
+      "reports/csm-production-20261217-1655/043-before.png",
+      "reports/csm-production-20261217-1655/043-failure-review.png",
+      "reports/csm-production-20261217-1655/043-form.png",
+      "reports/csm-production-20261217-1655/043-initial.png",
+      "reports/csm-production-20261217-1655/043-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "yunxiao": {
+      "serialNumber": "FWXC-1131",
+      "url": "https://devops.aliyun.com/projex/bug/FWXC-1131",
+      "statusAtSync": "AI提缺陷",
+      "verifiedAt": "2026-12-18T13:57:21+08:00",
+      "screenshots": [
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-033.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-027a.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-023b.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-063.png"
+      ],
+      "caseList": "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-context-budget-cases.md",
+      "failedConversations": [
+        "https://app.cinlink.ai/c/62b8f5ad-f383-4cbc-b246-87d04a08cab6"
+      ]
+    }
+  },
+  {
+    "id": "CSM-044",
+    "title": "明确要求保留原声与台词",
+    "status": "Failed",
+    "detail": "A + R5（4分钟 26秒）在处理时提示“压缩后上下文仍超预算，已停止重复压缩”，无成片。无法核验明确要求保留原声与台词的最终效果。",
+    "conversations": [
+      "https://app.cinlink.ai/c/73d3a854-671e-4f85-b875-6bb82ee56c65"
+    ],
+    "evidence": [
+      "reports/csm-production-20261217-1655/044-before.png",
+      "reports/csm-production-20261217-1655/044-failure-review.png",
+      "reports/csm-production-20261217-1655/044-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "yunxiao": {
+      "serialNumber": "FWXC-1131",
+      "url": "https://devops.aliyun.com/projex/bug/FWXC-1131",
+      "statusAtSync": "AI提缺陷",
+      "verifiedAt": "2026-12-18T13:57:21+08:00",
+      "screenshots": [
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-033.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-027a.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-023b.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-063.png"
+      ],
+      "caseList": "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-context-budget-cases.md",
+      "failedConversations": [
+        "https://app.cinlink.ai/c/73d3a854-671e-4f85-b875-6bb82ee56c65"
+      ]
+    }
+  },
+  {
+    "id": "CSM-045",
+    "title": "中英文多行提示词",
+    "status": "Failed",
+    "detail": "A + R1（4分钟 59秒）在处理时提示“压缩后上下文仍超预算，已停止重复压缩”，无成片。无法核验中英文多行提示词的最终效果。",
+    "conversations": [
+      "https://app.cinlink.ai/c/829a2a8a-80f1-4623-a919-7eb0c7157d06"
+    ],
+    "evidence": [
+      "reports/csm-production-20261217-1655/045-before.png",
+      "reports/csm-production-20261217-1655/045-failure-review.png",
+      "reports/csm-production-20261217-1655/045-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "yunxiao": {
+      "serialNumber": "FWXC-1131",
+      "url": "https://devops.aliyun.com/projex/bug/FWXC-1131",
+      "statusAtSync": "AI提缺陷",
+      "verifiedAt": "2026-12-18T13:57:21+08:00",
+      "screenshots": [
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-033.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-027a.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-023b.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-063.png"
+      ],
+      "caseList": "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-context-budget-cases.md",
+      "failedConversations": [
+        "https://app.cinlink.ai/c/829a2a8a-80f1-4623-a919-7eb0c7157d06"
+      ]
+    }
+  },
+  {
+    "id": "CSM-046",
+    "title": "文字要求与参考颜色冲突",
+    "status": "Failed",
+    "detail": "A + R1（5分钟 51秒）在处理时提示“压缩后上下文仍超预算，已停止重复压缩”，无成片。无法核验文字要求与参考颜色冲突的最终效果。",
+    "conversations": [
+      "https://app.cinlink.ai/c/a009c201-9ec5-4181-96f2-e3de684c550b"
+    ],
+    "evidence": [
+      "reports/csm-production-20261217-1655/046-before.png",
+      "reports/csm-production-20261217-1655/046-failure-review.png",
+      "reports/csm-production-20261217-1655/046-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "yunxiao": {
+      "serialNumber": "FWXC-1131",
+      "url": "https://devops.aliyun.com/projex/bug/FWXC-1131",
+      "statusAtSync": "AI提缺陷",
+      "verifiedAt": "2026-12-18T13:57:21+08:00",
+      "screenshots": [
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-033.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-027a.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-023b.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-063.png"
+      ],
+      "caseList": "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-context-budget-cases.md",
+      "failedConversations": [
+        "https://app.cinlink.ai/c/a009c201-9ec5-4181-96f2-e3de684c550b"
+      ]
+    }
+  },
+  {
+    "id": "CSM-047",
+    "title": "原片已有烧录字幕",
+    "status": "Failed",
+    "detail": "A1 + R3（7分钟 13秒）在处理时提示“压缩后上下文仍超预算，已停止重复压缩”，无成片。无法核验原片已有烧录字幕的最终效果。",
+    "conversations": [
+      "https://app.cinlink.ai/c/878c7110-07b4-4985-8bb0-29360809a570"
+    ],
+    "evidence": [
+      "reports/csm-production-20261217-1655/047-before.png",
+      "reports/csm-production-20261217-1655/047-failure-review.png",
+      "reports/csm-production-20261217-1655/047-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "yunxiao": {
+      "serialNumber": "FWXC-1131",
+      "url": "https://devops.aliyun.com/projex/bug/FWXC-1131",
+      "statusAtSync": "AI提缺陷",
+      "verifiedAt": "2026-12-18T13:57:21+08:00",
+      "screenshots": [
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-033.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-027a.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-023b.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-063.png"
+      ],
+      "caseList": "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-context-budget-cases.md",
+      "failedConversations": [
+        "https://app.cinlink.ai/c/878c7110-07b4-4985-8bb0-29360809a570"
+      ]
+    }
+  },
+  {
+    "id": "CSM-048",
+    "title": "没有音轨的原片",
+    "status": "Failed",
+    "detail": "N + R1（5分钟 21秒）在处理时提示“压缩后上下文仍超预算，已停止重复压缩”，无成片。无法核验没有音轨的原片的最终效果。",
+    "conversations": [
+      "https://app.cinlink.ai/c/d19d60de-a778-48a9-9ade-cc7c899be0a6"
+    ],
+    "evidence": [
+      "reports/csm-production-20261217-1655/048-before.png",
+      "reports/csm-production-20261217-1655/048-failure-review.png",
+      "reports/csm-production-20261217-1655/048-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "yunxiao": {
+      "serialNumber": "FWXC-1131",
+      "url": "https://devops.aliyun.com/projex/bug/FWXC-1131",
+      "statusAtSync": "AI提缺陷",
+      "verifiedAt": "2026-12-18T13:57:21+08:00",
+      "screenshots": [
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-033.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-027a.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-023b.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-063.png"
+      ],
+      "caseList": "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-context-budget-cases.md",
+      "failedConversations": [
+        "https://app.cinlink.ai/c/d19d60de-a778-48a9-9ade-cc7c899be0a6"
+      ]
+    }
+  },
+  {
+    "id": "CSM-049",
+    "title": "只有背景音乐的原片",
+    "status": "Failed",
+    "detail": "M + R2（6分钟 22秒）在处理时提示“压缩后上下文仍超预算，已停止重复压缩”，无成片。无法核验只有背景音乐的原片的最终效果。",
+    "conversations": [
+      "https://app.cinlink.ai/c/63d494dd-1471-4e8f-8c6e-199bd2bd6138"
+    ],
+    "evidence": [
+      "reports/csm-production-20261217-1655/049-before.png",
+      "reports/csm-production-20261217-1655/049-failure-review.png",
+      "reports/csm-production-20261217-1655/049-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "yunxiao": {
+      "serialNumber": "FWXC-1131",
+      "url": "https://devops.aliyun.com/projex/bug/FWXC-1131",
+      "statusAtSync": "AI提缺陷",
+      "verifiedAt": "2026-12-18T13:57:21+08:00",
+      "screenshots": [
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-033.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-027a.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-023b.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-063.png"
+      ],
+      "caseList": "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-context-budget-cases.md",
+      "failedConversations": [
+        "https://app.cinlink.ai/c/63d494dd-1471-4e8f-8c6e-199bd2bd6138"
+      ]
+    }
+  },
+  {
+    "id": "CSM-050",
+    "title": "竖屏原片使用横屏参考",
+    "status": "Failed",
+    "detail": "C + R5（8分钟 31秒）在处理时提示“压缩后上下文仍超预算，已停止重复压缩”，无成片。无法核验竖屏原片使用横屏参考的最终效果。",
+    "conversations": [
+      "https://app.cinlink.ai/c/d70e15c4-c580-457d-ac77-6a8c59cb94ce"
+    ],
+    "evidence": [
+      "reports/csm-production-20261217-1655/050-before.png",
+      "reports/csm-production-20261217-1655/050-failure-review.png",
+      "reports/csm-production-20261217-1655/050-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "yunxiao": {
+      "serialNumber": "FWXC-1131",
+      "url": "https://devops.aliyun.com/projex/bug/FWXC-1131",
+      "statusAtSync": "AI提缺陷",
+      "verifiedAt": "2026-12-18T13:57:21+08:00",
+      "screenshots": [
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-033.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-027a.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-023b.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-063.png"
+      ],
+      "caseList": "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-context-budget-cases.md",
+      "failedConversations": [
+        "https://app.cinlink.ai/c/d70e15c4-c580-457d-ac77-6a8c59cb94ce"
+      ]
+    }
+  },
+  {
+    "id": "CSM-051",
+    "title": "竖屏中文参考用于横屏英文原片",
+    "status": "Failed",
+    "detail": "A + C1（8分钟 1秒）在处理时提示“压缩后上下文仍超预算，已停止重复压缩”，无成片。无法核验竖屏中文参考用于横屏英文原片的最终效果。",
+    "conversations": [
+      "https://app.cinlink.ai/c/c155a1b3-3de6-4ab2-b08b-e0c1f5ec9d20"
+    ],
+    "evidence": [
+      "reports/csm-production-20261217-1655/051-before.png",
+      "reports/csm-production-20261217-1655/051-failure-review.png",
+      "reports/csm-production-20261217-1655/051-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "yunxiao": {
+      "serialNumber": "FWXC-1131",
+      "url": "https://devops.aliyun.com/projex/bug/FWXC-1131",
+      "statusAtSync": "AI提缺陷",
+      "verifiedAt": "2026-12-18T13:57:21+08:00",
+      "screenshots": [
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-033.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-027a.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-023b.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-063.png"
+      ],
+      "caseList": "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-context-budget-cases.md",
+      "failedConversations": [
+        "https://app.cinlink.ai/c/c155a1b3-3de6-4ab2-b08b-e0c1f5ec9d20"
+      ]
+    }
+  },
+  {
+    "id": "CSM-052",
+    "title": "长句、标点及多行可读性",
+    "status": "Failed",
+    "detail": "B + A1（8分钟 8秒）在处理时提示“压缩后上下文仍超预算，已停止重复压缩”，无成片。无法核验长句、标点及多行可读性的最终效果。",
+    "conversations": [
+      "https://app.cinlink.ai/c/70a654e0-082f-4db0-85b3-e9d8a21e6552"
+    ],
+    "evidence": [
+      "reports/csm-production-20261217-1655/052-before.png",
+      "reports/csm-production-20261217-1655/052-failure-review.png",
+      "reports/csm-production-20261217-1655/052-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "yunxiao": {
+      "serialNumber": "FWXC-1131",
+      "url": "https://devops.aliyun.com/projex/bug/FWXC-1131",
+      "statusAtSync": "AI提缺陷",
+      "verifiedAt": "2026-12-18T13:57:21+08:00",
+      "screenshots": [
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-033.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-027a.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-023b.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-063.png"
+      ],
+      "caseList": "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-context-budget-cases.md",
+      "failedConversations": [
+        "https://app.cinlink.ai/c/70a654e0-082f-4db0-85b3-e9d8a21e6552"
+      ]
+    }
+  },
+  {
+    "id": "CSM-053",
+    "title": "长口播首尾同步与原声连续",
+    "status": "Failed",
+    "detail": "B + A1（8分钟 13秒）在处理时提示“压缩后上下文仍超预算，已停止重复压缩”，无成片。无法核验长口播首尾同步与原声连续的最终效果。",
+    "conversations": [
+      "https://app.cinlink.ai/c/089f6df3-1ce6-4372-bbbb-a5d967323d8d"
+    ],
+    "evidence": [
+      "reports/csm-production-20261217-1655/053-before.png",
+      "reports/csm-production-20261217-1655/053-failure-review.png",
+      "reports/csm-production-20261217-1655/053-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "yunxiao": {
+      "serialNumber": "FWXC-1131",
+      "url": "https://devops.aliyun.com/projex/bug/FWXC-1131",
+      "statusAtSync": "AI提缺陷",
+      "verifiedAt": "2026-12-18T13:57:21+08:00",
+      "screenshots": [
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-033.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-027a.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-023b.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-063.png"
+      ],
+      "caseList": "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-context-budget-cases.md",
+      "failedConversations": [
+        "https://app.cinlink.ai/c/089f6df3-1ce6-4372-bbbb-a5d967323d8d"
+      ]
+    }
+  },
+  {
+    "id": "CSM-054",
+    "title": "多镜头切换中的字幕连续性",
+    "status": "Failed",
+    "detail": "D + R1（4分钟 24秒）在处理时提示“压缩后上下文仍超预算，已停止重复压缩”，无成片。无法核验多镜头切换中的字幕连续性的最终效果。",
+    "conversations": [
+      "https://app.cinlink.ai/c/d72274f8-040b-4ad3-a3b1-bc40f5bebbd2"
+    ],
+    "evidence": [
+      "reports/csm-production-20261217-1655/054-before.png",
+      "reports/csm-production-20261217-1655/054-failure-review.png",
+      "reports/csm-production-20261217-1655/054-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "yunxiao": {
+      "serialNumber": "FWXC-1131",
+      "url": "https://devops.aliyun.com/projex/bug/FWXC-1131",
+      "statusAtSync": "AI提缺陷",
+      "verifiedAt": "2026-12-18T13:57:21+08:00",
+      "screenshots": [
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-033.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-027a.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-023b.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-063.png"
+      ],
+      "caseList": "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-context-budget-cases.md",
+      "failedConversations": [
+        "https://app.cinlink.ai/c/d72274f8-040b-4ad3-a3b1-bc40f5bebbd2"
+      ]
+    }
+  },
+  {
+    "id": "CSM-055",
+    "title": "单次提交只受理一次",
+    "status": "Passed",
+    "detail": "点击一次提交，进入会话并保留 A、R2。处理终止后从首页重开原地址，仍仅一条用户消息，没有重复请求。生成另报“压缩后上下文仍超预算”，未交付。本例只核验单次受理。",
+    "conversations": [
+      "https://app.cinlink.ai/c/058f93a1-38b4-44d3-ad97-ced154340987"
+    ],
+    "evidence": [
+      "reports/csm-production-20261217-1655/055-before.png",
+      "reports/csm-production-20261217-1655/055-processing.png",
+      "reports/csm-production-20261217-1655/055-recent.png",
+      "reports/csm-production-20261217-1655/055-reopen.png",
+      "reports/csm-production-20261217-1655/055-review.png",
+      "reports/csm-production-20261217-1655/055-submit.png",
+      "reports/csm-production-20261217-1655/055-working.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "CSM-056",
+    "title": "处理中刷新保留任务",
+    "status": "Passed",
+    "detail": "处理时刷新一次，地址、7MB.mp4 和 R3 的顺序保持。页面明确提示“发送待确认”，解释刷新不会自动发送，只有一条用户消息，未点击重试。覆盖中断提示分支，无成片。",
+    "conversations": [
+      "https://app.cinlink.ai/c/ecf50355-5593-4ca3-8cfd-9228c0d6ecac"
+    ],
+    "evidence": [
+      "reports/csm-production-20261217-1655/056-after.png",
+      "reports/csm-production-20261217-1655/056-before.png",
+      "reports/csm-production-20261217-1655/056-refresh.png",
+      "reports/csm-production-20261217-1655/056-review.png",
+      "reports/csm-production-20261217-1655/056-submit.png",
+      "reports/csm-production-20261217-1655/056-working.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "CSM-057",
+    "title": "上传中断后的原消息恢复",
+    "status": "Passed",
+    "detail": "在测试页有上传请求进行时短暂离线，页面保持发送中，未报成功。恢复后自动进入一个会话，仅一条用户消息。D 和 R1 顺序正确且分别进入读取，未手动重发。随后生成报上下文超预算，不影响本例核验的单次受理和恢复。",
+    "conversations": [
+      "https://app.cinlink.ai/c/fd8728da-1df1-4c24-b957-538a0a651a6f"
+    ],
+    "evidence": [
+      "reports/csm-production-20261217-1655/057-back.png",
+      "reports/csm-production-20261217-1655/057-back2.png",
+      "reports/csm-production-20261217-1655/057-before.png",
+      "reports/csm-production-20261217-1655/057-dec18b.png",
+      "reports/csm-production-20261217-1655/057-interrupted.png",
+      "reports/csm-production-20261217-1655/057-offline.png",
+      "reports/csm-production-20261217-1655/057-restored.png",
+      "reports/csm-production-20261217-1655/057-result.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "CSM-058",
+    "title": "停止后重新处理另一组视频",
+    "status": "Blocked",
+    "detail": "12 月 18 日复测，5分钟 17秒、3分钟 50秒，处理报上下文超预算。首组转写和提取参考样式时只见禁用的发送按钮，未能点击停止。两次重开均与各自素材相符，无法核验停止反馈及停止后成片归属。",
+    "conversations": [
+      "https://app.cinlink.ai/c/16fce166-5211-4ef9-b524-7ed1fb74e88d",
+      "https://app.cinlink.ai/c/4ee954da-c01f-4ba3-9ee0-83e5b0561fa3"
+    ],
+    "evidence": [
+      "reports/csm-retest-20261218-1420/058-form.png",
+      "reports/csm-retest-20261218-1420/058-startup-failure.png",
+      "reports/csm-retest-20261218-1420/058-first-final.png",
+      "reports/csm-retest-20261218-1420/058b-final.png",
+      "reports/csm-retest-20261218-1420/058-retry.png",
+      "reports/csm-retest-20261218-1420/058-running2.png",
+      "reports/csm-retest-20261218-1420/058-extract.png",
+      "reports/csm-retest-20261218-1420/058-first-reopen.png",
+      "reports/csm-retest-20261218-1420/058b-form.png",
+      "reports/csm-retest-20261218-1420/058b-reopen.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "initialConversation": "https://app.cinlink.ai/c/16fce166-5211-4ef9-b524-7ed1fb74e88d",
+    "recovery": "核对并重试原消息，另开一组核对归属",
+    "yunxiao": {
+      "serialNumber": "FWXC-1135",
+      "url": "https://devops.aliyun.com/projex/bug/FWXC-1135",
+      "statusAtSync": "AI提缺陷",
+      "verifiedAt": "2026-12-18T15:13:29.8546994+08:00",
+      "screenshots": [
+        "reports/csm-retest-20261218-1420/yunxiao-CSM-058/CSM-058-running2.png",
+        "reports/csm-retest-20261218-1420/yunxiao-CSM-058/CSM-058-extract.png"
+      ]
+    }
+  },
+  {
+    "id": "CSM-059",
+    "title": "额度不足的提示与返回",
+    "status": "Blocked",
+    "detail": "已确认没有可用的余额不足专用测试账号，按要求保留阻塞，不消耗正常账号余额构造条件。",
+    "conversations": [],
+    "evidence": [],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "CSM-060",
+    "title": "仅给方案时继续确认导出",
+    "status": "Failed",
+    "detail": "A 配 R5 提交后直接报上下文超预算，无待确认方案，无可播放结果。",
+    "conversations": [
+      "https://app.cinlink.ai/c/0d546335-d2ea-4517-82c4-404c68d9302a"
+    ],
+    "evidence": [
+      "reports/csm-production-20261217-1655/060-before.png",
+      "reports/csm-production-20261217-1655/060-failure-review.png",
+      "reports/csm-production-20261217-1655/060-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "yunxiao": {
+      "serialNumber": "FWXC-1131",
+      "url": "https://devops.aliyun.com/projex/bug/FWXC-1131",
+      "statusAtSync": "AI提缺陷",
+      "verifiedAt": "2026-12-18T13:57:21+08:00",
+      "screenshots": [
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-033.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-027a.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-023b.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-063.png"
+      ],
+      "caseList": "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-context-budget-cases.md",
+      "failedConversations": [
+        "https://app.cinlink.ai/c/0d546335-d2ea-4517-82c4-404c68d9302a"
+      ]
+    }
+  },
+  {
+    "id": "CSM-061",
+    "title": "下载与在线预览一致",
+    "status": "Blocked",
+    "detail": "12 月 18 日复测，7分钟 7秒，处理报上下文超预算。未生成可下载成片，无法在 1、4.5、8 秒及片尾对比在线预览与下载文件。",
+    "conversations": [
+      "https://app.cinlink.ai/c/1bff02c3-4399-418b-923d-4be74be4ab30"
+    ],
+    "evidence": [
+      "reports/csm-retest-20261218-1420/061-form.png",
+      "reports/csm-retest-20261218-1420/061-startup-failure.png",
+      "reports/csm-retest-20261218-1420/061-final.png",
+      "reports/csm-retest-20261218-1420/061-empty.png",
+      "reports/csm-retest-20261218-1420/061b-form.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "initialConversation": "https://app.cinlink.ai/c/87d6d10f-e00d-49f0-b644-a2912c6c3659",
+    "recovery": "原会话消息区为空，从首页重新提交"
+  },
+  {
+    "id": "CSM-062",
+    "title": "从交付卡进入编辑器并重开",
+    "status": "Blocked",
+    "detail": "12 月 18 日复测，4分钟 35秒，处理报上下文超预算。未交付顶部白字视频，缺少结果卡，无法从该卡进入编辑器并刷新重开。",
+    "conversations": [
+      "https://app.cinlink.ai/c/a64a1696-33a3-428d-bc82-93854e2ebd1a"
+    ],
+    "evidence": [
+      "reports/csm-retest-20261218-1420/062-form.png",
+      "reports/csm-retest-20261218-1420/062-startup-failure.png",
+      "reports/csm-retest-20261218-1420/062-final.png",
+      "reports/csm-retest-20261218-1420/062-empty.png",
+      "reports/csm-retest-20261218-1420/062b-form.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "initialConversation": "https://app.cinlink.ai/c/dd331210-f416-4563-81e2-462516c97a6e",
+    "recovery": "原会话消息区为空，从首页重新提交"
+  },
+  {
+    "id": "CSM-063",
+    "title": "原会话换参考且保留最初原片",
+    "status": "Failed",
+    "detail": "首轮用 026 白字组已交付的 A 配 R1。原会话补 R3 后，页面显示读取原片和顶部参考，11 分 21 秒后报上下文超预算。仅原成片仍在，无法判断叠字。",
+    "conversations": [
+      "https://app.cinlink.ai/c/76328315-a012-408f-882d-db49e4a11253"
+    ],
+    "evidence": [
+      "reports/csm-production-20261217-1655/063-attach.png",
+      "reports/csm-production-20261217-1655/063-failure-review.png",
+      "reports/csm-production-20261217-1655/063-first.png",
+      "reports/csm-production-20261217-1655/063-more-answer.png"
+    ],
+    "followups": [
+      "请重新使用最初上传的眼镜男子原视频，只参考本轮视频的顶部居中字幕，不叠加上一轮字幕，保留原声并导出。"
+    ],
+    "automation": "PLAN",
+    "yunxiao": {
+      "serialNumber": "FWXC-1131",
+      "url": "https://devops.aliyun.com/projex/bug/FWXC-1131",
+      "statusAtSync": "AI提缺陷",
+      "verifiedAt": "2026-12-18T13:57:21+08:00",
+      "screenshots": [
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-033.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-027a.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-023b.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-063.png"
+      ],
+      "caseList": "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-context-budget-cases.md",
+      "failedConversations": [
+        "https://app.cinlink.ai/c/76328315-a012-408f-882d-db49e4a11253"
+      ]
+    }
+  },
+  {
+    "id": "CSM-064",
+    "title": "原会话只换原片",
+    "status": "Blocked",
+    "detail": "12 月 18 日复测，5分钟 43秒，处理报上下文超预算。未交付首轮左下黄字成片，未追加 C.mp4，无法核验只换原片后的竖屏中文画面、原声和字幕样式。",
+    "conversations": [
+      "https://app.cinlink.ai/c/22e184e5-f524-486b-879d-4e7ef6847ead"
+    ],
+    "evidence": [
+      "reports/csm-retest-20261218-1420/064-form.png",
+      "reports/csm-retest-20261218-1420/064-startup-failure.png",
+      "reports/csm-retest-20261218-1420/064-final.png",
+      "reports/csm-retest-20261218-1420/064-empty.png",
+      "reports/csm-retest-20261218-1420/064b-form.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "initialConversation": "https://app.cinlink.ai/c/98d4f1b1-555a-4fc2-843f-ce4675517780",
+    "recovery": "原会话消息区为空，从首页重新提交"
+  },
+  {
+    "id": "CSM-065",
+    "title": "两个独立会话不串素材和语言",
+    "status": "Failed",
+    "detail": "两组从最近会话逆序打开，地址和附件、语言均正确。A + R2 英语和 C + R3 中文均报上下文超预算，未出片，无法核验实际画面是否串用。",
+    "conversations": [
+      "https://app.cinlink.ai/c/8e6f11b9-ae32-463e-9719-49706de5d216",
+      "https://app.cinlink.ai/c/67c61f60-be25-4662-be45-2ec8360d9ee2"
+    ],
+    "evidence": [
+      "reports/csm-production-20261217-1655/065a-before.png",
+      "reports/csm-production-20261217-1655/065a-failure-review.png",
+      "reports/csm-production-20261217-1655/065a-reopen.png",
+      "reports/csm-production-20261217-1655/065a-submit.png",
+      "reports/csm-production-20261217-1655/065b-before.png",
+      "reports/csm-production-20261217-1655/065b-failure-review.png",
+      "reports/csm-production-20261217-1655/065b-reopen.png",
+      "reports/csm-production-20261217-1655/065b-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "yunxiao": {
+      "serialNumber": "FWXC-1131",
+      "url": "https://devops.aliyun.com/projex/bug/FWXC-1131",
+      "statusAtSync": "AI提缺陷",
+      "verifiedAt": "2026-12-18T13:57:21+08:00",
+      "screenshots": [
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-033.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-027a.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-023b.png",
+        "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-063.png"
+      ],
+      "caseList": "reports/csm-production-20261217-1655/yunxiao-CSM-context-budget/CSM-context-budget-cases.md",
+      "failedConversations": [
+        "https://app.cinlink.ai/c/8e6f11b9-ae32-463e-9719-49706de5d216",
+        "https://app.cinlink.ai/c/67c61f60-be25-4662-be45-2ec8360d9ee2"
+      ]
+    }
+  },
+  {
+    "id": "CSM-066",
+    "title": "从最近会话找回已交付结果",
+    "status": "Blocked",
+    "detail": "12 月 18 日复测，7分钟 9秒，处理报上下文超预算。未交付含橙色强调的成片，无法从最近会话找回该成片并播放最后两秒。",
+    "conversations": [
+      "https://app.cinlink.ai/c/fa3698ae-84c5-4104-add6-b8a12ce4b39a"
+    ],
+    "evidence": [
+      "reports/csm-retest-20261218-1420/066-form.png",
+      "reports/csm-retest-20261218-1420/066-startup-failure.png",
+      "reports/csm-retest-20261218-1420/066-final.png",
+      "reports/csm-retest-20261218-1420/066-empty.png",
+      "reports/csm-retest-20261218-1420/066b-form.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "initialConversation": "https://app.cinlink.ai/c/90e2654c-2010-49d3-b3d5-838cf622a412",
+    "recovery": "原会话消息区为空，从首页重新提交"
+  }
+]

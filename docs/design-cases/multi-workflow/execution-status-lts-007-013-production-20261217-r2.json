@@ -1,0 +1,40 @@
+[
+  {
+    "id": "LTS-007",
+    "title": "从文件夹拖入视频",
+    "status": "Failed",
+    "detail": "7MB.mp4 拖到提示文字处后只出现在首页输入框。弹窗为空，仍能将剪辑数量改为 3，页面未跳转。",
+    "conversation": "",
+    "evidence": [
+      "reports/lts-007-013-production-20261217-r2/007-before.png",
+      "reports/lts-007-013-production-20261217-r2/007-drop.png",
+      "reports/lts-007-013-production-20261217-r2/007-home.png",
+      "reports/lts-007-013-production-20261217-r2/007-settings.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": 2
+  },
+  {
+    "id": "LTS-013",
+    "title": "拖入图片或纯音频",
+    "status": "Failed",
+    "detail": "图片和音频分别拖入后未被当作视频。两组在同一弹窗换拖 MP4 都进入首页输入框，改用文件选择框均成功添加。",
+    "conversation": "",
+    "evidence": [
+      "reports/lts-007-013-production-20261217-r2/013-audio-before.png",
+      "reports/lts-007-013-production-20261217-r2/013-audio-home.png",
+      "reports/lts-007-013-production-20261217-r2/013-audio-picker.png",
+      "reports/lts-007-013-production-20261217-r2/013-audio-retry.png",
+      "reports/lts-007-013-production-20261217-r2/013-audio.png",
+      "reports/lts-007-013-production-20261217-r2/013-image-before.png",
+      "reports/lts-007-013-production-20261217-r2/013-image-home.png",
+      "reports/lts-007-013-production-20261217-r2/013-image-picker.png",
+      "reports/lts-007-013-production-20261217-r2/013-image-retry.png",
+      "reports/lts-007-013-production-20261217-r2/013-image.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": 2
+  }
+]

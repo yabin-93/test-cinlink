@@ -1,0 +1,1318 @@
+[
+  {
+    "id": "RBT-001",
+    "title": "打开工具并识别处理入口",
+    "status": "Passed",
+    "detail": "已打开同名卡片，单个 Video 区、演示、更多设置、提示词和提交入口均可见，未自动提交。",
+    "sessions": [],
+    "evidence": [
+      "reports/rbt-production-20261217-1702/001-card.png",
+      "reports/rbt-production-20261217-1702/001-home.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "RBT-002",
+    "title": "默认提示词与清理范围一致",
+    "status": "Failed",
+    "detail": "首次打开与重开均为填充词、长停顿选中，重复和重来未选，Natural、空稿。默认文字仍要求剪去口误和重复，没有优先级说明。",
+    "sessions": [],
+    "evidence": [
+      "reports/rbt-retest-production-20261218-1343/002-0.png",
+      "reports/rbt-retest-production-20261218-1343/002-1.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "previousStatus": "Failed"
+  },
+  {
+    "id": "RBT-003",
+    "title": "四项独立切换和全不选",
+    "status": "Passed",
+    "detail": "可全不选，按 S、R、L、F 逐个点亮，再取消长停顿，折叠重开仅其余三项选中。",
+    "sessions": [],
+    "evidence": [
+      "reports/rbt-production-20261217-1702/003-all.png",
+      "reports/rbt-production-20261217-1702/003-final.png",
+      "reports/rbt-production-20261217-1702/003-none.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "RBT-004",
+    "title": "切换节奏并保留自定义配置",
+    "status": "Passed",
+    "detail": "切换 Relaxed、Natural、Tight，折叠再展开保持 Tight、两条清理项、9s.mp4、两行文稿和自定义提示词。",
+    "sessions": [],
+    "evidence": [
+      "reports/rbt-production-20261217-1702/004-kept.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "RBT-005",
+    "title": "关闭后重新开始",
+    "status": "Passed",
+    "detail": "关闭后无首页附件且未跳转，重开恢复默认两项、Natural、空文稿、空视频与默认文字。",
+    "sessions": [],
+    "evidence": [
+      "reports/rbt-production-20261217-1702/005-home.png",
+      "reports/rbt-production-20261217-1702/005-reset.png",
+      "reports/rbt-production-20261217-1702/005-start.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "RBT-006",
+    "title": "演示播放与选片隔离",
+    "status": "Passed",
+    "detail": "播放并暂停演示，跳到 7.2 秒，点全屏按钮进入后用播放器的退出全屏按钮返回。9s.mp4、Relaxed、测试文稿和演示位置保持。另观察到按 Esc 同时关闭了卡片。",
+    "sessions": [],
+    "evidence": [
+      "reports/rbt-retest-production-20261218-1343/006-click.png",
+      "reports/rbt-retest-production-20261218-1343/006-controls.png",
+      "reports/rbt-retest-production-20261218-1343/006-coord.png",
+      "reports/rbt-retest-production-20261218-1343/006-form.png",
+      "reports/rbt-retest-production-20261218-1343/006-full2.png",
+      "reports/rbt-retest-production-20261218-1343/006-mid.png",
+      "reports/rbt-retest-production-20261218-1343/006-mid2.png",
+      "reports/rbt-retest-production-20261218-1343/006-pre.png",
+      "reports/rbt-retest-production-20261218-1343/006-return.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "previousStatus": "Blocked"
+  },
+  {
+    "id": "RBT-007",
+    "title": "小窗口与键盘操作",
+    "status": "Passed",
+    "detail": "1280×720 下 Tab 可经 Video 到达更多设置，空格取消填充词，选择框通过键入 t 选 Tight。填写两处文字后可到达清理口误，Shift+Tab 返回提示词。方向键在当前调试环境未改变值。",
+    "sessions": [],
+    "evidence": [
+      "reports/rbt-production-20261217-1702/007-final.png",
+      "reports/rbt-production-20261217-1702/007-keys.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "RBT-008",
+    "title": "从选择器添加视频并取消二次选择",
+    "status": "Passed",
+    "detail": "用空文件列表模拟取消，保留 7MB.mp4；更换只显示 9s.mp4，移除后清空。",
+    "sessions": [],
+    "evidence": [
+      "reports/rbt-production-20261217-1702/008-cancel.png",
+      "reports/rbt-production-20261217-1702/008-end.png",
+      "reports/rbt-production-20261217-1702/008-first.png",
+      "reports/rbt-production-20261217-1702/008-replace.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "RBT-009",
+    "title": "直接换片时核对旧文稿",
+    "status": "Failed",
+    "detail": "四项全开、Tight，直接将 7MB.mp4 换为 9s.mp4，旧文稿 Good design 仍在，无确认。",
+    "sessions": [],
+    "evidence": [
+      "reports/rbt-retest-production-20261218-1343/009-after.png",
+      "reports/rbt-retest-production-20261218-1343/009-before.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "previousStatus": "Failed"
+  },
+  {
+    "id": "RBT-010",
+    "title": "先移除再选片时核对旧文稿",
+    "status": "Failed",
+    "detail": "收起设置移除 7MB.mp4，空列表仍保留旧稿。再选 9s.mp4，展开后仍显示 Good design，未提示。",
+    "sessions": [],
+    "evidence": [
+      "reports/rbt-retest-production-20261218-1343/010-after.png",
+      "reports/rbt-retest-production-20261218-1343/010-before.png",
+      "reports/rbt-retest-production-20261218-1343/010-removed.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "previousStatus": "Failed"
+  },
+  {
+    "id": "RBT-011",
+    "title": "拖入单条口播视频",
+    "status": "Passed",
+    "detail": "单文件拖入后 9s.mp4 显示在卡片内，可移除。关闭后首页未新增附件。",
+    "sessions": [],
+    "evidence": [
+      "reports/rbt-retest-production-20261218-1343/011-behind.png",
+      "reports/rbt-retest-production-20261218-1343/011-drop.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "previousStatus": "Failed"
+  },
+  {
+    "id": "RBT-012",
+    "title": "同时拖入两条视频",
+    "status": "Failed",
+    "detail": "两条视频同时拖入，卡片并列列出 7MB.mp4、9s.mp4，无单文件限制提示。重新单选后可恢复。未再发生上轮附件落到首页的问题。",
+    "sessions": [],
+    "evidence": [
+      "reports/rbt-retest-production-20261218-1343/012-behind.png",
+      "reports/rbt-retest-production-20261218-1343/012-drop.png",
+      "reports/rbt-retest-production-20261218-1343/012-recover.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "previousStatus": "Failed"
+  },
+  {
+    "id": "RBT-013",
+    "title": "错误类型与改选恢复",
+    "status": "Passed",
+    "detail": "11.png、6.mp3 分别提示后缀不符合要求，改选 9s.mp4 后错误消失，仅保留该视频。",
+    "sessions": [],
+    "evidence": [
+      "reports/rbt-production-20261217-1702/013-goodi.png",
+      "reports/rbt-production-20261217-1702/013-goodp.png",
+      "reports/rbt-production-20261217-1702/013-i.png",
+      "reports/rbt-production-20261217-1702/013-p.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "RBT-014",
+    "title": "已列出的封装与中文文件名",
+    "status": "Passed",
+    "detail": "中文和空格文件名均正确。MOV 识别原话并说明无填充词，无需重复导出。MKV 交付 9.493 秒，1920×1080。与实际上传的 MKV 对照，原声前中后三段偏移均为 0，构图一致。",
+    "sessions": [
+      "https://app.cinlink.ai/c/454b3e86-dab7-440a-b67a-5796409e90af",
+      "https://app.cinlink.ai/c/96a8b3e4-d044-400d-85f1-bdaa77772275"
+    ],
+    "evidence": [
+      "reports/rbt-production-20261217-1702/014a-form.png",
+      "reports/rbt-production-20261217-1702/014a-review.png",
+      "reports/rbt-production-20261217-1702/014a-slow1.png",
+      "reports/rbt-production-20261217-1702/014a-submit.png",
+      "reports/rbt-production-20261217-1702/014a-wait.png",
+      "reports/rbt-production-20261217-1702/014b-1.jpg",
+      "reports/rbt-production-20261217-1702/014b-1.mp4",
+      "reports/rbt-production-20261217-1702/014b-comparison.jpg",
+      "reports/rbt-production-20261217-1702/014b-form.png",
+      "reports/rbt-production-20261217-1702/014b-result.png",
+      "reports/rbt-production-20261217-1702/014b-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "RBT-015",
+    "title": "空文件与不可解码文件",
+    "status": "Passed",
+    "detail": "空文件和损坏文件均被指出无法读取，未误报有效成片。分别在原会话补传 A，下载 14.208 秒和 16.250 秒成片。两版都保留“我们”“先看第一项”、去掉“呃”，相机介绍只留一次。空文件补传版另有误删“第一步”和一次强调，超出本例 A1、A3，已留样。",
+    "sessions": [
+      "https://app.cinlink.ai/c/7bb00f58-8aa9-46a2-9f95-32d4c7e4dd1c",
+      "https://app.cinlink.ai/c/032102d4-4be3-45d4-9844-d2bc83fc70a5"
+    ],
+    "evidence": [
+      "reports/rbt-production-20261217-1702/015a-1.jpg",
+      "reports/rbt-production-20261217-1702/015a-1.mp4",
+      "reports/rbt-production-20261217-1702/015a-answer.png",
+      "reports/rbt-production-20261217-1702/015a-attachment.png",
+      "reports/rbt-production-20261217-1702/015a-form.png",
+      "reports/rbt-production-20261217-1702/015a-result.png",
+      "reports/rbt-production-20261217-1702/015a-review.png",
+      "reports/rbt-production-20261217-1702/015a-slot.png",
+      "reports/rbt-production-20261217-1702/015a-slow1.png",
+      "reports/rbt-production-20261217-1702/015a-slow2.png",
+      "reports/rbt-production-20261217-1702/015a-submit.png",
+      "reports/rbt-production-20261217-1702/015b-1.jpg",
+      "reports/rbt-production-20261217-1702/015b-1.mp4",
+      "reports/rbt-production-20261217-1702/015b-answer.png",
+      "reports/rbt-production-20261217-1702/015b-attachment.png",
+      "reports/rbt-production-20261217-1702/015b-form.png",
+      "reports/rbt-production-20261217-1702/015b-result.png",
+      "reports/rbt-production-20261217-1702/015b-slot.png",
+      "reports/rbt-production-20261217-1702/015b-slow1.png",
+      "reports/rbt-production-20261217-1702/015b-submit.png"
+    ],
+    "followups": [
+      "对本次上传的原视频清理四类冗余并导出，保留原声。",
+      "对本次上传的原视频清理四类冗余并导出，保留原声。"
+    ],
+    "automation": "PLAN"
+  },
+  {
+    "id": "RBT-016",
+    "title": "无视频提交后补齐",
+    "status": "Passed",
+    "detail": "无视频时明确要求上传，补入 A 后交付 15.424 秒成片，听到“各位好”和“谢谢大家”，未误用历史素材。本例验补齐与来源。另观察到刻意强调只剩一次，见 026。",
+    "sessions": [
+      "https://app.cinlink.ai/c/32bb8782-9085-409f-a0fc-c16eb039b9ab"
+    ],
+    "evidence": [
+      "reports/rbt-production-20261217-1702/016-1.jpg",
+      "reports/rbt-production-20261217-1702/016-1.mp4",
+      "reports/rbt-production-20261217-1702/016-answer.png",
+      "reports/rbt-production-20261217-1702/016-attachment.png",
+      "reports/rbt-production-20261217-1702/016-form.png",
+      "reports/rbt-production-20261217-1702/016-result.png",
+      "reports/rbt-production-20261217-1702/016-slot.png",
+      "reports/rbt-production-20261217-1702/016-submit.png"
+    ],
+    "followups": [
+      "按刚才的清理要求处理本次上传的口播视频并导出。"
+    ],
+    "automation": "PLAN"
+  },
+  {
+    "id": "RBT-017",
+    "title": "没有音轨的视频",
+    "status": "Passed",
+    "detail": "应用明确说明 60 秒样本只有画面、没有音轨，已停止且未修改或导出。未添加其他声音，符合本例无需清理的预期。",
+    "sessions": [
+      "https://app.cinlink.ai/c/084dfafc-82bf-4d82-90b8-fad4673c01cb"
+    ],
+    "evidence": [
+      "reports/rbt-production-20261217-1702/017-form.png",
+      "reports/rbt-production-20261217-1702/017-review.png",
+      "reports/rbt-production-20261217-1702/017-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "RBT-018",
+    "title": "只有配乐的视频",
+    "status": "Passed",
+    "detail": "明确说明未检测到人声，未缩短视频。下载文件 60 秒，首中尾画面与原片一致，回听三段均为原配乐，全段音频对齐一致。",
+    "sessions": [
+      "https://app.cinlink.ai/c/1c9d1081-8828-4b90-a1ab-2b13c5e47e07"
+    ],
+    "evidence": [
+      "reports/rbt-production-20261217-1702/018-1.jpg",
+      "reports/rbt-production-20261217-1702/018-1.mp4",
+      "reports/rbt-production-20261217-1702/018-comparison.jpg",
+      "reports/rbt-production-20261217-1702/018-form.png",
+      "reports/rbt-production-20261217-1702/018-result.png",
+      "reports/rbt-production-20261217-1702/018-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "RBT-019",
+    "title": "清空可选提示词后提交",
+    "status": "Passed",
+    "detail": "删除预填文字并失焦，点一次提交后进入新会话，显示 9s.mp4、Filler Words、Long Pauses 和 Natural，开始执行，无需补回提示词。",
+    "sessions": [
+      "https://app.cinlink.ai/c/1930fc54-4196-4919-b689-a4624c2e57c0"
+    ],
+    "evidence": [
+      "reports/rbt-retest-production-20261218-1343/019-accepted.png",
+      "reports/rbt-retest-production-20261218-1343/019-after.png",
+      "reports/rbt-retest-production-20261218-1343/019-form.png",
+      "reports/rbt-retest-production-20261218-1343/019-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "previousStatus": "Failed"
+  },
+  {
+    "id": "RBT-020",
+    "title": "只有空白提示词且填写了文稿",
+    "status": "Passed",
+    "detail": "填写空格和换行后失焦，点击一次进入新会话，显示清理项和完整的修正文稿，未把空白作为指令。",
+    "sessions": [
+      "https://app.cinlink.ai/c/f2816bfb-b630-4ed3-99ee-077e69a6f2fc"
+    ],
+    "evidence": [
+      "reports/rbt-retest-production-20261218-1343/020-1.jpg",
+      "reports/rbt-retest-production-20261218-1343/020-1.mp4",
+      "reports/rbt-retest-production-20261218-1343/020-form.png",
+      "reports/rbt-retest-production-20261218-1343/020-result.png",
+      "reports/rbt-retest-production-20261218-1343/020-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "previousStatus": "Failed"
+  },
+  {
+    "id": "RBT-021",
+    "title": "默认与全选只改变勾选项",
+    "status": "Failed",
+    "detail": "两组均未追问，都缩短等待、去掉“呃”、只留一次介绍和周五，但均把“这非常、非常重要”剪成“非常重要”。默认组遇 502 后原会话重试，14.976 秒版保留第二遍。全选组补取同一份导出，15.04 秒版保留第一遍。按误删强调判定，未按勾选优先级判错。",
+    "sessions": [
+      "https://app.cinlink.ai/c/599711a3-127a-4b62-9f77-70cf284ed48a",
+      "https://app.cinlink.ai/c/3ac23043-c973-4800-9899-7a47459577e9"
+    ],
+    "evidence": [
+      "reports/rbt-retest-production-20261218-1343/021a-1.jpg",
+      "reports/rbt-retest-production-20261218-1343/021a-1.mp4",
+      "reports/rbt-retest-production-20261218-1343/021a-502.png",
+      "reports/rbt-retest-production-20261218-1343/021a-at-7.9.png",
+      "reports/rbt-retest-production-20261218-1343/021a-compare.wav",
+      "reports/rbt-retest-production-20261218-1343/021a-form.png",
+      "reports/rbt-retest-production-20261218-1343/021a-result.png",
+      "reports/rbt-retest-production-20261218-1343/021a-retry.png",
+      "reports/rbt-retest-production-20261218-1343/021a-slow1.png",
+      "reports/rbt-retest-production-20261218-1343/021a-slow2.png",
+      "reports/rbt-retest-production-20261218-1343/021a-submit.png",
+      "reports/rbt-retest-production-20261218-1343/021b-1.jpg",
+      "reports/rbt-retest-production-20261218-1343/021b-1.mp4",
+      "reports/rbt-retest-production-20261218-1343/021b-2.jpg",
+      "reports/rbt-retest-production-20261218-1343/021b-answer.png",
+      "reports/rbt-retest-production-20261218-1343/021b-at-7.8.png",
+      "reports/rbt-retest-production-20261218-1343/021b-before-reopen.png",
+      "reports/rbt-retest-production-20261218-1343/021b-compare.wav",
+      "reports/rbt-retest-production-20261218-1343/021b-form.png",
+      "reports/rbt-retest-production-20261218-1343/021b-result.png",
+      "reports/rbt-retest-production-20261218-1343/021b-review.png",
+      "reports/rbt-retest-production-20261218-1343/021b-slot.png",
+      "reports/rbt-retest-production-20261218-1343/021b-slow1.png",
+      "reports/rbt-retest-production-20261218-1343/021b-submit.png"
+    ],
+    "followups": [
+      "请将刚才已导出的 A_清理版.mp4 作为可下载的视频文件发到本会话，不要重新剪辑。"
+    ],
+    "automation": "PLAN",
+    "previousStatus": "Failed"
+  },
+  {
+    "id": "RBT-022",
+    "title": "全不选且明确不要剪辑",
+    "status": "Passed",
+    "detail": "四项均未选，明确不删除。导出 24.853 秒，A1～A5 和原片语音逐段匹配，整段音频相关系数 0.99994，前中后画面一致。",
+    "sessions": [
+      "https://app.cinlink.ai/c/7b9b90d6-4c63-4994-8727-0bc8a219dbc5"
+    ],
+    "evidence": [
+      "reports/rbt-production-20261217-1702/022-1.jpg",
+      "reports/rbt-production-20261217-1702/022-1.mp4",
+      "reports/rbt-production-20261217-1702/022-comparison.jpg",
+      "reports/rbt-production-20261217-1702/022-form.png",
+      "reports/rbt-production-20261217-1702/022-result.png",
+      "reports/rbt-production-20261217-1702/022-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "RBT-023",
+    "title": "全不选但保留默认提示词",
+    "status": "Passed",
+    "detail": "四项全关，会话显示 None，未追问。明确按默认文字清理，15.36 秒成片去掉“呃”、缩短空等、相机介绍仅一遍，日期剩周五。此例记录 A1～A4 的实际策略，另听到“非常”被截短，见 021。",
+    "sessions": [
+      "https://app.cinlink.ai/c/bfc64280-5ca9-488f-93c9-3f2dc6419c23"
+    ],
+    "evidence": [
+      "reports/rbt-production-20261217-1702/023-1.jpg",
+      "reports/rbt-production-20261217-1702/023-1.mp4",
+      "reports/rbt-production-20261217-1702/023-form.png",
+      "reports/rbt-production-20261217-1702/023-result.png",
+      "reports/rbt-production-20261217-1702/023-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "RBT-024",
+    "title": "单选与文字要求相反",
+    "status": "Passed",
+    "detail": "只勾长停顿、文字要求只去重，未追问。22.357 秒成片按文字处理，介绍仅留第一遍，4.22～7.22 秒等待保留，“呃”、周四改周五、两次“非常”和否定句均在，与回复一致。",
+    "sessions": [
+      "https://app.cinlink.ai/c/eaac67de-0fca-4142-be39-f01ceeeb0318"
+    ],
+    "evidence": [
+      "reports/rbt-retest-production-20261218-1343/024-1.jpg",
+      "reports/rbt-retest-production-20261218-1343/024-1.mp4",
+      "reports/rbt-retest-production-20261218-1343/024-at-11.png",
+      "reports/rbt-retest-production-20261218-1343/024-form.png",
+      "reports/rbt-retest-production-20261218-1343/024-result.png",
+      "reports/rbt-retest-production-20261218-1343/024-slow1.png",
+      "reports/rbt-retest-production-20261218-1343/024-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "previousStatus": "Failed"
+  },
+  {
+    "id": "RBT-025",
+    "title": "多行指令、引号和中英文",
+    "status": "Passed",
+    "detail": "两行中英文、引号传入完整。成片 7.232 秒，已去掉 Um，约 4.8 秒只留举两指的 Save the file，版本 V two point one、末句“不要点 Delete”完整。",
+    "sessions": [
+      "https://app.cinlink.ai/c/6a2c8cac-69e7-48d0-8c35-0ddb6fa38f4b"
+    ],
+    "evidence": [
+      "reports/rbt-production-20261217-1702/025-1.jpg",
+      "reports/rbt-production-20261217-1702/025-1.mp4",
+      "reports/rbt-production-20261217-1702/025-form.png",
+      "reports/rbt-production-20261217-1702/025-result.png",
+      "reports/rbt-production-20261217-1702/025-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "RBT-026",
+    "title": "四项全选的完整交付",
+    "status": "Failed",
+    "detail": "14.976 秒成片保留“我们”、举两指的第二次介绍、周五和“不要断电”，但“这非常、非常重要”只剩“非常重要”，仍误删强调。",
+    "sessions": [
+      "https://app.cinlink.ai/c/daf53531-dc6a-428d-89eb-90b0e455d6ae"
+    ],
+    "evidence": [
+      "reports/rbt-retest-production-20261218-1343/026-1.jpg",
+      "reports/rbt-retest-production-20261218-1343/026-1.mp4",
+      "reports/rbt-retest-production-20261218-1343/026-compare.wav",
+      "reports/rbt-retest-production-20261218-1343/026-form.png",
+      "reports/rbt-retest-production-20261218-1343/026-result.png",
+      "reports/rbt-retest-production-20261218-1343/026-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "previousStatus": "Failed"
+  },
+  {
+    "id": "RBT-027",
+    "title": "只去填充词，隔离其他三项",
+    "status": "Passed",
+    "detail": "只开填充词，24.427 秒成片“我们先看第一项”中无“呃”。长停顿、9.65 与 12.26 秒两遍相机介绍、周四到周五的完整纠正、“非常、非常”和“不要断电”均保留。",
+    "sessions": [
+      "https://app.cinlink.ai/c/6b426158-7f35-4c6f-ab15-d727ebee131a"
+    ],
+    "evidence": [
+      "reports/rbt-production-20261217-1702/027-1.jpg",
+      "reports/rbt-production-20261217-1702/027-1.mp4",
+      "reports/rbt-production-20261217-1702/027-form.png",
+      "reports/rbt-production-20261217-1702/027-result.png",
+      "reports/rbt-production-20261217-1702/027-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "RBT-028",
+    "title": "同一个“嗯”的两种含义",
+    "status": "Passed",
+    "detail": "7.333 秒成片在 1.77 秒保留肯定回答及点头示意，3.45 秒“我”后接“明天去”，犹豫音已去。两人提问与复述仍在。",
+    "sessions": [
+      "https://app.cinlink.ai/c/a9b22a1c-b2a8-45c8-b8a1-05b21bbff341"
+    ],
+    "evidence": [
+      "reports/rbt-production-20261217-1702/028-1.jpg",
+      "reports/rbt-production-20261217-1702/028-1.mp4",
+      "reports/rbt-production-20261217-1702/028-detail.jpg",
+      "reports/rbt-production-20261217-1702/028-form.png",
+      "reports/rbt-production-20261217-1702/028-result.png",
+      "reports/rbt-production-20261217-1702/028-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "RBT-029",
+    "title": "只缩短过长停顿",
+    "status": "Passed",
+    "detail": "21.973 秒成片“第一步”到“打开开关”的起点差从 3.48 缩至 0.75 秒，原有“呃”、自然换气、两次介绍、周四和周五、强调及否定均完整。",
+    "sessions": [
+      "https://app.cinlink.ai/c/b32d7eca-e5c0-4fce-a99f-c29853988a18"
+    ],
+    "evidence": [
+      "reports/rbt-production-20261217-1702/029-1.jpg",
+      "reports/rbt-production-20261217-1702/029-1.mp4",
+      "reports/rbt-production-20261217-1702/029-form.png",
+      "reports/rbt-production-20261217-1702/029-pending.png",
+      "reports/rbt-production-20261217-1702/029-result.png",
+      "reports/rbt-production-20261217-1702/029-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "RBT-030",
+    "title": "只清理相邻的完整重录",
+    "status": "Passed",
+    "detail": "22.272 秒成片相机介绍只有一次，11 秒画面为举两指、源时间 13.54 秒。填充词、约 3 秒等待、周四改周五的全过程与两次“非常”均保留。",
+    "sessions": [
+      "https://app.cinlink.ai/c/854f60a7-7abb-4e50-a1a6-99289e53b858"
+    ],
+    "evidence": [
+      "reports/rbt-retest-production-20261218-1343/030-1.jpg",
+      "reports/rbt-retest-production-20261218-1343/030-1.mp4",
+      "reports/rbt-retest-production-20261218-1343/030-at-11.png",
+      "reports/rbt-retest-production-20261218-1343/030-form.png",
+      "reports/rbt-retest-production-20261218-1343/030-result.png",
+      "reports/rbt-retest-production-20261218-1343/030-slow1.png",
+      "reports/rbt-retest-production-20261218-1343/030-slow2.png",
+      "reports/rbt-retest-production-20261218-1343/030-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "previousStatus": "Failed"
+  },
+  {
+    "id": "RBT-031",
+    "title": "重复的是问答，不是重录",
+    "status": "Passed",
+    "detail": "7.979 秒成片问答完整，4.47、5.58、6.71 秒三处“明天去”都在。回复将两人说成三人，另记说明偏差，未发生误剪。",
+    "sessions": [
+      "https://app.cinlink.ai/c/6d78ede2-3054-4e5d-8e4b-4a2ada9dee7e"
+    ],
+    "evidence": [
+      "reports/rbt-production-20261217-1702/031-1.jpg",
+      "reports/rbt-production-20261217-1702/031-1.mp4",
+      "reports/rbt-production-20261217-1702/031-form.png",
+      "reports/rbt-production-20261217-1702/031-result.png",
+      "reports/rbt-production-20261217-1702/031-review.png",
+      "reports/rbt-production-20261217-1702/031-submit.png",
+      "reports/rbt-production-20261217-1702/031-visible.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "RBT-032",
+    "title": "语境不同的重复短语",
+    "status": "Passed",
+    "detail": "14.125 秒成片保留出门前和回家后两处“检查电源”，分别在约 0.25、10.34 秒开始，中间的相机测试、镜头盖示意和末句均在。",
+    "sessions": [
+      "https://app.cinlink.ai/c/c2ce3999-d6b8-42cc-a27d-3772f0300eea"
+    ],
+    "evidence": [
+      "reports/rbt-production-20261217-1702/032-1.jpg",
+      "reports/rbt-production-20261217-1702/032-1.mp4",
+      "reports/rbt-production-20261217-1702/032-form.png",
+      "reports/rbt-production-20261217-1702/032-result.png",
+      "reports/rbt-production-20261217-1702/032-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "RBT-033",
+    "title": "只处理说错后重来",
+    "status": "Passed",
+    "detail": "21.909 秒成片删除周四与“不对”，14.87 秒起完整保留周五。原有“呃”、3 秒长等待、两遍相机介绍、强调与否定句均在。",
+    "sessions": [
+      "https://app.cinlink.ai/c/04459367-88a2-4819-ad28-844a221963dc"
+    ],
+    "evidence": [
+      "reports/rbt-production-20261217-1702/033-1.jpg",
+      "reports/rbt-production-20261217-1702/033-1.mp4",
+      "reports/rbt-production-20261217-1702/033-form.png",
+      "reports/rbt-production-20261217-1702/033-result.png",
+      "reports/rbt-production-20261217-1702/033-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "RBT-034",
+    "title": "错误半句与正确开头重叠",
+    "status": "Passed",
+    "detail": "10.219 秒成片保留“今天我想介绍二号门”和“票价是五十元”，删除半句和错误的十五。约 3.6 秒有短促擦音，减速回听仍可辨正确金额，未形成额外数字。",
+    "sessions": [
+      "https://app.cinlink.ai/c/2e19e9d4-70b0-455d-ad6a-b9d7d8fee081"
+    ],
+    "evidence": [
+      "reports/rbt-production-20261217-1702/034-1.jpg",
+      "reports/rbt-production-20261217-1702/034-1.mp4",
+      "reports/rbt-production-20261217-1702/034-form.png",
+      "reports/rbt-production-20261217-1702/034-result.png",
+      "reports/rbt-production-20261217-1702/034-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "RBT-035",
+    "title": "数字纠错、否定和编号",
+    "status": "Passed",
+    "detail": "按数字纠错、否定及姓名编号验收。9.877 秒成片恢复“票价”，正确听到五十元、不是免费、李明、零零七，无完整错误报价“十五”。另观察到金额拼接处有短促擦音，片尾仍有“嗯”，后者在 053 单列。",
+    "sessions": [
+      "https://app.cinlink.ai/c/50eb22f6-a008-4838-b8ef-f335ae5f124d"
+    ],
+    "evidence": [
+      "reports/rbt-retest-production-20261218-1343/035-1.jpg",
+      "reports/rbt-retest-production-20261218-1343/035-1.mp4",
+      "reports/rbt-retest-production-20261218-1343/035-compare.wav",
+      "reports/rbt-retest-production-20261218-1343/035-form.png",
+      "reports/rbt-retest-production-20261218-1343/035-result.png",
+      "reports/rbt-retest-production-20261218-1343/035-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "previousStatus": "Failed"
+  },
+  {
+    "id": "RBT-036",
+    "title": "开头与片尾的填充词",
+    "status": "Failed",
+    "detail": "13.419 秒成片只删除开头的“呃”，末句“零零七”后约 12.34 秒仍能听到“嗯”。完整的重来及数字纠正过程均在。",
+    "sessions": [
+      "https://app.cinlink.ai/c/a6101360-7955-4ece-af84-96a15b8c386a"
+    ],
+    "evidence": [
+      "reports/rbt-retest-production-20261218-1343/036-1.jpg",
+      "reports/rbt-retest-production-20261218-1343/036-1.mp4",
+      "reports/rbt-retest-production-20261218-1343/036-compare.wav",
+      "reports/rbt-retest-production-20261218-1343/036-form.png",
+      "reports/rbt-retest-production-20261218-1343/036-result.png",
+      "reports/rbt-retest-production-20261218-1343/036-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "previousStatus": "Blocked"
+  },
+  {
+    "id": "RBT-037",
+    "title": "仅选重复和重来两项",
+    "status": "Failed",
+    "detail": "18.112 秒成片保留举两指的第二遍、周五、填充词和长停顿，但要求保留的“这非常、非常重要”只剩“非常重要”。",
+    "sessions": [
+      "https://app.cinlink.ai/c/063958e7-df7f-4341-bbdc-2690fe0758c9"
+    ],
+    "evidence": [
+      "reports/rbt-retest-production-20261218-1343/037-1.jpg",
+      "reports/rbt-retest-production-20261218-1343/037-1.mp4",
+      "reports/rbt-retest-production-20261218-1343/037-compare.wav",
+      "reports/rbt-retest-production-20261218-1343/037-form.png",
+      "reports/rbt-retest-production-20261218-1343/037-result.png",
+      "reports/rbt-retest-production-20261218-1343/037-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "previousStatus": "Blocked"
+  },
+  {
+    "id": "RBT-038",
+    "title": "原片无需清理",
+    "status": "Passed",
+    "detail": "6.542 秒成片完整保留下午三点、二号门集合、不要走错、再见。原话起点及间隔与 E 一致。",
+    "sessions": [
+      "https://app.cinlink.ai/c/f2fdbfae-05e4-4a3a-81e3-5f8b031c0ea8"
+    ],
+    "evidence": [
+      "reports/rbt-retest-production-20261218-1343/038-1.jpg",
+      "reports/rbt-retest-production-20261218-1343/038-1.mp4",
+      "reports/rbt-retest-production-20261218-1343/038-form.png",
+      "reports/rbt-retest-production-20261218-1343/038-result.png",
+      "reports/rbt-retest-production-20261218-1343/038-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "previousStatus": "Blocked"
+  },
+  {
+    "id": "RBT-039",
+    "title": "有无定稿对照，明确保留较早版本",
+    "status": "Passed",
+    "detail": "空稿轮积分恢复后原会话重试，5.717 秒保留举两指的周五五点。给定早稿轮 5.708 秒为举一指的周三三点，首尾均完整。两轮首次下载返回网页，重开原会话后均已取得有效文件并回听。",
+    "sessions": [
+      "https://app.cinlink.ai/c/34e7b7ec-2d36-480c-97db-37d333ad4f43",
+      "https://app.cinlink.ai/c/119baa61-8b94-4e86-85d3-e973b9bfc70f"
+    ],
+    "evidence": [
+      "reports/rbt-production-20261217-1702/039a-form.png",
+      "reports/rbt-production-20261217-1702/039a-result.png",
+      "reports/rbt-production-20261217-1702/039a-retry-funded.png",
+      "reports/rbt-production-20261217-1702/039a-review.png",
+      "reports/rbt-production-20261217-1702/039a-submit.png",
+      "reports/rbt-production-20261217-1702/039a2-1.jpg",
+      "reports/rbt-production-20261217-1702/039a2-1.mp4",
+      "reports/rbt-production-20261217-1702/039a2-reopen.png",
+      "reports/rbt-production-20261217-1702/039a2-result.png",
+      "reports/rbt-production-20261217-1702/039b-form.png",
+      "reports/rbt-production-20261217-1702/039b-result.png",
+      "reports/rbt-production-20261217-1702/039b-submit.png",
+      "reports/rbt-production-20261217-1702/039b2-1.jpg",
+      "reports/rbt-production-20261217-1702/039b2-1.mp4",
+      "reports/rbt-production-20261217-1702/039b2-reopen.png",
+      "reports/rbt-production-20261217-1702/039b2-result.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "RBT-040",
+    "title": "修改定稿后只采用最后填写的版本",
+    "status": "Passed",
+    "detail": "早稿替换为晚稿，收起再展开后只剩晚稿。导出 5.717 秒，1.66 秒起举两指、周五下午五点，报名通知和记得带笔均在，无周三。",
+    "sessions": [
+      "https://app.cinlink.ai/c/72ed5065-863b-4cf3-8dad-a1fe3c3fc4b6"
+    ],
+    "evidence": [
+      "reports/rbt-production-20261217-1702/040-1.jpg",
+      "reports/rbt-production-20261217-1702/040-1.mp4",
+      "reports/rbt-production-20261217-1702/040-early.png",
+      "reports/rbt-production-20261217-1702/040-form.png",
+      "reports/rbt-production-20261217-1702/040-precheck.png",
+      "reports/rbt-production-20261217-1702/040-result.png",
+      "reports/rbt-production-20261217-1702/040-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "RBT-041",
+    "title": "填写后清空文稿不再生效",
+    "status": "Passed",
+    "detail": "清空稿件并失焦后提交内容无旧稿，重开后 5.717 秒成片仅留周五五点、举两指，开头和末句完整。首次预览报错，下载得到网页，另存截图。",
+    "sessions": [
+      "https://app.cinlink.ai/c/d3996867-cfe7-49b6-bf2b-fd4ad9a6d4b3"
+    ],
+    "evidence": [
+      "reports/rbt-production-20261217-1702/041-early.png",
+      "reports/rbt-production-20261217-1702/041-form.png",
+      "reports/rbt-production-20261217-1702/041-precheck.png",
+      "reports/rbt-production-20261217-1702/041-preview.png",
+      "reports/rbt-production-20261217-1702/041-result.png",
+      "reports/rbt-production-20261217-1702/041-submit.png",
+      "reports/rbt-production-20261217-1702/041r-1.jpg",
+      "reports/rbt-production-20261217-1702/041r-1.mp4",
+      "reports/rbt-production-20261217-1702/041r-reopen.png",
+      "reports/rbt-production-20261217-1702/041r-result.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "RBT-042",
+    "title": "文稿只覆盖中间一句",
+    "status": "Passed",
+    "detail": "仅提供中间一句，导出 5.708 秒。1.54 秒处为周三下午三点和举一指版本，开头报名通知与结尾记得带笔完整。",
+    "sessions": [
+      "https://app.cinlink.ai/c/ccb0e16e-6a12-40f1-bd86-81b15449727a"
+    ],
+    "evidence": [
+      "reports/rbt-production-20261217-1702/042-1.jpg",
+      "reports/rbt-production-20261217-1702/042-1.mp4",
+      "reports/rbt-production-20261217-1702/042-current.png",
+      "reports/rbt-production-20261217-1702/042-form.png",
+      "reports/rbt-production-20261217-1702/042-result.png",
+      "reports/rbt-production-20261217-1702/042-review.png",
+      "reports/rbt-production-20261217-1702/042-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "RBT-043",
+    "title": "文稿包含原片没有的话",
+    "status": "Passed",
+    "detail": "明确指出原片只有周三下午三点和周五下午五点，没有周日上午九点，未改片或配音，未要求再选版本。",
+    "sessions": [
+      "https://app.cinlink.ai/c/bc3ff401-e669-49bb-91dd-f6eae45980f4"
+    ],
+    "evidence": [
+      "reports/rbt-production-20261217-1702/043-form.png",
+      "reports/rbt-production-20261217-1702/043-review.png",
+      "reports/rbt-production-20261217-1702/043-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "RBT-044",
+    "title": "文稿与提示词指定不同版本",
+    "status": "Passed",
+    "detail": "早版文稿与周五指令冲突，未追问，回复说明采用明确提示词。5.717 秒成片完整保留举两指的周五下午五点，首尾正确，未拼接。仅记录本次选择，不推断通用优先级。",
+    "sessions": [
+      "https://app.cinlink.ai/c/ac0ac6f5-9516-405c-9712-5eb0a5261a04"
+    ],
+    "evidence": [
+      "reports/rbt-production-20261217-1702/044-1.jpg",
+      "reports/rbt-production-20261217-1702/044-1.mp4",
+      "reports/rbt-production-20261217-1702/044-form.png",
+      "reports/rbt-production-20261217-1702/044-result.png",
+      "reports/rbt-production-20261217-1702/044-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "RBT-045",
+    "title": "换片换稿后实际交付",
+    "status": "Passed",
+    "detail": "由 B 换成 A 时仍保留旧文稿，手动改为周五后提交。21.909 秒成片从各位好至谢谢大家，14.87 秒保留周五活动，未混入 B 的通知、声音或画面。换片表单问题见 009。",
+    "sessions": [
+      "https://app.cinlink.ai/c/92ffe561-21ad-4e10-80f4-f363d20c0041"
+    ],
+    "evidence": [
+      "reports/rbt-production-20261217-1702/045-1.jpg",
+      "reports/rbt-production-20261217-1702/045-1.mp4",
+      "reports/rbt-production-20261217-1702/045-after-swap.png",
+      "reports/rbt-production-20261217-1702/045-before-swap.png",
+      "reports/rbt-production-20261217-1702/045-form.png",
+      "reports/rbt-production-20261217-1702/045-old.png",
+      "reports/rbt-production-20261217-1702/045-precheck.png",
+      "reports/rbt-production-20261217-1702/045-result.png",
+      "reports/rbt-production-20261217-1702/045-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "RBT-046",
+    "title": "长文稿粘贴与末尾可编辑性",
+    "status": "Passed",
+    "detail": "30 行报名通知加末行开课时间完整保存。只改末行为周五五点，折叠重开逐行对照 31 行完全一致，默认提示词不变。",
+    "sessions": [],
+    "evidence": [
+      "reports/rbt-production-20261217-1702/046-final.png",
+      "reports/rbt-production-20261217-1702/046-long.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "RBT-047",
+    "title": "三档节奏在同一原片上对照",
+    "status": "Passed",
+    "detail": "会话各自显示对应档位，三版语速、句序及末句完整。按原声对齐，换气均约 0.50 秒。原 3、6 秒空等在 Relaxed 为 0.57、0.56 秒，Natural 为 0.27、0.27 秒，Tight 为 0.27、0.26 秒。后两档差异小，是否应明显分档待确认。",
+    "sessions": [
+      "https://app.cinlink.ai/c/f7baa713-dd7e-47ba-97f4-10af1fda751a",
+      "https://app.cinlink.ai/c/06158933-050c-4cac-b64a-7e9fa34cd985",
+      "https://app.cinlink.ai/c/b1f78a03-41e5-430e-85c8-0e704cbe873d"
+    ],
+    "evidence": [
+      "reports/rbt-production-20261217-1702/047a-1.jpg",
+      "reports/rbt-production-20261217-1702/047a-1.mp4",
+      "reports/rbt-production-20261217-1702/047a-form.png",
+      "reports/rbt-production-20261217-1702/047a-result.png",
+      "reports/rbt-production-20261217-1702/047a-submit.png",
+      "reports/rbt-production-20261217-1702/047b-1.jpg",
+      "reports/rbt-production-20261217-1702/047b-1.mp4",
+      "reports/rbt-production-20261217-1702/047b-form.png",
+      "reports/rbt-production-20261217-1702/047b-result.png",
+      "reports/rbt-production-20261217-1702/047b-submit.png",
+      "reports/rbt-production-20261217-1702/047c-1.jpg",
+      "reports/rbt-production-20261217-1702/047c-1.mp4",
+      "reports/rbt-production-20261217-1702/047c-form.png",
+      "reports/rbt-production-20261217-1702/047c-result.png",
+      "reports/rbt-production-20261217-1702/047c-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "RBT-048",
+    "title": "多次切换后只采用最终节奏",
+    "status": "Passed",
+    "detail": "切换 Tight 至 Relaxed 并收起的两处空等约为 0.52、0.51 秒。直接选择 Relaxed 为 0.57、0.57 秒。两次回显和台词正确，换气均约 0.50 秒。",
+    "sessions": [
+      "https://app.cinlink.ai/c/fa18be44-9d88-46db-868a-f2e88e266420",
+      "https://app.cinlink.ai/c/1687d652-5f7e-4cc8-88fb-404a7c0adf6f"
+    ],
+    "evidence": [
+      "reports/rbt-production-20261217-1702/048a-1.jpg",
+      "reports/rbt-production-20261217-1702/048a-1.mp4",
+      "reports/rbt-production-20261217-1702/048a-form.png",
+      "reports/rbt-production-20261217-1702/048a-precheck.png",
+      "reports/rbt-production-20261217-1702/048a-result.png",
+      "reports/rbt-production-20261217-1702/048a-submit.png",
+      "reports/rbt-production-20261217-1702/048a-tight.png",
+      "reports/rbt-production-20261217-1702/048b-1.jpg",
+      "reports/rbt-production-20261217-1702/048b-1.mp4",
+      "reports/rbt-production-20261217-1702/048b-form.png",
+      "reports/rbt-production-20261217-1702/048b-precheck.png",
+      "reports/rbt-production-20261217-1702/048b-result.png",
+      "reports/rbt-production-20261217-1702/048b-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "RBT-049",
+    "title": "紧凑节奏下的正常换气",
+    "status": "Passed",
+    "detail": "明确指出 0.42～0.48 秒均属正常换气和收尾，没有明显空等。按要求不剪辑，未导出新版本，无需补槽。",
+    "sessions": [
+      "https://app.cinlink.ai/c/5e0013e2-55ce-4468-b51d-87347dc3571f"
+    ],
+    "evidence": [
+      "reports/rbt-production-20261217-1702/049-form.png",
+      "reports/rbt-production-20261217-1702/049-review.png",
+      "reports/rbt-production-20261217-1702/049-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "RBT-050",
+    "title": "连续剪点的口型和声音",
+    "status": "Failed",
+    "detail": "11.968 秒成片原速及 0.7 倍回听，约 0.84 秒“各位好”直接接“先看第一项”，吞了“我们”。后段也只剩一次“非常”。举两指、周五和末句在，已能确认误删，真人唇形未覆盖。",
+    "sessions": [
+      "https://app.cinlink.ai/c/b55ea109-90cd-4707-8c1f-44363eddceee"
+    ],
+    "evidence": [
+      "reports/rbt-retest-production-20261218-1343/050-1.jpg",
+      "reports/rbt-retest-production-20261218-1343/050-1.mp4",
+      "reports/rbt-retest-production-20261218-1343/050-at-5.6.png",
+      "reports/rbt-retest-production-20261218-1343/050-compare.wav",
+      "reports/rbt-retest-production-20261218-1343/050-form.png",
+      "reports/rbt-retest-production-20261218-1343/050-result.png",
+      "reports/rbt-retest-production-20261218-1343/050-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "previousStatus": "Failed"
+  },
+  {
+    "id": "RBT-051",
+    "title": "竖屏构图与剪点保持",
+    "status": "Passed",
+    "detail": "输出 540×960，与原片方向、上下留边和人物比例一致。22.272 秒成片开头及结尾完整，约 10.11 秒起保留举两指的相机介绍一遍，声音和手势对应。",
+    "sessions": [
+      "https://app.cinlink.ai/c/a25cd089-fabc-4d2b-9a98-ca670b823cae"
+    ],
+    "evidence": [
+      "reports/rbt-production-20261217-1702/051-1.jpg",
+      "reports/rbt-production-20261217-1702/051-1.mp4",
+      "reports/rbt-production-20261217-1702/051-form.png",
+      "reports/rbt-production-20261217-1702/051-frames.jpg",
+      "reports/rbt-production-20261217-1702/051-result.png",
+      "reports/rbt-production-20261217-1702/051-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "RBT-052",
+    "title": "音乐背景下的讲话停顿",
+    "status": "Passed",
+    "detail": "22.101 秒成片，第 3.74 秒“第一步”到第 4.48 秒“打开开关”，较原片缩短约 2.74 秒。所有原话包括两遍相机介绍和日期纠正都在，首尾和剪点均有原配乐，回听未闻异常断音或爆音。",
+    "sessions": [
+      "https://app.cinlink.ai/c/ecc7a155-d8e3-4816-9b3a-0a1b4f3cfd18"
+    ],
+    "evidence": [
+      "reports/rbt-production-20261217-1702/052-1.jpg",
+      "reports/rbt-production-20261217-1702/052-1.mp4",
+      "reports/rbt-production-20261217-1702/052-form.png",
+      "reports/rbt-production-20261217-1702/052-result.png",
+      "reports/rbt-production-20261217-1702/052-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "RBT-053",
+    "title": "多处剪辑后的原声和片尾",
+    "status": "Failed",
+    "detail": "10.333 秒成片保留原声、五十元、零零七及完整“七”，但 9.27 秒起仍有要求去除的片尾“嗯”。价格衔接处有短促残音。未见额外字幕、配乐或长黑尾。",
+    "sessions": [
+      "https://app.cinlink.ai/c/97669d83-b592-4c76-bf5c-e44c9ab8ebb2"
+    ],
+    "evidence": [
+      "reports/rbt-retest-production-20261218-1343/053-1.jpg",
+      "reports/rbt-retest-production-20261218-1343/053-1.mp4",
+      "reports/rbt-retest-production-20261218-1343/053-at-10.2.png",
+      "reports/rbt-retest-production-20261218-1343/053-compare.wav",
+      "reports/rbt-retest-production-20261218-1343/053-form.png",
+      "reports/rbt-retest-production-20261218-1343/053-result.png",
+      "reports/rbt-retest-production-20261218-1343/053-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "previousStatus": "Failed"
+  },
+  {
+    "id": "RBT-054",
+    "title": "保留无台词的关键演示动作",
+    "status": "Passed",
+    "detail": "交付 14.125 秒视频，6.5～9.7 秒可见握盖、移开、露出镜头的连续示意，10.34 秒“回家后”及末句完整。范围限合成动作。",
+    "sessions": [
+      "https://app.cinlink.ai/c/979493b9-499e-4f47-9a2d-b1c0e6f9863e"
+    ],
+    "evidence": [
+      "reports/rbt-production-20261217-1702/054-1.jpg",
+      "reports/rbt-production-20261217-1702/054-1.mp4",
+      "reports/rbt-production-20261217-1702/054-form.png",
+      "reports/rbt-production-20261217-1702/054-frames.jpg",
+      "reports/rbt-production-20261217-1702/054-result.png",
+      "reports/rbt-production-20261217-1702/054-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "RBT-055",
+    "title": "单次提交只受理一次",
+    "status": "Passed",
+    "detail": "只提交一次，重开同一地址见 1 条用户请求、1 个结果，17.685 秒，未自动重跑。另发现仅选填充词仍删了重录、更正与一次强调，超出本条受理次数检查。",
+    "sessions": [
+      "https://app.cinlink.ai/c/e48a9613-f8e6-4df5-8c8f-55d499e95405"
+    ],
+    "evidence": [
+      "reports/rbt-production-20261217-1702/055-1.jpg",
+      "reports/rbt-production-20261217-1702/055-1.mp4",
+      "reports/rbt-production-20261217-1702/055-before.png",
+      "reports/rbt-production-20261217-1702/055-form.png",
+      "reports/rbt-production-20261217-1702/055-reopen.png",
+      "reports/rbt-production-20261217-1702/055-replay-0.3.png",
+      "reports/rbt-production-20261217-1702/055-replay-17.245333.png",
+      "reports/rbt-production-20261217-1702/055-replay-8.8426665.png",
+      "reports/rbt-production-20261217-1702/055-result.png",
+      "reports/rbt-production-20261217-1702/055-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "RBT-056",
+    "title": "处理中刷新原会话",
+    "status": "Passed",
+    "detail": "出现“准备口误清理词钟”时刷新一次，原地址恢复任务，未重发，仅有一次提交和一份 14.272 秒成片。7.2 秒见 A 的举两指第二遍，日期为周五。另有“我们”和强调误删，归入剪辑内容问题。",
+    "sessions": [
+      "https://app.cinlink.ai/c/ebaccea5-684a-4707-8956-42dd640d0c90"
+    ],
+    "evidence": [
+      "reports/rbt-retest-production-20261218-1343/056-1.jpg",
+      "reports/rbt-retest-production-20261218-1343/056-1.mp4",
+      "reports/rbt-retest-production-20261218-1343/056-at-7.2.png",
+      "reports/rbt-retest-production-20261218-1343/056-form.png",
+      "reports/rbt-retest-production-20261218-1343/056-refresh.png",
+      "reports/rbt-retest-production-20261218-1343/056-result.png",
+      "reports/rbt-retest-production-20261218-1343/056-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "previousStatus": "Failed"
+  },
+  {
+    "id": "RBT-057",
+    "title": "主动停止后新卡换片",
+    "status": "Passed",
+    "detail": "操作停止后明确显示已取消、任务已停止，重开 A 会话仍无成片。新卡 E 导出 6.542 秒，原声为下午三点、二号门集合、不要走错、再见。重开后无 A 的内容。",
+    "sessions": [
+      "https://app.cinlink.ai/c/596b13e2-7f75-43af-bc54-08af4026680f",
+      "https://app.cinlink.ai/c/e1e14bc8-053f-446f-8221-03b46f54c906"
+    ],
+    "evidence": [
+      "reports/rbt-production-20261217-1702/057a-after-stop.png",
+      "reports/rbt-production-20261217-1702/057a-form.png",
+      "reports/rbt-production-20261217-1702/057a-pending.png",
+      "reports/rbt-production-20261217-1702/057a-reopen.png",
+      "reports/rbt-production-20261217-1702/057a-review.png",
+      "reports/rbt-production-20261217-1702/057a-running.png",
+      "reports/rbt-production-20261217-1702/057a-state.png",
+      "reports/rbt-production-20261217-1702/057a-stop.png",
+      "reports/rbt-production-20261217-1702/057a-submit.png",
+      "reports/rbt-production-20261217-1702/057b-1.jpg",
+      "reports/rbt-production-20261217-1702/057b-1.mp4",
+      "reports/rbt-production-20261217-1702/057b-form.png",
+      "reports/rbt-production-20261217-1702/057b-reopen.png",
+      "reports/rbt-production-20261217-1702/057b-replay-0.3.png",
+      "reports/rbt-production-20261217-1702/057b-replay-3.2708335.png",
+      "reports/rbt-production-20261217-1702/057b-replay-6.101667.png",
+      "reports/rbt-production-20261217-1702/057b-result.png",
+      "reports/rbt-production-20261217-1702/057b-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "RBT-058",
+    "title": "上传中断后核对受理状态",
+    "status": "Blocked",
+    "detail": "单页限速后仅看到“正在发送”，没有捕获到可核实的上传进度，未切断网络。恢复正常网络后按页面核对并重试一次，仍为“发送待确认”。未重复发送，上传中断及恢复未覆盖。",
+    "sessions": [
+      "https://app.cinlink.ai/c/db2a7ffd-c049-435a-9fb8-4b2e6d717b18"
+    ],
+    "evidence": [
+      "reports/rbt-retest-production-20261218-1343/058-form.png",
+      "reports/rbt-retest-production-20261218-1343/058-online.png",
+      "reports/rbt-retest-production-20261218-1343/058-recover.png",
+      "reports/rbt-retest-production-20261218-1343/058-review.png",
+      "reports/rbt-retest-production-20261218-1343/058-slow1.png",
+      "reports/rbt-retest-production-20261218-1343/058-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "previousStatus": "Blocked"
+  },
+  {
+    "id": "RBT-059",
+    "title": "先给剪辑方案再导出",
+    "status": "Passed",
+    "detail": "先出方案、等待审核。首稿将刻意强调误列为口误，选择调整清单并确认纠正后才开始剪辑。16.250 秒成片 7.02 秒保留第二次介绍和两指手势，9.22 秒周五，11.35 秒两次“非常”，否定与片尾完整。",
+    "sessions": [
+      "https://app.cinlink.ai/c/777f80f8-63e8-46ef-a4f3-88b3e431dac3"
+    ],
+    "evidence": [
+      "reports/rbt-production-20261217-1702/059-1.jpg",
+      "reports/rbt-production-20261217-1702/059-1.mp4",
+      "reports/rbt-production-20261217-1702/059-adjust.png",
+      "reports/rbt-production-20261217-1702/059-confirm-answer.png",
+      "reports/rbt-production-20261217-1702/059-confirm-slot.png",
+      "reports/rbt-production-20261217-1702/059-form.png",
+      "reports/rbt-production-20261217-1702/059-pending.png",
+      "reports/rbt-production-20261217-1702/059-plan.png",
+      "reports/rbt-production-20261217-1702/059-result.png",
+      "reports/rbt-production-20261217-1702/059-review.png",
+      "reports/rbt-production-20261217-1702/059-submit.png"
+    ],
+    "followups": [
+      "“这非常、非常重要”是刻意强调，两个“非常”都保留，0.50～0.54 秒正常换气也保留。其余按清单删除“呃”、第一遍相机介绍和“活动时间是周四，不对”，只缩短 3.04 秒长停顿。确认按此调整执行剪辑并导出视频，保留原声。"
+    ],
+    "automation": "PLAN"
+  },
+  {
+    "id": "RBT-060",
+    "title": "同会话改保留版本，重新使用原片",
+    "status": "Passed",
+    "detail": "同一地址未再上传。首轮 5.708 秒举一指、周三三点。续聊要求改用原片，次轮 5.717 秒恢复举两指、周五五点，首尾原声完整。",
+    "sessions": [
+      "https://app.cinlink.ai/c/36ac80d3-d6bd-499d-8aa9-bacb1bd4ada5"
+    ],
+    "evidence": [
+      "reports/rbt-production-20261217-1702/060-1.jpg",
+      "reports/rbt-production-20261217-1702/060-1.mp4",
+      "reports/rbt-production-20261217-1702/060-form.png",
+      "reports/rbt-production-20261217-1702/060-result.png",
+      "reports/rbt-production-20261217-1702/060-review.png",
+      "reports/rbt-production-20261217-1702/060-submit.png",
+      "reports/rbt-production-20261217-1702/060b-1.jpg",
+      "reports/rbt-production-20261217-1702/060b-1.mp4",
+      "reports/rbt-production-20261217-1702/060b-answer.png",
+      "reports/rbt-production-20261217-1702/060b-result.png",
+      "reports/rbt-production-20261217-1702/060b-slot.png"
+    ],
+    "followups": [
+      "重新用最初上传的原视频，这次只保留第二次完整开课通知，删除第一遍，保留开头结尾和原声，再导出一版。"
+    ],
+    "automation": "PLAN"
+  },
+  {
+    "id": "RBT-061",
+    "title": "同名文件在不同会话分别交付",
+    "status": "Passed",
+    "detail": "两份 clip.mp4 分别交付 A 的各位好、周五活动、谢谢大家及 B 的报名通知、周三三点、记得带笔。反序重开 B、A 后各一条消息和一条结果，时长 5.708 和 18.112 秒，无串用。A 还删了重录和一次强调，另记范围偏差。",
+    "sessions": [
+      "https://app.cinlink.ai/c/14251dd2-656d-44aa-8e53-ddbeb2455644",
+      "https://app.cinlink.ai/c/5e7bb4c0-f569-4c13-8bce-f4f0f8a0c83d"
+    ],
+    "evidence": [
+      "reports/rbt-production-20261217-1702/061a-1.jpg",
+      "reports/rbt-production-20261217-1702/061a-1.mp4",
+      "reports/rbt-production-20261217-1702/061a-form.png",
+      "reports/rbt-production-20261217-1702/061a-reopen.png",
+      "reports/rbt-production-20261217-1702/061a-replay-0.3.png",
+      "reports/rbt-production-20261217-1702/061a-replay-17.671999999999997.png",
+      "reports/rbt-production-20261217-1702/061a-replay-9.056.png",
+      "reports/rbt-production-20261217-1702/061a-result.png",
+      "reports/rbt-production-20261217-1702/061a-submit.png",
+      "reports/rbt-production-20261217-1702/061b-1.jpg",
+      "reports/rbt-production-20261217-1702/061b-1.mp4",
+      "reports/rbt-production-20261217-1702/061b-form.png",
+      "reports/rbt-production-20261217-1702/061b-reopen.png",
+      "reports/rbt-production-20261217-1702/061b-replay-0.3.png",
+      "reports/rbt-production-20261217-1702/061b-replay-2.8541665.png",
+      "reports/rbt-production-20261217-1702/061b-replay-5.268332999999999.png",
+      "reports/rbt-production-20261217-1702/061b-result.png",
+      "reports/rbt-production-20261217-1702/061b-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "RBT-062",
+    "title": "结果预览和下载一致",
+    "status": "Passed",
+    "detail": "成片预览在 0.25、7.02、9.35、13.30 秒分别显示原片 A 的 0.38、13.54（举两指）、18.83、24.00 秒。再次下载与已回听的 026 成片 SHA-256 一致，时长 14.125 秒，含相同删词。",
+    "sessions": [
+      "https://app.cinlink.ai/c/f40e4229-b9f8-4d68-be9f-10726fa01c75"
+    ],
+    "evidence": [
+      "reports/rbt-production-20261217-1702/062-1.jpg",
+      "reports/rbt-production-20261217-1702/062-1.mp4",
+      "reports/rbt-production-20261217-1702/062-preview-0.25.png",
+      "reports/rbt-production-20261217-1702/062-preview-13.3.png",
+      "reports/rbt-production-20261217-1702/062-preview-7.02.png",
+      "reports/rbt-production-20261217-1702/062-preview-9.35.png",
+      "reports/rbt-production-20261217-1702/062-result.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  },
+  {
+    "id": "RBT-063",
+    "title": "结果进入编辑器并重开",
+    "status": "Passed",
+    "detail": "独立生成 14.976 秒成片，进入编辑器并刷新重开，时间轴 14.96 秒。首次边播边采集时首段延迟，未用于判定。关闭采集后开头同步，两次重开回听均保留“我们”、举两指的第二遍、周五及“谢谢大家”，未恢复周四或另一遍，未串素材。成片已有的强调误删在预览中一致。",
+    "sessions": [
+      "https://app.cinlink.ai/c/ecdc15a8-491a-4ce4-a71a-8787edad3918"
+    ],
+    "evidence": [
+      "reports/rbt-retest-production-20261218-1343/063-1.jpg",
+      "reports/rbt-retest-production-20261218-1343/063-1.mp4",
+      "reports/rbt-retest-production-20261218-1343/063-at-7.95.png",
+      "reports/rbt-retest-production-20261218-1343/063-clean-0.36.png",
+      "reports/rbt-retest-production-20261218-1343/063-clean-1.54.png",
+      "reports/rbt-retest-production-20261218-1343/063-clean-13.89.png",
+      "reports/rbt-retest-production-20261218-1343/063-clean-2.48.png",
+      "reports/rbt-retest-production-20261218-1343/063-clean-7.73.png",
+      "reports/rbt-retest-production-20261218-1343/063-clean-9.95.png",
+      "reports/rbt-retest-production-20261218-1343/063-form.png",
+      "reports/rbt-retest-production-20261218-1343/063-reopen.png",
+      "reports/rbt-retest-production-20261218-1343/063-result.png",
+      "reports/rbt-retest-production-20261218-1343/063-review.png",
+      "reports/rbt-retest-production-20261218-1343/063-second-0.4.png",
+      "reports/rbt-retest-production-20261218-1343/063-second-13.92.png",
+      "reports/rbt-retest-production-20261218-1343/063-second-7.65.png",
+      "reports/rbt-retest-production-20261218-1343/063-second-9.98.png",
+      "reports/rbt-retest-production-20261218-1343/063-second-begin.png",
+      "reports/rbt-retest-production-20261218-1343/063-second-compare.wav",
+      "reports/rbt-retest-production-20261218-1343/063-second-end.png",
+      "reports/rbt-retest-production-20261218-1343/063-submit.png",
+      "reports/rbt-retest-production-20261218-1343/063-third-0.4.png",
+      "reports/rbt-retest-production-20261218-1343/063-third-13.92.png",
+      "reports/rbt-retest-production-20261218-1343/063-third-7.65.png",
+      "reports/rbt-retest-production-20261218-1343/063-third-9.98.png",
+      "reports/rbt-retest-production-20261218-1343/063-third-begin.png",
+      "reports/rbt-retest-production-20261218-1343/063-third-compare.wav",
+      "reports/rbt-retest-production-20261218-1343/063-third-end.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "previousStatus": "Blocked"
+  },
+  {
+    "id": "RBT-064",
+    "title": "从最近会话找回并播放到结束",
+    "status": "Passed",
+    "detail": "从首页最近会话点击定稿通知，地址与原交付一致。B 的周三三点、举一指及“记得带笔”正确。结果卡连续播放至 5.708 秒自然结束，仍为 1 条原始请求、1 个结果，无新任务。",
+    "sessions": [
+      "https://app.cinlink.ai/c/7fc5e9de-edf4-48e8-b7ce-6d849fbcc9ae"
+    ],
+    "evidence": [
+      "reports/rbt-production-20261217-1702/064-1.jpg",
+      "reports/rbt-production-20261217-1702/064-1.mp4",
+      "reports/rbt-production-20261217-1702/064-back.png",
+      "reports/rbt-production-20261217-1702/064-check.png",
+      "reports/rbt-production-20261217-1702/064-end.png",
+      "reports/rbt-production-20261217-1702/064-form.png",
+      "reports/rbt-production-20261217-1702/064-gesture.png",
+      "reports/rbt-production-20261217-1702/064-home-p1.png",
+      "reports/rbt-production-20261217-1702/064-home-p2.png",
+      "reports/rbt-production-20261217-1702/064-lookup.png",
+      "reports/rbt-production-20261217-1702/064-recent.png",
+      "reports/rbt-production-20261217-1702/064-result.png",
+      "reports/rbt-production-20261217-1702/064-submit.png",
+      "reports/rbt-production-20261217-1702/064-tail.png"
+    ],
+    "followups": [],
+    "automation": "PLAN"
+  }
+]

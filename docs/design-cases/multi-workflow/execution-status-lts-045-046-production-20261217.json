@@ -1,0 +1,73 @@
+[
+  {
+    "id": "LTS-045",
+    "title": "所选字幕样式实际应用",
+    "status": "Failed",
+    "detail": "预览为浅绿圆底、深色文字，成片四句均为红底白字加黑描边。没有额外选择字幕样式的追问。",
+    "conversation": "https://app.cinlink.ai/c/7acf9ce7-c0e4-4b63-a003-ace5a0658aff",
+    "evidence": [
+      "reports/lts-045-046-production-20261217-1133/045-优设好身体.png",
+      "reports/lts-045-046-production-20261217-1133/045-优设好身体.gif",
+      "reports/lts-045-046-production-20261217-1133/045-before.png",
+      "reports/lts-045-046-production-20261217-1133/045-result.png",
+      "reports/lts-045-046-production-20261217-1133/045-frame-1.png",
+      "reports/lts-045-046-production-20261217-1133/045-transitions.png",
+      "reports/lts-045-046-production-20261217-1133/045-contact.png",
+      "reports/lts-045-046-production-20261217-1133/045-checks.json",
+      "reports/lts-045-046-production-20261217-1133/045.mp4"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "sha256": "2901b3d2904cf83f224f6639361906893313bacbd73fe726bb97e7b9a5e7db8c",
+    "cloudDefect": {
+      "serialNumber": "FWXC-1099",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=b0cf7886bb97d51019781047ca",
+      "statusAtSync": "🤔AI提缺陷",
+      "verifiedAt": "2026-12-17T11:47:30.6050524+08:00"
+    },
+    "testPlan": {
+      "name": "重构-2:112-1",
+      "url": "https://devops.aliyun.com/testhub/plan/6ff4a9994fb67dedd3477f4f2c/case#selectedTreeIdentifier=1e2299f6c36fef1846121359f7",
+      "code": "WLAX-1497",
+      "testResultStatus": "FAILURE",
+      "defectLinked": true,
+      "verifiedAt": "2026-12-17T11:52:15.8240741+08:00"
+    }
+  },
+  {
+    "id": "LTS-046",
+    "title": "换样式后只应用最终选择",
+    "status": "Failed",
+    "detail": "先选优设好身体，再切换为站酷快乐体。最终提交名称正确。预览为绿白字逐字变色，成片四句均为黄底黑字。未见前一套字幕残留、双层覆盖或重影。",
+    "conversation": "https://app.cinlink.ai/c/9a5c1087-bb01-47c2-8489-9c03c9f2a9cb",
+    "evidence": [
+      "reports/lts-045-046-production-20261217-1133/046-优设好身体.png",
+      "reports/lts-045-046-production-20261217-1133/046-站酷快乐体.png",
+      "reports/lts-045-046-production-20261217-1133/046-站酷快乐体.gif",
+      "reports/lts-045-046-production-20261217-1133/046-before.png",
+      "reports/lts-045-046-production-20261217-1133/046-result.png",
+      "reports/lts-045-046-production-20261217-1133/046-frame-1.png",
+      "reports/lts-045-046-production-20261217-1133/046-transitions.png",
+      "reports/lts-045-046-production-20261217-1133/046-contact.png",
+      "reports/lts-045-046-production-20261217-1133/046-checks.json",
+      "reports/lts-045-046-production-20261217-1133/046.mp4"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "sha256": "1572a8c7a0dfd803b4bde5c1255fa2cd249b07f3dff93a942698857534f4716d",
+    "cloudDefect": {
+      "serialNumber": "FWXC-1099",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=b0cf7886bb97d51019781047ca",
+      "statusAtSync": "🤔AI提缺陷",
+      "verifiedAt": "2026-12-17T11:47:30.6050524+08:00"
+    },
+    "testPlan": {
+      "name": "重构-2:112-1",
+      "url": "https://devops.aliyun.com/testhub/plan/6ff4a9994fb67dedd3477f4f2c/case#selectedTreeIdentifier=1e2299f6c36fef1846121359f7",
+      "code": "WLAX-1498",
+      "testResultStatus": "FAILURE",
+      "defectLinked": true,
+      "verifiedAt": "2026-12-17T11:52:15.8240741+08:00"
+    }
+  }
+]

@@ -1,3 +1,107 @@
+2026-12-18 首页「去除口误和重复片段」64 条已同步到云效「重构-2:112-1」，53 通过、10 未通过、1 暂缓（058）。按回归范围关联 2 个已有缺陷，共 5 条用例。[计划与关联明细](design-cases/remove-bad-takes/testhub-rbt-production-20261218.md)
+
+2026-12-18 首页「AI 配音」64 条已同步到云效「重构-2:112-1」，46 通过、17 未通过、1 暂缓（052）。13 条已关联 4 个已有缺陷，061～064 待确认原单编号。[计划与逐条关联记录](design-cases/ai-voiceover/testhub-avo-production-20261218.md)
+
+2026-12-18，生产首页「去除口误和重复片段」新会话复测 21 条，10 通过、10 未通过、1 阻塞。全量 64 条按最近已判定结果统计，53 通过、10 未通过、1 阻塞。 [复测记录](design-cases/remove-bad-takes/results-rbt-retest-production-20261218-1343.md) · [全量状态](design-cases/remove-bad-takes/execution-status-rbt-retest-production-20261218-1343.json)
+
+2026-12-18 首页「AI 配音」更新 7 条，2 通过、5 未通过。全量 64 条，46 通过、17 未通过、1 阻塞，0 待执行。052 保留阻塞。 [复测报告](design-cases/ai-voiceover/results-avo-seven-production-20261218-1356.md) · [最新状态](design-cases/ai-voiceover/execution-status-avo-seven-production-20261218-1356.json)
+
+2026-12-17～18，生产首页「去除口误和重复片段」64 条，43 通过、15 未通过、6 阻塞、0 不适用、0 核验中、0 待执行。 [执行记录](design-cases/remove-bad-takes/results-rbt-production-20261217-1702.md) · [逐条状态](design-cases/remove-bad-takes/execution-status-rbt-production-20261217-1702.json)
+
+2026-12-18 生产复测 CSM-058、061、062、064、066。5 条均因上下文超预算未获成片，058 执行时缺少停止按钮，已提交 [FWXC-1135](https://devops.aliyun.com/projex/bug/FWXC-1135)，2 张截图已嵌入并回读。059 未重跑，保留暂缓。云效已回读，合计 17 通过、43 未通过、6 暂缓。47 条用例已绑定 4 个缺陷，48 个关联均已回读。[缺陷对应表](design-cases/caption-style-match/testhub-csm-production-20261218.md#csm-defects) · [复测记录](design-cases/caption-style-match/results-csm-retest-production-20261218-1420.md) · [最新状态](design-cases/caption-style-match/execution-status-csm-production-20261218-1420.json)
+
+2026-12-17～18，生产首页「匹配字幕样式」66 条，已判定 66 条，17 通过、43 未通过、6 阻塞、0 不适用、0 核验中、0 待执行。 CSM-011～013 云效已有相同缺陷，不重复提交。 CSM-025 已提交云效 [FWXC-1130](https://devops.aliyun.com/projex/bug/FWXC-1130)，3 张截图已上传并嵌入正文。 38 条未通过用例的 46 个上下文超预算会话已合并提交至 [FWXC-1131](https://devops.aliyun.com/projex/bug/FWXC-1131)。 [云效计划同步记录](design-cases/caption-style-match/testhub-csm-production-20261218.md) · [执行记录](design-cases/caption-style-match/results-csm-production-20261217-1655.md) · [逐条状态](design-cases/caption-style-match/execution-status-csm-production-20261217-1655.json)
+
+**2026-12-18 BNR 全量同步**　云效计划 48 条正文及状态与本地一致，41 条通过、4 条未通过、3 条暂缓。042 补关联下载异常 FWXC-1116。共 7 条用例关联 7 个不同缺陷，合计 9 个关联。[逐条记录](design-cases/audio-processing/testhub-sync-bnr-001-048-20261218.md)
+
+**2026-12-18**　BNR-020 v2 生产复测通过。全量 48 条，41 条通过、4 条未通过、1 条不适用、2 条阻塞。云效 WLAX-1701 已回读核对。 [复测报告和证据](design-cases/audio-processing/results-bnr-020-v2-production-20261218-1352.md) · [最新逐条状态](design-cases/audio-processing/execution-status-bnr-020-v2-production-20261218-1352.json)
+
+**2026-12-18 BNR 缺陷与用例更新**　BNR-010 已新增 [FWXC-1123](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=ae5226e56cf209ee2fdad1d71a) 并关联 WLAX-1691，原关联保留。BNR-020（WLAX-1701）已同步 v2，改为同一文件对照降噪和仅调整响度。新版待复测，云效保留上次未通过结果。 [缺陷截图](design-cases/audio-processing/defects-bnr-production-20261218.md) · [新版用例](design-cases/audio-processing/noise-removal-cases.md#bnr-020)
+
+**2026-12-18 BNR 生产复测**　本轮 6 条，1 条通过、5 条未通过。全量 48 条，40 条通过、5 条未通过、2 条阻塞、1 条不适用。云效计划回读结果为40 条通过、5 条未通过、3 条暂缓。 [复测报告与截图](design-cases/audio-processing/results-bnr-retest-production-20261218-1129.md) · [最新状态](design-cases/audio-processing/execution-status-bnr-retest-production-20261218-1129.json)
+
+2026-12-18 续测 035、044、046，生产首页「去除背景噪音」48 条，39 通过、6 未通过、2 阻塞、1 不适用、0 核验中、0 待执行。 三条续测均通过，035 另有下载异常。 [执行记录](design-cases/audio-processing/results-bnr-production-20261217-1655.md) · [逐条状态](design-cases/audio-processing/execution-status-bnr-production-20261217-1655.json) [云效记录及截图清单](design-cases/audio-processing/defects-bnr-production-20261218.md) · 026 [FWXC-1113](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=3013423f16fe44a04320a5a1b9)、038 [FWXC-1114](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=93feb070980e8e1498ca461992)、042 [FWXC-1115](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=880e3989b1311b3da3fed1ffbd)、035 下载异常 [FWXC-1116](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=4b861a8a8195286f8769559be0)。7 张图片嵌入、13 个附件回读通过，验收结论不变。
+
+2026-12-18 BNR-001～048 已同步至[重构-2:112-1](https://devops.aliyun.com/testhub/plan/6ff4a9994fb67dedd3477f4f2c/case#selectedTreeIdentifier=4fc6c9f691fd960b1d8aa770b1)。48 条用例已逐条回读，39 条通过、6 条未通过、3 条暂缓。7 条用例关联 6 个缺陷。[逐条回读与缺陷关联](design-cases/audio-processing/testhub-sync-bnr-001-048-20261218.md)
+
+2026-12-18 续测，生产首页「匹配视频色彩」62 条，已判定 62 条，52 通过、10 未通过、0 阻塞、0 不适用、0 核验中、0 待执行。 已同步到[重构-2:112-1](https://devops.aliyun.com/testhub/plan/6ff4a9994fb67dedd3477f4f2c/case#selectedTreeIdentifier=a8d757c7584b9600cbec0cdca0)，已核对 62 条计划状态。[修订复测](design-cases/color-match/results-vcm-051-052-production-20261218-1349.md)后 051 未通过、052 通过，原双击和断网专项未执行。051 已补充至 [FWXC-1120](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=f2fba5f36798768f6e8acb0e1e)，已核验 4 张图片和 WLAX-1828 的计划关联。[云效编号对照](design-cases/color-match/testhub-vcm-production-20261218.md)。VCM-014、028、030、031、032、034 导出参考片的画面和声音，已合并提交 [FWXC-1119](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=bd734c253b8cfb3641ba8f7689)，7 组共 14 张图片已上传并核验。 [截图清单](design-cases/color-match/results-vcm-production-20261217-1608.md#fwxc-1119)。VCM-023 更换参考图后成片全灰 [FWXC-1120](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=f2fba5f36798768f6e8acb0e1e)、VCM-036 HEIC 可选但提交后提示不明确 [FWXC-1121](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=3ccd87fdde8064f37890a04d15)，已核验[7 张图片及 2 份附件](design-cases/color-match/results-vcm-production-20261217-1608.md#vcm-023-036)。VCM-011～013 已关联 [FWXC-1091](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=876d675b9880dc4a4a5d514c30)。原拖拽误入首页未复现，011、012 通过，013 因单选区同时保留两图未通过，已提交 [FWXC-1127](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=d519df99b60340dbac00d3a82f) 并关联 WLAX-1839，已核验 3 张截图。[复测截图](design-cases/color-match/results-vcm-drag-production-20261218-1334.md)。 · [执行记录](design-cases/color-match/results-vcm-production-20261217-1608.md) · [逐条状态](design-cases/color-match/execution-status-vcm-production-20261217-1608.json)
+
+2026-12-17 至 12-18，生产首页「AI 配音」64 条，44 通过、12 未通过、8 阻塞、0 不适用、0 执行中、0 待执行。 12 月 18 日续跑 24 条，17 通过、7 未通过，原 8 条阻塞未重跑。 [执行记录](design-cases/ai-voiceover/results-avo-production-20261217-1653.md) · [逐条状态](design-cases/ai-voiceover/execution-status-avo-production-20261217-1653.json) 云效新增 FWXC-1124～1126，覆盖 7 条用例，9 张截图已嵌入，另附 3 个音视频文件。055 参考同类缺陷 FWXC-1116，061～064 已报，未重复提交。 [云效缺陷及截图](design-cases/ai-voiceover/defects-avo-production-20261218.md)
+
+2026-12-17 15:45，首页长视频转短视频 LTS-003、059 复测通过。003 使用播放器按钮进出全屏后表单保持，演示无音轨，静音不适用。059 改为热气球漂浮，确认后导出，360 帧及原声对应原片 60～75 秒。080 未执行，保留暂缓。云效状态已回读，85 条中 80 通过、4 未通过、1 暂缓。[复测报告](design-cases/multi-workflow/results-lts-003-059-production-20261217-1540.md) · [云效同步记录](design-cases/multi-workflow/testhub-lts-production-20261217.md)
+
+2026-12-17 15:38，[LTS-038](design-cases/multi-workflow/long-to-short-cases.md#lts-038) 改为仅验收画幅。复核已有成片 1080×1080，符合手选 1:1，改判通过。合并时长 50.176 秒仅作记录，未重新执行。云效 [WLAX-1536](https://devops.aliyun.com/testhub/plan/6ff4a9994fb67dedd3477f4f2c/case#selectedTreeIdentifier=1e2299f6c36fef1846121359f7&openWorkitemIdentifier=7a91453a5d33106fef5bce0d78) 已更新。85 条回读一致，78 通过、4 未通过、3 暂缓。[复核报告](design-cases/multi-workflow/results-lts-21-production-20261217-1432.md) · [同步记录](design-cases/multi-workflow/testhub-lts-production-20261217.md)
+
+2026-12-17 15:35，长视频转短视频 85 条最新状态已同步至[重构-2:112-1](https://devops.aliyun.com/testhub/plan/6ff4a9994fb67dedd3477f4f2c/case#selectedTreeIdentifier=1e2299f6c36fef1846121359f7)。38 条改为通过，47 条保持不变。回读 85 条均一致，77 通过、5 未通过、3 暂缓。[同步记录和编号映射](design-cases/multi-workflow/testhub-lts-production-20261217.md)
+
+2026-12-17，首页长视频转短视频复测上轮 21 条阻塞用例，已记录 21/21 条，20 通过、1 未通过、0 阻塞。本地 85 条最新汇总为 77 通过、5 未通过、3 阻塞。本轮未更新云效。 [执行记录](design-cases/multi-workflow/results-lts-21-production-20261217-1432.md) · [状态明细](design-cases/multi-workflow/execution-status-lts-21-production-20261217-1432.json)
+
+2026-12-17，首页长视频转短视频确认选段后复测，已提交 34/34 条，13 通过、0 未通过、21 阻塞。另计 LTS-017 引导执行通过，85 条本地最新汇总为 57 通过、4 未通过、24 阻塞。本轮未更新云效。 [执行记录](design-cases/multi-workflow/results-lts-34-production-20261217-1354.md) · [状态明细](design-cases/multi-workflow/execution-status-lts-34-production-20261217-1354.json)
+
+2026-12-17，首页长视频转短视频在生产环境复测原未通过的 43 条，4 通过、39 未通过、0 阻塞。本地 85 条最新汇总为 43 通过、39 未通过、3 阻塞。其中 LTS-049、050 按用户确认的空白输入规则改判通过。本轮未回写云效。 [复测明细](design-cases/multi-workflow/results-lts-43-production-20261217-1153.md) · [逐条状态](design-cases/multi-workflow/execution-status-lts-43-production-20261217-1153.json)
+
+2026-12-17，首页长视频转短视频 85 条已同步[重构-2:112-1](https://devops.aliyun.com/testhub/plan/6ff4a9994fb67dedd3477f4f2c/case#selectedTreeIdentifier=1e2299f6c36fef1846121359f7)，39 通过、43 未通过、3 暂缓。LTS-045、046 合并提交 [FWXC-1099](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=b0cf7886bb97d51019781047ca)，已关联 WLAX-1497、WLAX-1498 并核验 4 张嵌图、2 个成片。[编号和状态](design-cases/multi-workflow/testhub-lts-production-20261217.md) · [缺陷及截图](design-cases/multi-workflow/results-lts-045-046-production-20261217.md#云效缺陷和计划关联)
+
+2026-12-17，首页长视频转短视频 LTS-045、046 分别新建生产会话复测，均未通过。片段与原声正确，045 红底白字、046 黄底黑字，均与所选预览不符。046 未见双层字幕或重影。累计 85 条，39 通过、43 失败、3 阻塞。[复测报告和成片](design-cases/multi-workflow/results-lts-045-046-production-20261217.md)
+
+2026-12-17，首页长视频转短视频 LTS-007、013 合并提交 [FWXC-1091](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=876d675b9880dc4a4a5d514c30)。弹窗拖入的文件误入首页输入框。已核对正文、6 张嵌图及 1 份操作记录。两条仍未通过，累计 39 通过、43 失败、3 阻塞。[云效记录和截图清单](design-cases/multi-workflow/results-lts-007-013-production-20261217-r3.md#云效缺陷与截图清单)
+
+2026-12-17，首页长视频转短视频 LTS-007、013 第三轮生产复测均未通过。从框外移入后在素材区中央释放，5 次均进入首页输入框，两次文件选择对照均成功。累计 85 条，39 通过、43 失败、3 阻塞。[第三轮报告及截图](design-cases/multi-workflow/results-lts-007-013-production-20261217-r3.md)
+
+2026-12-17，首页长视频转短视频 LTS-007、013 第二轮生产复测均未通过。5 次拖放均进入首页输入框，两次文件选择对照均成功。累计 85 条，39 通过、43 失败、3 阻塞。[第二轮报告及截图](design-cases/multi-workflow/results-lts-007-013-production-20261217-r2.md)
+
+2026-12-17，首页长视频转短视频 LTS-007、013 生产复测均未通过。拖入弹窗的文件进入首页输入框，改用文件选择框可正常添加视频。累计 85 条，39 通过、43 失败、3 阻塞。[复测报告及截图](design-cases/multi-workflow/results-lts-007-013-production-20261217.md)
+
+2026-12-16，首页长视频转短视频 LTS-001～085 生产分批执行：39 Passed / 43 Failed / 3 Blocked / 0 Running / 0 Not Run。[分批报告](design-cases/multi-workflow/results-lts-production-20261216.md)
+
+<a id="erye199-141-production-20261214-r2"></a>
+
+2026-12-14，生产 Web 新建会话复测「重构-2:112-1」ERYE199-141（WLAX-1105）。未通过，2 个通过、2 个未通过、0 个阻塞、0 个待执行。[复测报告](cases/requirements/ERYE-199/results-141-production-20261214-r2.md)
+
+<a id="erye199-141-production-20261214"></a>
+
+2026-12-14，生产 Web 复测「重构-2:112-1」ERYE199-141（WLAX-1105）。未通过，2 个通过、2 个未通过、0 个阻塞、0 个待执行。[复测报告](cases/requirements/ERYE-199/results-141-production-20261214.md)
+
+<a id="erye199-140-production-20261214"></a>
+
+2026-12-14，生产 Web 复测「重构-2:112-1」ERYE199-140（WLAX-1104）。视频、音频首尾相接均通过；完全重叠时固定片段被挪到新轨，移动片段占用原目标轨，两个变体均未通过，重开后结果保持。云效计划回读为未通过。[本轮报告](cases/requirements/ERYE-199/results-140-production-20261214.md) 完全重叠失败已合并提交 [FWXC-1036](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=4b6f189ee76d96b71328003b1c)，4 张截图已嵌入并回读。
+
+<a id="sso023-027-ego-prod-rerun-20261211"></a>
+
+2026-12-11，生产 Web 新建独立会话复测 SSO-023～027。25 个计划轮次已正式提交 16 轮，12 通过、4 失败、9 阻塞、0 待复核、0 未完成、0 未执行。[本轮报告](design-cases/multi-workflow/sso023-027-ego-prod-results-20261211.md)
+
+<a id="sso014-windows-desktop-relaunch-20261211-154231"></a>
+
+2026-12-11，在 CinLink Windows 0.1.22 预发客户端新建独立会话复测 SSO-014。原片上传预检通过，五轮全部通过。第 1、3、5 轮确认日语、普通话、法语配音和对应字幕同步，第 2、4 轮保留原英语音轨，五轮水印均与本轮要求对应。按各用例最新执行结果，SSO-001～022 共 22 条通过。 [本轮报告](design-cases/multi-workflow/sso014-windows-desktop-relaunch-20261211.md)
+
+<a id="sso006-windows-desktop-relaunch-20261211-143927"></a>
+
+2026-12-11，重新打开 CinLink Windows 0.1.22 预发客户端，新建独立会话复测 SSO-006。原片在上传前完成预检，普通话、日语、韩语、法语、西班牙语五轮均通过。五份配音及对应字幕成片均完成音轨、字幕同步和下载校验。按各用例最新结果，SSO-001～022 为 21 条通过、1 条未通过，未通过为此前复测的 SSO-014。 [本轮报告](design-cases/multi-workflow/sso006-windows-desktop-relaunch-20261211.md)
+
+<a id="sso006-014-default-voice-yunxiao-20261211"></a>
+
+2026-12-11，SSO-006 的 5 个配音失败轮次和 SSO-014 第 1、3、5 轮合并提交至 cinlink-WIN [MXIV-271](https://devops.aliyun.com/projex/project/9eddb6cefdaaf7f910039fed2d/bug#openWorkitemIdentifier=f04fff2ffc6f9b8bfd6cf3458f)。8 张对应失败截图已上传并嵌入正文，云效回读一致。两条用例均未通过，SSO-001～022 最新合计 20 条通过、2 条未通过。
+
+<a id="sso014-windows-desktop-new-session-20261211-134548"></a>
+
+2026-12-11，在 CinLink Windows 客户端 0.1.21 预发环境另建独立会话复测 SSO-014。原片附件哈希一致，完整解码通过。五轮均已执行，2、4 通过，1、3、5 的配音补答后仍未交付视频。第 2 轮首次限流，点原任务重试后通过，失败截图保留。SSO-001～022 最新合计 20 条通过、2 条未通过。 [本轮报告](design-cases/multi-workflow/sso014-windows-desktop-new-session-20261211.md)
+
+<a id="sso006-windows-desktop-new-session-20261211-115738"></a>
+
+2026-12-11，在 CinLink Windows 客户端 0.1.21 预发环境另建独立会话复测 SSO-006。普通话、日语、韩语、法语、西班牙语五轮均按页面提示重试，均未交付配音及同步字幕 MP4。已保存 5 张失败截图。SSO-001～022 最新合计 20 条通过、2 条未通过。 [本轮报告](design-cases/multi-workflow/sso006-windows-desktop-new-session-20261211.md)
+
+<a id="sso006-010-012-014-windows-desktop-rerun-20261211-094712"></a>
+
+2026-12-11，在 CinLink Windows 客户端 0.1.21 预发环境使用独立新会话串行复测 SSO-006、010、012、014。4 条全部执行，010、012 通过，006、014 未通过。20 个业务轮次为 12 通过、8 失败，无阻塞。按最新执行结果，SSO-001～022 为 20 条通过、2 条未通过。 [本轮报告](design-cases/multi-workflow/sso006-010-012-014-windows-desktop-rerun-20261211.md)
+
+<a id="sso019-022-windows-desktop-20261211"></a>
+
+2026-12-11，继续在 CinLink Windows 客户端 0.1.21 预发环境串行执行 SSO-019～022，逐轮核对原片及指定历史成片。4 条用例、20 个业务轮次均通过，无阻塞或未执行。合计 SSO-001～022，18 条通过、4 条失败。 [本批执行记录](design-cases/multi-workflow/sso019-022-windows-desktop-results-20261211.md)
+
+<a id="sso001-018-windows-desktop-20261210"></a>
+
+2026-12-10～11，CinLink Windows 客户端 0.1.21 预发环境为 SSO-001～018 分别新建会话并串行执行。18 条用例 14 通过、4 未通过，84 轮中 72 通过、12 未通过。未通过用例为 SSO-006、010、012、014。SSO-015～018 的 20 份业务成片均从客户端重新下载，哈希一致。 [逐轮结果与失败截图](design-cases/multi-workflow/sso001-018-windows-desktop-results-20261210.md)
+
 <!-- QENH-20-DEFECTS-20261218 -->
 2026-12-18 13:50　[画质增强 20 条未通过用例缺陷关联](design-cases/quality-enhancement/testhub-defects-followup-20-20261218.md)。复用 FWXC-994、1116，新建 FWXC-1128、1129。已核对用例库和测试计划中的 21 组关联。
 <!-- /QENH-20-DEFECTS-20261218 -->

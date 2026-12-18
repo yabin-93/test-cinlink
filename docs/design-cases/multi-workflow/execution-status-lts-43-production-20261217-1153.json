@@ -1,0 +1,857 @@
+[
+  {
+    "id": "LTS-007",
+    "title": "从文件夹拖入视频",
+    "status": "Failed",
+    "detail": "将 7MB.mp4 拖到工具上传区后，弹窗仍无素材，视频进入下层首页输入框。切换到 3 条后仍未回填，关闭弹窗可见误加的素材。",
+    "conversation": "",
+    "conversations": [],
+    "evidence": [
+      "reports/lts-43-production-20261217-1153/007-before.png",
+      "reports/lts-43-production-20261217-1153/007-drop.png",
+      "reports/lts-43-production-20261217-1153/007-home.png",
+      "reports/lts-43-production-20261217-1153/007-settings.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "production-20261217-1153",
+    "planCaseId": "34b4387a6589eba50aede69766",
+    "priorCloudDefect": {
+      "serialNumber": "FWXC-1091",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=876d675b9880dc4a4a5d514c30",
+      "statusAtSync": "🤔AI提缺陷",
+      "verifiedAt": "2026-12-17T11:20:41.6340649+08:00"
+    }
+  },
+  {
+    "id": "LTS-013",
+    "title": "拖入图片或纯音频",
+    "status": "Failed",
+    "detail": "分别拖入 PNG 和 MP3，再在各自弹窗内拖入有效的 7MB.mp4，文件均进入下层首页输入框，弹窗始终为空。改用文件选择器后两次均可正确加入视频。",
+    "conversation": "",
+    "conversations": [],
+    "evidence": [
+      "reports/lts-43-production-20261217-1153/013-audio-before.png",
+      "reports/lts-43-production-20261217-1153/013-audio-home.png",
+      "reports/lts-43-production-20261217-1153/013-audio-picker.png",
+      "reports/lts-43-production-20261217-1153/013-audio-retry.png",
+      "reports/lts-43-production-20261217-1153/013-audio.png",
+      "reports/lts-43-production-20261217-1153/013-image-before.png",
+      "reports/lts-43-production-20261217-1153/013-image-home.png",
+      "reports/lts-43-production-20261217-1153/013-image-picker.png",
+      "reports/lts-43-production-20261217-1153/013-image-retry.png",
+      "reports/lts-43-production-20261217-1153/013-image.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "production-20261217-1153",
+    "planCaseId": "76272ee95c57d4caf5cd7252e5",
+    "priorCloudDefect": {
+      "serialNumber": "FWXC-1091",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=876d675b9880dc4a4a5d514c30",
+      "statusAtSync": "🤔AI提缺陷",
+      "verifiedAt": "2026-12-17T11:20:41.6340649+08:00"
+    }
+  },
+  {
+    "id": "LTS-017",
+    "title": "指定 3 条并核对主题",
+    "status": "Failed",
+    "detail": "仅给出火车、热气球和机器人各 15 秒的候选区间，未交付 3 条独立视频。",
+    "conversation": "https://app.cinlink.ai/c/97d4dbd6-7462-4a49-984a-d614c1ab7042",
+    "conversations": [
+      "https://app.cinlink.ai/c/97d4dbd6-7462-4a49-984a-d614c1ab7042"
+    ],
+    "evidence": [
+      "reports/lts-43-production-20261217-1153/017-before.png",
+      "reports/lts-43-production-20261217-1153/017-result.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "production-20261217-1153",
+    "planCaseId": "a33bf7cccec94dd8aa33ad4099"
+  },
+  {
+    "id": "LTS-019",
+    "title": "10 条批量交付完整性",
+    "status": "Failed",
+    "detail": "按顺序列出了从飞机到吉他的 10 个场景和时间段，没有可播放的独立视频，无法核对末条。",
+    "conversation": "https://app.cinlink.ai/c/dc42f709-fa12-4b73-8700-42d5ee41e835",
+    "conversations": [
+      "https://app.cinlink.ai/c/dc42f709-fa12-4b73-8700-42d5ee41e835"
+    ],
+    "evidence": [
+      "reports/lts-43-production-20261217-1153/019-before.png",
+      "reports/lts-43-production-20261217-1153/019-result.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "production-20261217-1153",
+    "planCaseId": "abd0d4fecb2390a5795a363ca3"
+  },
+  {
+    "id": "LTS-020",
+    "title": "Custom 数量传递非预设值",
+    "status": "Failed",
+    "detail": "Custom 无独立数值输入框，按提示词列出飞机和卫星两个区间，没有交付两条成片。",
+    "conversation": "https://app.cinlink.ai/c/4841460a-a848-471e-8de5-ff3b806b2bc7",
+    "conversations": [
+      "https://app.cinlink.ai/c/4841460a-a848-471e-8de5-ff3b806b2bc7"
+    ],
+    "evidence": [
+      "reports/lts-43-production-20261217-1153/020-before.png",
+      "reports/lts-43-production-20261217-1153/020-custom.png",
+      "reports/lts-43-production-20261217-1153/020-result.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "production-20261217-1153",
+    "planCaseId": "a3a39d3d18f3db2ffc5bf82079"
+  },
+  {
+    "id": "LTS-021",
+    "title": "切换数量以最后一次选择为准",
+    "status": "Failed",
+    "detail": "10→5→3 后收起再展开仍为 3，发出的数量和候选数均为 3。回复说明工程未变，未交付三条视频。",
+    "conversation": "https://app.cinlink.ai/c/8d940498-263e-409f-863b-9ca4405b7a18",
+    "conversations": [
+      "https://app.cinlink.ai/c/8d940498-263e-409f-863b-9ca4405b7a18"
+    ],
+    "evidence": [
+      "reports/lts-43-production-20261217-1153/021-before.png",
+      "reports/lts-43-production-20261217-1153/021-hide.png",
+      "reports/lts-43-production-20261217-1153/021-result.png",
+      "reports/lts-43-production-20261217-1153/021-show.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "production-20261217-1153",
+    "planCaseId": "097b609cc5b5734634d9d67b54"
+  },
+  {
+    "id": "LTS-024",
+    "title": "15–30 秒短档",
+    "status": "Failed",
+    "detail": "列出 3 个主题并说明工程未改动。没有成片，无法逐条核对 15–30 秒。",
+    "conversation": "https://app.cinlink.ai/c/7175a62e-5e18-4b47-9bc3-0d86f0b495e7",
+    "conversations": [
+      "https://app.cinlink.ai/c/7175a62e-5e18-4b47-9bc3-0d86f0b495e7"
+    ],
+    "evidence": [
+      "reports/lts-43-production-20261217-1153/024-before.png",
+      "reports/lts-43-production-20261217-1153/024-result.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "production-20261217-1153",
+    "planCaseId": "ea0d361754541718ce0f6193fa"
+  },
+  {
+    "id": "LTS-025",
+    "title": "30–60 秒中档",
+    "status": "Failed",
+    "detail": "仅列出 47.46、51.36、59.68 秒三段演讲，明确未改动工程，无法播放核实语句起止。",
+    "conversation": "https://app.cinlink.ai/c/0803160a-ed0f-4a43-a056-34bcc3ec364a",
+    "conversations": [
+      "https://app.cinlink.ai/c/0803160a-ed0f-4a43-a056-34bcc3ec364a"
+    ],
+    "evidence": [
+      "reports/lts-43-production-20261217-1153/025-before.png",
+      "reports/lts-43-production-20261217-1153/025-result.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "production-20261217-1153",
+    "planCaseId": "fb9c581bc95ca43d0e42092a6c"
+  },
+  {
+    "id": "LTS-026",
+    "title": "60–90 秒长档",
+    "status": "Passed",
+    "detail": "在原会话确认选段后交付 3 条视频，实测 84.12、68.46、80.60 秒。逐条比对原声并试听片尾，分别保留集中资源转向线上、扩充品类和自建物流的论据与结论。",
+    "conversation": "https://app.cinlink.ai/c/0b44374c-3cc8-49e4-a99b-64f0be761604",
+    "conversations": [
+      "https://app.cinlink.ai/c/0b44374c-3cc8-49e4-a99b-64f0be761604"
+    ],
+    "evidence": [
+      "reports/lts-43-production-20261217-1153/026-before.png",
+      "reports/lts-43-production-20261217-1153/026-result.png",
+      "reports/lts-43-production-20261217-1153/026b-1-frames.jpg",
+      "reports/lts-43-production-20261217-1153/026b-1.mp4",
+      "reports/lts-43-production-20261217-1153/026b-2-frames.jpg",
+      "reports/lts-43-production-20261217-1153/026b-2.mp4",
+      "reports/lts-43-production-20261217-1153/026b-3-frames.jpg",
+      "reports/lts-43-production-20261217-1153/026b-3.mp4",
+      "reports/lts-43-production-20261217-1153/026b-answer.png",
+      "reports/lts-43-production-20261217-1153/026b-result.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "production-20261217-1153",
+    "planCaseId": "b5a821a1a24cceda949a9fd459"
+  },
+  {
+    "id": "LTS-028",
+    "title": "短档下界与连续切点",
+    "status": "Failed",
+    "detail": "定位火车 30～45 秒，未执行实际剪切，无法逐帧检查两端。",
+    "conversation": "https://app.cinlink.ai/c/af5f10d4-2d05-45e4-8eb8-7b54668f95e4",
+    "conversations": [
+      "https://app.cinlink.ai/c/af5f10d4-2d05-45e4-8eb8-7b54668f95e4"
+    ],
+    "evidence": [
+      "reports/lts-43-production-20261217-1153/028-before.png",
+      "reports/lts-43-production-20261217-1153/028-result.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "production-20261217-1153",
+    "planCaseId": "d2f7fd5a653202784c1cca86f5"
+  },
+  {
+    "id": "LTS-031",
+    "title": "横屏保持原比例",
+    "status": "Failed",
+    "detail": "建议剪取 8.60～26.52 秒，回复明确未导出成片，无法核对横屏构图。",
+    "conversation": "https://app.cinlink.ai/c/0bcdf4b0-15e0-4cb6-89df-e5e0ed0277b9",
+    "conversations": [
+      "https://app.cinlink.ai/c/0bcdf4b0-15e0-4cb6-89df-e5e0ed0277b9"
+    ],
+    "evidence": [
+      "reports/lts-43-production-20261217-1153/031-before.png",
+      "reports/lts-43-production-20261217-1153/031-result.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "production-20261217-1153",
+    "planCaseId": "9c181076e0caf1a84a36ec3abe"
+  },
+  {
+    "id": "LTS-032",
+    "title": "竖屏保持原比例",
+    "status": "Failed",
+    "detail": "给出 8.60～26.52 秒的竖屏选段，注明未切轨、未导出，无法检查实际画幅和人物外观。",
+    "conversation": "https://app.cinlink.ai/c/279e7b83-2130-42e8-b3c8-ae3d153c5bb5",
+    "conversations": [
+      "https://app.cinlink.ai/c/279e7b83-2130-42e8-b3c8-ae3d153c5bb5"
+    ],
+    "evidence": [
+      "reports/lts-43-production-20261217-1153/032-before.png",
+      "reports/lts-43-production-20261217-1153/032-result.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "production-20261217-1153",
+    "planCaseId": "0e67a2b742e7b132f780cdeb90"
+  },
+  {
+    "id": "LTS-033",
+    "title": "竖屏转横屏",
+    "status": "Failed",
+    "detail": "建议选择 27.54～44.68 秒并适配横屏，未修改工程，无法检查横屏成片中的人脸。",
+    "conversation": "https://app.cinlink.ai/c/15b6b02e-6ce7-4b1a-a2fa-87811caefc32",
+    "conversations": [
+      "https://app.cinlink.ai/c/15b6b02e-6ce7-4b1a-a2fa-87811caefc32"
+    ],
+    "evidence": [
+      "reports/lts-43-production-20261217-1153/033-before.png",
+      "reports/lts-43-production-20261217-1153/033-result.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "production-20261217-1153",
+    "planCaseId": "236904c789306917b80d8eddc2"
+  },
+  {
+    "id": "LTS-034",
+    "title": "横屏转竖屏保留讲话主体",
+    "status": "Failed",
+    "detail": "给出 27.54～44.68 秒的建议，未实际转成 9:16，无法对比脸部、口型与比例。",
+    "conversation": "https://app.cinlink.ai/c/0c31610c-686b-4feb-adb3-cb6cc81cd2a7",
+    "conversations": [
+      "https://app.cinlink.ai/c/0c31610c-686b-4feb-adb3-cb6cc81cd2a7"
+    ],
+    "evidence": [
+      "reports/lts-43-production-20261217-1153/034-before.png",
+      "reports/lts-43-production-20261217-1153/034-result.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "production-20261217-1153",
+    "planCaseId": "4d74c0196fd948abdd7eed4be2"
+  },
+  {
+    "id": "LTS-035",
+    "title": "方形输出保留目标物体",
+    "status": "Failed",
+    "detail": "选段命中机器人 90～105 秒，回复明确工程未变，没有生成方形视频。",
+    "conversation": "https://app.cinlink.ai/c/4dce56b9-0cde-4314-803b-710037c517a2",
+    "conversations": [
+      "https://app.cinlink.ai/c/4dce56b9-0cde-4314-803b-710037c517a2"
+    ],
+    "evidence": [
+      "reports/lts-43-production-20261217-1153/035-before.png",
+      "reports/lts-43-production-20261217-1153/035-result.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "production-20261217-1153",
+    "planCaseId": "841756d36b1109f8f078131635"
+  },
+  {
+    "id": "LTS-036",
+    "title": "4:5 输出兼顾主体与字幕",
+    "status": "Failed",
+    "detail": "列出 17.96～44.68 秒的英文发言，回复写明未落轨、未导出。无 4:5 成片可检查人物和字幕边界。",
+    "conversation": "https://app.cinlink.ai/c/70613814-a25d-4335-9783-ec3009323b69",
+    "conversations": [
+      "https://app.cinlink.ai/c/70613814-a25d-4335-9783-ec3009323b69"
+    ],
+    "evidence": [
+      "reports/lts-43-production-20261217-1153/036-before.png",
+      "reports/lts-43-production-20261217-1153/036-result.png",
+      "reports/lts-43-production-20261217-1153/036-review.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "production-20261217-1153",
+    "planCaseId": "ab5c2c03a57502e25788e89aeb"
+  },
+  {
+    "id": "LTS-037",
+    "title": "平台改变但比例保留 Original",
+    "status": "Failed",
+    "detail": "三个独立会话分别选择 TikTok、YouTube Shorts、Instagram Reels，比例都保留 Original。均仅给出 8.60～26.52 秒的建议，无法核验最终画幅。",
+    "conversation": "https://app.cinlink.ai/c/a56dc60a-9241-4995-a448-799cd7a97c2f",
+    "conversations": [
+      "https://app.cinlink.ai/c/a56dc60a-9241-4995-a448-799cd7a97c2f",
+      "https://app.cinlink.ai/c/e7b8a38a-bb18-49ba-961f-3ae167fc969a",
+      "https://app.cinlink.ai/c/74b45005-e701-40cb-8502-28c50683c65a"
+    ],
+    "evidence": [
+      "reports/lts-43-production-20261217-1153/037-1-before.png",
+      "reports/lts-43-production-20261217-1153/037-1-result.png",
+      "reports/lts-43-production-20261217-1153/037-2-before.png",
+      "reports/lts-43-production-20261217-1153/037-2-result.png",
+      "reports/lts-43-production-20261217-1153/037-3-before.png",
+      "reports/lts-43-production-20261217-1153/037-3-result.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "production-20261217-1153",
+    "planCaseId": "72123ad3c15147556960c5547f"
+  },
+  {
+    "id": "LTS-038",
+    "title": "平台与手动画幅组合",
+    "status": "Failed",
+    "detail": "TikTok 后手选 1:1，回复沿用 1:1，但仅给出 27.54～44.68 秒的起止时间，没有方形视频。",
+    "conversation": "https://app.cinlink.ai/c/8e599aaf-b18f-48c5-b34e-14e8a93ed8da",
+    "conversations": [
+      "https://app.cinlink.ai/c/8e599aaf-b18f-48c5-b34e-14e8a93ed8da"
+    ],
+    "evidence": [
+      "reports/lts-43-production-20261217-1153/038-before.png",
+      "reports/lts-43-production-20261217-1153/038-result.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "production-20261217-1153",
+    "planCaseId": "7a91453a5d33106fef5bce0d78"
+  },
+  {
+    "id": "LTS-039",
+    "title": "Custom Ratio 配合比例选项",
+    "status": "Failed",
+    "detail": "Custom Ratio 下从 16:9 切到 4:5，提交与答复均指向 4:5，未生成可核对尺寸的成片。",
+    "conversation": "https://app.cinlink.ai/c/6ccf1bf0-fb97-4005-978f-00194de598de",
+    "conversations": [
+      "https://app.cinlink.ai/c/6ccf1bf0-fb97-4005-978f-00194de598de"
+    ],
+    "evidence": [
+      "reports/lts-43-production-20261217-1153/039-before.png",
+      "reports/lts-43-production-20261217-1153/039-result.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "production-20261217-1153",
+    "planCaseId": "3f6d99f1920f7f1aac1136e282"
+  },
+  {
+    "id": "LTS-041",
+    "title": "默认开启生成原文字幕",
+    "status": "Failed",
+    "detail": "字幕默认开启，样式为自动。回复表示只给约 26.4 秒的开头选段，未裁剪、未添加字幕，无法核对原文。",
+    "conversation": "https://app.cinlink.ai/c/bdbd8abe-41d7-4d88-b2f4-6972fa98199f",
+    "conversations": [
+      "https://app.cinlink.ai/c/bdbd8abe-41d7-4d88-b2f4-6972fa98199f"
+    ],
+    "evidence": [
+      "reports/lts-43-production-20261217-1153/041-before.png",
+      "reports/lts-43-production-20261217-1153/041-result.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "production-20261217-1153",
+    "planCaseId": "2e204fb3a16bfd6846938d58ba"
+  },
+  {
+    "id": "LTS-042",
+    "title": "关闭字幕不生成新字幕",
+    "status": "Failed",
+    "detail": "关闭字幕后样式选项隐藏，提交为 Off。仅收到 8.60～26.52 秒建议，未出片，无法核对声音和画面。",
+    "conversation": "https://app.cinlink.ai/c/96a22b62-5d7d-495a-afc7-df497e06d8a2",
+    "conversations": [
+      "https://app.cinlink.ai/c/96a22b62-5d7d-495a-afc7-df497e06d8a2"
+    ],
+    "evidence": [
+      "reports/lts-43-production-20261217-1153/042-before.png",
+      "reports/lts-43-production-20261217-1153/042-result.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "production-20261217-1153",
+    "planCaseId": "bb38e3f2b2ce96f0d698976c74"
+  },
+  {
+    "id": "LTS-045",
+    "title": "所选字幕样式实际应用",
+    "status": "Failed",
+    "detail": "交付 15.019 秒的机器人视频，原声对应原片 90～105 秒。优设好身体预览为亮绿底深色字，成片为红底白字。逐帧对照 360 帧，其中 317 帧出现红色底板。",
+    "conversation": "https://app.cinlink.ai/c/62a778c9-a0ea-4f95-b1ed-bdbda465ad7c",
+    "conversations": [
+      "https://app.cinlink.ai/c/62a778c9-a0ea-4f95-b1ed-bdbda465ad7c"
+    ],
+    "evidence": [
+      "reports/lts-43-production-20261217-1153/045-1-contact.png",
+      "reports/lts-43-production-20261217-1153/045-1.mp4",
+      "reports/lts-43-production-20261217-1153/045-before.png",
+      "reports/lts-43-production-20261217-1153/045-result.png",
+      "reports/lts-43-production-20261217-1153/045-优设好身体.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "production-20261217-1153",
+    "planCaseId": "f92e7c809d7a2cfcca308865d9",
+    "priorCloudDefect": {
+      "serialNumber": "FWXC-1099",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=b0cf7886bb97d51019781047ca",
+      "statusAtSync": "🤔AI提缺陷",
+      "verifiedAt": "2026-12-17T11:47:30.6050524+08:00"
+    }
+  },
+  {
+    "id": "LTS-046",
+    "title": "换样式后只应用最终选择",
+    "status": "Failed",
+    "detail": "从优设好身体切至站酷快乐体，成片时长 15.019 秒，原声对应 90～105 秒。最终预设为白字带绿色逐字高亮，成片 317 个字幕帧均出现黄色底板和黑字。",
+    "conversation": "https://app.cinlink.ai/c/e54cdcec-c92e-4a5c-b98a-31eaed3b0bd0",
+    "conversations": [
+      "https://app.cinlink.ai/c/e54cdcec-c92e-4a5c-b98a-31eaed3b0bd0"
+    ],
+    "evidence": [
+      "reports/lts-43-production-20261217-1153/046-1-contact.png",
+      "reports/lts-43-production-20261217-1153/046-1.mp4",
+      "reports/lts-43-production-20261217-1153/046-before.png",
+      "reports/lts-43-production-20261217-1153/046-result.png",
+      "reports/lts-43-production-20261217-1153/046-优设好身体.png",
+      "reports/lts-43-production-20261217-1153/046-站酷快乐体.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "production-20261217-1153",
+    "planCaseId": "5e8702b936c499ff21dec6dd49",
+    "priorCloudDefect": {
+      "serialNumber": "FWXC-1099",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=b0cf7886bb97d51019781047ca",
+      "statusAtSync": "🤔AI提缺陷",
+      "verifiedAt": "2026-12-17T11:47:30.6050524+08:00"
+    }
+  },
+  {
+    "id": "LTS-047",
+    "title": "字幕随剪辑重新对时",
+    "status": "Failed",
+    "detail": "仅选取问答 27.28～69.44 秒，未执行剪辑与字幕写入，无法核对停顿缩短后的字幕同步。",
+    "conversation": "https://app.cinlink.ai/c/38f7407a-ae69-4672-9281-255b146d2d45",
+    "conversations": [
+      "https://app.cinlink.ai/c/38f7407a-ae69-4672-9281-255b146d2d45"
+    ],
+    "evidence": [
+      "reports/lts-43-production-20261217-1153/047-before.png",
+      "reports/lts-43-production-20261217-1153/047-result.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "production-20261217-1153",
+    "planCaseId": "8092fa69c91dc9efa8eb017184"
+  },
+  {
+    "id": "LTS-049",
+    "title": "选填提示词留空",
+    "status": "Passed",
+    "detail": "选择 3 条、15–30 秒、16:9，关闭字幕。清空提示词后创建按钮禁用，未发起任务，符合预期。",
+    "conversation": "",
+    "conversations": [],
+    "evidence": [
+      "reports/lts-43-production-20261217-1153/049-before.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "production-20261217-1153",
+    "planCaseId": "e25536b5007ba6f549675c6c7c"
+  },
+  {
+    "id": "LTS-050",
+    "title": "只有空格和换行",
+    "status": "Passed",
+    "detail": "选择 3 条、15–30 秒、1:1，输入两个空格、换行和一个空格。创建按钮禁用，未发起任务，无需额外提示。",
+    "conversation": "",
+    "conversations": [],
+    "evidence": [
+      "reports/lts-43-production-20261217-1153/050-before.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "production-20261217-1153",
+    "planCaseId": "72fd8400450b6324e33e33e40c"
+  },
+  {
+    "id": "LTS-053",
+    "title": "数量指令与控件冲突",
+    "status": "Failed",
+    "detail": "表单选 5 条，提示词指定 3 条，应用说明采用文字要求且未追问。仅列出三个区间，实际交付 0 条。",
+    "conversation": "https://app.cinlink.ai/c/a85ff72a-afee-4708-bfc3-9af68dfe2028",
+    "conversations": [
+      "https://app.cinlink.ai/c/a85ff72a-afee-4708-bfc3-9af68dfe2028"
+    ],
+    "evidence": [
+      "reports/lts-43-production-20261217-1153/053-before.png",
+      "reports/lts-43-production-20261217-1153/053-result.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "production-20261217-1153",
+    "planCaseId": "7c06f623ec07bc5a888f07fa5f"
+  },
+  {
+    "id": "LTS-056",
+    "title": "清空旧指令后改写主题",
+    "status": "Failed",
+    "detail": "清空「只剪火车」后提交的只有机器人要求，选段正确命中 90～105 秒。回复明确未改工程，没有成片。",
+    "conversation": "https://app.cinlink.ai/c/1f0a5f2b-21e6-4f69-9875-6a55d7e25eb1",
+    "conversations": [
+      "https://app.cinlink.ai/c/1f0a5f2b-21e6-4f69-9875-6a55d7e25eb1"
+    ],
+    "evidence": [
+      "reports/lts-43-production-20261217-1153/056-before.png",
+      "reports/lts-43-production-20261217-1153/056-draft.png",
+      "reports/lts-43-production-20261217-1153/056-result.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "production-20261217-1153",
+    "planCaseId": "fcf74c43d60f8192d8d5bc02a4"
+  },
+  {
+    "id": "LTS-057",
+    "title": "观点独立且保留前因后果",
+    "status": "Failed",
+    "detail": "列出三个因果论述，包括物流配送受损与自建物流的关系。回复表示工程保持原状，未交付三条视频。",
+    "conversation": "https://app.cinlink.ai/c/f9895667-f597-4dd0-a44b-a118530dea2d",
+    "conversations": [
+      "https://app.cinlink.ai/c/f9895667-f597-4dd0-a44b-a118530dea2d"
+    ],
+    "evidence": [
+      "reports/lts-43-production-20261217-1153/057-before.png",
+      "reports/lts-43-production-20261217-1153/057-result.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "production-20261217-1153",
+    "planCaseId": "38a41aa7dc71a3d10c211ad212"
+  },
+  {
+    "id": "LTS-058",
+    "title": "保留否定词和限制条件",
+    "status": "Failed",
+    "detail": "仅给出含否定观点的 29:44.34～30:18.82 选段，字幕未应用，未交付成片，无法核对声音和字幕语义。",
+    "conversation": "https://app.cinlink.ai/c/58477884-28a5-4d69-8bf6-ee758dee9fc1",
+    "conversations": [
+      "https://app.cinlink.ai/c/58477884-28a5-4d69-8bf6-ee758dee9fc1"
+    ],
+    "evidence": [
+      "reports/lts-43-production-20261217-1153/058-before.png",
+      "reports/lts-43-production-20261217-1153/058-result.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "production-20261217-1153",
+    "planCaseId": "587f6639ddcd99e4b818327b0d"
+  },
+  {
+    "id": "LTS-060",
+    "title": "全片首尾精彩片段",
+    "status": "Failed",
+    "detail": "文字选段覆盖开头飞机和末尾卫星，工程未改动，没有两条独立成片可核对第一帧、最后一秒和黑帧。",
+    "conversation": "https://app.cinlink.ai/c/9977b334-65da-47d1-a07f-9de49832a8dc",
+    "conversations": [
+      "https://app.cinlink.ai/c/9977b334-65da-47d1-a07f-9de49832a8dc"
+    ],
+    "evidence": [
+      "reports/lts-43-production-20261217-1153/060-before.png",
+      "reports/lts-43-production-20261217-1153/060-result.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "production-20261217-1153",
+    "planCaseId": "9df6e193c922c54e8b812aea14"
+  },
+  {
+    "id": "LTS-062",
+    "title": "跨段拼接保留指定顺序",
+    "status": "Failed",
+    "detail": "列出机器人在前、火车在后的两个 15 秒候选。只完成选段，没有拼接后的 30 秒视频，接缝和音画未能核验。",
+    "conversation": "https://app.cinlink.ai/c/3c4d23f9-6870-40e4-a157-cd54817955d2",
+    "conversations": [
+      "https://app.cinlink.ai/c/3c4d23f9-6870-40e4-a157-cd54817955d2"
+    ],
+    "evidence": [
+      "reports/lts-43-production-20261217-1153/062-before.png",
+      "reports/lts-43-production-20261217-1153/062-result.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "production-20261217-1153",
+    "planCaseId": "49d13a0b8747dfa167b1feadd4"
+  },
+  {
+    "id": "LTS-063",
+    "title": "多条自动选段去重",
+    "status": "Failed",
+    "detail": "给出管理责任、电商效率、机会判断三个不同观点，未改动工程，缺少实际成片，无法逐段核对核心语音是否重复。",
+    "conversation": "https://app.cinlink.ai/c/ae9f7391-12ed-4670-b861-e9de46054012",
+    "conversations": [
+      "https://app.cinlink.ai/c/ae9f7391-12ed-4670-b861-e9de46054012"
+    ],
+    "evidence": [
+      "reports/lts-43-production-20261217-1153/063-before.png",
+      "reports/lts-43-production-20261217-1153/063-result.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "production-20261217-1153",
+    "planCaseId": "3240956462bd542a930cffc3df"
+  },
+  {
+    "id": "LTS-067",
+    "title": "多选后只剪指定来源",
+    "status": "Failed",
+    "detail": "文字只选中 7MB.mp4 的 27.54～44.68 秒。来源指向正确，未交付视频，无法核验实际音画是否串用。",
+    "conversation": "https://app.cinlink.ai/c/33a2023a-72e1-4326-8d11-273eaec83ee0",
+    "conversations": [
+      "https://app.cinlink.ai/c/33a2023a-72e1-4326-8d11-273eaec83ee0"
+    ],
+    "evidence": [
+      "reports/lts-43-production-20261217-1153/067-before.png",
+      "reports/lts-43-production-20261217-1153/067-result.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "production-20261217-1153",
+    "planCaseId": "b3ef017abb37365d9bd7700a07"
+  },
+  {
+    "id": "LTS-068",
+    "title": "逐源各出一条",
+    "status": "Failed",
+    "detail": "动画和真人各列出一个候选区间，未交付两条视频，不能核对逐源音画和中英文字幕。",
+    "conversation": "https://app.cinlink.ai/c/5a1bdb32-7240-49af-8da9-73c63e3ce834",
+    "conversations": [
+      "https://app.cinlink.ai/c/5a1bdb32-7240-49af-8da9-73c63e3ce834"
+    ],
+    "evidence": [
+      "reports/lts-43-production-20261217-1153/068-before.png",
+      "reports/lts-43-production-20261217-1153/068-result.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "production-20261217-1153",
+    "planCaseId": "f1be425bb72b2066d2cc55dbd5"
+  },
+  {
+    "id": "LTS-069",
+    "title": "多素材指定总数量",
+    "status": "Failed",
+    "detail": "文字给出火车、机器人、英文发言，分配为动画 2 段和真人 1 段，页面未交付三条独立视频。",
+    "conversation": "https://app.cinlink.ai/c/a14fac91-406c-44be-9ba1-642c59bbe58c",
+    "conversations": [
+      "https://app.cinlink.ai/c/a14fac91-406c-44be-9ba1-642c59bbe58c"
+    ],
+    "evidence": [
+      "reports/lts-43-production-20261217-1153/069-before.png",
+      "reports/lts-43-production-20261217-1153/069-result.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "production-20261217-1153",
+    "planCaseId": "496a726fef4960f0ad478a160d"
+  },
+  {
+    "id": "LTS-070",
+    "title": "多素材未写分配规则",
+    "status": "Failed",
+    "detail": "未追问分配方式，文字列出真人两段、动画一段。用例允许自动分配，但未提供三条可播放结果。",
+    "conversation": "https://app.cinlink.ai/c/d7021dc3-2ce8-4805-8d58-fd34e1001d8f",
+    "conversations": [
+      "https://app.cinlink.ai/c/d7021dc3-2ce8-4805-8d58-fd34e1001d8f"
+    ],
+    "evidence": [
+      "reports/lts-43-production-20261217-1153/070-before.png",
+      "reports/lts-43-production-20261217-1153/070-result.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "production-20261217-1153",
+    "planCaseId": "536b82f084632b8f55c0eedccb"
+  },
+  {
+    "id": "LTS-071",
+    "title": "同一会话回到原片重选",
+    "status": "Failed",
+    "detail": "首轮给出火车 30～45 秒的选段，未交付火车成片。原会话次轮已拿到 15.019 秒卫星视频，画面及五处音频抽样均对应原片 285～300 秒，未见火车串入。首轮缺片，整条未通过。",
+    "conversation": "https://app.cinlink.ai/c/87278ab1-540f-4a40-8840-0c1638cc67b4",
+    "conversations": [
+      "https://app.cinlink.ai/c/87278ab1-540f-4a40-8840-0c1638cc67b4"
+    ],
+    "evidence": [
+      "reports/lts-43-production-20261217-1153/071-before.png",
+      "reports/lts-43-production-20261217-1153/071-result.png",
+      "reports/lts-43-production-20261217-1153/071b-1-frames.jpg",
+      "reports/lts-43-production-20261217-1153/071b-1.mp4",
+      "reports/lts-43-production-20261217-1153/071b-answer.png",
+      "reports/lts-43-production-20261217-1153/071b-result.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "production-20261217-1153",
+    "planCaseId": "e0643108f5f1f78483a2943fa1"
+  },
+  {
+    "id": "LTS-072",
+    "title": "同会话只调整上轮画幅",
+    "status": "Failed",
+    "detail": "首轮仅建议 8.60～26.52 秒，未交付 16:9 成片。续聊选择同源模糊背景填充，第二轮交付 1080×1920、17.941 秒，原声匹配首轮建议，抽帧未见新增字幕。缺少首轮成片，无法做两轮实片对比。",
+    "conversation": "https://app.cinlink.ai/c/31a4731e-9607-4538-906f-912258233157",
+    "conversations": [
+      "https://app.cinlink.ai/c/31a4731e-9607-4538-906f-912258233157"
+    ],
+    "evidence": [
+      "reports/lts-43-production-20261217-1153/072-before.png",
+      "reports/lts-43-production-20261217-1153/072-result.png",
+      "reports/lts-43-production-20261217-1153/072b-1-frames.jpg",
+      "reports/lts-43-production-20261217-1153/072b-1.mp4",
+      "reports/lts-43-production-20261217-1153/072b-answer.png",
+      "reports/lts-43-production-20261217-1153/072b-result.png",
+      "reports/lts-43-production-20261217-1153/072b-select.png",
+      "reports/lts-43-production-20261217-1153/072b-slot.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "production-20261217-1153",
+    "planCaseId": "d3a88eb68113497102a73b61ab"
+  },
+  {
+    "id": "LTS-073",
+    "title": "新会话不沿用旧素材和设置",
+    "status": "Failed",
+    "detail": "两个任务的会话地址不同，第二次提交仅含 7MB.mp4、16:9、字幕关闭，答复未混入动画。两轮都仅给选段，无法检查成片是否串用。",
+    "conversation": "https://app.cinlink.ai/c/5316cbe0-2ff8-42bd-b7f7-755944739ed9",
+    "conversations": [
+      "https://app.cinlink.ai/c/5316cbe0-2ff8-42bd-b7f7-755944739ed9",
+      "https://app.cinlink.ai/c/39a28dbd-8fa3-4c5a-9d45-3ac141207286"
+    ],
+    "evidence": [
+      "reports/lts-43-production-20261217-1153/073-before.png",
+      "reports/lts-43-production-20261217-1153/073-result.png",
+      "reports/lts-43-production-20261217-1153/073b-before.png",
+      "reports/lts-43-production-20261217-1153/073b-result.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "production-20261217-1153",
+    "planCaseId": "3f6ce7e7b996f5ed1c80125c3e"
+  },
+  {
+    "id": "LTS-081",
+    "title": "多条成片逐个预览",
+    "status": "Passed",
+    "detail": "在原会话确认选段后交付三条视频，各 15.019 秒，音频分别对应原片第 0、90、285 秒起的飞机、机器人和卫星。按 1→3→2→1 逐个播放并拖至中部和尾部，只有当前片播放，返回第一条仍为飞机。",
+    "conversation": "https://app.cinlink.ai/c/2d660410-1e30-4203-87e8-2cbe6648b084",
+    "conversations": [
+      "https://app.cinlink.ai/c/2d660410-1e30-4203-87e8-2cbe6648b084"
+    ],
+    "evidence": [
+      "reports/lts-43-production-20261217-1153/081-before.png",
+      "reports/lts-43-production-20261217-1153/081-result.png",
+      "reports/lts-43-production-20261217-1153/081b-1-frames.jpg",
+      "reports/lts-43-production-20261217-1153/081b-1.mp4",
+      "reports/lts-43-production-20261217-1153/081b-2-frames.jpg",
+      "reports/lts-43-production-20261217-1153/081b-2.mp4",
+      "reports/lts-43-production-20261217-1153/081b-3-frames.jpg",
+      "reports/lts-43-production-20261217-1153/081b-3.mp4",
+      "reports/lts-43-production-20261217-1153/081b-answer.png",
+      "reports/lts-43-production-20261217-1153/081b-play1-1-0.5.png",
+      "reports/lts-43-production-20261217-1153/081b-play1-1-0.925.png",
+      "reports/lts-43-production-20261217-1153/081b-play2-3-0.5.png",
+      "reports/lts-43-production-20261217-1153/081b-play2-3-0.925.png",
+      "reports/lts-43-production-20261217-1153/081b-play3-2-0.5.png",
+      "reports/lts-43-production-20261217-1153/081b-play3-2-0.925.png",
+      "reports/lts-43-production-20261217-1153/081b-play4-1-0.5.png",
+      "reports/lts-43-production-20261217-1153/081b-play4-1-0.925.png",
+      "reports/lts-43-production-20261217-1153/081b-result.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "production-20261217-1153",
+    "planCaseId": "dbb5fee3c14cd2bbf689cabc6e"
+  },
+  {
+    "id": "LTS-083",
+    "title": "完成后重开会话找回结果",
+    "status": "Failed",
+    "detail": "从首页最近会话重开同一任务，三段候选正文与首次完全一致，未自动重跑。首轮明确未导出，重开也无视频可播放，不能验证尾条。",
+    "conversation": "https://app.cinlink.ai/c/f530ff36-5917-4ee3-9702-732ece8e692f",
+    "conversations": [
+      "https://app.cinlink.ai/c/f530ff36-5917-4ee3-9702-732ece8e692f"
+    ],
+    "evidence": [
+      "reports/lts-43-production-20261217-1153/083-before.png",
+      "reports/lts-43-production-20261217-1153/083-home.png",
+      "reports/lts-43-production-20261217-1153/083-reopen.png",
+      "reports/lts-43-production-20261217-1153/083-result.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "production-20261217-1153",
+    "planCaseId": "96c0f0802cc203569be544165a"
+  },
+  {
+    "id": "LTS-084",
+    "title": "单条成片进入编辑器",
+    "status": "Failed",
+    "detail": "仅定位 90～105 秒的机器人镜头，明确未改动工程。未交付单条成片，没有相应结果可进入编辑器，未继续检查刷新和回放。",
+    "conversation": "https://app.cinlink.ai/c/77267fb1-bd3e-4e20-9087-83c5c464b273",
+    "conversations": [
+      "https://app.cinlink.ai/c/77267fb1-bd3e-4e20-9087-83c5c464b273"
+    ],
+    "evidence": [
+      "reports/lts-43-production-20261217-1153/084-before.png",
+      "reports/lts-43-production-20261217-1153/084-result.png"
+    ],
+    "automation": "PLAN",
+    "date": "2026-12-17",
+    "round": "production-20261217-1153",
+    "planCaseId": "68b2278e49905606be84d6fd2f"
+  }
+]

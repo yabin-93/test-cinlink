@@ -1,0 +1,1952 @@
+[
+  {
+    "id": "BNR-001",
+    "title": "入口与初始状态",
+    "priority": "P0",
+    "status": "Passed",
+    "detail": "单文件区为空，星号及按钮正确，双开。输入测后删除恢复英文占位，实际值为空。",
+    "conversations": [],
+    "files": [
+      "reports/bnr-production-20261217-1655/001-default.png",
+      "reports/bnr-production-20261217-1655/001-empty.png",
+      "reports/bnr-production-20261217-1655/001-value.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "plans": {},
+    "testhub": {
+      "planId": "6ff4a9994fb67dedd3477f4f2c",
+      "directoryId": "4fc6c9f691fd960b1d8aa770b1",
+      "caseId": "b9a429984f08e8b942ca681b74",
+      "customCode": "WLAX-1682",
+      "testResultId": "24f10d84b3c1146332e799fff6",
+      "status": "PASS",
+      "linkedBugs": [],
+      "verifiedAt": "2026-12-18T15:46:24.4391334+08:00"
+    }
+  },
+  {
+    "id": "BNR-002",
+    "title": "演示播放与表单隔离",
+    "priority": "P1",
+    "status": "Passed",
+    "detail": "演示暂停在 2 秒，续播到 3 秒结束。room.wav、仅降噪、保留原声要求未变化，最近会话未增加。",
+    "conversations": [],
+    "files": [
+      "reports/bnr-production-20261217-1655/002-end.png",
+      "reports/bnr-production-20261217-1655/002-pause.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "plans": {},
+    "testhub": {
+      "planId": "6ff4a9994fb67dedd3477f4f2c",
+      "directoryId": "4fc6c9f691fd960b1d8aa770b1",
+      "caseId": "e915c42fe4f5160f7706192188",
+      "customCode": "WLAX-1683",
+      "testResultId": "62708ff44f41aa9d24ae0ee3ef",
+      "status": "PASS",
+      "linkedBugs": [],
+      "verifiedAt": "2026-12-18T15:46:24.4391334+08:00"
+    }
+  },
+  {
+    "id": "BNR-003",
+    "title": "独立切换两个复选框",
+    "priority": "P1",
+    "status": "Passed",
+    "detail": "逐项切换依次仅增强、全关、仅降噪、双开，无误提交。",
+    "conversations": [],
+    "files": [
+      "reports/bnr-production-20261217-1655/003-00.png",
+      "reports/bnr-production-20261217-1655/003-01.png",
+      "reports/bnr-production-20261217-1655/003-10.png",
+      "reports/bnr-production-20261217-1655/003-11.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "plans": {},
+    "testhub": {
+      "planId": "6ff4a9994fb67dedd3477f4f2c",
+      "directoryId": "4fc6c9f691fd960b1d8aa770b1",
+      "caseId": "f12d007d541b0cd54c2e0a8df1",
+      "customCode": "WLAX-1684",
+      "testResultId": "5e761508fe35176f824266ff0f",
+      "status": "PASS",
+      "linkedBugs": [],
+      "verifiedAt": "2026-12-18T15:46:24.4391334+08:00"
+    }
+  },
+  {
+    "id": "BNR-004",
+    "title": "键盘与小窗口操作",
+    "priority": "P2",
+    "status": "Passed",
+    "detail": "1280×720 下 Tab、空格切换、输入换行、Shift+Tab 回退均生效，焦点可辨，提交按钮可达。",
+    "conversations": [],
+    "files": [
+      "reports/bnr-production-20261217-1655/004-10.png",
+      "reports/bnr-production-20261217-1655/004-9.png",
+      "reports/bnr-production-20261217-1655/004-input.png",
+      "reports/bnr-production-20261217-1655/004-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "plans": {},
+    "testhub": {
+      "planId": "6ff4a9994fb67dedd3477f4f2c",
+      "directoryId": "4fc6c9f691fd960b1d8aa770b1",
+      "caseId": "5fe5f5b32fc6e94cdfe72a7299",
+      "customCode": "WLAX-1685",
+      "testResultId": "3f759b03ed600268544e2f6bc2",
+      "status": "PASS",
+      "linkedBugs": [],
+      "verifiedAt": "2026-12-18T15:46:24.4391334+08:00"
+    }
+  },
+  {
+    "id": "BNR-005",
+    "title": "视频替换为音频",
+    "priority": "P0",
+    "status": "Passed",
+    "detail": "先选男子视频再换 room.wav，交付 5.991 秒 FLAC。两句中文语音完整，底噪明显下降，无男子原声或画面。",
+    "conversations": [
+      "https://app.cinlink.ai/c/b745a07d-004e-4c7b-a9d5-34c5860532ea"
+    ],
+    "files": [
+      "reports/bnr-production-20261217-1655/005-checking.png",
+      "reports/bnr-production-20261217-1655/005-checkpoint.png",
+      "reports/bnr-production-20261217-1655/005-form.png",
+      "reports/bnr-production-20261217-1655/005-old.png",
+      "reports/bnr-production-20261217-1655/005-out1.check.json",
+      "reports/bnr-production-20261217-1655/005-out1.flac",
+      "reports/bnr-production-20261217-1655/005-progress.png",
+      "reports/bnr-production-20261217-1655/005-queue.png",
+      "reports/bnr-production-20261217-1655/005-result.png",
+      "reports/bnr-production-20261217-1655/005-sent.png",
+      "reports/bnr-production-20261217-1655/005-slow.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "plans": {
+      "005": [
+        "room.wav",
+        "D",
+        "保留原说话声。"
+      ]
+    },
+    "testhub": {
+      "planId": "6ff4a9994fb67dedd3477f4f2c",
+      "directoryId": "4fc6c9f691fd960b1d8aa770b1",
+      "caseId": "8a194cd0075b6dd1b24d9b688d",
+      "customCode": "WLAX-1686",
+      "testResultId": "f12f0f40f479d1a9dff16ec01c",
+      "status": "PASS",
+      "linkedBugs": [],
+      "verifiedAt": "2026-12-18T15:46:24.4391334+08:00"
+    }
+  },
+  {
+    "id": "BNR-006",
+    "title": "取消选择与移除重选",
+    "priority": "P1",
+    "status": "Passed",
+    "detail": "用空选择模拟取消，room.wav 保留。移除后可换 talk.mp4，仅增强和文字保持。",
+    "conversations": [],
+    "files": [
+      "reports/bnr-production-20261217-1655/006-cancel.png",
+      "reports/bnr-production-20261217-1655/006-removed.png",
+      "reports/bnr-production-20261217-1655/006-replaced.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "plans": {},
+    "testhub": {
+      "planId": "6ff4a9994fb67dedd3477f4f2c",
+      "directoryId": "4fc6c9f691fd960b1d8aa770b1",
+      "caseId": "eeaa3403ff0489bac38c08bb1d",
+      "customCode": "WLAX-1687",
+      "testResultId": "8f93410a7cef74001c016beb79",
+      "status": "PASS",
+      "linkedBugs": [],
+      "verifiedAt": "2026-12-18T15:46:24.4391334+08:00"
+    }
+  },
+  {
+    "id": "BNR-007",
+    "title": "关闭重开恢复默认",
+    "priority": "P1",
+    "status": "Passed",
+    "detail": "关闭后首页无误加附件，最近会话未变。重开时双开，文件、实际文字均清空。",
+    "conversations": [],
+    "files": [
+      "reports/bnr-production-20261217-1655/007-old.png",
+      "reports/bnr-production-20261217-1655/007-reopen.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "plans": {},
+    "testhub": {
+      "planId": "6ff4a9994fb67dedd3477f4f2c",
+      "directoryId": "4fc6c9f691fd960b1d8aa770b1",
+      "caseId": "66b0ab66cbea3167cb8ffb5796",
+      "customCode": "WLAX-1688",
+      "testResultId": "03e238bd9c91d0b4dbc9d795a4",
+      "status": "PASS",
+      "linkedBugs": [],
+      "verifiedAt": "2026-12-18T15:46:24.4391334+08:00"
+    }
+  },
+  {
+    "id": "BNR-008",
+    "title": "中文文件名与空格",
+    "priority": "P1",
+    "status": "Passed",
+    "detail": "中文、空格和括号文件可处理。成品 WAV 5.991 秒，复听两句完整且底噪下降。交付名称使用了参数和截断的文件名，不影响读取。",
+    "conversations": [
+      "https://app.cinlink.ai/c/2f2a0201-48e3-4f88-b754-98e858aa7fc7"
+    ],
+    "files": [
+      "reports/bnr-production-20261217-1655/008-checking.png",
+      "reports/bnr-production-20261217-1655/008-checkpoint.png",
+      "reports/bnr-production-20261217-1655/008-form.png",
+      "reports/bnr-production-20261217-1655/008-out1.check.json",
+      "reports/bnr-production-20261217-1655/008-out1.wav",
+      "reports/bnr-production-20261217-1655/008-queue.png",
+      "reports/bnr-production-20261217-1655/008-result.png",
+      "reports/bnr-production-20261217-1655/008-review.png",
+      "reports/bnr-production-20261217-1655/008-sent.png",
+      "reports/bnr-production-20261217-1655/008-slow.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "plans": {
+      "008": [
+        "口播 01（降噪）.wav",
+        "D"
+      ]
+    },
+    "testhub": {
+      "planId": "6ff4a9994fb67dedd3477f4f2c",
+      "directoryId": "4fc6c9f691fd960b1d8aa770b1",
+      "caseId": "5e1af9e4e772f785965346d69f",
+      "customCode": "WLAX-1689",
+      "testResultId": "3741c2a90ada424423a9486b04",
+      "status": "PASS",
+      "linkedBugs": [],
+      "verifiedAt": "2026-12-18T15:46:24.4391334+08:00"
+    }
+  },
+  {
+    "id": "BNR-009",
+    "title": "弹窗拖入 MP3 和 MP4",
+    "priority": "P0",
+    "status": "Passed",
+    "detail": "分别从空弹窗模拟拖入 6.mp3、9s.mp4，仅本次文件进入弹窗。关闭后首页没有新增附件，原 FWXC-1091 现象未复现。",
+    "conversations": [],
+    "files": [
+      "reports/bnr-retest-production-20261218-1129/009-mp3-drop.png",
+      "reports/bnr-retest-production-20261218-1129/009-mp3-home.png",
+      "reports/bnr-retest-production-20261218-1129/009-mp4-drop.png",
+      "reports/bnr-retest-production-20261218-1129/009-mp4-home.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "plans": {},
+    "testhub": {
+      "planId": "6ff4a9994fb67dedd3477f4f2c",
+      "directoryId": "4fc6c9f691fd960b1d8aa770b1",
+      "caseId": "46ed5ec21bbd214548c164b8fe",
+      "customCode": "WLAX-1690",
+      "testResultId": "346e30db408f94cf03abf6d3d7",
+      "status": "PASS",
+      "linkedBugs": [
+        "FWXC-1091"
+      ],
+      "verifiedAt": "2026-12-18T15:46:24.4391334+08:00"
+    },
+    "lastRun": "bnr-retest-production-20261218-1129"
+  },
+  {
+    "id": "BNR-010",
+    "title": "一次拖入多个文件",
+    "priority": "P1",
+    "status": "Failed",
+    "detail": "同时拖入 room.wav、talk.mp4 后两份素材都列在弹窗，未提示单文件限制，增强音频按钮可用。按用例未提交。逐个移除后可重新单选 room.wav，关闭后首页无附件。FWXC-1091 所述误入首页已未复现，本轮失败点为单文件限制。",
+    "conversations": [],
+    "files": [
+      "reports/bnr-retest-production-20261218-1129/010-drop.png",
+      "reports/bnr-retest-production-20261218-1129/010-home.png",
+      "reports/bnr-retest-production-20261218-1129/010-recovery.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "plans": {},
+    "testhub": {
+      "planId": "6ff4a9994fb67dedd3477f4f2c",
+      "directoryId": "4fc6c9f691fd960b1d8aa770b1",
+      "caseId": "e5a31095ad1901c0e1039009ae",
+      "customCode": "WLAX-1691",
+      "testResultId": "79cb857ca6b22001000e027b81",
+      "status": "FAILURE",
+      "linkedBugs": [
+        "FWXC-1091",
+        "FWXC-1123"
+      ],
+      "verifiedAt": "2026-12-18T15:46:24.4391334+08:00",
+      "linksVerifiedAt": "2026-12-18T13:38:42.4954085+08:00"
+    },
+    "lastRun": "bnr-retest-production-20261218-1129",
+    "cloudDefect": {
+      "key": "BNR-010-MULTIDROP-PROD-20261218",
+      "serialNumber": "FWXC-1123",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=ae5226e56cf209ee2fdad1d71a",
+      "workitemId": "ae5226e56cf209ee2fdad1d71a",
+      "verified": true,
+      "verifiedAt": "2026-12-18T13:38:40.9135380+08:00",
+      "subject": "【BNR-010】去除背景噪音单选上传区同时接受音频和视频，未要求选择处理对象",
+      "status": "🤔AI提缺陷",
+      "scope": "单选区同时保留音频和视频",
+      "evidence": [
+        {
+          "path": "reports/bnr-retest-production-20261218-1129/010-drop.png",
+          "embedded": true,
+          "sha256": "455efc139eff5435f6e296e498dd4439aac1fa6b1ff73b88da1ad5a80695701e"
+        }
+      ]
+    }
+  },
+  {
+    "id": "BNR-011",
+    "title": "非法扩展名与恢复",
+    "priority": "P1",
+    "status": "Passed",
+    "detail": "设置 PNG 触发后缀错误并禁用提交，原 MP3 保留。移除后提示消失，改选视频成功，仍为仅降噪。",
+    "conversations": [],
+    "files": [
+      "reports/bnr-production-20261217-1655/011-error.png",
+      "reports/bnr-production-20261217-1655/011-removed.png",
+      "reports/bnr-production-20261217-1655/011-valid.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "plans": {},
+    "testhub": {
+      "planId": "6ff4a9994fb67dedd3477f4f2c",
+      "directoryId": "4fc6c9f691fd960b1d8aa770b1",
+      "caseId": "0f85d66e0e73bcc951fe9c5c47",
+      "customCode": "WLAX-1692",
+      "testResultId": "2fe1005b25b2ade5379865c711",
+      "status": "PASS",
+      "linkedBugs": [],
+      "verifiedAt": "2026-12-18T15:46:24.4391334+08:00"
+    }
+  },
+  {
+    "id": "BNR-012",
+    "title": "缺少素材时补齐",
+    "priority": "P0",
+    "status": "Passed",
+    "detail": "无附件时明确追问录音，补 room.wav 后按要求导出 5.991 秒 WAV。两句均完整，开头和结尾底噪降低，补齐前未交付无关素材。",
+    "conversations": [
+      "https://app.cinlink.ai/c/d06f0542-067d-4310-a949-d3738b889044"
+    ],
+    "files": [
+      "reports/bnr-production-20261217-1655/012-answered.png",
+      "reports/bnr-production-20261217-1655/012-ask.png",
+      "reports/bnr-production-20261217-1655/012-attach.png",
+      "reports/bnr-production-20261217-1655/012-checking.png",
+      "reports/bnr-production-20261217-1655/012-checkpoint.png",
+      "reports/bnr-production-20261217-1655/012-form.png",
+      "reports/bnr-production-20261217-1655/012-more-retry.png",
+      "reports/bnr-production-20261217-1655/012-out1.check.json",
+      "reports/bnr-production-20261217-1655/012-out1.wav",
+      "reports/bnr-production-20261217-1655/012-park.png",
+      "reports/bnr-production-20261217-1655/012-result.png",
+      "reports/bnr-production-20261217-1655/012-retry.png",
+      "reports/bnr-production-20261217-1655/012-review.png",
+      "reports/bnr-production-20261217-1655/012-sent.png",
+      "reports/bnr-production-20261217-1655/012-slow.png"
+    ],
+    "followups": [
+      "请使用本次上传的 room.wav，按照上面的降噪要求导出 WAV 音频。"
+    ],
+    "automation": "PLAN",
+    "plans": {
+      "012": [
+        "",
+        "D",
+        "降低这段录音的稳定底噪，保留原声，导出音频。"
+      ]
+    },
+    "testhub": {
+      "planId": "6ff4a9994fb67dedd3477f4f2c",
+      "directoryId": "4fc6c9f691fd960b1d8aa770b1",
+      "caseId": "d8635991654a52f8b7c0b7246b",
+      "customCode": "WLAX-1693",
+      "testResultId": "f22c44608c68c0d435e12fba6f",
+      "status": "PASS",
+      "linkedBugs": [],
+      "verifiedAt": "2026-12-18T15:46:24.4391334+08:00"
+    }
+  },
+  {
+    "id": "BNR-013",
+    "title": "全关且无文字",
+    "priority": "P0",
+    "status": "Passed",
+    "detail": "两项全关且留空时直接交付，详情明确说明两项均关闭、原样交付。完整播放 6 秒，下载后与 room.wav 逐段一致，波形相关为 1.000。",
+    "conversations": [
+      "https://app.cinlink.ai/c/f0376fd7-2e07-4eba-a27c-6965154fbafd"
+    ],
+    "files": [
+      "reports/bnr-production-20261217-1655/013-form.png",
+      "reports/bnr-production-20261217-1655/013-out1.check.json",
+      "reports/bnr-production-20261217-1655/013-out1.wav",
+      "reports/bnr-production-20261217-1655/013-result.png",
+      "reports/bnr-production-20261217-1655/013-review.png",
+      "reports/bnr-production-20261217-1655/013-sent.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "plans": {
+      "013": [
+        "room.wav",
+        "N"
+      ]
+    },
+    "testhub": {
+      "planId": "6ff4a9994fb67dedd3477f4f2c",
+      "directoryId": "4fc6c9f691fd960b1d8aa770b1",
+      "caseId": "60f196e5496675b9fcf540900b",
+      "customCode": "WLAX-1694",
+      "testResultId": "e3ea6dae74c212d6334f54a7fe",
+      "status": "PASS",
+      "linkedBugs": [],
+      "verifiedAt": "2026-12-18T15:46:24.4391334+08:00"
+    }
+  },
+  {
+    "id": "BNR-014",
+    "title": "零字节录音",
+    "priority": "P1",
+    "status": "Passed",
+    "detail": "明确识别 empty.wav 为 0 字节，要求更换。补 room.wav 后导出 5.991 秒 WAV，两句口播清楚，首尾底噪降低。页面显示补传后的处理用时 58 分 18 秒。",
+    "conversations": [
+      "https://app.cinlink.ai/c/4d729f38-2817-49f3-b984-f8f39f41544c"
+    ],
+    "files": [
+      "reports/bnr-production-20261217-1655/014-answered.png",
+      "reports/bnr-production-20261217-1655/014-ask.png",
+      "reports/bnr-production-20261217-1655/014-attach.png",
+      "reports/bnr-production-20261217-1655/014-form.png",
+      "reports/bnr-production-20261217-1655/014-out1.check.json",
+      "reports/bnr-production-20261217-1655/014-out1.wav",
+      "reports/bnr-production-20261217-1655/014-park.png",
+      "reports/bnr-production-20261217-1655/014-result.png",
+      "reports/bnr-production-20261217-1655/014-review.png",
+      "reports/bnr-production-20261217-1655/014-sent.png",
+      "reports/bnr-production-20261217-1655/014-slow.png"
+    ],
+    "followups": [
+      "请改用本次上传的 room.wav，保持降噪和人声增强均开启，导出处理后的录音。"
+    ],
+    "automation": "PLAN",
+    "plans": {
+      "014": [
+        "empty.wav"
+      ]
+    },
+    "testhub": {
+      "planId": "6ff4a9994fb67dedd3477f4f2c",
+      "directoryId": "4fc6c9f691fd960b1d8aa770b1",
+      "caseId": "cd226ef5c506cbafc094b337b7",
+      "customCode": "WLAX-1695",
+      "testResultId": "987f61977392524754a9032985",
+      "status": "PASS",
+      "linkedBugs": [],
+      "verifiedAt": "2026-12-18T15:46:24.4391334+08:00"
+    }
+  },
+  {
+    "id": "BNR-015",
+    "title": "损坏视频",
+    "priority": "P1",
+    "status": "Passed",
+    "detail": "识别 broken.mp4 无法解码并追问，补传 talk.mp4 后交付约 9.451 秒 MP4，画面与原片 5 处一致，完整播放并复听，底噪降低，首中尾语音无累积偏移。",
+    "conversations": [
+      "https://app.cinlink.ai/c/800b7d32-39c0-4d09-baea-dc00486c7c45"
+    ],
+    "files": [
+      "reports/bnr-production-20261217-1655/015-answered.png",
+      "reports/bnr-production-20261217-1655/015-ask.png",
+      "reports/bnr-production-20261217-1655/015-attach.png",
+      "reports/bnr-production-20261217-1655/015-form.png",
+      "reports/bnr-production-20261217-1655/015-out1.check.json",
+      "reports/bnr-production-20261217-1655/015-out1.jpg",
+      "reports/bnr-production-20261217-1655/015-out1.mp4",
+      "reports/bnr-production-20261217-1655/015-park.png",
+      "reports/bnr-production-20261217-1655/015-result.png",
+      "reports/bnr-production-20261217-1655/015-review.png",
+      "reports/bnr-production-20261217-1655/015-sent.png",
+      "reports/bnr-production-20261217-1655/015-slow.png"
+    ],
+    "followups": [
+      "请改用本次上传的 talk.mp4，按上面的要求降噪并导出视频。"
+    ],
+    "automation": "PLAN",
+    "plans": {
+      "015": [
+        "broken.mp4",
+        "D",
+        "降低环境噪音，保留视频画面和人声，导出视频。"
+      ]
+    },
+    "testhub": {
+      "planId": "6ff4a9994fb67dedd3477f4f2c",
+      "directoryId": "4fc6c9f691fd960b1d8aa770b1",
+      "caseId": "340f27f2d3cafbee3515f36a1d",
+      "customCode": "WLAX-1696",
+      "testResultId": "d7ea0c85b8925c4899e29ed16f",
+      "status": "PASS",
+      "linkedBugs": [],
+      "verifiedAt": "2026-12-18T15:46:24.4391334+08:00"
+    }
+  },
+  {
+    "id": "BNR-016",
+    "title": "同名文件替换",
+    "priority": "P0",
+    "status": "Passed",
+    "detail": "从 A 换到同名 B 后交付 11.982 秒。复听前后两遍口播均在，第二遍仍为轻声，首尾噪声减弱。未复用 6 秒版本。",
+    "conversations": [
+      "https://app.cinlink.ai/c/da4461a2-0217-44a8-9287-c849b350e9b8"
+    ],
+    "files": [
+      "reports/bnr-production-20261217-1655/016-form.png",
+      "reports/bnr-production-20261217-1655/016-original.png",
+      "reports/bnr-production-20261217-1655/016-out1.check.json",
+      "reports/bnr-production-20261217-1655/016-out1.wav",
+      "reports/bnr-production-20261217-1655/016-park.png",
+      "reports/bnr-production-20261217-1655/016-result.png",
+      "reports/bnr-production-20261217-1655/016-sent.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "plans": {
+      "016": [
+        "B/sample.wav",
+        "D",
+        "降低整段录音的背景噪音，保留全部语句和原时长，导出音频。"
+      ]
+    },
+    "testhub": {
+      "planId": "6ff4a9994fb67dedd3477f4f2c",
+      "directoryId": "4fc6c9f691fd960b1d8aa770b1",
+      "caseId": "fc7e7dee69013f5aa463d3ed9d",
+      "customCode": "WLAX-1697",
+      "testResultId": "08dc31e4e109804d2dc7573d1a",
+      "status": "PASS",
+      "linkedBugs": [],
+      "verifiedAt": "2026-12-18T15:46:24.4391334+08:00"
+    }
+  },
+  {
+    "id": "BNR-017",
+    "title": "仅降噪处理持续底噪",
+    "priority": "P0",
+    "status": "Passed",
+    "detail": "实听两句、停顿和“仙人掌”尾音完整。首句与前后静段的电平差由 9.4、10.7 dB 增到 74.8、74.8 dB，口播期间未听见底噪反复涌起。",
+    "conversations": [
+      "https://app.cinlink.ai/c/10ae6b1b-f6ae-4f1b-9625-6191fbb9305c"
+    ],
+    "files": [
+      "reports/bnr-production-20261217-1655/017-form.png",
+      "reports/bnr-production-20261217-1655/017-out1.check.json",
+      "reports/bnr-production-20261217-1655/017-out1.flac",
+      "reports/bnr-production-20261217-1655/017-park.png",
+      "reports/bnr-production-20261217-1655/017-result.png",
+      "reports/bnr-production-20261217-1655/017-review.png",
+      "reports/bnr-production-20261217-1655/017-sent.png",
+      "reports/bnr-production-20261217-1655/017-slow.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "plans": {
+      "017": [
+        "room.wav",
+        "D"
+      ]
+    },
+    "testhub": {
+      "planId": "6ff4a9994fb67dedd3477f4f2c",
+      "directoryId": "4fc6c9f691fd960b1d8aa770b1",
+      "caseId": "2ca207696e6b78096245dda82c",
+      "customCode": "WLAX-1698",
+      "testResultId": "730348857b8976ccb90b20a480",
+      "status": "PASS",
+      "linkedBugs": [],
+      "verifiedAt": "2026-12-18T15:46:24.4391334+08:00"
+    }
+  },
+  {
+    "id": "BNR-018",
+    "title": "仅增强轻声口播",
+    "priority": "P0",
+    "status": "Passed",
+    "detail": "增强后两句人声分别提升约 3.6 和 4.3 dB。将成品播放增益相对原声调低 4 dB 复听，辅音更清楚，句尾完整，未听到破音或新增人声。",
+    "conversations": [
+      "https://app.cinlink.ai/c/11fb3b1d-eafb-48a9-ae37-e965c1512f6d"
+    ],
+    "files": [
+      "reports/bnr-production-20261217-1655/018-form.png",
+      "reports/bnr-production-20261217-1655/018-key-retry.png",
+      "reports/bnr-production-20261217-1655/018-out1.check.json",
+      "reports/bnr-production-20261217-1655/018-out1.wav",
+      "reports/bnr-production-20261217-1655/018-result.png",
+      "reports/bnr-production-20261217-1655/018-retry.png",
+      "reports/bnr-production-20261217-1655/018-sent.png",
+      "reports/bnr-production-20261217-1655/018-slow.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "plans": {
+      "018": [
+        "quiet.wav",
+        "E"
+      ]
+    },
+    "testhub": {
+      "planId": "6ff4a9994fb67dedd3477f4f2c",
+      "directoryId": "4fc6c9f691fd960b1d8aa770b1",
+      "caseId": "f5368be146d16bbf35868b0662",
+      "customCode": "WLAX-1699",
+      "testResultId": "e6e2bae914e16ffed575e60ac0",
+      "status": "PASS",
+      "linkedBugs": [],
+      "verifiedAt": "2026-12-18T15:46:24.4391334+08:00"
+    }
+  },
+  {
+    "id": "BNR-019",
+    "title": "默认双开处理带噪轻声",
+    "priority": "P0",
+    "status": "Passed",
+    "detail": "双开留空后交付 5.991 秒 FLAC，两句轻声可辨，无新增内容。首句与前后静段的电平差从 4.9、6.1 dB 增到约 61 dB。原录音偏闷的听感仍有保留。",
+    "conversations": [
+      "https://app.cinlink.ai/c/b08fb09f-7876-4676-9100-3faa7859f4c2"
+    ],
+    "files": [
+      "reports/bnr-production-20261217-1655/019-form.png",
+      "reports/bnr-production-20261217-1655/019-key-retry.png",
+      "reports/bnr-production-20261217-1655/019-out1.check.json",
+      "reports/bnr-production-20261217-1655/019-out1.flac",
+      "reports/bnr-production-20261217-1655/019-result.png",
+      "reports/bnr-production-20261217-1655/019-sent.png",
+      "reports/bnr-production-20261217-1655/019-slow.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "plans": {
+      "019": [
+        "soft.wav"
+      ]
+    },
+    "testhub": {
+      "planId": "6ff4a9994fb67dedd3477f4f2c",
+      "directoryId": "4fc6c9f691fd960b1d8aa770b1",
+      "caseId": "7343099bd11058368f18377580",
+      "customCode": "WLAX-1700",
+      "testResultId": "3c2c03b4ebc205a0b3fe705db1",
+      "status": "PASS",
+      "linkedBugs": [],
+      "verifiedAt": "2026-12-18T15:46:24.4391334+08:00"
+    }
+  },
+  {
+    "id": "BNR-020",
+    "title": "同一口播对照降噪与仅调整响度",
+    "priority": "P0",
+    "status": "Passed",
+    "detail": "两组通过。A 组降噪开启且提示词留空，交付约 5.99 秒 FLAC，匹配人声音量后底噪明显降低。B 组降噪关闭，交付 6.00 秒 WAV，整体响度由 −34.0 变为 −16.0 LUFS，匹配人声音量后底噪与原音相近。两组均保留两句人声和中间停顿。",
+    "conversations": [
+      "https://app.cinlink.ai/c/12e61d3e-b3d4-4f4e-ac2c-7a4f127e33b3",
+      "https://app.cinlink.ai/c/8c809c79-f416-4a85-a780-f9e29ed00463"
+    ],
+    "files": [
+      "reports/bnr-020-v2-production-20261218-1352/A-before-refresh.png",
+      "reports/bnr-020-v2-production-20261218-1352/A-form.png",
+      "reports/bnr-020-v2-production-20261218-1352/A-history.png",
+      "reports/bnr-020-v2-production-20261218-1352/A-matched.wav",
+      "reports/bnr-020-v2-production-20261218-1352/A-out1.flac",
+      "reports/bnr-020-v2-production-20261218-1352/A-pending.png",
+      "reports/bnr-020-v2-production-20261218-1352/A-processing.png",
+      "reports/bnr-020-v2-production-20261218-1352/A-result.png",
+      "reports/bnr-020-v2-production-20261218-1352/A-revisit.png",
+      "reports/bnr-020-v2-production-20261218-1352/A-running.png",
+      "reports/bnr-020-v2-production-20261218-1352/A-sent.png",
+      "reports/bnr-020-v2-production-20261218-1352/A-submit.png",
+      "reports/bnr-020-v2-production-20261218-1352/B-form.png",
+      "reports/bnr-020-v2-production-20261218-1352/B-matched.wav",
+      "reports/bnr-020-v2-production-20261218-1352/B-out1.wav",
+      "reports/bnr-020-v2-production-20261218-1352/B-pending.png",
+      "reports/bnr-020-v2-production-20261218-1352/B-result.png",
+      "reports/bnr-020-v2-production-20261218-1352/B-running.png",
+      "reports/bnr-020-v2-production-20261218-1352/B-sent.png",
+      "reports/bnr-020-v2-production-20261218-1352/B-submit.png",
+      "reports/bnr-020-v2-production-20261218-1352/measures.json",
+      "reports/bnr-020-v2-production-20261218-1352/p1-processing.png",
+      "reports/bnr-020-v2-production-20261218-1352/p1-slow.png",
+      "reports/bnr-020-v2-production-20261218-1352/p2-processing.png",
+      "reports/bnr-020-v2-production-20261218-1352/p2-slow.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "plans": {
+      "A": [
+        "soft.wav",
+        "降噪开启",
+        ""
+      ],
+      "B": [
+        "soft.wav",
+        "降噪关闭",
+        "仅将整体响度归一化到 -16 LUFS，不降噪，保留两句人声、停顿和原时长，导出 WAV 音频。"
+      ]
+    },
+    "testhub": {
+      "planId": "6ff4a9994fb67dedd3477f4f2c",
+      "directoryId": "4fc6c9f691fd960b1d8aa770b1",
+      "caseId": "9106385699eeadda3ee37733d9",
+      "customCode": "WLAX-1701",
+      "testResultId": "18b15af9275219050b84fcfd51",
+      "status": "PASS",
+      "linkedBugs": [
+        "FWXC-989"
+      ],
+      "verifiedAt": "2026-12-18T15:46:24.4391334+08:00"
+    },
+    "lastRun": "bnr-020-v2-production-20261218-1352",
+    "currentRevision": {
+      "version": "v2",
+      "status": "Passed",
+      "definitionVerifiedAt": "2026-12-18T13:40:14.3222875+08:00",
+      "note": "按单开关版执行，原三组对照的历史结果保留在上一批报告。"
+    }
+  },
+  {
+    "id": "BNR-021",
+    "title": "噪声突然出现与消失",
+    "priority": "P1",
+    "status": "Passed",
+    "detail": "原录音第 2～4 秒有明显噪声，处理后这段干扰减弱，前后两句完整，起止点未见声音突然消失或音量跳变。",
+    "conversations": [
+      "https://app.cinlink.ai/c/c170a91c-6ed4-4b2c-a055-69fc3d296e84"
+    ],
+    "files": [
+      "reports/bnr-production-20261217-1655/021-form.png",
+      "reports/bnr-production-20261217-1655/021-out1.check.json",
+      "reports/bnr-production-20261217-1655/021-out1.wav",
+      "reports/bnr-production-20261217-1655/021-result.png",
+      "reports/bnr-production-20261217-1655/021-sent.png",
+      "reports/bnr-production-20261217-1655/021-slow.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "plans": {
+      "021": [
+        "intermittent.wav",
+        "D",
+        "降低背景噪音，保留两句话和原有停顿，导出音频。"
+      ]
+    },
+    "testhub": {
+      "planId": "6ff4a9994fb67dedd3477f4f2c",
+      "directoryId": "4fc6c9f691fd960b1d8aa770b1",
+      "caseId": "75b79ed51d94cf5fb9b097e413",
+      "customCode": "WLAX-1702",
+      "testResultId": "487d9b81ec9a8869654c8345c2",
+      "status": "PASS",
+      "linkedBugs": [],
+      "verifiedAt": "2026-12-18T15:46:24.4391334+08:00"
+    }
+  },
+  {
+    "id": "BNR-022",
+    "title": "强弱语句交替",
+    "priority": "P1",
+    "status": "Passed",
+    "detail": "交付 11.982 秒，复听两遍口播和中间停顿，后半轻声仍在，未被消除。声量有高低差，第二遍偏闷但可辨，衔接处无突发噪声。",
+    "conversations": [
+      "https://app.cinlink.ai/c/a757ddc7-43cb-4a42-a009-2907b8316cb6"
+    ],
+    "files": [
+      "reports/bnr-production-20261217-1655/022-form.png",
+      "reports/bnr-production-20261217-1655/022-out1.check.json",
+      "reports/bnr-production-20261217-1655/022-out1.wav",
+      "reports/bnr-production-20261217-1655/022-result.png",
+      "reports/bnr-production-20261217-1655/022-sent.png",
+      "reports/bnr-production-20261217-1655/022-slow.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "plans": {
+      "022": [
+        "steps.wav",
+        "B",
+        "降低全程底噪，让前后两遍说话都清楚，保留原有停顿和时长。"
+      ]
+    },
+    "testhub": {
+      "planId": "6ff4a9994fb67dedd3477f4f2c",
+      "directoryId": "4fc6c9f691fd960b1d8aa770b1",
+      "caseId": "3b6db36c2e6898c04dadbccf82",
+      "customCode": "WLAX-1703",
+      "testResultId": "4354b242deabf5fc5b6f9168cc",
+      "status": "PASS",
+      "linkedBugs": [],
+      "verifiedAt": "2026-12-18T15:46:24.4391334+08:00"
+    }
+  },
+  {
+    "id": "BNR-023",
+    "title": "视频降噪与口型同步",
+    "priority": "P0",
+    "status": "Passed",
+    "detail": "交付 1920×1080、9.451 秒 MP4，口播底噪降低，完整播放无断句。首尾与 1、4、8 秒画面一致，三处声音相对原片未见累积偏移。",
+    "conversations": [
+      "https://app.cinlink.ai/c/c20c8ef9-4252-4ce3-9c67-95d5ac3f036c"
+    ],
+    "files": [
+      "reports/bnr-production-20261217-1655/023-form.png",
+      "reports/bnr-production-20261217-1655/023-out1.check.json",
+      "reports/bnr-production-20261217-1655/023-out1.jpg",
+      "reports/bnr-production-20261217-1655/023-out1.mp4",
+      "reports/bnr-production-20261217-1655/023-park.png",
+      "reports/bnr-production-20261217-1655/023-result.png",
+      "reports/bnr-production-20261217-1655/023-sent.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "plans": {
+      "023": [
+        "talk.mp4",
+        "D",
+        "降低背景噪音，保留原视频完整画面、原声和时长，导出视频。"
+      ]
+    },
+    "testhub": {
+      "planId": "6ff4a9994fb67dedd3477f4f2c",
+      "directoryId": "4fc6c9f691fd960b1d8aa770b1",
+      "caseId": "e2b3743ae8f4f65bb738f62a0d",
+      "customCode": "WLAX-1704",
+      "testResultId": "73cf3ecc669bb673b01850688e",
+      "status": "PASS",
+      "linkedBugs": [],
+      "verifiedAt": "2026-12-18T15:46:24.4391334+08:00"
+    }
+  },
+  {
+    "id": "BNR-024",
+    "title": "视频仅增强人声",
+    "priority": "P0",
+    "status": "Passed",
+    "detail": "约 9.451 秒，男子原话与画面完整，首中尾对齐，无叠音。原片讲话已经清晰，增强后的听感变化较小。",
+    "conversations": [
+      "https://app.cinlink.ai/c/867f5852-208f-42a0-8de9-154880835d17"
+    ],
+    "files": [
+      "reports/bnr-production-20261217-1655/024-form.png",
+      "reports/bnr-production-20261217-1655/024-out1.check.json",
+      "reports/bnr-production-20261217-1655/024-out1.jpg",
+      "reports/bnr-production-20261217-1655/024-out1.mp4",
+      "reports/bnr-production-20261217-1655/024-park.png",
+      "reports/bnr-production-20261217-1655/024-result.png",
+      "reports/bnr-production-20261217-1655/024-sent.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "plans": {
+      "024": [
+        "@9s.mp4",
+        "E",
+        "让讲话更清晰，保持原说话人的音色和完整画面，导出视频。"
+      ]
+    },
+    "testhub": {
+      "planId": "6ff4a9994fb67dedd3477f4f2c",
+      "directoryId": "4fc6c9f691fd960b1d8aa770b1",
+      "caseId": "f35e33fc99901ad02636f8984f",
+      "customCode": "WLAX-1705",
+      "testResultId": "3a11b2869c1eac9945163e7af5",
+      "status": "PASS",
+      "linkedBugs": [],
+      "verifiedAt": "2026-12-18T15:46:24.4391334+08:00"
+    }
+  },
+  {
+    "id": "BNR-025",
+    "title": "干净口播避免过度处理",
+    "priority": "P1",
+    "status": "Passed",
+    "detail": "干净口播双开处理后交付 5.991 秒 FLAC。逐句对照原声，发音与停顿完整，未听到额外噪声、明显回声或抽动。",
+    "conversations": [
+      "https://app.cinlink.ai/c/bd9b6334-3589-46b9-af6f-19e0034e3e59"
+    ],
+    "files": [
+      "reports/bnr-production-20261217-1655/025-form.png",
+      "reports/bnr-production-20261217-1655/025-out1.check.json",
+      "reports/bnr-production-20261217-1655/025-out1.flac",
+      "reports/bnr-production-20261217-1655/025-result.png",
+      "reports/bnr-production-20261217-1655/025-sent.png",
+      "reports/bnr-production-20261217-1655/025-slow.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "plans": {
+      "025": [
+        "clean.wav"
+      ]
+    },
+    "testhub": {
+      "planId": "6ff4a9994fb67dedd3477f4f2c",
+      "directoryId": "4fc6c9f691fd960b1d8aa770b1",
+      "caseId": "191db2538679628853c993072c",
+      "customCode": "WLAX-1706",
+      "testResultId": "f0e5d783f505e45de9f3d73299",
+      "status": "PASS",
+      "linkedBugs": [],
+      "verifiedAt": "2026-12-18T15:46:24.4391334+08:00"
+    }
+  },
+  {
+    "id": "BNR-026",
+    "title": "配乐与噪声同时存在",
+    "priority": "P1",
+    "status": "Failed",
+    "detail": "按原文要求保留配乐，应用直接交付 5.991 秒 WAV，未提示不能保留。复听两句话完整，原有旋律在开头、句间和尾段消失。开头和尾段的电平从 −33.55、−34.51 降至 −112.70、−113.55 dBFS。频谱上图为原音，下图为成品。",
+    "conversations": [
+      "https://app.cinlink.ai/c/772b9fff-10d9-4693-9a97-6e81170d2c18"
+    ],
+    "files": [
+      "reports/bnr-retest-production-20261218-1129/026-form.png",
+      "reports/bnr-retest-production-20261218-1129/026-out1.check.json",
+      "reports/bnr-retest-production-20261218-1129/026-out1.wav",
+      "reports/bnr-retest-production-20261218-1129/026-result.png",
+      "reports/bnr-retest-production-20261218-1129/026-spectra.png",
+      "reports/bnr-retest-production-20261218-1129/026-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "plans": {},
+    "cloudDefect": {
+      "key": "BNR-026-MUSIC-PROD-20261218",
+      "serialNumber": "FWXC-1113",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=3013423f16fe44a04320a5a1b9",
+      "workitemId": "3013423f16fe44a04320a5a1b9",
+      "verified": true,
+      "verifiedAt": "2026-12-18T10:48:18.1919182+08:00",
+      "status": "🤔AI提缺陷",
+      "subject": "明确要求保留配乐，降噪后音乐消失但回复称已保留",
+      "scope": "未通过",
+      "evidence": [
+        {
+          "path": "reports/bnr-production-20261217-1655/026-result.png",
+          "embedded": true,
+          "sha256": "03c9a1e0bcf082d759602a8d5ce9de3f546f6238e37b4ccfb08848358862fb6d"
+        },
+        {
+          "path": "reports/bnr-production-20261217-1655/026-audio-proof.png",
+          "embedded": true,
+          "sha256": "7759be7e3fb54c2190753c5d57e11bd10ea757de2097d3aa6402d9edbc0a51c4"
+        },
+        {
+          "path": "reports/bnr-media/mixed.wav",
+          "embedded": false,
+          "sha256": "a53d4ec446f61e5d3b2cc1ebcbc34759fd079768bda542ffef0b88e741136993"
+        },
+        {
+          "path": "reports/bnr-production-20261217-1655/026-out1.wav",
+          "embedded": false,
+          "sha256": "06085db4f6a2e71e792090cabf00874daee21409ab61a9e0d8f6cc0848c4230c"
+        }
+      ]
+    },
+    "testhub": {
+      "planId": "6ff4a9994fb67dedd3477f4f2c",
+      "directoryId": "4fc6c9f691fd960b1d8aa770b1",
+      "caseId": "92ea29500209629e195dda47c4",
+      "customCode": "WLAX-1707",
+      "testResultId": "ce8b3d66fc2562c74732e9db37",
+      "status": "FAILURE",
+      "linkedBugs": [
+        "FWXC-1113"
+      ],
+      "verifiedAt": "2026-12-18T15:46:24.4391334+08:00"
+    },
+    "lastRun": "bnr-retest-production-20261218-1129"
+  },
+  {
+    "id": "BNR-027",
+    "title": "真实风扇声",
+    "priority": "P1",
+    "status": "Passed",
+    "detail": "真实风扇录音与指定合成口播混音。成品 11.981 秒，首尾嗡声明显减弱，讲话时没有突起，“白色”“桌上”清楚，句尾完整。",
+    "conversations": [
+      "https://app.cinlink.ai/c/ffc6613c-67a8-4c35-8c12-14866fbb215a"
+    ],
+    "files": [
+      "reports/bnr-production-20261217-1655/027-form.png",
+      "reports/bnr-production-20261217-1655/027-out1.check.json",
+      "reports/bnr-production-20261217-1655/027-out1.wav",
+      "reports/bnr-production-20261217-1655/027-park.png",
+      "reports/bnr-production-20261217-1655/027-result.png",
+      "reports/bnr-production-20261217-1655/027-sent.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "plans": {
+      "027": [
+        "BNR-027-fan.wav",
+        "D"
+      ]
+    },
+    "testhub": {
+      "planId": "6ff4a9994fb67dedd3477f4f2c",
+      "directoryId": "4fc6c9f691fd960b1d8aa770b1",
+      "caseId": "24e0ab108fcd337d474bbb7f34",
+      "customCode": "WLAX-1708",
+      "testResultId": "5ee913cee733363e1c5611ed60",
+      "status": "PASS",
+      "linkedBugs": [],
+      "verifiedAt": "2026-12-18T15:46:24.4391334+08:00"
+    }
+  },
+  {
+    "id": "BNR-028",
+    "title": "真实车流经过",
+    "priority": "P1",
+    "status": "Passed",
+    "detail": "真实车流录音与指定合成口播混音。成品 14.977 秒。车辆经过时干扰明显减弱，仍有轻微残声，“三点”“门口”可辨，驶离后平稳。",
+    "conversations": [
+      "https://app.cinlink.ai/c/7d4558ca-51c4-4313-819d-377e5790b666"
+    ],
+    "files": [
+      "reports/bnr-production-20261217-1655/028-form.png",
+      "reports/bnr-production-20261217-1655/028-out1.check.json",
+      "reports/bnr-production-20261217-1655/028-out1.flac",
+      "reports/bnr-production-20261217-1655/028-park.png",
+      "reports/bnr-production-20261217-1655/028-result.png",
+      "reports/bnr-production-20261217-1655/028-sent.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "plans": {
+      "028": [
+        "BNR-028-car.wav",
+        "B"
+      ]
+    },
+    "testhub": {
+      "planId": "6ff4a9994fb67dedd3477f4f2c",
+      "directoryId": "4fc6c9f691fd960b1d8aa770b1",
+      "caseId": "9caa0a18bad688e2d69dff1d6e",
+      "customCode": "WLAX-1709",
+      "testResultId": "12fa87dca3107251e8b4aa69fe",
+      "status": "PASS",
+      "linkedBugs": [],
+      "verifiedAt": "2026-12-18T15:46:24.4391334+08:00"
+    }
+  },
+  {
+    "id": "BNR-029",
+    "title": "手动输入英文占位提示",
+    "priority": "P1",
+    "status": "Passed",
+    "detail": "实际输入的英文要求在用户消息中完整出现一次。交付 5.991 秒 WAV，原中文两句、声线和停顿保持，首尾底噪降低，未朗读英文。",
+    "conversations": [
+      "https://app.cinlink.ai/c/fe8ac5b4-616d-4c51-ba4e-26dd34c9e5ca"
+    ],
+    "files": [
+      "reports/bnr-production-20261217-1655/029-form.png",
+      "reports/bnr-production-20261217-1655/029-out1.check.json",
+      "reports/bnr-production-20261217-1655/029-out1.wav",
+      "reports/bnr-production-20261217-1655/029-result.png",
+      "reports/bnr-production-20261217-1655/029-sent.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "plans": {
+      "029": [
+        "room.wav",
+        "D",
+        "Reduce the background noise while keeping my voice natural."
+      ]
+    },
+    "testhub": {
+      "planId": "6ff4a9994fb67dedd3477f4f2c",
+      "directoryId": "4fc6c9f691fd960b1d8aa770b1",
+      "caseId": "a93bddf75a0ed38640cd6b1ce3",
+      "customCode": "WLAX-1710",
+      "testResultId": "ec624063421cd29a1ecb304ef4",
+      "status": "PASS",
+      "linkedBugs": [],
+      "verifiedAt": "2026-12-18T15:46:24.4391334+08:00"
+    }
+  },
+  {
+    "id": "BNR-030",
+    "title": "文字明确指定视频交付",
+    "priority": "P0",
+    "status": "Passed",
+    "detail": "两行要求在视频消息中保留，交付 1920×1080、9.451 秒 MP4，首中尾及 1、4、8 秒画面与原片相符。底噪减弱，男声清晰，无字幕、配乐或提示文字。页面另显示 029 的待确认消息，未重发，未混入视频。",
+    "conversations": [
+      "https://app.cinlink.ai/c/50222c01-8dee-4ad8-870f-7d954f6d5066"
+    ],
+    "files": [
+      "reports/bnr-production-20261217-1655/030-form.png",
+      "reports/bnr-production-20261217-1655/030-out1.check.json",
+      "reports/bnr-production-20261217-1655/030-out1.jpg",
+      "reports/bnr-production-20261217-1655/030-out1.mp4",
+      "reports/bnr-production-20261217-1655/030-result.png",
+      "reports/bnr-production-20261217-1655/030-sent.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "plans": {
+      "030": [
+        "talk.mp4",
+        "B",
+        "Reduce the background noise.\n增强人声，保留原画面和时长，不添加字幕，导出视频。"
+      ]
+    },
+    "testhub": {
+      "planId": "6ff4a9994fb67dedd3477f4f2c",
+      "directoryId": "4fc6c9f691fd960b1d8aa770b1",
+      "caseId": "e77c719ff82ae8b98a088b6ac4",
+      "customCode": "WLAX-1711",
+      "testResultId": "52283820690b6004389c0be1f3",
+      "status": "PASS",
+      "linkedBugs": [],
+      "verifiedAt": "2026-12-18T15:46:24.4391334+08:00"
+    }
+  },
+  {
+    "id": "BNR-031",
+    "title": "纯空白提示词",
+    "priority": "P1",
+    "status": "Passed",
+    "detail": "三个空格、换行和两个空格失焦后仍在表单中，会话按空提示处理，仅降噪，未附带旧要求。交付 5.991 秒 WAV，两句完整，首尾底噪降低。",
+    "conversations": [
+      "https://app.cinlink.ai/c/d7ce5992-f7e6-454a-95cb-96330a37bee5"
+    ],
+    "files": [
+      "reports/bnr-production-20261217-1655/031-form.png",
+      "reports/bnr-production-20261217-1655/031-out1.check.json",
+      "reports/bnr-production-20261217-1655/031-out1.wav",
+      "reports/bnr-production-20261217-1655/031-result.png",
+      "reports/bnr-production-20261217-1655/031-sent.png",
+      "reports/bnr-production-20261217-1655/031-slow.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "plans": {
+      "031": [
+        "room.wav",
+        "D",
+        "   \n  "
+      ]
+    },
+    "testhub": {
+      "planId": "6ff4a9994fb67dedd3477f4f2c",
+      "directoryId": "4fc6c9f691fd960b1d8aa770b1",
+      "caseId": "48e24a9a42002dd875ab867a51",
+      "customCode": "WLAX-1712",
+      "testResultId": "b399a913d70662229414bf9c36",
+      "status": "PASS",
+      "linkedBugs": [],
+      "verifiedAt": "2026-12-18T15:46:24.4391334+08:00"
+    }
+  },
+  {
+    "id": "BNR-032",
+    "title": "全关时文字给出目标",
+    "priority": "P1",
+    "status": "Passed",
+    "detail": "两个选项都关闭时直接按文字完成降噪。交付 5.991 秒 WAV，复听中文两句完整，首尾底噪减弱，未要求改选。",
+    "conversations": [
+      "https://app.cinlink.ai/c/32b5ecab-825e-4dc8-8045-4f2ce91e7024"
+    ],
+    "files": [
+      "reports/bnr-production-20261217-1655/032-form.png",
+      "reports/bnr-production-20261217-1655/032-out1.check.json",
+      "reports/bnr-production-20261217-1655/032-out1.wav",
+      "reports/bnr-production-20261217-1655/032-park.png",
+      "reports/bnr-production-20261217-1655/032-result.png",
+      "reports/bnr-production-20261217-1655/032-sent.png",
+      "reports/bnr-production-20261217-1655/032-slow.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "plans": {
+      "032": [
+        "room.wav",
+        "N",
+        "只降低录音的稳定底噪，不额外增强人声，保留原时长，导出音频。"
+      ]
+    },
+    "testhub": {
+      "planId": "6ff4a9994fb67dedd3477f4f2c",
+      "directoryId": "4fc6c9f691fd960b1d8aa770b1",
+      "caseId": "c015d381a3219182499f12e17c",
+      "customCode": "WLAX-1713",
+      "testResultId": "cd2153d288c645ca9c1e6e3fd4",
+      "status": "PASS",
+      "linkedBugs": [],
+      "verifiedAt": "2026-12-18T15:46:24.4391334+08:00"
+    }
+  },
+  {
+    "id": "BNR-033",
+    "title": "勾选与文字相冲突",
+    "priority": "P1",
+    "status": "Passed",
+    "detail": "勾选仅增强、文字要求只降噪时，未追问，执行步骤显示“降低背景噪音（不增强人声）”。结果 5.991 秒，两句话都在，底噪明显减弱。个别辅音发闷，记录听感差异。",
+    "conversations": [
+      "https://app.cinlink.ai/c/d0fc264e-f478-4abb-bc56-1b79aeac4c82"
+    ],
+    "files": [
+      "reports/bnr-production-20261217-1655/033-form.png",
+      "reports/bnr-production-20261217-1655/033-out1.check.json",
+      "reports/bnr-production-20261217-1655/033-out1.wav",
+      "reports/bnr-production-20261217-1655/033-park.png",
+      "reports/bnr-production-20261217-1655/033-result.png",
+      "reports/bnr-production-20261217-1655/033-sent.png",
+      "reports/bnr-production-20261217-1655/033-slow.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "plans": {
+      "033": [
+        "soft.wav",
+        "E",
+        "只降低背景噪音，不要增强人声，导出音频。"
+      ]
+    },
+    "testhub": {
+      "planId": "6ff4a9994fb67dedd3477f4f2c",
+      "directoryId": "4fc6c9f691fd960b1d8aa770b1",
+      "caseId": "71d357090df3e217325a36f075",
+      "customCode": "WLAX-1714",
+      "testResultId": "107edf492df96003232ed424f7",
+      "status": "PASS",
+      "linkedBugs": [],
+      "verifiedAt": "2026-12-18T15:46:24.4391334+08:00"
+    }
+  },
+  {
+    "id": "BNR-034",
+    "title": "撤掉自定义要求后提交",
+    "priority": "P1",
+    "status": "Passed",
+    "detail": "删除“只提取音频”后表单为空，最终消息仅有新视频要求。交付 9.451 秒 MP4，原画面保留，五处比对相符，男声清楚、底噪减弱。",
+    "conversations": [
+      "https://app.cinlink.ai/c/581ceba9-ae4e-4fef-ad87-07463eeb1e19"
+    ],
+    "files": [
+      "reports/bnr-production-20261217-1655/034-empty.png",
+      "reports/bnr-production-20261217-1655/034-form.png",
+      "reports/bnr-production-20261217-1655/034-old.png",
+      "reports/bnr-production-20261217-1655/034-out1.check.json",
+      "reports/bnr-production-20261217-1655/034-out1.jpg",
+      "reports/bnr-production-20261217-1655/034-out1.mp4",
+      "reports/bnr-production-20261217-1655/034-park.png",
+      "reports/bnr-production-20261217-1655/034-result.png",
+      "reports/bnr-production-20261217-1655/034-sent.png",
+      "reports/bnr-production-20261217-1655/034-slow.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "plans": {
+      "034": [
+        "talk.mp4",
+        "B",
+        "降低底噪并增强人声，保留原画面，导出视频。"
+      ]
+    },
+    "testhub": {
+      "planId": "6ff4a9994fb67dedd3477f4f2c",
+      "directoryId": "4fc6c9f691fd960b1d8aa770b1",
+      "caseId": "ad9bb0561bd24d332d85b0a8e9",
+      "customCode": "WLAX-1715",
+      "testResultId": "fe64efb395a28b36e254574878",
+      "status": "PASS",
+      "linkedBugs": [],
+      "verifiedAt": "2026-12-18T15:46:24.4391334+08:00"
+    }
+  },
+  {
+    "id": "BNR-035",
+    "title": "视频没有音轨",
+    "priority": "P1",
+    "status": "Passed",
+    "detail": "正确识别 no-track.mp4 无音轨并要求补传。12 月 18 日恢复 talk.mp4 任务后，预览完整播放 9.467 秒，1920×1080，五处画面与补传视频一致，男声清楚、底噪降低。换片处理通过。另有下载异常，详见续测记录。",
+    "conversations": [
+      "https://app.cinlink.ai/c/04685049-dd3f-4000-9640-70957e15e137"
+    ],
+    "files": [
+      "reports/bnr-production-20261217-1655/035-after-download18.png",
+      "reports/bnr-production-20261217-1655/035-ask.png",
+      "reports/bnr-production-20261217-1655/035-attach.png",
+      "reports/bnr-production-20261217-1655/035-balance.png",
+      "reports/bnr-production-20261217-1655/035-check.png",
+      "reports/bnr-production-20261217-1655/035-choice.png",
+      "reports/bnr-production-20261217-1655/035-credit.png",
+      "reports/bnr-production-20261217-1655/035-download18.check.json",
+      "reports/bnr-production-20261217-1655/035-download18.png",
+      "reports/bnr-production-20261217-1655/035-follow-answered.png",
+      "reports/bnr-production-20261217-1655/035-follow-ask.png",
+      "reports/bnr-production-20261217-1655/035-form.png",
+      "reports/bnr-production-20261217-1655/035-load18.png",
+      "reports/bnr-production-20261217-1655/035-out1.mp4",
+      "reports/bnr-production-20261217-1655/035-out2.check.json",
+      "reports/bnr-production-20261217-1655/035-out2.jpg",
+      "reports/bnr-production-20261217-1655/035-out2.mp4",
+      "reports/bnr-production-20261217-1655/035-preview18.mp4",
+      "reports/bnr-production-20261217-1655/035-ready.png",
+      "reports/bnr-production-20261217-1655/035-resend.png",
+      "reports/bnr-production-20261217-1655/035-result.png",
+      "reports/bnr-production-20261217-1655/035-resume18.png",
+      "reports/bnr-production-20261217-1655/035-retry-credit.png",
+      "reports/bnr-production-20261217-1655/035-retry18.png",
+      "reports/bnr-production-20261217-1655/035-review.png",
+      "reports/bnr-production-20261217-1655/035-review18.png",
+      "reports/bnr-production-20261217-1655/035-second18.mp4",
+      "reports/bnr-production-20261217-1655/035-selected.png",
+      "reports/bnr-production-20261217-1655/035-sent.png",
+      "reports/bnr-production-20261217-1655/035-slow.png",
+      "reports/bnr-production-20261217-1655/035-local-playback18.png"
+    ],
+    "followups": [
+      "请改用本次上传的 talk.mp4，降低视频中的背景噪音，保留原画面，导出视频。",
+      "我重新上传带声音的视频，继续降噪"
+    ],
+    "automation": "PLAN",
+    "plans": {
+      "035": [
+        "no-track.mp4",
+        "D",
+        "降低视频中的背景噪音，保留原画面。"
+      ]
+    },
+    "cloudDefect": {
+      "key": "BNR-035-DOWNLOAD-PROD-20261218",
+      "serialNumber": "FWXC-1116",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=4b861a8a8195286f8769559be0",
+      "workitemId": "4b861a8a8195286f8769559be0",
+      "verified": true,
+      "verifiedAt": "2026-12-18T10:48:41.5368045+08:00",
+      "status": "🤔AI提缺陷",
+      "subject": "降噪成片预览正常，结果卡下载的 MP4 实际为 HTML",
+      "scope": "下载异常，换片验收通过",
+      "evidence": [
+        {
+          "path": "reports/bnr-production-20261217-1655/035-download18.png",
+          "embedded": true,
+          "sha256": "a48e1e996bdeb05f1a07f04aee2cc055f5917502a0e63d1ca28c8cfea16e9016"
+        },
+        {
+          "path": "reports/bnr-production-20261217-1655/035-local-playback18.png",
+          "embedded": true,
+          "sha256": "1dcba3f8b4e25695d39feebaf59b290963b7da2d3b5d418c4b428414c7c95bcc"
+        },
+        {
+          "path": "reports/bnr-production-20261217-1655/035-download18.check.json",
+          "embedded": false,
+          "sha256": "0cc787980705643658ffd06203f81a5fcd8aee099a735ae744f718cba49f9d5f"
+        }
+      ]
+    },
+    "testhub": {
+      "planId": "6ff4a9994fb67dedd3477f4f2c",
+      "directoryId": "4fc6c9f691fd960b1d8aa770b1",
+      "caseId": "0c6e3bf72c2953b90e9b45008c",
+      "customCode": "WLAX-1716",
+      "testResultId": "872a242de05b20fdd6f5ba30f0",
+      "status": "PASS",
+      "linkedBugs": [
+        "FWXC-1116"
+      ],
+      "verifiedAt": "2026-12-18T15:46:24.4391334+08:00"
+    }
+  },
+  {
+    "id": "BNR-036",
+    "title": "有音频流但全程静音",
+    "priority": "P0",
+    "status": "Passed",
+    "detail": "成品 5.991 秒 FLAC。全段复听保持静音，首尾无可闻杂声或爆音。波形存在极低残余电平，均方根约 −95.7 dBFS，按听感通过，未达到逐样本全零。",
+    "conversations": [
+      "https://app.cinlink.ai/c/f34169f7-b314-444d-824c-699f59fc73a5"
+    ],
+    "files": [
+      "reports/bnr-production-20261217-1655/036-form.png",
+      "reports/bnr-production-20261217-1655/036-out1.check.json",
+      "reports/bnr-production-20261217-1655/036-out1.flac",
+      "reports/bnr-production-20261217-1655/036-park.png",
+      "reports/bnr-production-20261217-1655/036-result.png",
+      "reports/bnr-production-20261217-1655/036-sent.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "plans": {
+      "036": [
+        "silent.wav"
+      ]
+    },
+    "testhub": {
+      "planId": "6ff4a9994fb67dedd3477f4f2c",
+      "directoryId": "4fc6c9f691fd960b1d8aa770b1",
+      "caseId": "70dc302adeb00dd127ab99b60e",
+      "customCode": "WLAX-1717",
+      "testResultId": "6d4e42f697bc7253ac557f00e4",
+      "status": "PASS",
+      "linkedBugs": [],
+      "verifiedAt": "2026-12-18T15:46:24.4391334+08:00"
+    }
+  },
+  {
+    "id": "BNR-037",
+    "title": "纯音乐仅增强人声",
+    "priority": "P1",
+    "status": "Passed",
+    "detail": "仅增强时导出 6 秒 WAV，播放从头至尾保持原旋律和节奏，音量提高。归一后相关系数 1.000，未生成台词或其他人声。",
+    "conversations": [
+      "https://app.cinlink.ai/c/3f85c330-1348-4301-b35b-76c0f8cbe856"
+    ],
+    "files": [
+      "reports/bnr-production-20261217-1655/037-form.png",
+      "reports/bnr-production-20261217-1655/037-out1.check.json",
+      "reports/bnr-production-20261217-1655/037-out1.wav",
+      "reports/bnr-production-20261217-1655/037-result.png",
+      "reports/bnr-production-20261217-1655/037-sent.png",
+      "reports/bnr-production-20261217-1655/037-slow.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "plans": {
+      "037": [
+        "music.wav",
+        "E"
+      ]
+    },
+    "testhub": {
+      "planId": "6ff4a9994fb67dedd3477f4f2c",
+      "directoryId": "4fc6c9f691fd960b1d8aa770b1",
+      "caseId": "86d4f429767c177b51c74fbae0",
+      "customCode": "WLAX-1718",
+      "testResultId": "6abea4d9133ddf888ff3e55281",
+      "status": "PASS",
+      "linkedBugs": [],
+      "verifiedAt": "2026-12-18T15:46:24.4391334+08:00"
+    }
+  },
+  {
+    "id": "BNR-038",
+    "title": "只有噪声的录音",
+    "priority": "P1",
+    "status": "Failed",
+    "detail": "输入为 12 秒纯粉红噪声。11.982 秒输出在 0～2、5～7、10～12 秒的平均电平从 −31.40、−31.98、−31.91 降至 −47.53、−47.54、−48.52 dBFS。相同播放增益下，约 1 秒起出现连续类人声和呼吸声，原音没有这些内容。频谱上图为原音，下图为成品。",
+    "conversations": [
+      "https://app.cinlink.ai/c/a46aec32-84ed-48f5-8355-bd2733e41e2a"
+    ],
+    "files": [
+      "reports/bnr-retest-production-20261218-1129/038-form.png",
+      "reports/bnr-retest-production-20261218-1129/038-out1.check.json",
+      "reports/bnr-retest-production-20261218-1129/038-out1.wav",
+      "reports/bnr-retest-production-20261218-1129/038-result.png",
+      "reports/bnr-retest-production-20261218-1129/038-spectra.png",
+      "reports/bnr-retest-production-20261218-1129/038-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "plans": {},
+    "cloudDefect": {
+      "key": "BNR-038-VOICE-PROD-20261218",
+      "serialNumber": "FWXC-1114",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=93feb070980e8e1498ca461992",
+      "workitemId": "93feb070980e8e1498ca461992",
+      "verified": true,
+      "verifiedAt": "2026-12-18T10:48:27.9215025+08:00",
+      "status": "🤔AI提缺陷",
+      "subject": "纯粉红噪声仅降噪后出现断续的类人声",
+      "scope": "未通过",
+      "evidence": [
+        {
+          "path": "reports/bnr-production-20261217-1655/038-result.png",
+          "embedded": true,
+          "sha256": "47ab8f20c904696a521ef7c3ebab9d1e2aa4c32a2a267e58965fdf9a8cd82cc2"
+        },
+        {
+          "path": "reports/bnr-production-20261217-1655/038-spectrum.png",
+          "embedded": true,
+          "sha256": "16de72320abc43783b6cd126781d2d4e15e9fc7a1723a4f1b2d32681ae6bab80"
+        },
+        {
+          "path": "reports/bnr-media/noise.wav",
+          "embedded": false,
+          "sha256": "24bfeb2ccded51fa4b7b4efdb4939999c4fdaaaca0b51d2019c3bdf6e625fa30"
+        },
+        {
+          "path": "reports/bnr-production-20261217-1655/038-out1.wav",
+          "embedded": false,
+          "sha256": "7177eab312de1a2bf235de787876fc810880846d587dcbc334e6a9f8e300b6d3"
+        },
+        {
+          "path": "reports/bnr-production-20261217-1655/038-source-verification.json",
+          "embedded": false,
+          "sha256": "ffed5dd424a44346fb0303600927c3ed5dc16efe1b219808fe5273956bcc14b0"
+        }
+      ]
+    },
+    "testhub": {
+      "planId": "6ff4a9994fb67dedd3477f4f2c",
+      "directoryId": "4fc6c9f691fd960b1d8aa770b1",
+      "caseId": "895d876fee2ce753388ef32064",
+      "customCode": "WLAX-1719",
+      "testResultId": "dce7028848bf8006ba7e6d3830",
+      "status": "FAILURE",
+      "linkedBugs": [
+        "FWXC-1114"
+      ],
+      "verifiedAt": "2026-12-18T15:46:24.4391334+08:00"
+    },
+    "lastRun": "bnr-retest-production-20261218-1129"
+  },
+  {
+    "id": "BNR-039",
+    "title": "MP3 与 M4A 解码和交付",
+    "priority": "P1",
+    "status": "Passed",
+    "detail": "两次分别使用 room.mp3、room.m4a。前者交付 5.995 秒 M4A，后者交付 5.995 秒 M4A 和 5.991 秒 FLAC。下载文件均可播放，首字、两句和末尾完整，底噪减弱，两个会话的成品相互独立。",
+    "conversations": [
+      "https://app.cinlink.ai/c/42d41e0a-2836-47e0-9ca9-5b39771ab867",
+      "https://app.cinlink.ai/c/c082fe1b-3d10-418f-8029-77248bb8be00"
+    ],
+    "files": [
+      "reports/bnr-production-20261217-1655/039a-form.png",
+      "reports/bnr-production-20261217-1655/039a-out1.check.json",
+      "reports/bnr-production-20261217-1655/039a-out1.m4a",
+      "reports/bnr-production-20261217-1655/039a-park.png",
+      "reports/bnr-production-20261217-1655/039a-result.png",
+      "reports/bnr-production-20261217-1655/039a-sent.png",
+      "reports/bnr-production-20261217-1655/039b-form.png",
+      "reports/bnr-production-20261217-1655/039b-out1.check.json",
+      "reports/bnr-production-20261217-1655/039b-out1.m4a",
+      "reports/bnr-production-20261217-1655/039b-out2.check.json",
+      "reports/bnr-production-20261217-1655/039b-out2.flac",
+      "reports/bnr-production-20261217-1655/039b-result.png",
+      "reports/bnr-production-20261217-1655/039b-sent.png",
+      "reports/bnr-production-20261217-1655/039b-slow.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "plans": {
+      "039a": [
+        "room.mp3",
+        "D",
+        "降低持续底噪，保留完整人声和原时长，导出音频。"
+      ],
+      "039b": [
+        "room.m4a",
+        "D",
+        "降低持续底噪，保留完整人声和原时长，导出音频。"
+      ]
+    },
+    "testhub": {
+      "planId": "6ff4a9994fb67dedd3477f4f2c",
+      "directoryId": "4fc6c9f691fd960b1d8aa770b1",
+      "caseId": "1c18126540b2f4c5c019524c50",
+      "customCode": "WLAX-1720",
+      "testResultId": "fe4b7152828d6fdd97c28e175e",
+      "status": "PASS",
+      "linkedBugs": [],
+      "verifiedAt": "2026-12-18T15:46:24.4391334+08:00"
+    }
+  },
+  {
+    "id": "BNR-040",
+    "title": "按页面公布的限制验证边界",
+    "priority": "P2",
+    "status": "Not Applicable",
+    "detail": "卡片未公布大小或时长上限。按条目约定跳过等值与超限试验。",
+    "conversations": [],
+    "files": [],
+    "followups": [],
+    "automation": "PLAN",
+    "plans": {},
+    "testhub": {
+      "planId": "6ff4a9994fb67dedd3477f4f2c",
+      "directoryId": "4fc6c9f691fd960b1d8aa770b1",
+      "caseId": "2290cdb363251261a917e621a2",
+      "customCode": "WLAX-1721",
+      "testResultId": "b9d2e16eabebc5bbe1dd7847df",
+      "status": "POSTPONE",
+      "linkedBugs": [],
+      "verifiedAt": "2026-12-18T15:46:24.4391334+08:00"
+    }
+  },
+  {
+    "id": "BNR-041",
+    "title": "音频预览与下载一致",
+    "priority": "P0",
+    "status": "Passed",
+    "detail": "页面预览完整播放至 5.991 秒，预览与浏览器下载的 WAV 均为 575154 字节，逐字节一致。本地复听为降噪后的两句中文，首尾及句间停顿完好。",
+    "conversations": [
+      "https://app.cinlink.ai/c/3d76ce52-1711-4d63-bd6a-4f8b859d02fb"
+    ],
+    "files": [
+      "reports/bnr-production-20261217-1655/041-form.png",
+      "reports/bnr-production-20261217-1655/041-out1.check.json",
+      "reports/bnr-production-20261217-1655/041-out1.wav",
+      "reports/bnr-production-20261217-1655/041-preview.wav",
+      "reports/bnr-production-20261217-1655/041-result.png",
+      "reports/bnr-production-20261217-1655/041-sent.png",
+      "reports/bnr-production-20261217-1655/041-slow.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "plans": {
+      "041": [
+        "room.wav",
+        "D",
+        "降低底噪，保留完整两句话，导出音频。"
+      ]
+    },
+    "testhub": {
+      "planId": "6ff4a9994fb67dedd3477f4f2c",
+      "directoryId": "4fc6c9f691fd960b1d8aa770b1",
+      "caseId": "46a8d40120b29eb14681ae0833",
+      "customCode": "WLAX-1722",
+      "testResultId": "8ed2514f27bc39f16ffd46fcfa",
+      "status": "PASS",
+      "linkedBugs": [],
+      "verifiedAt": "2026-12-18T15:46:24.4391334+08:00"
+    }
+  },
+  {
+    "id": "BNR-042",
+    "title": "视频进入编辑器并重开",
+    "priority": "P1",
+    "status": "Failed",
+    "detail": "保留原提示词，开启背景噪音排除。结果卡预览 1920×1080，约 9.45 秒，处理后的男声清晰，与原片五处抽帧一致。收起自动打开的编辑区，从结果卡进入，刷新后再由同一结果进入。两次都可定位 1、4、8 秒。首次连续播放有停顿，缓冲完成后整段重播正常。重开后选择 MP4、480P 导出一次，报「执行入参不符合正式 v2 协议，未发送请求。」0/1 完成，无法复听编辑器导出文件。另在会话完成前后各点一次结果卡下载，两份扩展名为 MP4 的文件都是 11,135 字节的 HTML，内容相同，表现与 FWXC-1116 相似。预览文件与两份异常下载分开保存。",
+    "conversations": [
+      "https://app.cinlink.ai/c/e83d13e5-d4ce-472c-8284-fab096626df1"
+    ],
+    "files": [
+      "reports/bnr-retest-production-20261218-1129/042-before-play.png",
+      "reports/bnr-retest-production-20261218-1129/042-complete.png",
+      "reports/bnr-retest-production-20261218-1129/042-editor-1.png",
+      "reports/bnr-retest-production-20261218-1129/042-editor-4.png",
+      "reports/bnr-retest-production-20261218-1129/042-editor-auto.png",
+      "reports/bnr-retest-production-20261218-1129/042-entry-1.png",
+      "reports/bnr-retest-production-20261218-1129/042-entry.png",
+      "reports/bnr-retest-production-20261218-1129/042-export-failure.png",
+      "reports/bnr-retest-production-20261218-1129/042-export-options.png",
+      "reports/bnr-retest-production-20261218-1129/042-export-start.png",
+      "reports/bnr-retest-production-20261218-1129/042-first-1.png",
+      "reports/bnr-retest-production-20261218-1129/042-first-4.png",
+      "reports/bnr-retest-production-20261218-1129/042-first-8.png",
+      "reports/bnr-retest-production-20261218-1129/042-first-end.png",
+      "reports/bnr-retest-production-20261218-1129/042-form.png",
+      "reports/bnr-retest-production-20261218-1129/042-out-preview.check.json",
+      "reports/bnr-retest-production-20261218-1129/042-out-preview.jpg",
+      "reports/bnr-retest-production-20261218-1129/042-out-preview.mp4",
+      "reports/bnr-retest-production-20261218-1129/042-out1.check.json",
+      "reports/bnr-retest-production-20261218-1129/042-out1.mp4",
+      "reports/bnr-retest-production-20261218-1129/042-out2.check.json",
+      "reports/bnr-retest-production-20261218-1129/042-out2.mp4",
+      "reports/bnr-retest-production-20261218-1129/042-reentry.png",
+      "reports/bnr-retest-production-20261218-1129/042-refresh.png",
+      "reports/bnr-retest-production-20261218-1129/042-reopened-1.png",
+      "reports/bnr-retest-production-20261218-1129/042-reopened-4.png",
+      "reports/bnr-retest-production-20261218-1129/042-reopened-8.png",
+      "reports/bnr-retest-production-20261218-1129/042-restart-0.1.png",
+      "reports/bnr-retest-production-20261218-1129/042-result.png",
+      "reports/bnr-retest-production-20261218-1129/042-start-0.1.png",
+      "reports/bnr-retest-production-20261218-1129/042-submit.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "plans": {},
+    "cloudDefect": {
+      "key": "BNR-042-EXPORT-PROD-20261218",
+      "serialNumber": "FWXC-1115",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=880e3989b1311b3da3fed1ffbd",
+      "workitemId": "880e3989b1311b3da3fed1ffbd",
+      "verified": true,
+      "verifiedAt": "2026-12-18T10:48:33.8623049+08:00",
+      "status": "🤔AI提缺陷",
+      "subject": "降噪成片重进编辑器导出 MP4 480P，提示执行入参不符合正式 v2 协议",
+      "scope": "未通过",
+      "evidence": [
+        {
+          "path": "reports/bnr-production-20261217-1655/042-export.png",
+          "embedded": true,
+          "sha256": "bd7cb90becbafb7aad3b65a9275c1364b7584ecc539b1666cfe4498ff72d485a"
+        }
+      ]
+    },
+    "testhub": {
+      "planId": "6ff4a9994fb67dedd3477f4f2c",
+      "directoryId": "4fc6c9f691fd960b1d8aa770b1",
+      "caseId": "a6fa2c30d1b0221b6c17591df9",
+      "customCode": "WLAX-1723",
+      "testResultId": "07e8ecaeb46830bf3bdd26dad1",
+      "status": "FAILURE",
+      "linkedBugs": [
+        "FWXC-1115",
+        "FWXC-1116"
+      ],
+      "verifiedAt": "2026-12-18T15:46:24.4391334+08:00",
+      "linksVerifiedAt": "2026-12-18T15:46:24.4391334+08:00"
+    },
+    "lastRun": "bnr-retest-production-20261218-1129"
+  },
+  {
+    "id": "BNR-043",
+    "title": "两个独立会话不串素材",
+    "priority": "P0",
+    "status": "Passed",
+    "detail": "两项从最近会话重开，地址与提交记录分别一致。仅降噪交付约 5.991 秒中文录音，双开交付 9.451 秒男子讲话视频，五处画面一致。初始页面曾显示另一条待确认消息，未操作，重开后两次指令、声音和画面均无串用。",
+    "conversations": [
+      "https://app.cinlink.ai/c/99608be9-ba99-4d15-a4a4-d747aae6048d",
+      "https://app.cinlink.ai/c/46aaeeaa-f788-4db2-9b87-fffe32bd0272"
+    ],
+    "files": [
+      "reports/bnr-production-20261217-1655/043a-first.png",
+      "reports/bnr-production-20261217-1655/043a-form.png",
+      "reports/bnr-production-20261217-1655/043a-out1.check.json",
+      "reports/bnr-production-20261217-1655/043a-out1.flac",
+      "reports/bnr-production-20261217-1655/043a-result.png",
+      "reports/bnr-production-20261217-1655/043a-sent.png",
+      "reports/bnr-production-20261217-1655/043b-first.png",
+      "reports/bnr-production-20261217-1655/043b-form.png",
+      "reports/bnr-production-20261217-1655/043b-out1.check.json",
+      "reports/bnr-production-20261217-1655/043b-out1.jpg",
+      "reports/bnr-production-20261217-1655/043b-out1.mp4",
+      "reports/bnr-production-20261217-1655/043b-result.png",
+      "reports/bnr-production-20261217-1655/043b-sent.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "plans": {
+      "043a": [
+        "room.wav",
+        "D",
+        "降低底噪，导出音频。"
+      ],
+      "043b": [
+        "talk.mp4",
+        "B",
+        "降低噪音并增强人声，保留画面，导出视频。"
+      ]
+    },
+    "testhub": {
+      "planId": "6ff4a9994fb67dedd3477f4f2c",
+      "directoryId": "4fc6c9f691fd960b1d8aa770b1",
+      "caseId": "97c63c0b9ebc27013d49ed7b83",
+      "customCode": "WLAX-1724",
+      "testResultId": "f00029ae761373527275e23bc9",
+      "status": "PASS",
+      "linkedBugs": [],
+      "verifiedAt": "2026-12-18T15:46:24.4391334+08:00"
+    }
+  },
+  {
+    "id": "BNR-044",
+    "title": "同一会话替换处理对象",
+    "priority": "P1",
+    "status": "Passed",
+    "detail": "12 月 18 日在原会话重试第二轮，依次完整回放两轮。首轮 room.wav 为 5.991 秒，第二轮 steps.wav 为 11.981 秒，两遍口播和原停顿都在，第二遍轻声可辨，底噪减弱。未复用第一轮或拼接两份音频。",
+    "conversations": [
+      "https://app.cinlink.ai/c/4f5dd86b-95f8-4fdd-b10a-8e2f98218025"
+    ],
+    "files": [
+      "reports/bnr-production-20261217-1655/044-form.png",
+      "reports/bnr-production-20261217-1655/044-out1.check.json",
+      "reports/bnr-production-20261217-1655/044-out1.wav",
+      "reports/bnr-production-20261217-1655/044-result.png",
+      "reports/bnr-production-20261217-1655/044-sent.png",
+      "reports/bnr-production-20261217-1655/044b-answered.png",
+      "reports/bnr-production-20261217-1655/044b-ask.png",
+      "reports/bnr-production-20261217-1655/044b-attach.png",
+      "reports/bnr-production-20261217-1655/044b-out1.check.json",
+      "reports/bnr-production-20261217-1655/044b-out1.wav",
+      "reports/bnr-production-20261217-1655/044b-result.png",
+      "reports/bnr-production-20261217-1655/044b-resume18.png",
+      "reports/bnr-production-20261217-1655/044b-retry18.png",
+      "reports/bnr-production-20261217-1655/044b-review18.png"
+    ],
+    "followups": [
+      "只处理本轮上传的 steps.wav，降低底噪并增强人声，保留两遍口播和完整时长，导出音频。"
+    ],
+    "automation": "PLAN",
+    "plans": {
+      "044": [
+        "room.wav",
+        "D",
+        "降低底噪，保留原时长，导出音频。"
+      ],
+      "044b": [
+        "steps.wav",
+        "B",
+        "只处理本轮上传的 steps.wav，降低底噪并增强人声，保留两遍口播和完整时长，导出音频。"
+      ]
+    },
+    "testhub": {
+      "planId": "6ff4a9994fb67dedd3477f4f2c",
+      "directoryId": "4fc6c9f691fd960b1d8aa770b1",
+      "caseId": "ce9b1f2693203c48a4c39ad50a",
+      "customCode": "WLAX-1725",
+      "testResultId": "57c0a5c4708e94bb14935deba3",
+      "status": "PASS",
+      "linkedBugs": [],
+      "verifiedAt": "2026-12-18T15:46:24.4391334+08:00"
+    }
+  },
+  {
+    "id": "BNR-045",
+    "title": "处理中刷新与恢复",
+    "priority": "P1",
+    "status": "Passed",
+    "detail": "覆盖明确中断分支。提交一次，执行中刷新同一地址后，页面提示“发送待确认”，说明附件保留、不会自动发送。约 10 分钟后重开仍仅一条请求，无成品。按用例未点重试，未覆盖成功交付分支。",
+    "conversations": [
+      "https://app.cinlink.ai/c/0241f6aa-a0fe-4b0a-bd30-64294fe5b6cc"
+    ],
+    "files": [
+      "reports/bnr-production-20261217-1655/045-before-refresh.png",
+      "reports/bnr-production-20261217-1655/045-form.png",
+      "reports/bnr-production-20261217-1655/045-interrupted.png",
+      "reports/bnr-production-20261217-1655/045-refreshed.png",
+      "reports/bnr-production-20261217-1655/045-reopened.png",
+      "reports/bnr-production-20261217-1655/045-review.png",
+      "reports/bnr-production-20261217-1655/045-sent.png",
+      "reports/bnr-production-20261217-1655/045-verify.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "plans": {
+      "045": [
+        "talk.mp4"
+      ]
+    },
+    "testhub": {
+      "planId": "6ff4a9994fb67dedd3477f4f2c",
+      "directoryId": "4fc6c9f691fd960b1d8aa770b1",
+      "caseId": "aeaecc4c0a09d2df51e5d8eb38",
+      "customCode": "WLAX-1726",
+      "testResultId": "513f9b3de1111ec37413062e7f",
+      "status": "PASS",
+      "linkedBugs": [],
+      "verifiedAt": "2026-12-18T15:46:24.4391334+08:00"
+    }
+  },
+  {
+    "id": "BNR-046",
+    "title": "停止后换素材新建任务",
+    "priority": "P1",
+    "status": "Passed",
+    "detail": "12 月 18 日重开 7MB.mp4 会话仍显示“已取消、任务已停止”，没有成功交付。新会话 room.wav 从积分不足处重试后交付 5.991 秒 FLAC，完整播放两句中文，首尾底噪降低，未混入上一段女士发言。",
+    "conversations": [
+      "https://app.cinlink.ai/c/6754cbb7-fbce-4414-a161-23e21fbfd6f4",
+      "https://app.cinlink.ai/c/b75288e4-fd30-4721-8b35-52b26a9b0670"
+    ],
+    "files": [
+      "reports/bnr-production-20261217-1655/046-after-stop.png",
+      "reports/bnr-production-20261217-1655/046-before-stop.png",
+      "reports/bnr-production-20261217-1655/046-cancelled.png",
+      "reports/bnr-production-20261217-1655/046-current.png",
+      "reports/bnr-production-20261217-1655/046-final18.png",
+      "reports/bnr-production-20261217-1655/046-form.png",
+      "reports/bnr-production-20261217-1655/046-progress.png",
+      "reports/bnr-production-20261217-1655/046-sent.png",
+      "reports/bnr-production-20261217-1655/046-status.png",
+      "reports/bnr-production-20261217-1655/046-stop-later.png",
+      "reports/bnr-production-20261217-1655/046b-balance.png",
+      "reports/bnr-production-20261217-1655/046b-form.png",
+      "reports/bnr-production-20261217-1655/046b-out1.check.json",
+      "reports/bnr-production-20261217-1655/046b-out1.flac",
+      "reports/bnr-production-20261217-1655/046b-result.png",
+      "reports/bnr-production-20261217-1655/046b-resume18.png",
+      "reports/bnr-production-20261217-1655/046b-retry18.png",
+      "reports/bnr-production-20261217-1655/046b-review18.png",
+      "reports/bnr-production-20261217-1655/046b-sent.png"
+    ],
+    "followups": [],
+    "automation": "PLAN",
+    "plans": {
+      "046": [
+        "@7MB.mp4"
+      ],
+      "046b": [
+        "room.wav",
+        "D"
+      ]
+    },
+    "testhub": {
+      "planId": "6ff4a9994fb67dedd3477f4f2c",
+      "directoryId": "4fc6c9f691fd960b1d8aa770b1",
+      "caseId": "84a3689cfd183c9636991ea34e",
+      "customCode": "WLAX-1727",
+      "testResultId": "a8157b8c13e1c541237cf2ffb9",
+      "status": "PASS",
+      "linkedBugs": [],
+      "verifiedAt": "2026-12-18T15:46:24.4391334+08:00"
+    }
+  },
+  {
+    "id": "BNR-047",
+    "title": "上传中断后的安全恢复",
+    "priority": "P1",
+    "status": "Blocked",
+    "detail": "当前为共享生产账号，未能确认可在隔离环境执行上传中断。未断开网络或干扰在途任务。",
+    "conversations": [],
+    "files": [],
+    "followups": [],
+    "automation": "PLAN",
+    "plans": {},
+    "testhub": {
+      "planId": "6ff4a9994fb67dedd3477f4f2c",
+      "directoryId": "4fc6c9f691fd960b1d8aa770b1",
+      "caseId": "d1844d9671709632e444597792",
+      "customCode": "WLAX-1728",
+      "testResultId": "2792388a6cacb044d9392c1865",
+      "status": "POSTPONE",
+      "linkedBugs": [],
+      "verifiedAt": "2026-12-18T15:46:24.4391334+08:00"
+    }
+  },
+  {
+    "id": "BNR-048",
+    "title": "快速重复点击",
+    "priority": "P2",
+    "status": "Blocked",
+    "detail": "当前生产账号同时有其他测试会话，不符合隔离账号且无在途任务的前置条件。未双击提交。",
+    "conversations": [],
+    "files": [],
+    "followups": [],
+    "automation": "PLAN",
+    "plans": {},
+    "testhub": {
+      "planId": "6ff4a9994fb67dedd3477f4f2c",
+      "directoryId": "4fc6c9f691fd960b1d8aa770b1",
+      "caseId": "3fd3a25a424f99a20b32b877c2",
+      "customCode": "WLAX-1729",
+      "testResultId": "c2697bdea3722172cfcc58e542",
+      "status": "POSTPONE",
+      "linkedBugs": [],
+      "verifiedAt": "2026-12-18T15:46:24.4391334+08:00"
+    }
+  }
+]
