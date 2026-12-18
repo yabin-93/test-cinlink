@@ -1,0 +1,26 @@
+{
+  "serialNumber": "FWXC-992",
+  "caseIds": [
+    "APROC-003",
+    "APROC-006"
+  ],
+  "environment": "production",
+  "browser": "Google Chrome",
+  "originalResult": "Passed",
+  "cloudStatus": "✅AI通过",
+  "cloudReadbackVerified": true,
+  "report": "docs/defects/fixed-monitor-20261211-095242.md",
+  "originalSessions": [
+    "a942747e-82cb-42a4-8ed1-75a5625801cf",
+    "40a54684-18e1-4c4d-a270-e34cffcf48c6"
+  ],
+  "evidence": "reports/fixed-monitor-20261211-095242/execution/992",
+  "expansions": {
+    "E1": "Passed",
+    "E2": "Passed"
+  },
+  "expansionSessions": [
+    "3b4a72c0-9b63-49b1-b944-69bfa3f2dd24",
+    "fc9bf810-af1a-46f7-ab33-4ff0185b60af"
+  ]
+}

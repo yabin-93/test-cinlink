@@ -1,0 +1,51 @@
+{
+  "serialNumber": "FWXC-575",
+  "originalResult": "Passed",
+  "verifiedBusiness": true,
+  "sessionId": "2b056444-5b8c-43cc-a99f-b59ccb61bd7b",
+  "outcome": "生产同一工程依一次请求保存裁掉前2秒、指定字幕改文和固定配乐约降6 dB；45条保留词级字幕逐项匹配，六段配音同步；重新打开结果相同，一次撤销恢复原20秒、49条字幕、六段配音及100% BGM，撤销重开仍保持。原整组拒绝未复现。",
+  "evidence": [
+    "reports/fixed-monitor-20261211-095242/execution/575/prepare-baseline-ui-audit.json",
+    "reports/fixed-monitor-20261211-095242/execution/575/prepare-terminal.png",
+    "reports/fixed-monitor-20261211-095242/execution/575/original-prompt.txt",
+    "reports/fixed-monitor-20261211-095242/execution/575/original-accepted.png",
+    "reports/fixed-monitor-20261211-095242/execution/575/original-edited-audit.json",
+    "reports/fixed-monitor-20261211-095242/execution/575/original-reopened.png",
+    "reports/fixed-monitor-20261211-095242/execution/575/original-reopened-ui.txt",
+    "reports/fixed-monitor-20261211-095242/execution/575/original-single-undo-audit.json",
+    "reports/fixed-monitor-20261211-095242/execution/575/original-undo-reopened-ui.txt",
+    "reports/fixed-monitor-20261211-095242/execution/575/original-undo-reopened.png"
+  ],
+  "atBeijing": "2026-12-12T11:12:38+08:00",
+  "environment": "production",
+  "browser": "Google Chrome",
+  "designScope": "FWXC-575 / archived ERYE196-042",
+  "cloudStatus": "✅AI通过",
+  "cloudReadbackVerified": true,
+  "expansions": {
+    "E1": {
+      "result": "Passed",
+      "sessionId": "bc8c7a17-ec4d-493f-b9ee-c1bcd445719f",
+      "evidence": [
+        "reports/fixed-monitor-20261211-095242/execution/575/e1-edit-prompt.txt",
+        "reports/fixed-monitor-20261211-095242/execution/575/e1-edited-audit.json",
+        "reports/fixed-monitor-20261211-095242/execution/575/e1-reopened-audit.json",
+        "reports/fixed-monitor-20261211-095242/execution/575/e1-reopened.png",
+        "reports/fixed-monitor-20261211-095242/execution/575/e1-undo-audit.json",
+        "reports/fixed-monitor-20261211-095242/execution/575/e1-undo.png"
+      ]
+    },
+    "E2": {
+      "result": "Passed",
+      "sessionId": "d3e22976-ef3d-41ac-bf71-1f09437cb62a",
+      "evidence": [
+        "reports/fixed-monitor-20261211-095242/execution/575/e2-edit-prompt.txt",
+        "reports/fixed-monitor-20261211-095242/execution/575/e2-reopened-ui.txt",
+        "reports/fixed-monitor-20261211-095242/execution/575/e2-reopened-audit.json",
+        "reports/fixed-monitor-20261211-095242/execution/575/e2-reopened.png",
+        "reports/fixed-monitor-20261211-095242/execution/575/e2-undo-audit.json",
+        "reports/fixed-monitor-20261211-095242/execution/575/e2-undo.png"
+      ]
+    }
+  }
+}

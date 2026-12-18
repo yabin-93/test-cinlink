@@ -1,0 +1,207 @@
+{
+  "scope": "erye199",
+  "startedOn": "2026-12-10",
+  "lastVerifiedOn": "2026-12-11",
+  "environment": "production",
+  "plan": "重构-2:112-1",
+  "planId": "6ff4a9994fb67dedd3477f4f2c",
+  "directoryId": "6a6948d8fb948d5e2815239c59",
+  "snapshotStatus": "FAILURE",
+  "counts": {
+    "Failed": 9,
+    "Passed": 8
+  },
+  "cases": [
+    {
+      "id": "ERYE199-082",
+      "testhubIdentifier": "1f8b28c4f544380fcbe0152c34",
+      "status": "Failed",
+      "expectedVariants": 1,
+      "evidence": [
+        "reports/plan-failures-production-20261210-evening/082/outcome.json"
+      ]
+    },
+    {
+      "id": "ERYE199-084",
+      "testhubIdentifier": "28a12a3d8a891f4ef1f1acdc97",
+      "status": "Passed",
+      "expectedVariants": 8,
+      "evidence": [
+        "reports/plan-failures-production-20261210-evening/video-C/results.json",
+        "reports/plan-failures-production-20261210-evening/video-E/results.json",
+        "reports/plan-failures-production-20261210-evening/video-G/results.json",
+        "reports/plan-failures-production-20261210-evening/video-H/results.json",
+        "reports/plan-failures-production-20261210-evening/video-S0/results.json",
+        "reports/plan-failures-production-20261210-evening/video-S1/results.json",
+        "reports/plan-failures-production-20261210-evening/video-T1/results.json",
+        "reports/plan-failures-production-20261210-evening/video-T2/results.json"
+      ]
+    },
+    {
+      "id": "ERYE199-085",
+      "testhubIdentifier": "a58af5e980014e9d625948ff95",
+      "status": "Passed",
+      "expectedVariants": 16,
+      "evidence": [
+        "reports/plan-failures-production-20261210-evening/video-C/results.json",
+        "reports/plan-failures-production-20261210-evening/video-E/results.json",
+        "reports/plan-failures-production-20261210-evening/video-G/results.json",
+        "reports/plan-failures-production-20261210-evening/video-H/results.json",
+        "reports/plan-failures-production-20261210-evening/video-S0/results.json",
+        "reports/plan-failures-production-20261210-evening/video-S1/results.json",
+        "reports/plan-failures-production-20261210-evening/video-T1/results.json",
+        "reports/plan-failures-production-20261210-evening/video-T2/results.json"
+      ]
+    },
+    {
+      "id": "ERYE199-111",
+      "testhubIdentifier": "618aff14e4ce44663f14ba8c83",
+      "status": "Passed",
+      "expectedVariants": 1,
+      "evidence": [
+        "reports/plan-failures-production-20261210-evening/seed-111/X2/outcome.json"
+      ]
+    },
+    {
+      "id": "ERYE199-117",
+      "testhubIdentifier": "4b0e321d185330c9772919d540",
+      "status": "Passed",
+      "expectedVariants": 2,
+      "evidence": [
+        "reports/plan-failures-production-20261210-evening/six-X1/results.json",
+        "reports/plan-failures-production-20261210-evening/six-X2/results.json",
+        "reports/plan-failures-production-20261210-evening/six-supplement-X1/results.json",
+        "reports/plan-failures-production-20261210-evening/six-supplement-X2/results.json"
+      ]
+    },
+    {
+      "id": "ERYE199-120",
+      "testhubIdentifier": "b3e05f601f1d5f3c51477576cc",
+      "status": "Failed",
+      "expectedVariants": 2,
+      "evidence": [
+        "reports/plan-failures-production-20261210-evening/six-X1/results.json",
+        "reports/plan-failures-production-20261210-evening/six-X2/results.json",
+        "reports/plan-failures-production-20261210-evening/six-focus-verified-X1/results.json",
+        "reports/plan-failures-production-20261210-evening/six-focus-verified-X2/results.json",
+        "reports/plan-failures-production-20261210-evening/six-paste-qualified-X2/results.json",
+        "reports/plan-failures-production-20261210-evening/six-paste-verified-X1/results.json"
+      ]
+    },
+    {
+      "id": "ERYE199-121",
+      "testhubIdentifier": "c12e9dffacfa89f71595a10bdd",
+      "status": "Failed",
+      "expectedVariants": 6,
+      "evidence": [
+        "reports/plan-failures-production-20261210-evening/six-X2/results.json",
+        "reports/plan-failures-production-20261210-evening/six-focus-verified-X1/results.json",
+        "reports/plan-failures-production-20261210-evening/six-focus-verified-X2/results.json",
+        "reports/plan-failures-production-20261210-evening/six-paste-qualified-X2/results.json",
+        "reports/plan-failures-production-20261210-evening/six-paste-verified-X1/results.json"
+      ]
+    },
+    {
+      "id": "ERYE199-127",
+      "testhubIdentifier": "2e35272a94d39b5a5fd1f69b59",
+      "status": "Failed",
+      "expectedVariants": 4,
+      "evidence": [
+        "reports/plan-failures-production-20261210-evening/six-final-X1/results.json",
+        "reports/plan-failures-production-20261210-evening/six-final-X2/results.json",
+        "reports/plan-failures-production-20261210-evening/six-keyboard-X1/results.json",
+        "reports/plan-failures-production-20261210-evening/six-keyboard-X2/results.json",
+        "reports/plan-failures-production-20261210-evening/six-supplement-X2/results.json"
+      ]
+    },
+    {
+      "id": "ERYE199-129",
+      "testhubIdentifier": "3cce56ece7a27b34ee0c5babd3",
+      "status": "Passed",
+      "expectedVariants": 1,
+      "evidence": [
+        "reports/plan-failures-production-20261210-evening/129-preview/preview-K.webm",
+        "reports/plan-failures-production-20261210-evening/129-preview/result.json",
+        "reports/plan-failures-production-20261210-evening/collision-X2/results.json"
+      ]
+    },
+    {
+      "id": "ERYE199-130",
+      "testhubIdentifier": "bf11313095854e03a2b20d7bc8",
+      "status": "Passed",
+      "expectedVariants": 1,
+      "evidence": [
+        "reports/plan-failures-production-20261210-evening/collision-X2/results.json"
+      ]
+    },
+    {
+      "id": "ERYE199-131",
+      "testhubIdentifier": "85c1b941e08ad7a26a806ddc22",
+      "status": "Passed",
+      "expectedVariants": 5,
+      "evidence": [
+        "reports/plan-failures-production-20261210-evening/collision-X2/results.json"
+      ]
+    },
+    {
+      "id": "ERYE199-132",
+      "testhubIdentifier": "a3a8a8f5bb9d361305be3fc72a",
+      "status": "Passed",
+      "expectedVariants": 4,
+      "evidence": [
+        "reports/plan-failures-production-20261210-evening/collision-X1/results.json",
+        "reports/plan-failures-production-20261210-evening/collision-X2/results.json"
+      ]
+    },
+    {
+      "id": "ERYE199-134",
+      "testhubIdentifier": "0e23089c7bf83ad562dcbecd12",
+      "status": "Failed",
+      "expectedVariants": 8,
+      "evidence": [
+        "reports/plan-failures-production-20261210-evening/six-final-X1/results.json",
+        "reports/plan-failures-production-20261210-evening/six-supplement-X1/results.json",
+        "reports/plan-failures-production-20261210-evening/six-supplement-X2/results.json"
+      ]
+    },
+    {
+      "id": "ERYE199-138",
+      "testhubIdentifier": "336515c1de034a273a7691a7d6",
+      "status": "Failed",
+      "expectedVariants": 1,
+      "evidence": [
+        "reports/plan-failures-production-20261210-evening/collision-X1/results.json",
+        "reports/plan-failures-production-20261210-evening/collision-X2/results.json"
+      ]
+    },
+    {
+      "id": "ERYE199-139",
+      "testhubIdentifier": "ac1ec53d2bfb74256ddd17cf3d",
+      "status": "Failed",
+      "expectedVariants": 1,
+      "evidence": [
+        "reports/plan-failures-production-20261210-evening/collision-X2/results.json"
+      ]
+    },
+    {
+      "id": "ERYE199-140",
+      "testhubIdentifier": "7fbaf660e968caf279978ba134",
+      "status": "Failed",
+      "expectedVariants": 4,
+      "evidence": [
+        "reports/plan-failures-production-20261210-evening/collision-X1/results.json",
+        "reports/plan-failures-production-20261210-evening/collision-X2/results.json"
+      ]
+    },
+    {
+      "id": "ERYE199-141",
+      "testhubIdentifier": "e0a4db3febfcbbd7b75a3b983b",
+      "status": "Failed",
+      "expectedVariants": 4,
+      "evidence": [
+        "reports/plan-failures-production-20261210-evening/collision-X1/results.json",
+        "reports/plan-failures-production-20261210-evening/collision-X2/results.json"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,673 @@
+{
+  "caseId": "ERYE199-099",
+  "status": "Passed",
+  "environment": "production",
+  "phase": "completed",
+  "completedAt": "2026-12-10T18:01:37+08:00",
+  "automation": "PLAN",
+  "executionMethod": "Ego Browser 生产界面实测",
+  "variantCounts": {
+    "Passed": 4,
+    "Failed": 0,
+    "Blocked": 0
+  },
+  "summary": {
+    "T1": {
+      "status": "Passed",
+      "conversation": "https://app.cinlink.ai/c/0b87d212-14c3-43ba-a28d-8edf5464d9ce",
+      "clipRangeBefore": [
+        8.6,
+        11.19
+      ],
+      "position": 9.87,
+      "clipRangesAfter": [
+        [
+          8.6,
+          9.87
+        ],
+        [
+          9.87,
+          11.19
+        ]
+      ],
+      "previousAndNextUnchanged": true,
+      "otherTracksUnchanged": true,
+      "undoRedoReopen": true,
+      "independentAudioRange": null,
+      "visionEvidence": "reports/erye199-099-production-20261210/T1/reopened.png",
+      "previewAudioCompared": true
+    },
+    "T2": {
+      "status": "Passed",
+      "conversation": "https://app.cinlink.ai/c/e1895abd-ed97-4779-89a5-cbf41e225afc",
+      "clipRangeBefore": [
+        8.6,
+        10.81
+      ],
+      "position": 9.7,
+      "clipRangesAfter": [
+        [
+          8.6,
+          9.7
+        ],
+        [
+          9.7,
+          10.81
+        ]
+      ],
+      "previousAndNextUnchanged": true,
+      "otherTracksUnchanged": true,
+      "undoRedoReopen": true,
+      "independentAudioRange": null,
+      "visionEvidence": "reports/erye199-099-production-20261210/T2/reopened.png",
+      "previewAudioCompared": true
+    },
+    "X1": {
+      "status": "Passed",
+      "conversation": "https://app.cinlink.ai/c/0b87d212-14c3-43ba-a28d-8edf5464d9ce",
+      "clipRangeBefore": [
+        8.6,
+        11.19
+      ],
+      "position": 9.87,
+      "clipRangesAfter": [
+        [
+          8.6,
+          9.87
+        ],
+        [
+          9.87,
+          11.19
+        ]
+      ],
+      "previousAndNextUnchanged": true,
+      "otherTracksUnchanged": true,
+      "undoRedoReopen": true,
+      "independentAudioRange": [
+        6,
+        18
+      ],
+      "visionEvidence": "reports/erye199-099-production-20261210/X1/reopened.png",
+      "previewAudioCompared": true
+    },
+    "X2": {
+      "status": "Passed",
+      "conversation": "https://app.cinlink.ai/c/e1895abd-ed97-4779-89a5-cbf41e225afc",
+      "clipRangeBefore": [
+        8.6,
+        10.81
+      ],
+      "position": 9.7,
+      "clipRangesAfter": [
+        [
+          8.6,
+          9.7
+        ],
+        [
+          9.7,
+          10.81
+        ]
+      ],
+      "previousAndNextUnchanged": true,
+      "otherTracksUnchanged": true,
+      "undoRedoReopen": true,
+      "independentAudioRange": [
+        6,
+        18
+      ],
+      "visionEvidence": "reports/erye199-099-production-20261210/X2/reopened.png",
+      "previewAudioCompared": true
+    }
+  },
+  "variants": {
+    "T1": {
+      "status": "Passed",
+      "conversation": "https://app.cinlink.ai/c/0b87d212-14c3-43ba-a28d-8edf5464d9ce",
+      "intent": {
+        "h": 9.866666666666667,
+        "position": 9.87,
+        "selected": {
+          "text": "配音 不论人们如何看待《平价医疗法案》， 00:08.60–00:11.19",
+          "id": "clip_1e21ed4f-32eb-49ed-b69c-b58085951e4b",
+          "title": "不论人们如何看待《平价医疗法案》，",
+          "volume": "100",
+          "t": [
+            8.6,
+            11.19
+          ]
+        },
+        "prior": {
+          "text": "配音 他们正式申请废除整个国家医疗法案，企图破坏我们的医疗保障。 00:00.16–00:04.95",
+          "id": "clip_2551cf89-727b-4d44-a12b-b5a0fd4ae91b",
+          "title": "他们正式申请废除整个国家医疗法案，企图破坏我们的医疗保障。",
+          "volume": "100",
+          "t": [
+            0.16,
+            4.95
+          ]
+        },
+        "next": {
+          "text": "配音 我们知道，对辛勤工作的家庭来说，没有什么比医疗保障更重要。 00:12.00–00:17.38",
+          "id": "clip_fee79d1a-7b31-43fe-b467-f48ec4be6324",
+          "title": "我们知道，对辛勤工作的家庭来说，没有什么比医疗保障更重要。",
+          "volume": "100",
+          "t": [
+            12,
+            17.38
+          ]
+        },
+        "range": [
+          3.55,
+          13.4
+        ],
+        "selection": [
+          "clip_1e21ed4f-32eb-49ed-b69c-b58085951e4b"
+        ]
+      },
+      "expectedShape": true,
+      "actual": [
+        {
+          "text": "配音 不论人们如何看待《平价医疗法案》， 00:08.60–00:09.87",
+          "id": "clip_1e21ed4f-32eb-49ed-b69c-b58085951e4b",
+          "title": "不论人们如何看待《平价医疗法案》，",
+          "volume": "100",
+          "t": [
+            8.6,
+            9.87
+          ]
+        },
+        {
+          "text": "配音 不论人们如何看待《平价医疗法案》， 00:09.87–00:11.19",
+          "id": "a626e15b-1bc4-4530-9a3a-de4f097be071",
+          "title": "不论人们如何看待《平价医疗法案》，",
+          "volume": "100",
+          "t": [
+            9.87,
+            11.19
+          ]
+        }
+      ],
+      "keepsOthers": true,
+      "unchangedOtherTracks": true,
+      "newRun": false,
+      "audioBefore": {
+        "recorded": true,
+        "start": 3.55,
+        "end": 13.4,
+        "name": "audition-before"
+      },
+      "audioAfter": {
+        "recorded": true,
+        "start": 3.55,
+        "end": 13.4,
+        "name": "audition-after"
+      },
+      "history": {
+        "undo": true,
+        "redo": true,
+        "reopen": true
+      },
+      "alerts": [],
+      "audioComparison": {
+        "range": [
+          3.55,
+          13.4
+        ],
+        "rmsDbFS": [
+          -26.0,
+          -26.6
+        ],
+        "globalAlignment": 0.985,
+        "recordingOffsetSec": -0.003,
+        "windows": [
+          {
+            "position": "previous",
+            "beforeOffsetSec": 0.187,
+            "afterOffsetSec": 0.183,
+            "relativeOffsetSec": 0.0,
+            "correlation": 0.992
+          },
+          {
+            "position": "before_cut",
+            "beforeOffsetSec": 5.797,
+            "afterOffsetSec": 5.793,
+            "relativeOffsetSec": 0.0,
+            "correlation": 0.982
+          },
+          {
+            "position": "after_cut",
+            "beforeOffsetSec": 6.53,
+            "afterOffsetSec": 6.527,
+            "relativeOffsetSec": 0.0,
+            "correlation": 0.991
+          },
+          {
+            "position": "next",
+            "beforeOffsetSec": 8.669,
+            "afterOffsetSec": 8.666,
+            "relativeOffsetSec": 0.0,
+            "correlation": 0.99
+          }
+        ],
+        "result": "Matched"
+      }
+    },
+    "T2": {
+      "status": "Passed",
+      "conversation": "https://app.cinlink.ai/c/e1895abd-ed97-4779-89a5-cbf41e225afc",
+      "intent": {
+        "h": 9.7,
+        "position": 9.7,
+        "selected": {
+          "text": "配音 无论人们如何看待《平价医疗法案》， 00:08.60–00:10.81",
+          "id": "clip_ac7920ee-8a41-4197-899a-27004de8c399",
+          "title": "无论人们如何看待《平价医疗法案》，",
+          "volume": "100",
+          "t": [
+            8.6,
+            10.81
+          ]
+        },
+        "prior": {
+          "text": "配音 他们正式提出申请，试图废除我国整部医疗保健法，破坏我们的医疗保障。 00:00.16–00:05.38",
+          "id": "clip_3d3821e5-19d8-4834-b5de-31907724aa90",
+          "title": "他们正式提出申请，试图废除我国整部医疗保健法，破坏我们的医疗保障。",
+          "volume": "100",
+          "t": [
+            0.16,
+            5.38
+          ]
+        },
+        "next": {
+          "text": "配音 我们知道，对辛勤工作的家庭来说，没有什么比医疗保障更重要。 00:12.00–00:16.48",
+          "id": "clip_e79a51d1-b7cf-4ef6-9a98-c083c6dea3b1",
+          "title": "我们知道，对辛勤工作的家庭来说，没有什么比医疗保障更重要。",
+          "volume": "100",
+          "t": [
+            12,
+            16.48
+          ]
+        },
+        "range": [
+          3.98,
+          13.4
+        ],
+        "selection": [
+          "clip_ac7920ee-8a41-4197-899a-27004de8c399"
+        ]
+      },
+      "expectedShape": true,
+      "actual": [
+        {
+          "text": "配音 无论人们如何看待《平价医疗法案》， 00:08.60–00:09.70",
+          "id": "clip_ac7920ee-8a41-4197-899a-27004de8c399",
+          "title": "无论人们如何看待《平价医疗法案》，",
+          "volume": "100",
+          "t": [
+            8.6,
+            9.7
+          ]
+        },
+        {
+          "text": "配音 无论人们如何看待《平价医疗法案》， 00:09.70–00:10.81",
+          "id": "7b1cd820-1ee1-44b6-af86-3824e4b14a9e",
+          "title": "无论人们如何看待《平价医疗法案》，",
+          "volume": "100",
+          "t": [
+            9.7,
+            10.81
+          ]
+        }
+      ],
+      "keepsOthers": true,
+      "unchangedOtherTracks": true,
+      "newRun": false,
+      "audioBefore": {
+        "recorded": true,
+        "start": 3.98,
+        "end": 13.4,
+        "name": "audition-before"
+      },
+      "audioAfter": {
+        "recorded": true,
+        "start": 3.98,
+        "end": 13.4,
+        "name": "audition-after"
+      },
+      "history": {
+        "undo": true,
+        "redo": true,
+        "reopen": true
+      },
+      "alerts": [],
+      "audioComparison": {
+        "range": [
+          3.98,
+          13.4
+        ],
+        "rmsDbFS": [
+          -27.6,
+          -27.3
+        ],
+        "globalAlignment": 0.869,
+        "recordingOffsetSec": -0.601,
+        "windows": [
+          {
+            "position": "before_cut",
+            "beforeOffsetSec": 5.163,
+            "afterOffsetSec": 4.561,
+            "relativeOffsetSec": -0.012,
+            "correlation": 0.921
+          },
+          {
+            "position": "after_cut",
+            "beforeOffsetSec": 5.823,
+            "afterOffsetSec": 5.227,
+            "relativeOffsetSec": -0.007,
+            "correlation": 0.918
+          },
+          {
+            "position": "next",
+            "beforeOffsetSec": 8.863,
+            "afterOffsetSec": 8.262,
+            "relativeOffsetSec": -0.012,
+            "correlation": 0.864
+          }
+        ],
+        "result": "Matched"
+      }
+    },
+    "X1": {
+      "status": "Passed",
+      "conversation": "https://app.cinlink.ai/c/0b87d212-14c3-43ba-a28d-8edf5464d9ce",
+      "intent": {
+        "h": 9.866666666666667,
+        "position": 9.87,
+        "selected": {
+          "text": "配音 不论人们如何看待《平价医疗法案》， 00:08.60–00:11.19",
+          "id": "clip_1e21ed4f-32eb-49ed-b69c-b58085951e4b",
+          "title": "不论人们如何看待《平价医疗法案》，",
+          "volume": "100",
+          "t": [
+            8.6,
+            11.19
+          ]
+        },
+        "prior": {
+          "text": "配音 他们正式申请废除整个国家医疗法案，企图破坏我们的医疗保障。 00:00.16–00:04.95",
+          "id": "clip_2551cf89-727b-4d44-a12b-b5a0fd4ae91b",
+          "title": "他们正式申请废除整个国家医疗法案，企图破坏我们的医疗保障。",
+          "volume": "100",
+          "t": [
+            0.16,
+            4.95
+          ]
+        },
+        "next": {
+          "text": "配音 我们知道，对辛勤工作的家庭来说，没有什么比医疗保障更重要。 00:12.00–00:17.38",
+          "id": "clip_fee79d1a-7b31-43fe-b467-f48ec4be6324",
+          "title": "我们知道，对辛勤工作的家庭来说，没有什么比医疗保障更重要。",
+          "volume": "100",
+          "t": [
+            12,
+            17.38
+          ]
+        },
+        "range": [
+          3.55,
+          13.4
+        ],
+        "selection": [
+          "clip_1e21ed4f-32eb-49ed-b69c-b58085951e4b"
+        ]
+      },
+      "expectedShape": true,
+      "actual": [
+        {
+          "text": "配音 不论人们如何看待《平价医疗法案》， 00:08.60–00:09.87",
+          "id": "clip_1e21ed4f-32eb-49ed-b69c-b58085951e4b",
+          "title": "不论人们如何看待《平价医疗法案》，",
+          "volume": "100",
+          "t": [
+            8.6,
+            9.87
+          ]
+        },
+        {
+          "text": "配音 不论人们如何看待《平价医疗法案》， 00:09.87–00:11.19",
+          "id": "33bded19-a6ff-4392-9b0b-14a685b424d0",
+          "title": "不论人们如何看待《平价医疗法案》，",
+          "volume": "100",
+          "t": [
+            9.87,
+            11.19
+          ]
+        }
+      ],
+      "keepsOthers": true,
+      "unchangedOtherTracks": true,
+      "newRun": false,
+      "audioBefore": {
+        "recorded": true,
+        "start": 3.55,
+        "end": 13.4,
+        "name": "audition-before"
+      },
+      "audioAfter": {
+        "recorded": true,
+        "start": 3.55,
+        "end": 13.4,
+        "name": "audition-after"
+      },
+      "history": {
+        "undo": true,
+        "redo": true,
+        "reopen": true
+      },
+      "alerts": [],
+      "audioComparison": {
+        "range": [
+          3.55,
+          13.4
+        ],
+        "rmsDbFS": [
+          -25.4,
+          -25.4
+        ],
+        "globalAlignment": 0.706,
+        "recordingOffsetSec": 0.006,
+        "windows": [
+          {
+            "position": "previous",
+            "beforeOffsetSec": 0.477,
+            "afterOffsetSec": 0.483,
+            "relativeOffsetSec": -0.005,
+            "correlation": 0.797
+          },
+          {
+            "position": "before_cut",
+            "beforeOffsetSec": 5.54,
+            "afterOffsetSec": 5.546,
+            "relativeOffsetSec": -0.005,
+            "correlation": 0.74
+          },
+          {
+            "position": "after_cut",
+            "beforeOffsetSec": 6.567,
+            "afterOffsetSec": 6.573,
+            "relativeOffsetSec": -0.005,
+            "correlation": 0.743
+          },
+          {
+            "position": "next",
+            "beforeOffsetSec": 9.476,
+            "afterOffsetSec": 9.482,
+            "relativeOffsetSec": -0.005,
+            "correlation": 0.783
+          }
+        ],
+        "result": "Matched"
+      }
+    },
+    "X2": {
+      "status": "Passed",
+      "conversation": "https://app.cinlink.ai/c/e1895abd-ed97-4779-89a5-cbf41e225afc",
+      "intent": {
+        "h": 9.7,
+        "position": 9.7,
+        "selected": {
+          "text": "配音 无论人们如何看待《平价医疗法案》， 00:08.60–00:10.81",
+          "id": "clip_ac7920ee-8a41-4197-899a-27004de8c399",
+          "title": "无论人们如何看待《平价医疗法案》，",
+          "volume": "100",
+          "t": [
+            8.6,
+            10.81
+          ]
+        },
+        "prior": {
+          "text": "配音 他们正式提出申请，试图废除我国整部医疗保健法，破坏我们的医疗保障。 00:00.16–00:05.38",
+          "id": "clip_3d3821e5-19d8-4834-b5de-31907724aa90",
+          "title": "他们正式提出申请，试图废除我国整部医疗保健法，破坏我们的医疗保障。",
+          "volume": "100",
+          "t": [
+            0.16,
+            5.38
+          ]
+        },
+        "next": {
+          "text": "配音 我们知道，对辛勤工作的家庭来说，没有什么比医疗保障更重要。 00:12.00–00:16.48",
+          "id": "clip_e79a51d1-b7cf-4ef6-9a98-c083c6dea3b1",
+          "title": "我们知道，对辛勤工作的家庭来说，没有什么比医疗保障更重要。",
+          "volume": "100",
+          "t": [
+            12,
+            16.48
+          ]
+        },
+        "range": [
+          3.98,
+          13.4
+        ],
+        "selection": [
+          "clip_ac7920ee-8a41-4197-899a-27004de8c399"
+        ]
+      },
+      "expectedShape": true,
+      "actual": [
+        {
+          "text": "配音 无论人们如何看待《平价医疗法案》， 00:08.60–00:09.70",
+          "id": "clip_ac7920ee-8a41-4197-899a-27004de8c399",
+          "title": "无论人们如何看待《平价医疗法案》，",
+          "volume": "100",
+          "t": [
+            8.6,
+            9.7
+          ]
+        },
+        {
+          "text": "配音 无论人们如何看待《平价医疗法案》， 00:09.70–00:10.81",
+          "id": "84c06299-c49e-493c-b0ea-4fb46dd16331",
+          "title": "无论人们如何看待《平价医疗法案》，",
+          "volume": "100",
+          "t": [
+            9.7,
+            10.81
+          ]
+        }
+      ],
+      "keepsOthers": true,
+      "unchangedOtherTracks": true,
+      "newRun": false,
+      "audioBefore": {
+        "recorded": true,
+        "start": 3.98,
+        "end": 13.4,
+        "name": "audition-before"
+      },
+      "audioAfter": {
+        "recorded": true,
+        "start": 3.98,
+        "end": 13.4,
+        "name": "audition-after"
+      },
+      "history": {
+        "undo": true,
+        "redo": true,
+        "reopen": true
+      },
+      "alerts": [],
+      "audioComparison": {
+        "range": [
+          3.98,
+          13.4
+        ],
+        "rmsDbFS": [
+          -26.3,
+          -26.4
+        ],
+        "globalAlignment": 0.833,
+        "recordingOffsetSec": 0.014,
+        "windows": [
+          {
+            "position": "before_cut",
+            "beforeOffsetSec": 4.943,
+            "afterOffsetSec": 4.957,
+            "relativeOffsetSec": 0.0,
+            "correlation": 0.819
+          },
+          {
+            "position": "after_cut",
+            "beforeOffsetSec": 5.896,
+            "afterOffsetSec": 5.91,
+            "relativeOffsetSec": 0.0,
+            "correlation": 0.825
+          },
+          {
+            "position": "next",
+            "beforeOffsetSec": 8.863,
+            "afterOffsetSec": 8.877,
+            "relativeOffsetSec": 0.0,
+            "correlation": 0.825
+          }
+        ],
+        "result": "Matched"
+      }
+    }
+  },
+  "previousSentenceSupplement": {
+    "variant": "X2",
+    "range": [
+      0.75,
+      4.6
+    ],
+    "meanVolumeDbFS": -20.1,
+    "file": "../../../../reports/erye199-099-production-20261210/X2/previous-sentence-extra.webm"
+  },
+  "caseLedgerCounts": {
+    "Passed": 122,
+    "Failed": 19,
+    "Blocked": 0,
+    "Not Applicable": 0,
+    "Not Run": 0
+  },
+  "evidenceDirectory": "reports/erye199-099-production-20261210",
+  "previousResult": {
+    "status": "Failed",
+    "report": "results-plan-failures-production-20261210-110133.md"
+  },
+  "cloudSync": {
+    "testPlan": {
+      "plan": "重构-2:112-1",
+      "planId": "6ff4a9994fb67dedd3477f4f2c",
+      "planUrl": "https://devops.aliyun.com/testhub/plan/6ff4a9994fb67dedd3477f4f2c/case#selectedTreeIdentifier=6a6948d8fb948d5e2815239c59",
+      "caseCode": "WLAX-1065",
+      "caseUrl": "https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case/a7c43090b667548c8968679686",
+      "beforeStatus": "FAILURE",
+      "status": "PASS",
+      "verified": true,
+      "verifiedAt": "2026-12-10T18:06:03+08:00",
+      "receipt": "reports/erye199-099-production-20261210/yunxiao/plan-verified.json"
+    }
+  }
+}

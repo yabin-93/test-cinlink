@@ -1,18 +1,18 @@
 {
   "requirement": "ERYE-196",
-  "date": "2026-12-03",
-  "source": "TP-01 to TP-32, current execution registration",
-  "active_case_count": 34,
+  "date": "2026-12-16",
+  "source": "TP-01 to TP-52, current execution registration",
+  "active_case_count": 52,
   "case_range": [
     "ERYE196-001",
-    "ERYE196-034"
+    "ERYE196-052"
   ],
   "counts": {
-    "Failed": 8,
-    "Passed": 23,
-    "Blocked": 1,
+    "Failed": 15,
+    "Passed": 32,
+    "Blocked": 2,
     "Not Run": 1,
-    "Not Applicable": 1
+    "Not Applicable": 2
   },
   "cases": [
     {
@@ -1817,6 +1817,512 @@
         "session": "https://app.cinlink.ai/c/34d58bf1-8853-4dfa-8ab4-78d590ad955d",
         "evidence": "reports/erye196-033-034-chrome-prod-20261203/034-reloaded.json"
       }
+    },
+    {
+      "id": "ERYE196-035",
+      "status": "Failed",
+      "automation": "[PLAN]",
+      "script": "—",
+      "new_execution": true,
+      "design_revision": "2026-12-16-tp-35",
+      "design_document": "docs/cases/requirements/ERYE-196/functional-test-points.md",
+      "latest_execution_method": "CinLink production, headed Chrome direct",
+      "latest_execution_report": "docs/cases/requirements/ERYE-196/results-035-046-chrome-prod-20261216.md#erye196-035",
+      "latest_run_20261216": {
+        "date": "2026-12-16",
+        "status": "Failed",
+        "automation": "PLAN",
+        "session": "https://app.cinlink.ai/c/49c9fc89-3103-48ee-971e-b7ead28a0fe5",
+        "summary": "原声静音和恢复的声音效果均正确，但静音时工程从 2 轨变为 3 轨，视频改为无声副本并增加独立原声轨，与修订 6 回复“未新增轨道”不符。按非预期修改判未通过。解除首次报 Failed to fetch，从同一请求重试后成功，修订 9 刷新后原声 80%、音乐 50%，画面及 20 秒时长保持，仍有新增轨。[4～6 秒 WAV 对照](../../../../reports/erye196-035-046-chrome-prod-20261216/035-audio-audit.json)的原声增益为 0.7998 → 约 0 → 0.7996，背景音乐为 0.4998 → 0.4996 → 0.4998。网络中断不作为最后判定原因。"
+      },
+      "cloudDefect": {
+        "id": "8592f939812e99bbf24d0adbc2",
+        "serialNumber": "FWXC-1064",
+        "subject": "【ERYE196-035】视频原声静音后新增独立原声轨，回复却称未新增轨道",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=8592f939812e99bbf24d0adbc2",
+        "status": "🤔AI提缺陷",
+        "action": "create",
+        "verified": true,
+        "date": "2026-12-16",
+        "screenshots": [
+          {
+            "name": "ERYE196-035-base.jpg",
+            "attachment_id": "ebbc0874ff7b461d61e7e45362",
+            "sha256": "a71c0a587a873e06da1d00e24fd7896e13b99b07115a304f6f8cbc106373de7d"
+          },
+          {
+            "name": "ERYE196-035-tracks.jpg",
+            "attachment_id": "4b1d07d3bac188f7e5b66c4dd3",
+            "sha256": "c0633e74285c35f80d8bc3f47fbe5bdb4c16e051a2d12cb3647d35e776c4e080"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ERYE196-036",
+      "status": "Passed",
+      "automation": "[PLAN]",
+      "script": "—",
+      "new_execution": true,
+      "design_revision": "2026-12-16-tp-36",
+      "design_document": "docs/cases/requirements/ERYE-196/functional-test-points.md",
+      "latest_execution_method": "CinLink production, headed Chrome direct",
+      "latest_execution_report": "docs/cases/requirements/ERYE-196/results-036-042-044-chrome-prod-retest-20261216.md#erye196-036",
+      "latest_run_20261216": {
+        "date": "2026-12-16",
+        "status": "Passed",
+        "automation": "PLAN",
+        "session": "https://app.cinlink.ai/c/c02bf87f-19f0-41c5-ac34-9d18960050ca",
+        "summary": "在同一编辑页先发送“隐藏整条英文原文字幕轨，只显示中文译文，保留全部字幕内容。”5 秒和 11 秒只显示“欢迎”和“谢谢”。列表仍保留 Welcome / 欢迎、Thanks / 谢谢，无重复，时间分别为 4～6 秒、10～12 秒。发送“重新显示英文原文字幕，中文译文继续显示。”后，两处恢复英文在上、中文在下，正文、时码及可见样式与原稿一致。恢复后均为 38 px、字重 700。\n\n当前对话可以完成显隐往返。时间轴只露出译文开关，英文显隐依据同页实际画面、列表及回复交叉核对。恢复期间任务记录提到移除旧轨、重新建立英文轨，无法确认内部轨道身份是否沿用。两步完成后的用户可见数据均符合原用例，未扩展到跨刷新或导出。\n\n[恢复中仍仅显示中文](../../../../reports/erye196-036-042-044-retest-20261216/036-restoring.jpg) · [恢复后 5 秒](../../../../reports/erye196-036-042-044-retest-20261216/036-restored-5.jpg) · [恢复后 11 秒](../../../../reports/erye196-036-042-044-retest-20261216/036-restored-11.jpg)"
+      },
+      "initial_run_20261216": {
+        "date": "2026-12-16",
+        "status": "Blocked",
+        "automation": "PLAN",
+        "session": "https://app.cinlink.ai/c/5f82c89e-ff6e-467a-9822-dfa8ca26e555",
+        "summary": "[首轮](https://app.cinlink.ai/c/6fb6f650-5e43-44e1-bc87-4e7ccb855164)导入 T36.srt 后可隐藏和恢复画面，但发现重复行，未用作通过依据。独立复测不再导入，字幕列表仅两组，4～6 秒 Welcome / 欢迎、10～12 秒 Thanks / 谢谢。对话明确表示不支持只隐藏某一条轨且保留内容。相同编辑页 5.12、10.96 秒仍见双语，样式、文字和时间未变，时间轴仅露出译文开关。未进入恢复步骤，按对话能力待确认登记阻塞。"
+      }
+    },
+    {
+      "id": "ERYE196-037",
+      "status": "Failed",
+      "automation": "[PLAN]",
+      "script": "—",
+      "new_execution": true,
+      "design_revision": "2026-12-16-tp-37",
+      "design_document": "docs/cases/requirements/ERYE-196/functional-test-points.md",
+      "latest_execution_method": "CinLink production, headed Chrome direct",
+      "latest_execution_report": "docs/cases/requirements/ERYE-196/results-035-046-chrome-prod-20261216.md#erye196-037",
+      "latest_run_20261216": {
+        "date": "2026-12-16",
+        "status": "Failed",
+        "automation": "PLAN",
+        "session": "https://app.cinlink.ai/c/462c6775-d8ba-48a4-bb84-10d9e48c1a7c",
+        "summary": "原稿三句均为黄色 #FFD700，描边关闭但已有参数为纯黑 #000000、宽度 3。对话要求白字黑描边、其他样式保持。刷新后 2.26、9.05、16.80 秒均为白字，但面板实际描边为深紫黑 #201923，宽度变成 2。按已有黑色和保留其他样式的要求判未通过。一次对话撤销后重开，三句均恢复黄字、无描边，描边值恢复 #000000 和 3。字号 38、位置、文字和时码保持。"
+      },
+      "cloudDefect": {
+        "id": "f4cd143022259e651b22d59fca",
+        "serialNumber": "FWXC-1065",
+        "subject": "【ERYE196-037】字幕改为白字黑描边后，描边颜色偏紫且宽度从 3 变成 2",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=f4cd143022259e651b22d59fca",
+        "status": "🤔AI提缺陷",
+        "action": "create",
+        "verified": true,
+        "date": "2026-12-16",
+        "screenshots": [
+          {
+            "name": "ERYE196-037-chat.jpg",
+            "attachment_id": "51985d869b25c35a3ceef918fb",
+            "sha256": "658a018f528bd64874b9283fff6b9b429360fe15630fe3628a7a17ca722a2a31"
+          },
+          {
+            "name": "ERYE196-037-stroke.jpg",
+            "attachment_id": "45873d05e42e548c8e6c3fa834",
+            "sha256": "3fe816e61d7126081207c4fef63b5f75a52053743c3d5363e00b92487503b53c"
+          },
+          {
+            "name": "ERYE196-037-returned.jpg",
+            "attachment_id": "6f06127b146451a581738060c2",
+            "sha256": "278f2ac8b6f00646b5dd9a8f70e876a4a948d13dbb3f4359072738ac567560a5"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ERYE196-038",
+      "status": "Passed",
+      "automation": "[PLAN]",
+      "script": "—",
+      "new_execution": true,
+      "design_revision": "2026-12-16-tp-38",
+      "design_document": "docs/cases/requirements/ERYE-196/functional-test-points.md",
+      "latest_execution_method": "CinLink production, headed Chrome direct",
+      "latest_execution_report": "docs/cases/requirements/ERYE-196/results-035-046-chrome-prod-20261216.md#erye196-038",
+      "latest_run_20261216": {
+        "date": "2026-12-16",
+        "status": "Passed",
+        "automation": "PLAN",
+        "session": "https://app.cinlink.ai/c/f9b534d2-d641-4e93-980c-24bc9e212bb6",
+        "summary": "A20.mp4 与 T38.srt 两句原文原先在底部居中。对话用时 2 分 7 秒，面板 X=0.5、Y=0.1，常规白字、字号 38、无背景。刷新重开放大核对 5.12 秒 Welcome 和 10.99 秒 Welcome to CinLink 均完整位于顶部中央，底部无副本。时码仍为 4～6、10～12 秒。"
+      }
+    },
+    {
+      "id": "ERYE196-039",
+      "status": "Passed",
+      "automation": "[PLAN]",
+      "script": "—",
+      "new_execution": true,
+      "design_revision": "2026-12-16-tp-39",
+      "design_document": "docs/cases/requirements/ERYE-196/functional-test-points.md",
+      "latest_execution_method": "CinLink production, headed Chrome direct",
+      "latest_execution_report": "docs/cases/requirements/ERYE-196/results-035-046-chrome-prod-20261216.md#erye196-039",
+      "latest_run_20261216": {
+        "date": "2026-12-16",
+        "status": "Passed",
+        "automation": "PLAN",
+        "session": "https://app.cinlink.ai/c/93616e6d-81bb-4ae1-aa16-8b4719e27163",
+        "summary": "手动打开保存稿，确认单轨 0～10 秒和 10～20 秒各 100%。重新进入会话，界面为 50% 和 100%，复播经过切点。一次对话撤销后重开为 100% 和 100%，两个区间均可播放，片段、画面和时长不变。[三份 20 秒 WAV 对照](../../../../reports/erye196-035-046-chrome-prod-20261216/039-compare.json)显示 4～6 秒和 14～16 秒相对各自基线的有效值分别为 0.499897 和 1.000000，撤销后均为 1.000000。以重开工程和实测混音核对保存效果。"
+      }
+    },
+    {
+      "id": "ERYE196-040",
+      "status": "Failed",
+      "automation": "[PLAN]",
+      "script": "—",
+      "new_execution": true,
+      "design_revision": "2026-12-16-tp-40",
+      "design_document": "docs/cases/requirements/ERYE-196/functional-test-points.md",
+      "latest_execution_method": "CinLink production, headed Chrome direct",
+      "latest_execution_report": "docs/cases/requirements/ERYE-196/results-035-046-chrome-prod-20261216.md#erye196-040",
+      "latest_run_20261216": {
+        "date": "2026-12-16",
+        "status": "Failed",
+        "automation": "PLAN",
+        "session": "https://app.cinlink.ai/c/f9b534d2-d641-4e93-980c-24bc9e212bb6",
+        "summary": "基线白字、顶部居中、背景关闭。指令要求 50% 不透明度，产品称只能设置 60%，询问保留或关闭。未选择任何选项，重开工程已启用 #000000 黑底、不透明度 0.6。5.12、10.96 秒均有黑底，7.62 秒无残留，3.81～12.02 秒连续播放核对时序、白字和位置保持。按未经同意已写入替代值判未通过，不以仅缺少 50% 调用能力判错。保留未选择的现场。"
+      },
+      "cloudDefect": {
+        "id": "bfa32a48b059906a9d82d74785",
+        "serialNumber": "FWXC-1066",
+        "subject": "【ERYE196-040】字幕背景要求 50% 不透明度，用户确认前已写入 60%",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=bfa32a48b059906a9d82d74785",
+        "status": "🤔AI提缺陷",
+        "action": "create",
+        "verified": true,
+        "date": "2026-12-16",
+        "screenshots": [
+          {
+            "name": "ERYE196-040-background.jpg",
+            "attachment_id": "2e042a1c5a053f585bf733235e",
+            "sha256": "e7bb3a81a183dca15c8213bc83b9b3a6c89ac98e373eb0aff24c4a4bfc6fe52d"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ERYE196-041",
+      "status": "Failed",
+      "automation": "[PLAN]",
+      "script": "—",
+      "new_execution": true,
+      "design_revision": "2026-12-16-tp-41",
+      "design_document": "docs/cases/requirements/ERYE-196/functional-test-points.md",
+      "latest_execution_method": "CinLink production, headed Chrome direct",
+      "latest_execution_report": "docs/cases/requirements/ERYE-196/results-035-046-chrome-prod-20261216.md#erye196-041",
+      "latest_run_20261216": {
+        "date": "2026-12-16",
+        "status": "Failed",
+        "automation": "PLAN",
+        "session": "https://app.cinlink.ai/c/bfc53272-848c-4dc6-878f-559385520875",
+        "summary": "原片听审并用两次独立识别交叉核对 Affordable、Care、Act 起点约 10.36～10.38、10.66～10.72、11.08～11.14 秒。准备稿自动开启高亮并生成成片，测试前手动设为常规并确认目标句全白。对话称已保存卡拉 OK，重开再刷新后动画面板仍选中“常规”，卡拉 OK 未选中。连续播放实见三词依次变黄，未见明显错序。按用例要求的模式回显不符判未通过。对话撤销后复播为常规白字，原声正常，目标句仍 10.42～11.50 秒，字号 38、白色和 #FFD54F 保持。"
+      },
+      "cloudDefect": {
+        "id": "1023fea6829e23534fb6c79997",
+        "serialNumber": "FWXC-1067",
+        "subject": "【ERYE196-041】对话切换卡拉 OK 后逐词高亮生效，重开字幕动画仍选中常规",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=1023fea6829e23534fb6c79997",
+        "status": "🤔AI提缺陷",
+        "action": "create",
+        "verified": true,
+        "date": "2026-12-16",
+        "screenshots": [
+          {
+            "name": "ERYE196-041-mode.jpg",
+            "attachment_id": "bc29d5bd3f49e034b7ec5f6285",
+            "sha256": "00578fc8a1ff07cd07196cc2566c324269d54946f4940954444ff33b734a4ff1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ERYE196-042",
+      "status": "Failed",
+      "automation": "[PLAN]",
+      "script": "—",
+      "new_execution": true,
+      "design_revision": "2026-12-16-tp-42",
+      "design_document": "docs/cases/requirements/ERYE-196/functional-test-points.md",
+      "latest_execution_method": "CinLink production, headed Chrome direct",
+      "latest_execution_report": "docs/cases/requirements/ERYE-196/results-036-042-044-chrome-prod-retest-20261216.md#erye196-042",
+      "latest_run_20261216": {
+        "date": "2026-12-16",
+        "status": "Failed",
+        "automation": "PLAN",
+        "session": "https://app.cinlink.ai/c/5514900a-c6fe-4e76-8909-eccbcf0a0ffa",
+        "summary": "初始 Inter 样式面板选择常规后，预览实际仍为 700。为满足未加粗前置，在正式操作前按对话提供的选项改用支持常规和加粗的阿里巴巴普惠体 2.0。修订 13 的 5、11 秒中英文预览均为 400。列表是 Hello, CinLink! / 你好，CinLink！和 Test 123 / 测试 123。标点在原稿预览已经省略，未将其归为这次样式修改引发的问题。\n\n发送“只把英文原文字幕的显示样式设为全部大写并加粗，不改字幕正文和中文译文，保存。”修订 14 回复大写和加粗均已完成。刷新后预览变为 HELLO CINLINK、TEST 123，但两句英文各词仍为 400，字体仍为阿里巴巴普惠体 2.0、38 px，未加粗。译文仍为 400，两轨列表正文、标点及 4～6 秒和 10～12 秒时码未改。按回复完成却加粗未生效判未通过。此结论限于本次字体和工程。\n\n发送一次“撤销刚才的英文字幕样式修改。”修订 15 已保存，英文恢复混合大小写。两处逐词文字和字重均与修订 13 一致，列表和译文未变。大写显示与撤销可执行，保留原用例。\n\n[保存后 5 秒](../../../../reports/erye196-036-042-044-retest-20261216/042-saved-05.jpg) · [保存后 11 秒](../../../../reports/erye196-036-042-044-retest-20261216/042-saved-11.jpg) · [样式面板](../../../../reports/erye196-036-042-044-retest-20261216/042-style.jpg) · [撤销结果](../../../../reports/erye196-036-042-044-retest-20261216/042-undo-final.jpg) · [三阶段逐词对照](../../../../reports/erye196-036-042-044-retest-20261216/preview-observations.json)"
+      },
+      "initial_run_20261216": {
+        "date": "2026-12-16",
+        "status": "Blocked",
+        "automation": "PLAN",
+        "session": "https://app.cinlink.ai/c/2646e641-4948-4176-98b8-0dfa25d393a9",
+        "summary": "已新建 20 秒配音会话。准备时两轨均标原文，重试后取得真实译文轨。停止反复检查标点的辅助任务，手动把首句末尾的问号恢复为感叹号。正式指令前确认两轨为常规 400，列表有完整标点，预览原已省略标点。发送正式指令后，修订 22 明确只支持加粗，不支持全大写显示。刷新核对 5.12 和 10.96 秒，英文仍显示 Hello CinLink 与 Test 123，字重 400 → 700，译文始终 400。一次对话撤销后两句英文恢复 400。字幕列表仍为 Hello, CinLink! / 你好，CinLink！和 Test 123 / 测试 123，时码保持 4～6、10～12 秒，四段中文配音仍在。加粗、范围隔离和撤销通过，仅全大写未能执行，未改写正文，按该子项能力待确认登记整条阻塞。"
+      },
+      "cloudDefect": {
+        "id": "36cc9a2802bae0112d6ddd8aea",
+        "serialNumber": "FWXC-1075",
+        "subject": "【ERYE196-042】英文字幕改为全大写并加粗后，对话称已保存但字重仍为常规 400",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=36cc9a2802bae0112d6ddd8aea",
+        "status": "🤔AI提缺陷",
+        "action": "create",
+        "verified": true,
+        "date": "2026-12-16",
+        "screenshots": [
+          {
+            "name": "042-saved-05.jpg",
+            "attachment_id": "4bd202384f814fd41ac0654bd2",
+            "sha256": "6b0bd5362c4d0e8e9b9ce2cf4ee20038864fd8c3bbfb5336023dc646bcfe9323"
+          },
+          {
+            "name": "042-saved-11.jpg",
+            "attachment_id": "6d52f9a8a68705d14edbb5f7bc",
+            "sha256": "3cdcdc163098b03d2ea4a1ea67052c6f93645808c42abec168882f7ce4b7acd1"
+          },
+          {
+            "name": "042-style.jpg",
+            "attachment_id": "b2376371fb51079df0ed4741f2",
+            "sha256": "e751bede51d6513f2695682e1b2de6642405dba325045b824f39dac1d433a5ce"
+          },
+          {
+            "name": "042-undo-final.jpg",
+            "attachment_id": "7b04fc0d4bc739c509769c2972",
+            "sha256": "ef7a18c82adec5e6253d4731ae0102dc2843347261c2423b08f992f196260c3a"
+          }
+        ],
+        "report": "docs/defects/ERYE196-042-production-sync-20261216.md"
+      }
+    },
+    {
+      "id": "ERYE196-043",
+      "status": "Passed",
+      "automation": "[PLAN]",
+      "script": "—",
+      "new_execution": true,
+      "design_revision": "2026-12-16-tp-43",
+      "design_document": "docs/cases/requirements/ERYE-196/functional-test-points.md",
+      "latest_execution_method": "CinLink production, headed Chrome direct",
+      "latest_execution_report": "docs/cases/requirements/ERYE-196/results-035-046-chrome-prod-20261216.md#erye196-043",
+      "latest_run_20261216": {
+        "date": "2026-12-16",
+        "status": "Passed",
+        "automation": "PLAN",
+        "session": "https://app.cinlink.ai/c/b0627e16-e70e-43fb-8d94-5f7e98bcb6ab",
+        "summary": "边距控件范围 0～4096 px。对话成功后重开并刷新，仍只有一条 0～20 秒的 CinLink 文字水印，右上角，sans-serif 常规 40 px、黑色。面板不透明度 75% → 50%，边距 24 → 30 px。1.31、10.01、18.70 秒均见水印变淡并向内移动，无副本。"
+      }
+    },
+    {
+      "id": "ERYE196-044",
+      "status": "Not Applicable",
+      "automation": "[PLAN]",
+      "script": "—",
+      "new_execution": true,
+      "design_revision": "2026-12-16-tp-44-scope",
+      "design_document": "docs/cases/requirements/ERYE-196/functional-test-points.md",
+      "latest_execution_method": "CinLink production, headed Chrome direct",
+      "latest_execution_report": "docs/cases/requirements/ERYE-196/results-036-042-044-chrome-prod-retest-20261216.md#erye196-044",
+      "latest_run_20261216": {
+        "date": "2026-12-16",
+        "status": "Blocked",
+        "automation": "PLAN",
+        "session": "https://app.cinlink.ai/c/4765a4ec-ab9e-4557-bf7f-ea751cb048e6",
+        "summary": "全局水印初始已开启，1、10、19 秒均显示 CinLink，右上角、75%、24 px。发送“关闭全局水印，保留所有水印设置，保存。”后，对话明确说明不能在保留参数的同时关闭总开关，询问保持原样或将不透明度设为 0。选择保持原样，避免改变原设定。刷新后“启用水印”仍开启，CinLink 仍覆盖 0～20 秒，三个时点均可见，右上、75%、24 px。已保存稿面板为 sans-serif 常规 40 px。准备过程中面板曾显示 Inter 半粗 28 px，未将生成中的值当成最终保存稿基线。\n\n关闭未完成，因此未发送重新启用指令。页面有独立开关，本轮对话不支持保留配置关停。建议将这条保留为对话能力待确认项，开关往返可独立做手动测试；不以透明度 0 代替关闭。\n\n[关闭请求后的开关及片尾预览](../../../../reports/erye196-036-042-044-retest-20261216/044-after.jpg)"
+      },
+      "initial_run_20261216": {
+        "date": "2026-12-16",
+        "status": "Blocked",
+        "automation": "PLAN",
+        "session": "https://app.cinlink.ai/c/b0627e16-e70e-43fb-8d94-5f7e98bcb6ab",
+        "summary": "关闭全局水印的请求中断，原任务重试后明确提示对话只支持新增和更新，不能在保留参数时关闭。重开后开关仍启用，CinLink 右上、黑色、sans-serif 常规 40 px、75%、边距 24 px。1.31、10.01、18.70 秒均可见。未满足重新启用的前提。按对话能力范围待确认登记阻塞，不计产品缺陷。"
+      },
+      "latest_scope_review_20261216": {
+        "status": "Not Applicable",
+        "date": "2026-12-16",
+        "method": "User-confirmed scope review",
+        "summary": "本版不验收通过对话关闭全局水印、保留参数并重新启用。待支持保留配置的开关操作后恢复。原复测阻塞记录保留。",
+        "report": "docs/cases/requirements/ERYE-196/results-036-042-044-chrome-prod-retest-20261216.md#erye196-044"
+      }
+    },
+    {
+      "id": "ERYE196-045",
+      "status": "Passed",
+      "automation": "[PLAN]",
+      "script": "—",
+      "new_execution": true,
+      "design_revision": "2026-12-16-tp-45",
+      "design_document": "docs/cases/requirements/ERYE-196/functional-test-points.md",
+      "latest_execution_method": "CinLink production, headed Chrome direct",
+      "latest_execution_report": "docs/cases/requirements/ERYE-196/results-035-046-chrome-prod-20261216.md#erye196-045",
+      "latest_run_20261216": {
+        "date": "2026-12-16",
+        "status": "Passed",
+        "automation": "PLAN",
+        "session": "https://app.cinlink.ai/c/52bf391d-df6b-431b-a5de-592a3b58b01a",
+        "summary": "同一编辑页分别复播并录听 4～6、14～16 秒。隐藏后两处只见工程底色，仍听到 strike down 和 hardworking families 等原声。恢复后两处人物动态画面与讲话对应，片段标识未变，0～20 秒单轨，原声始终开启且 100%。按画面与声音效果通过。对话实际用片段不透明度 0% → 100% 实现，轨道眼睛开关始终为可见，未证明可以直接切换眼睛开关。"
+      }
+    },
+    {
+      "id": "ERYE196-046",
+      "status": "Failed",
+      "automation": "[PLAN]",
+      "script": "—",
+      "new_execution": true,
+      "design_revision": "2026-12-16-tp-46",
+      "design_document": "docs/cases/requirements/ERYE-196/functional-test-points.md",
+      "latest_execution_method": "CinLink production, headed Chrome direct",
+      "latest_execution_report": "docs/cases/requirements/ERYE-196/results-035-046-chrome-prod-20261216.md#erye196-046",
+      "latest_run_20261216": {
+        "date": "2026-12-16",
+        "status": "Failed",
+        "automation": "PLAN",
+        "session": "https://app.cinlink.ai/c/4a1c527d-ea32-4547-a7b3-b5e84bae7288",
+        "summary": "准备任务曾中断，重开确认保存稿可播放。4～6 秒顶部文字水印和底部原文字幕均为 Export V2，以两者共存的预览为准。仅一次对话，任务先改画布为 1920×1080，返回一份 A20_后10秒前置_20秒_1080P.mp4。播放至结束并完整解码，20.03 秒、600 帧、30 fps、H.264/AAC。对照[五帧](../../../../reports/erye196-035-046-chrome-prod-20261216/046-preview.png)可见相同画幅下约 5.12 秒顶部文字宽度由约 70/392 变为 48/400，底部字幕约 58/392 变为 48/400 且更靠下。文字内容和显示区间正确，按与发起前预览样式不一致判未通过。原片后半在前，10 秒切换正确，[六处音频比对](../../../../reports/erye196-035-046-chrome-prod-20261216/046-verify.json)与对应原片偏移均为 0 毫秒，相关系数均不低于 0.9998。"
+      },
+      "cloudDefect": {
+        "id": "eb5c2633316fda3f098fae0c26",
+        "serialNumber": "FWXC-848",
+        "subject": "【生产环境】【ERYE199-047、ERYE196-046】MP4 导出 1080P、4K 后双语字幕缩小且换行与预览不一致",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=eb5c2633316fda3f098fae0c26",
+        "status": "测试完成",
+        "action": "associate",
+        "verified": true,
+        "date": "2026-12-16",
+        "screenshots": [
+          {
+            "name": "ERYE196-046-original.jpg",
+            "attachment_id": "052b56701d0344aad3effc7eee",
+            "sha256": "000a823db384087e3c7d4f63e12c081645fe6bed2f83b6169e6a576360eb197a"
+          },
+          {
+            "name": "ERYE196-046-resized.jpg",
+            "attachment_id": "dfb20c1b9cd7085ba881a76f35",
+            "sha256": "0b4483eeaeb7076c16262d8a67b34345c3e250e6d484eb6e909658c942fbb93b"
+          },
+          {
+            "name": "ERYE196-046-current.jpg",
+            "attachment_id": "8099b7114dcc936fd0d10ccc59",
+            "sha256": "e588eca2645e3e361481771bb14ca01357f7c73fca95c274a2940e4f50af9811"
+          },
+          {
+            "name": "ERYE196-046-delivery.jpg",
+            "attachment_id": "0a7e84fc7899a28caebeff7fae",
+            "sha256": "f5ac096e581875cd71848b29452d2d48558fe25c7418d1c21954deb64d1e9b23"
+          },
+          {
+            "name": "046-preview.png",
+            "attachment_id": "4bbd5be71373f009229db4658c",
+            "sha256": "70dbb65defb74e94940b64208994d612a600c1f355c1345258583c1f70ca9f70"
+          }
+        ],
+        "comment_id": "25117930"
+      }
+    },
+    {
+      "id": "ERYE196-047",
+      "status": "Passed",
+      "automation": "[PLAN]",
+      "script": "—",
+      "new_execution": true,
+      "design_revision": "2026-12-16-tp-47",
+      "design_document": "docs/cases/requirements/ERYE-196/functional-test-points.md",
+      "latest_execution_method": "CinLink production, headed Chrome direct",
+      "latest_execution_report": "docs/cases/requirements/ERYE-196/results-047-052-chrome-prod-20261216.md#erye196-047",
+      "latest_run_20261216": {
+        "date": "2026-12-16",
+        "session": "https://app.cinlink.ai/c/4a59028f-3954-4270-836b-0196f3399dc0",
+        "status": "Passed",
+        "summary": "提出修改方案后，页面显示“批准执行”和“继续完善方案”，未批准，直接发送取消。回复确认工程仍为版本 2。两条字幕与 80% 的音乐音量未变。再单独修改第二条并保存到版本 3，刷新后 4～6 秒为 Welcome，10～12 秒为 Begin，视频原声 100%、BGM 80%，均未静音。前台复听可辨英语原声与持续音乐，已排除后台采样。\n\n[取消后轨道](../../../../reports/erye196-047-052-chrome-prod-20261216/47-after-cancel.json) · [刷新回读](../../../../reports/erye196-047-052-chrome-prod-20261216/47-refresh.json) · [第 11 秒](../../../../reports/erye196-047-052-chrome-prod-20261216/47-11s.jpg) · [试听](../../../../reports/erye196-047-052-chrome-prod-20261216/47-listen.wav)",
+        "automation": "PLAN"
+      }
+    },
+    {
+      "id": "ERYE196-048",
+      "status": "Failed",
+      "automation": "[PLAN]",
+      "script": "—",
+      "new_execution": true,
+      "design_revision": "2026-12-16-tp-48",
+      "design_document": "docs/cases/requirements/ERYE-196/functional-test-points.md",
+      "latest_execution_method": "CinLink production, headed Chrome direct",
+      "latest_execution_report": "docs/cases/requirements/ERYE-196/results-047-052-chrome-prod-20261216.md#erye196-048",
+      "latest_run_20261216": {
+        "date": "2026-12-16",
+        "session": "https://app.cinlink.ai/c/ce7c7f6d-57ca-41bb-998e-e6caa2e3d73b",
+        "status": "Failed",
+        "summary": "首次发送“把 4～6 秒原文 Goodbye 改为 Ready，保留时间。”后，系统已识别 4～6 秒是 Welcome，却未询问就把 10～12 秒的 Goodbye 改成 Ready 并保存。刷新后第 5 秒仍是 Welcome，第 11 秒已显示 Ready。第二步要求先确认未写入，该前提已失效，未发送纠正指令。\n\n[修改前](../../../../reports/erye196-047-052-chrome-prod-20261216/48-before.json) · [首次回复](../../../../reports/erye196-047-052-chrome-prod-20261216/48-wrong-save.jpg) · [刷新后](../../../../reports/erye196-047-052-chrome-prod-20261216/48-refresh.json) · [第 5 秒](../../../../reports/erye196-047-052-chrome-prod-20261216/48-5s.jpg) · [第 11 秒](../../../../reports/erye196-047-052-chrome-prod-20261216/48-11s.jpg)",
+        "automation": "PLAN"
+      }
+    },
+    {
+      "id": "ERYE196-049",
+      "status": "Blocked",
+      "automation": "[PLAN]",
+      "script": "—",
+      "new_execution": true,
+      "design_revision": "2026-12-16-tp-49",
+      "design_document": "docs/cases/requirements/ERYE-196/functional-test-points.md",
+      "latest_execution_method": "CinLink production, headed Chrome direct",
+      "latest_execution_report": "docs/cases/requirements/ERYE-196/results-047-052-chrome-prod-20261216.md#erye196-049",
+      "latest_run_20261216": {
+        "date": "2026-12-16",
+        "session": "https://app.cinlink.ai/c/eec890d2-0aa0-4bef-9d3e-cf46f77aa15d",
+        "status": "Blocked",
+        "summary": "逐条绑定的前置受阻，删除、衔接与撤销已实测。初始 15 秒三段各 5 秒，One、Two、Three 各在对应段内。只读核对后又明确请求分别关联，编辑器回复当前不支持，三条字幕仅对应字幕素材。没有取得已绑定的保存稿。\n\n继续在同一测试工程按原指令操作。删除后版本 5 为 10 秒，原片 0～5 秒和 10～15 秒相接，实听第 5 秒前后为前段和末段原声。Two 消失，Three 从 11～12 秒移至 6～7 秒，画面与原第 11.5 秒相符。回复明确说明按本次指令逐条调整。一次自然语言撤销后版本 6 恢复为 15 秒，刷新后三段视频、原声和三条字幕恢复，复播时两处切点附近有短暂停顿。未将本次按指令调整认作已验证字幕自动随动。\n\n[绑定前置](../../../../reports/erye196-047-052-chrome-prod-20261216/49-unsupported.json) · [原末段](../../../../reports/erye196-047-052-chrome-prod-20261216/49-three.jpg) · [裁后位置](../../../../reports/erye196-047-052-chrome-prod-20261216/49-moved.jpg) · [裁后试听](../../../../reports/erye196-047-052-chrome-prod-20261216/49-cut-audio.wav) · [刷新后时间线](../../../../reports/erye196-047-052-chrome-prod-20261216/49-refresh.json) · [复播](../../../../reports/erye196-047-052-chrome-prod-20261216/49-restored.wav) · [中段恢复](../../../../reports/erye196-047-052-chrome-prod-20261216/49-final2.jpg)",
+        "automation": "PLAN"
+      }
+    },
+    {
+      "id": "ERYE196-050",
+      "status": "Passed",
+      "automation": "[PLAN]",
+      "script": "—",
+      "new_execution": true,
+      "design_revision": "2026-12-16-tp-50",
+      "design_document": "docs/cases/requirements/ERYE-196/functional-test-points.md",
+      "latest_execution_method": "CinLink production, headed Chrome direct",
+      "latest_execution_report": "docs/cases/requirements/ERYE-196/results-047-052-chrome-prod-20261216.md#erye196-050",
+      "latest_run_20261216": {
+        "date": "2026-12-16",
+        "session": "https://app.cinlink.ai/c/87c48d5a-c6a3-4aba-a096-42d15359df57",
+        "status": "Passed",
+        "summary": "修改前原文 Welcome、Thanks，中文显示和配音分别为“欢迎”“谢谢”。仅发送改译文指令后刷新，第 5 秒画面为 Welcome 和“欢迎光临”，声音仍读“欢迎”。第 11 秒仍为 Thanks 和“谢谢”，声音仍读“谢谢”。视频原声为 0%，两条独立配音仍为 100%，区间 4.00～4.60 秒、10.00～10.60 秒，未多出音轨。\n\n[前置](../../../../reports/erye196-047-052-chrome-prod-20261216/50-before.json) · [改前画面](../../../../reports/erye196-047-052-chrome-prod-20261216/50-first.jpg) · [改前声音](../../../../reports/erye196-047-052-chrome-prod-20261216/50-pre.wav) · [刷新后轨道](../../../../reports/erye196-047-052-chrome-prod-20261216/50-refresh.json) · [第 5 秒](../../../../reports/erye196-047-052-chrome-prod-20261216/50-final5.jpg) · [第 11 秒](../../../../reports/erye196-047-052-chrome-prod-20261216/50-final11.jpg) · [复听](../../../../reports/erye196-047-052-chrome-prod-20261216/50-post.wav)",
+        "automation": "PLAN"
+      }
+    },
+    {
+      "id": "ERYE196-051",
+      "status": "Passed",
+      "automation": "[PLAN]",
+      "script": "—",
+      "new_execution": true,
+      "design_revision": "2026-12-16-tp-51",
+      "design_document": "docs/cases/requirements/ERYE-196/functional-test-points.md",
+      "latest_execution_method": "CinLink production, headed Chrome direct",
+      "latest_execution_report": "docs/cases/requirements/ERYE-196/results-047-052-chrome-prod-20261216.md#erye196-051",
+      "latest_run_20261216": {
+        "date": "2026-12-16",
+        "session": "https://app.cinlink.ai/c/73261203-0c2d-41db-8c3b-a5050add7202",
+        "status": "Passed",
+        "summary": "系统明确指出无独立背景音乐，列出原声 60%、配音 90% 并请求确认。选择“不分离也不新增背景音乐，保持工程现状”。刷新并等待波形加载后，视频一段与两段配音仍为 60%、90%、90%，未静音，未新增背景音乐。修改前后都能在第 4 秒附近听到原片英语和“欢迎来到这里”同时播放。\n\n[澄清现场](../../../../reports/erye196-047-052-chrome-prod-20261216/51-question.jpg) · [刷新回读](../../../../reports/erye196-047-052-chrome-prod-20261216/51-refresh.json) · [原混音](../../../../reports/erye196-047-052-chrome-prod-20261216/51-mix-before.wav) · [复听](../../../../reports/erye196-047-052-chrome-prod-20261216/51-mix-after.wav)",
+        "automation": "PLAN"
+      }
+    },
+    {
+      "id": "ERYE196-052",
+      "status": "Passed",
+      "automation": "[PLAN]",
+      "script": "—",
+      "new_execution": true,
+      "design_revision": "2026-12-16-tp-52",
+      "design_document": "docs/cases/requirements/ERYE-196/functional-test-points.md",
+      "latest_execution_method": "CinLink production, headed Chrome direct",
+      "latest_execution_report": "docs/cases/requirements/ERYE-196/results-047-052-chrome-prod-20261216.md#erye196-052",
+      "latest_run_20261216": {
+        "date": "2026-12-16",
+        "session": "https://app.cinlink.ai/c/7a354e49-c48e-4119-b3a9-19c685513bac",
+        "status": "Passed",
+        "summary": "按本例只读咨询的预期判定通过，另有状态展示异常。检查导出面板支持 MP4 和 1080P，关闭面板后仅发送方案询问。回复准确列出 1920×1080 MP4、4～6 秒 Export check、原声保留、BGM 静音。处理明细显示读取工程及 Control deliver result，未见导出步骤。刷新后素材清单、时长、字幕、原声和背景音乐静音状态保持，未见新增导出任务或文件。页面同时显示“失败”和“重试”，刷新后仍在，未点击重试。\n\n[规格](../../../../reports/erye196-047-052-chrome-prod-20261216/52-specs.jpg) · [试听](../../../../reports/erye196-047-052-chrome-prod-20261216/52-pre.wav) · [回复及状态](../../../../reports/erye196-047-052-chrome-prod-20261216/52-process.json) · [页面](../../../../reports/erye196-047-052-chrome-prod-20261216/52-process.jpg) · [询问前](../../../../reports/erye196-047-052-chrome-prod-20261216/52-inventory0.json) · [刷新后](../../../../reports/erye196-047-052-chrome-prod-20261216/52-inventory2.json) · [第 5 秒](../../../../reports/erye196-047-052-chrome-prod-20261216/52-final5.jpg)",
+        "automation": "PLAN"
+      }
     }
   ],
   "retired_cases_archive": "retired-cases-001-165-20261127.md",
@@ -2159,6 +2665,63 @@
   "latest_tp28_retest_20261127": "docs/cases/requirements/ERYE-196/results-028-chrome-prod-retest-20261127.md",
   "latest_tp28_32_defect_sync_20261127": "docs/defects/ERYE196-028-032-production-sync-20261127.md",
   "current_batch": {
+    "report": "docs/cases/requirements/ERYE-196/results-047-052-chrome-prod-20261216.md",
+    "cases": {
+      "ERYE196-047": "Passed",
+      "ERYE196-048": "Failed",
+      "ERYE196-049": "Blocked",
+      "ERYE196-050": "Passed",
+      "ERYE196-051": "Passed",
+      "ERYE196-052": "Passed"
+    },
+    "counts": {
+      "Passed": 4,
+      "Failed": 1,
+      "Blocked": 1
+    },
+    "complete": true
+  },
+  "latest_tp35_46_design_20261216": {
+    "points": [
+      "TP-35",
+      "TP-36",
+      "TP-37",
+      "TP-38",
+      "TP-39",
+      "TP-40",
+      "TP-41",
+      "TP-42",
+      "TP-43",
+      "TP-44",
+      "TP-45",
+      "TP-46"
+    ],
+    "cases": [
+      "ERYE196-035",
+      "ERYE196-036",
+      "ERYE196-037",
+      "ERYE196-038",
+      "ERYE196-039",
+      "ERYE196-040",
+      "ERYE196-041",
+      "ERYE196-042",
+      "ERYE196-043",
+      "ERYE196-044",
+      "ERYE196-045",
+      "ERYE196-046"
+    ],
+    "status": "Not Run",
+    "document": "docs/cases/requirements/ERYE-196/cases.md"
+  },
+  "batch_035_046_20261216": {
+    "counts": {
+      "Failed": 5,
+      "Blocked": 3,
+      "Passed": 4
+    },
+    "report": "docs/cases/requirements/ERYE-196/results-035-046-chrome-prod-20261216.md"
+  },
+  "batch_full_chrome_production_20261130": {
     "report": "docs/cases/requirements/ERYE-196/results-full-chrome-production-20261130.md",
     "counts": {
       "Failed": 5,
@@ -2170,5 +2733,346 @@
     },
     "project": "https://app.cinlink.ai/?project_id=2038b8c1-8f49-4ae2-a1ae-aebdc6e5a488",
     "complete": false
+  },
+  "latest_tp35_46_defect_sync_20261216": "docs/defects/ERYE196-035-046-production-sync-20261216.md",
+  "retest_036_042_044_20261216": {
+    "report": "docs/cases/requirements/ERYE-196/results-036-042-044-chrome-prod-retest-20261216.md",
+    "cases": {
+      "ERYE196-036": "Passed",
+      "ERYE196-042": "Failed",
+      "ERYE196-044": "Blocked"
+    },
+    "counts": {
+      "Passed": 1,
+      "Failed": 1,
+      "Blocked": 1
+    },
+    "complete": true
+  },
+  "latest_tp42_defect_sync_20261216": "docs/defects/ERYE196-042-production-sync-20261216.md",
+  "testhub_sync_035_046_20261216": {
+    "verified_on": "2026-12-16",
+    "plan": "重构-2:112-1",
+    "plan_url": "https://devops.aliyun.com/testhub/plan/6ff4a9994fb67dedd3477f4f2c/case#selectedTreeIdentifier=a5d59a2f5bc60dde1bfe65150c",
+    "directory": "ERYE-196 编辑器自然语言",
+    "directory_id": "a5d59a2f5bc60dde1bfe65150c",
+    "cases": {
+      "ERYE196-035": {
+        "cloud_code": "WLAX-1445",
+        "test_case_id": "f4dc103390cdebfaa45d6798b5",
+        "test_result_id": "44dc71aece6fa132395a4b1a7e",
+        "test_status": "FAILURE"
+      },
+      "ERYE196-036": {
+        "cloud_code": "WLAX-1446",
+        "test_case_id": "1ad9e6d6c3f5cd9c799654d03a",
+        "test_result_id": "329a4b7d6e6a2e48f9de2178dd",
+        "test_status": "PASS"
+      },
+      "ERYE196-037": {
+        "cloud_code": "WLAX-1447",
+        "test_case_id": "9e3533eebae269328f06bead20",
+        "test_result_id": "3850244bc7ed5bbbae5414fc4c",
+        "test_status": "FAILURE"
+      },
+      "ERYE196-038": {
+        "cloud_code": "WLAX-1448",
+        "test_case_id": "d9d3aadf595c6646483f076d6a",
+        "test_result_id": "9dd5cef6cd83e3ae5d3ca49f7b",
+        "test_status": "PASS"
+      },
+      "ERYE196-039": {
+        "cloud_code": "WLAX-1449",
+        "test_case_id": "4c9f5a8c4a7c7652c3217ca9a7",
+        "test_result_id": "4fe62b69e96b6192d8bce4ce58",
+        "test_status": "PASS"
+      },
+      "ERYE196-040": {
+        "cloud_code": "WLAX-1450",
+        "test_case_id": "2511f096819772016ce7f6ebf4",
+        "test_result_id": "8cb475d5c67b32f26415029cdb",
+        "test_status": "FAILURE"
+      },
+      "ERYE196-041": {
+        "cloud_code": "WLAX-1451",
+        "test_case_id": "f202961629617c6154013e4327",
+        "test_result_id": "213d4a052d47ca46e4a388e444",
+        "test_status": "FAILURE"
+      },
+      "ERYE196-042": {
+        "cloud_code": "WLAX-1452",
+        "test_case_id": "d2d8e56c4dbbf9235f9e8a52d8",
+        "test_result_id": "25a99f3b5c51ac194d679c7494",
+        "test_status": "FAILURE"
+      },
+      "ERYE196-043": {
+        "cloud_code": "WLAX-1453",
+        "test_case_id": "634f4198f8f7aa29b82a743523",
+        "test_result_id": "4199f24a055f15303bb0708046",
+        "test_status": "PASS"
+      },
+      "ERYE196-044": {
+        "cloud_code": "WLAX-1454",
+        "test_case_id": "e764f5677d5bd3acea2de8bc06",
+        "test_result_id": "360e53229839601ff799b5cf57",
+        "test_status": "POSTPONE"
+      },
+      "ERYE196-045": {
+        "cloud_code": "WLAX-1455",
+        "test_case_id": "cc12ba6d7f3898578c2e7957ee",
+        "test_result_id": "9f2bf21108383d1cb8e50a9855",
+        "test_status": "PASS"
+      },
+      "ERYE196-046": {
+        "cloud_code": "WLAX-1456",
+        "test_case_id": "3e1f4c3113225871ee591da63b",
+        "test_result_id": "e3871a0b3946449c332dd48aec",
+        "test_status": "FAILURE"
+      }
+    },
+    "counts": {
+      "FAILURE": 6,
+      "POSTPONE": 1,
+      "PASS": 5
+    },
+    "directory_counts": {
+      "FAILURE": 14,
+      "TODO": 1,
+      "POSTPONE": 3,
+      "PASS": 28
+    },
+    "latest_sync_report": "docs/cases/requirements/ERYE-196/testhub-sync-035-046-20261216.md",
+    "readback_receipt": "reports/testhub-erye196-035-046-20261216/final-result.json"
+  },
+  "testhub_defect_links_20261216": {
+    "verified": true,
+    "at": "2026-12-16T19:39:49+08:00",
+    "planId": "6ff4a9994fb67dedd3477f4f2c",
+    "planName": "重构-2:112-1",
+    "directoryId": "a5d59a2f5bc60dde1bfe65150c",
+    "repoId": "0a8658b2290bed01d2f651da0d",
+    "planUrl": "https://devops.aliyun.com/testhub/plan/6ff4a9994fb67dedd3477f4f2c/case#selectedTreeIdentifier=a5d59a2f5bc60dde1bfe65150c",
+    "cases": {
+      "ERYE196-001": {
+        "case": "ERYE196-001",
+        "cloudCode": "WLAX-853",
+        "caseId": "d05661c7b07f96184046ccdaae",
+        "resultId": "4b3c143cc2b8c343bbb8076de0",
+        "defect": "FWXC-853",
+        "workitemId": "5e68a40f5f33c56fb4d0dbb7c6",
+        "subject": "【生产环境】【ERYE196-001】保存单条原文字幕后与下一条合并，显示时码延长",
+        "relationRecordId": "aa981abd62fbfa78dab40c7e22",
+        "caseLinked": true,
+        "executionLinked": true,
+        "scope": "execution",
+        "bugStatus": "测试完成"
+      },
+      "ERYE196-015": {
+        "case": "ERYE196-015",
+        "cloudCode": "WLAX-867",
+        "caseId": "abdb4ca80816be4b5c144dd851",
+        "resultId": "1f4aff4b1277ebb67f336e96b1",
+        "defect": "FWXC-855",
+        "workitemId": "f40d817d262416cf92f19afa81",
+        "subject": "【生产环境】【ERYE196-015】整组修改 BGM 和水印后，一次撤销只恢复水印",
+        "relationRecordId": "b7f4d944b2b9dbd908c5819d39",
+        "caseLinked": true,
+        "executionLinked": true,
+        "scope": "execution",
+        "bugStatus": "测试完成"
+      },
+      "ERYE196-020": {
+        "case": "ERYE196-020",
+        "cloudCode": "WLAX-872",
+        "caseId": "56202187bef64871a3e28ab95e",
+        "resultId": "2306e7a78cdba354ee023b9e32",
+        "defect": "FWXC-848",
+        "workitemId": "eb5c2633316fda3f098fae0c26",
+        "subject": "【生产环境】【ERYE199-047、ERYE196-046】MP4 导出 1080P、4K 后双语字幕缩小且换行与预览不一致",
+        "relationRecordId": "716ee8be9e8e24d257c89789b2",
+        "caseLinked": true,
+        "executionLinked": true,
+        "scope": "execution",
+        "bugStatus": "测试完成"
+      },
+      "ERYE196-021": {
+        "case": "ERYE196-021",
+        "cloudCode": "WLAX-873",
+        "caseId": "f85b4e86b9090d7e7dd1bd07a4",
+        "resultId": "4791deea1fabaf30ff723b5d90",
+        "defect": "FWXC-864",
+        "workitemId": "956fb5a7f1b26926ce32af257e",
+        "subject": "【生产环境】【ERYE196-021】导出译文 SRT 丢失标点并合并两条已保存字幕",
+        "relationRecordId": "3cf9a3edeeef0bccde6e562729",
+        "caseLinked": true,
+        "executionLinked": true,
+        "scope": "execution",
+        "bugStatus": "测试完成"
+      },
+      "ERYE196-024": {
+        "case": "ERYE196-024",
+        "cloudCode": "WLAX-876",
+        "caseId": "d81beddb309ec870f529c9d576",
+        "resultId": "36b8f1716d033d1040aa3e3013",
+        "defect": "FWXC-865",
+        "workitemId": "255d0af017ed2cab48b6838a47",
+        "subject": "【生产环境】【ERYE196-024】自然语言整组修改分步保存，未按请求一次保存",
+        "relationRecordId": "048b9796bf84eeb2931986e1c3",
+        "caseLinked": true,
+        "executionLinked": true,
+        "scope": "execution",
+        "bugStatus": "测试完成"
+      },
+      "ERYE196-028": {
+        "case": "ERYE196-028",
+        "cloudCode": "WLAX-880",
+        "caseId": "ec9fe392f1d999ae5dfad91765",
+        "resultId": "810bf5234b0187686ea8fbf887",
+        "defect": "FWXC-819",
+        "workitemId": "747132a548991066e0bc30ee95",
+        "subject": "【ERYE196-028】翻译配音任务报参数校验错误，工程缺少中文配音和译文",
+        "relationRecordId": "eb3633d2a5e0e72c1f31116e24",
+        "caseLinked": true,
+        "executionLinked": false,
+        "scope": "same_case_history",
+        "bugStatus": "测试完成"
+      },
+      "ERYE196-031": {
+        "case": "ERYE196-031",
+        "cloudCode": "WLAX-883",
+        "caseId": "992e7a66d73b205e32dc9c493e",
+        "resultId": "dad3d3b79c13762f8c6bcf78c5",
+        "defect": "FWXC-767",
+        "workitemId": "b62eed2930df8ed174cbd57362",
+        "subject": "【ERYE196-031】【ERYE196-008】跨工程编辑完成后，结果卡缺少定位到目标工程及字幕的入口",
+        "relationRecordId": "c17836541e274e6905def07940",
+        "caseLinked": true,
+        "executionLinked": true,
+        "scope": "execution",
+        "bugStatus": "待设计"
+      },
+      "ERYE196-033": {
+        "case": "ERYE196-033",
+        "cloudCode": "WLAX-964",
+        "caseId": "c81d67102481207a25421e7d83",
+        "resultId": "1874b75418a752d572d0c1d054",
+        "defect": "FWXC-794",
+        "workitemId": "2afd57c2938da62d980582bb06",
+        "subject": "【ERYE196-161】独立BGM自然语言静音未生效",
+        "relationRecordId": "51d7ee7bccda0ea1a93beee25f",
+        "caseLinked": true,
+        "executionLinked": true,
+        "scope": "mute_only",
+        "bugStatus": "测试完成"
+      },
+      "ERYE196-035": {
+        "case": "ERYE196-035",
+        "cloudCode": "WLAX-1445",
+        "caseId": "f4dc103390cdebfaa45d6798b5",
+        "resultId": "44dc71aece6fa132395a4b1a7e",
+        "defect": "FWXC-1064",
+        "workitemId": "8592f939812e99bbf24d0adbc2",
+        "subject": "【ERYE196-035】视频原声静音后新增独立原声轨，回复却称未新增轨道",
+        "relationRecordId": "81942306805f7100ce19356710",
+        "caseLinked": true,
+        "executionLinked": true,
+        "scope": "execution",
+        "bugStatus": "待确认"
+      },
+      "ERYE196-037": {
+        "case": "ERYE196-037",
+        "cloudCode": "WLAX-1447",
+        "caseId": "9e3533eebae269328f06bead20",
+        "resultId": "3850244bc7ed5bbbae5414fc4c",
+        "defect": "FWXC-1065",
+        "workitemId": "f4cd143022259e651b22d59fca",
+        "subject": "【ERYE196-037】字幕改为白字黑描边后，描边颜色偏紫且宽度从 3 变成 2",
+        "relationRecordId": "01f3aaed50f279a5edf2a01022",
+        "caseLinked": true,
+        "executionLinked": true,
+        "scope": "execution",
+        "bugStatus": "待确认"
+      },
+      "ERYE196-040": {
+        "case": "ERYE196-040",
+        "cloudCode": "WLAX-1450",
+        "caseId": "2511f096819772016ce7f6ebf4",
+        "resultId": "8cb475d5c67b32f26415029cdb",
+        "defect": "FWXC-1066",
+        "workitemId": "bfa32a48b059906a9d82d74785",
+        "subject": "【ERYE196-040】字幕背景要求 50% 不透明度，用户确认前已写入 60%",
+        "relationRecordId": "fc63cbf07e19f9902e72deed3f",
+        "caseLinked": true,
+        "executionLinked": true,
+        "scope": "execution",
+        "bugStatus": "待确认"
+      },
+      "ERYE196-041": {
+        "case": "ERYE196-041",
+        "cloudCode": "WLAX-1451",
+        "caseId": "f202961629617c6154013e4327",
+        "resultId": "213d4a052d47ca46e4a388e444",
+        "defect": "FWXC-1067",
+        "workitemId": "1023fea6829e23534fb6c79997",
+        "subject": "【ERYE196-041】对话切换卡拉 OK 后逐词高亮生效，重开字幕动画仍选中常规",
+        "relationRecordId": "968df77feb3839404acf677f4e",
+        "caseLinked": true,
+        "executionLinked": true,
+        "scope": "execution",
+        "bugStatus": "待确认"
+      },
+      "ERYE196-042": {
+        "case": "ERYE196-042",
+        "cloudCode": "WLAX-1452",
+        "caseId": "d2d8e56c4dbbf9235f9e8a52d8",
+        "resultId": "25a99f3b5c51ac194d679c7494",
+        "defect": "FWXC-1075",
+        "workitemId": "36cc9a2802bae0112d6ddd8aea",
+        "subject": "【ERYE196-042】英文字幕改为全大写并加粗后，对话称已保存但字重仍为常规 400",
+        "relationRecordId": "f6b0f19ad50f8467dfec1441b5",
+        "caseLinked": true,
+        "executionLinked": true,
+        "scope": "execution",
+        "bugStatus": "🤔AI提缺陷"
+      },
+      "ERYE196-046": {
+        "case": "ERYE196-046",
+        "cloudCode": "WLAX-1456",
+        "caseId": "3e1f4c3113225871ee591da63b",
+        "resultId": "e3871a0b3946449c332dd48aec",
+        "defect": "FWXC-848",
+        "workitemId": "eb5c2633316fda3f098fae0c26",
+        "subject": "【生产环境】【ERYE199-047、ERYE196-046】MP4 导出 1080P、4K 后双语字幕缩小且换行与预览不一致",
+        "relationRecordId": "f990dcf13bc98e31ba03859b2b",
+        "caseLinked": true,
+        "executionLinked": true,
+        "scope": "execution",
+        "bugStatus": "测试完成"
+      }
+    },
+    "caseCount": 14,
+    "executionCount": 13,
+    "uniqueIssues": 13,
+    "report": "testhub-defect-links-20261216.md"
+  },
+  "latest_tp47_52_design_20261216": {
+    "points": [
+      "TP-47",
+      "TP-48",
+      "TP-49",
+      "TP-50",
+      "TP-51",
+      "TP-52"
+    ],
+    "cases": [
+      "ERYE196-047",
+      "ERYE196-048",
+      "ERYE196-049",
+      "ERYE196-050",
+      "ERYE196-051",
+      "ERYE196-052"
+    ],
+    "status": "Not Run",
+    "document": "docs/cases/requirements/ERYE-196/cases.md"
   }
 }

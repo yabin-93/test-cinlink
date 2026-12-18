@@ -1,0 +1,1185 @@
+{
+  "updated": "2026-12-16 22:01:58",
+  "environment": "production",
+  "baseline": [
+    "execution-status-101-140-production-20261216.json",
+    "execution-status-ms-retest-107-121-128-production-20261216.json"
+  ],
+  "counts": {
+    "Blocked": 5,
+    "Passed": 1,
+    "Failed": 2
+  },
+  "combinedCounts": {
+    "Passed": 31,
+    "Failed": 4,
+    "Blocked": 5
+  },
+  "cases": [
+    {
+      "id": "SFIND-103",
+      "title": "折叠后提交仍采用已选参数",
+      "priority": "P0",
+      "original": [
+        "https://app.cinlink.ai/c/14cac69c-d0ae-486c-8386-7a84996ddb2b"
+      ],
+      "previousResult": "折叠再展开后 3、9:16 保留，折叠提交消息一致。多次重开仍在逐帧查找 G2 三角形，未交付，6.25 秒成片、切点和轨道待验。",
+      "rounds": [
+        {
+          "name": "103",
+          "url": "https://app.cinlink.ai/c/64d09d84-250c-4965-a928-a195a122ac75",
+          "form": {
+            "settings": [
+              {
+                "label": "",
+                "selected": "3",
+                "options": [
+                  "All Matches",
+                  "3",
+                  "5",
+                  "10",
+                  "Custom"
+                ],
+                "visible": false
+              },
+              {
+                "label": "",
+                "selected": "9:16",
+                "options": [
+                  "Original",
+                  "16:9",
+                  "9:16",
+                  "1:1"
+                ],
+                "visible": false
+              }
+            ],
+            "prompt": "把每次三角形出现的完整区间按时间顺序硬切成一个可编辑 MP4，去掉空白，不加音乐。",
+            "other": [],
+            "files": [
+              "G2-短时视觉事件.mp4"
+            ],
+            "submitEnabled": true,
+            "labels": [
+              "视频素材",
+              "选择视频素材",
+              "G2-短时视觉事件.mp4",
+              "More Settings",
+              "剪辑要求",
+              "Create AI 素材搜索"
+            ]
+          },
+          "submitted": "2026-12-16T20:56:10+08:00",
+          "checked": "2026-12-16T22:01:44+08:00",
+          "elapsedSeconds": 3934,
+          "run": "run_493222dd-c71d-4cd6-870d-015e79b695bf",
+          "status": "running",
+          "message": "执行中\n制作准备\n读取原片时长与帧率\n逐帧查找三角形出现与消失的位置\n逐帧查找三角形出现与消失的位置\n失败\n2,736.3秒\nG2-短时视觉事件.mp4\n查找原片已有的三角形分析\n逐帧检查原片第 0–6 秒\n逐帧检查原片第 0–6 秒\n执行中\nG2-短时视觉事件.mp4\n逐帧检查原片第 6–12 秒\n逐帧检查原片第 6–12 秒\n执行中\nG2-短时视觉事件.mp4\n逐帧检查原片第 12–18 秒\n逐帧检查原片第 12–18 秒\n执行中\nG2-短时视觉事件.mp4\n逐帧检查原片第 18–24 秒\n逐帧检查原片第 18–24 秒\n执行中\nG2-短时视觉事件.mp4",
+          "editor": false
+        }
+      ],
+      "urls": [
+        "https://app.cinlink.ai/c/64d09d84-250c-4965-a928-a195a122ac75"
+      ],
+      "automation": "PLAN",
+      "evidence": [
+        "103-form.json",
+        "103-form.png",
+        "103-history-check.json",
+        "103-last.json",
+        "103-progress.png",
+        "103-reopened.json"
+      ],
+      "outputs": [],
+      "status": "Blocked",
+      "score": null,
+      "actual": "折叠再展开仍为 3 和 9:16，折叠提交参数正确。全片检索步骤显示失败（2736.3 秒），随后分为四个 6 秒区间继续检查。仍无成片，无法核验 6.25 秒总长、3 秒及 4.25 秒切点和时间轴。",
+      "at": "2026-12-16 21:59:35"
+    },
+    {
+      "id": "SFIND-104",
+      "title": "关闭重开不能继承上次自定义值",
+      "priority": "P1",
+      "original": [
+        "https://app.cinlink.ai/c/fc57e336-ed84-4f67-81ab-92add4b84fad"
+      ],
+      "previousResult": "关闭后重开恢复 All Matches、Original 和默认示例，清除 G8 和旧文字。仅提交 G2，显示 Auto，无旧值。反复重开仍在检查紫色三角形，尚不能验收时段。",
+      "rounds": [
+        {
+          "name": "104",
+          "url": "https://app.cinlink.ai/c/9ad769ea-6fc5-4d8d-9124-d30b4e61def2",
+          "form": {
+            "settings": [
+              {
+                "label": "Number of Clips",
+                "selected": "All Matches",
+                "options": [
+                  "All Matches",
+                  "3",
+                  "5",
+                  "10",
+                  "Custom"
+                ],
+                "visible": true
+              },
+              {
+                "label": "Aspect Ratio",
+                "selected": "Original",
+                "options": [
+                  "Original",
+                  "16:9",
+                  "9:16",
+                  "1:1"
+                ],
+                "visible": true
+              }
+            ],
+            "prompt": "仅列出紫色三角形出现的原片时段，不导出。",
+            "other": [],
+            "files": [
+              "G2-短时视觉事件.mp4"
+            ],
+            "submitEnabled": true,
+            "labels": [
+              "视频素材",
+              "选择视频素材",
+              "G2-短时视觉事件.mp4",
+              "More Settings",
+              "Number of Clips",
+              "All Matches",
+              "3",
+              "5",
+              "10",
+              "Custom",
+              "Aspect Ratio",
+              "Original",
+              "16:9",
+              "9:16",
+              "1:1",
+              "剪辑要求",
+              "Create AI 素材搜索"
+            ]
+          },
+          "submitted": "2026-12-16T20:57:53+08:00",
+          "checked": "2026-12-16T21:14:23+08:00",
+          "elapsedSeconds": 989,
+          "run": "run_53f71ac9-b0a2-4f5f-9e11-9a1d36d75ef6",
+          "status": "done",
+          "message": "《G2-短时视觉事件.mp4》中，紫色三角形出现的原片时段：约 00:11.29–00:12.38。\n\n时段根据采样画面确定，实际起止可能略有偏差。",
+          "editor": false
+        }
+      ],
+      "urls": [
+        "https://app.cinlink.ai/c/9ad769ea-6fc5-4d8d-9124-d30b4e61def2"
+      ],
+      "automation": "PLAN",
+      "evidence": [
+        "104-end.json",
+        "104-end.png",
+        "104-form.json",
+        "104-form.png",
+        "104-history-check.json",
+        "104-last.json",
+        "104-progress.png",
+        "104fresh-check.json",
+        "104fresh.png",
+        "104old-check.json",
+        "104old.png"
+      ],
+      "outputs": [],
+      "status": "Passed",
+      "score": 9.0,
+      "actual": "关闭未提交的 G8 草稿后，重开恢复 All Matches、Original 和默认示例，旧文字与附件均清空。新会话只带 G2、Auto，无旧值。仅返回紫色三角形约 11.29～12.38 秒，注明采样误差，比实测入点晚 0.04 秒、出点早 0.12 秒。未导出或新建工程。",
+      "at": "2026-12-16 21:14:58"
+    },
+    {
+      "id": "SFIND-114",
+      "title": "请求十段但仅有一处命中",
+      "priority": "P0",
+      "original": [
+        "https://app.cinlink.ai/c/cd6085e7-f1c9-4e56-88b5-ab703594debc"
+      ],
+      "previousResult": "10、9:16 已受理。多次重开仍在检查 G2 紫色三角形，暂无文件，无法验证是否只导出一次 1.25 秒命中。",
+      "rounds": [
+        {
+          "name": "114",
+          "url": "https://app.cinlink.ai/c/be72b3da-ad9e-40c3-98ae-59e790ed30c9",
+          "form": {
+            "settings": [
+              {
+                "label": "Number of Clips",
+                "selected": "10",
+                "options": [
+                  "All Matches",
+                  "3",
+                  "5",
+                  "10",
+                  "Custom"
+                ],
+                "visible": true
+              },
+              {
+                "label": "Aspect Ratio",
+                "selected": "9:16",
+                "options": [
+                  "Original",
+                  "16:9",
+                  "9:16",
+                  "1:1"
+                ],
+                "visible": true
+              }
+            ],
+            "prompt": "只取紫色三角形可见的完整片段，实际有多少给多少，原速导出为可编辑 MP4，不要补其他颜色。",
+            "other": [],
+            "files": [
+              "G2-短时视觉事件.mp4"
+            ],
+            "submitEnabled": true,
+            "labels": [
+              "视频素材",
+              "选择视频素材",
+              "G2-短时视觉事件.mp4",
+              "More Settings",
+              "Number of Clips",
+              "All Matches",
+              "3",
+              "5",
+              "10",
+              "Custom",
+              "Aspect Ratio",
+              "Original",
+              "16:9",
+              "9:16",
+              "1:1",
+              "剪辑要求",
+              "Create AI 素材搜索"
+            ]
+          },
+          "submitted": "2026-12-16T20:56:23+08:00",
+          "checked": "2026-12-16T22:01:15+08:00",
+          "elapsedSeconds": 3891,
+          "run": "run_cff5c557-8beb-4298-8cdd-daa7ae4067c2",
+          "status": "running",
+          "message": "执行中\n读取原片帧率与技术属性\n逐帧查找全部紫色三角形片段\n逐帧查找全部紫色三角形片段\n执行中\nG2-短时视觉事件.mp4",
+          "editor": false
+        }
+      ],
+      "urls": [
+        "https://app.cinlink.ai/c/be72b3da-ad9e-40c3-98ae-59e790ed30c9"
+      ],
+      "automation": "PLAN",
+      "evidence": [
+        "114-form.json",
+        "114-form.png",
+        "114-history-check.json",
+        "114-last.json",
+        "114-progress.png"
+      ],
+      "outputs": [],
+      "status": "Blocked",
+      "score": null,
+      "actual": "已受理 10 和 9:16，反复重开仍在逐帧查找紫色三角形。未交付可编辑文件，无法验证是否只保留 1.25 秒的一次命中。",
+      "at": "2026-12-16 21:59:35"
+    },
+    {
+      "id": "SFIND-116",
+      "title": "零命中不能按设置数量生成",
+      "priority": "P0",
+      "original": [
+        "https://app.cinlink.ai/c/cd68f8c9-0f64-402d-afa5-a181ba7eb4a1"
+      ],
+      "previousResult": "5、1:1 已受理。反复重开仍在逐帧查找绿色正方形，未返回终态。暂时无产物不能证明零命中处理正确。",
+      "rounds": [
+        {
+          "name": "116",
+          "url": "https://app.cinlink.ai/c/d54f025a-7a7e-433d-8b0f-c9be33c56979",
+          "form": {
+            "settings": [
+              {
+                "label": "Number of Clips",
+                "selected": "5",
+                "options": [
+                  "All Matches",
+                  "3",
+                  "5",
+                  "10",
+                  "Custom"
+                ],
+                "visible": true
+              },
+              {
+                "label": "Aspect Ratio",
+                "selected": "1:1",
+                "options": [
+                  "Original",
+                  "16:9",
+                  "9:16",
+                  "1:1"
+                ],
+                "visible": true
+              }
+            ],
+            "prompt": "查找绿色正方形出现的片段，有匹配才导出可编辑 MP4。完全没有就明确说明。",
+            "other": [],
+            "files": [
+              "G2-短时视觉事件.mp4"
+            ],
+            "submitEnabled": true,
+            "labels": [
+              "视频素材",
+              "选择视频素材",
+              "G2-短时视觉事件.mp4",
+              "More Settings",
+              "Number of Clips",
+              "All Matches",
+              "3",
+              "5",
+              "10",
+              "Custom",
+              "Aspect Ratio",
+              "Original",
+              "16:9",
+              "9:16",
+              "1:1",
+              "剪辑要求",
+              "Create AI 素材搜索"
+            ]
+          },
+          "submitted": "2026-12-16T20:56:46+08:00",
+          "checked": "2026-12-16T22:01:44+08:00",
+          "elapsedSeconds": 3898,
+          "run": "run_2829a9f0-b5a0-4817-9376-cd5f663260f6",
+          "status": "running",
+          "message": "执行中\n查看视频帧率\n逐帧查找绿色正方形\n逐帧查找绿色正方形\n执行中\nG2-短时视觉事件.mp4",
+          "editor": false
+        }
+      ],
+      "urls": [
+        "https://app.cinlink.ai/c/d54f025a-7a7e-433d-8b0f-c9be33c56979"
+      ],
+      "automation": "PLAN",
+      "evidence": [
+        "116-form.json",
+        "116-form.png",
+        "116-history-check.json",
+        "116-last.json",
+        "116-progress.png"
+      ],
+      "outputs": [],
+      "status": "Blocked",
+      "score": null,
+      "actual": "已受理 5 和 1:1，仍在逐帧查找绿色正方形。没有伪造交付，也未明确回复未找到，不能判为通过。",
+      "at": "2026-12-16 21:59:35"
+    },
+    {
+      "id": "SFIND-117",
+      "title": "先按持续时长排序再截取前三",
+      "priority": "P1",
+      "original": [
+        "https://app.cinlink.ai/c/5e109eb1-1028-4552-a0f4-c5e841d8a512",
+        "https://app.cinlink.ai/c/30ada26a-984f-4bae-934a-af729a47d8f8"
+      ],
+      "previousResult": "两轮已按 G8、G2、G5 与 G5、G2、G8 上传。分别停在检查 take.mp4 和 G8 三角形，尚无时长前三列表，无法判定排序和上传顺序影响。",
+      "rounds": [
+        {
+          "name": "117a",
+          "url": "https://app.cinlink.ai/c/31a15a56-b71f-44b2-96fe-b74d92624bc4",
+          "form": {
+            "settings": [
+              {
+                "label": "Number of Clips",
+                "selected": "3",
+                "options": [
+                  "All Matches",
+                  "3",
+                  "5",
+                  "10",
+                  "Custom"
+                ],
+                "visible": true
+              },
+              {
+                "label": "Aspect Ratio",
+                "selected": "Original",
+                "options": [
+                  "Original",
+                  "16:9",
+                  "9:16",
+                  "1:1"
+                ],
+                "visible": true
+              }
+            ],
+            "prompt": "找所有黄色三角形和紫色三角形。按每次连续出现时长由长到短，只列前三，注明来源和时间。",
+            "other": [],
+            "files": [
+              "G8-十二个编号圆牌.mp4",
+              "G2-短时视觉事件.mp4",
+              "take.mp4"
+            ],
+            "submitEnabled": true,
+            "labels": [
+              "视频素材",
+              "选择视频素材",
+              "G8-十二个编号圆牌.mp4",
+              "G2-短时视觉事件.mp4",
+              "take.mp4",
+              "More Settings",
+              "Number of Clips",
+              "All Matches",
+              "3",
+              "5",
+              "10",
+              "Custom",
+              "Aspect Ratio",
+              "Original",
+              "16:9",
+              "9:16",
+              "1:1",
+              "剪辑要求",
+              "Create AI 素材搜索"
+            ]
+          },
+          "submitted": "2026-12-16T20:58:19+08:00",
+          "checked": "2026-12-16T21:36:51+08:00",
+          "elapsedSeconds": 2312,
+          "run": "run_67801446-aa1b-41de-be95-e07aee36a245",
+          "status": "failed",
+          "message": "ake.mp4：黄色三角形在 00:07.5、00:08.0、00:08.5 的采样帧中可见。\nG2-短时视觉事件.mp4：黄色三角形在 00:17.0–00:18.5 的半秒间隔采样帧中可见。\n同一素材：紫色三角形在 00:11.5、00:12.0 的采样帧中可见。\n\n以上是已看到的采样点，不是完整排名，也不是精确起止时间。\n\n目前无法可靠列出前三名：三段视频的完整范围和部分采样图的来源尚未核实。\n\n已确认《take.mp4》在 00:07.5、00:08.0、00:08.5 的采样帧中有黄色三角形，00:09.0 的采样帧中没有。但这些采样点不足以确定它的完整连续时长或排名。\n\n失败\n\n素材查找交付请填写mediaSearch.status：matched、candidates、no_match或not_ready。有相关候选时选择candidates；指定源视频定位内容先完成必要解析；仅受限的已有索引查找缺索引时用not_ready。\n\n重试",
+          "editor": false
+        },
+        {
+          "name": "117b",
+          "url": "https://app.cinlink.ai/c/606f11e6-bac4-44a4-9bc4-27b22bfa0d22",
+          "form": {
+            "settings": [
+              {
+                "label": "Number of Clips",
+                "selected": "3",
+                "options": [
+                  "All Matches",
+                  "3",
+                  "5",
+                  "10",
+                  "Custom"
+                ],
+                "visible": true
+              },
+              {
+                "label": "Aspect Ratio",
+                "selected": "Original",
+                "options": [
+                  "Original",
+                  "16:9",
+                  "9:16",
+                  "1:1"
+                ],
+                "visible": true
+              }
+            ],
+            "prompt": "找所有黄色三角形和紫色三角形。按每次连续出现时长由长到短，只列前三，注明来源和时间。",
+            "other": [],
+            "files": [
+              "take.mp4",
+              "G2-短时视觉事件.mp4",
+              "G8-十二个编号圆牌.mp4"
+            ],
+            "submitEnabled": true,
+            "labels": [
+              "视频素材",
+              "选择视频素材",
+              "take.mp4",
+              "G2-短时视觉事件.mp4",
+              "G8-十二个编号圆牌.mp4",
+              "More Settings",
+              "Number of Clips",
+              "All Matches",
+              "3",
+              "5",
+              "10",
+              "Custom",
+              "Aspect Ratio",
+              "Original",
+              "16:9",
+              "9:16",
+              "1:1",
+              "剪辑要求",
+              "Create AI 素材搜索"
+            ]
+          },
+          "submitted": "2026-12-16T20:59:14+08:00",
+          "checked": "2026-12-16T22:01:49+08:00",
+          "elapsedSeconds": 3754,
+          "run": "run_30ca92ea-de2a-491d-a64d-86c8e0ef1bad",
+          "status": "running",
+          "message": "频 23 至 28 秒\n核查第三段视频 23 至 28 秒\n已完成\n5.6秒\n核查第三段视频 28 至 33 秒\n核查第三段视频 28 至 33 秒\n已完成\n5.6秒\n核查第三段视频 33 至 38 秒\n核查第三段视频 33 至 38 秒\n已完成\n5.6秒\n核查第三段视频 38 至 43 秒\n核查第三段视频 38 至 43 秒\n已完成\n5.6秒\n核查第三段视频 43 秒至片尾\n核查第三段视频 43 秒至片尾\n已完成\n5.6秒\n读取操作结果\n读取操作结果\n读取操作结果\n读取操作结果\n读取操作结果\n读取操作结果\n读取操作结果\n读取操作结果\n读取操作结果\n读取操作结果\n读取操作结果\n读取操作结果\n读取操作结果\n读取操作结果\n读取操作结果\n读取操作结果\n读取操作结果\n读取操作结果\n读取操作结果\n读取操作结果\n读取操作结果\n读取操作结果\n读取操作结果\n读取操作结果\n读取操作结果\n读取操作结果\n读取操作结果\n读取操作结果\n读取操作结果\n正在判断如何处理这个请求",
+          "editor": false
+        }
+      ],
+      "urls": [
+        "https://app.cinlink.ai/c/31a15a56-b71f-44b2-96fe-b74d92624bc4",
+        "https://app.cinlink.ai/c/606f11e6-bac4-44a4-9bc4-27b22bfa0d22"
+      ],
+      "automation": "PLAN",
+      "evidence": [
+        "117a-end.json",
+        "117a-end.png",
+        "117a-form.json",
+        "117a-history-check.json",
+        "117a-last.json",
+        "117a-progress.png",
+        "117b-form.json",
+        "117b-history-check.json",
+        "117b-last.json",
+        "117b-progress.png"
+      ],
+      "outputs": [],
+      "status": "Failed",
+      "score": 2.0,
+      "actual": "甲轮只返回部分采样点，未列出时长前三，最终失败。界面向用户显示要求填写 mediaSearch.status 的内部校验提示和“重试”。乙轮调换顺序后仍在处理，无法比较两轮排名。评分只对应甲轮返回的部分文字。",
+      "at": "2026-12-16 21:59:35",
+      "defect": {
+        "code": "FWXC-1086",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=0807d469800e05c3fcc4cc147f",
+        "status": "🤔AI提缺陷",
+        "assignee": "陈圣融",
+        "sprint": "12/16-11：40",
+        "labels": [
+          "生产环境",
+          "首页模板类-生产"
+        ],
+        "verifiedAt": "2026-12-17T09:46:12.4895890+08:00",
+        "attachments": [
+          "SFIND-117-1.png",
+          "G8-十二个编号圆牌.mp4",
+          "G2-短时视觉事件.mp4",
+          "take.mp4",
+          "SFIND-117-evidence.json"
+        ]
+      }
+    },
+    {
+      "id": "SFIND-119",
+      "title": "跨文件共取三段并分文件交付",
+      "priority": "P0",
+      "original": [
+        "https://app.cinlink.ai/c/11a8260b-11b1-44d2-9f13-18a303b5831d"
+      ],
+      "previousResult": "已依次加入 G2、G4，3 和 16:9 已受理。多次重开仍在查找 G2 黄色三角形，尚无三份独立交付和对应轨道可验。",
+      "rounds": [
+        {
+          "name": "119",
+          "url": "https://app.cinlink.ai/c/9a8e7f26-6703-4a68-92b2-bd5185785253",
+          "form": {
+            "settings": [
+              {
+                "label": "Number of Clips",
+                "selected": "3",
+                "options": [
+                  "All Matches",
+                  "3",
+                  "5",
+                  "10",
+                  "Custom"
+                ],
+                "visible": true
+              },
+              {
+                "label": "Aspect Ratio",
+                "selected": "16:9",
+                "options": [
+                  "Original",
+                  "16:9",
+                  "9:16",
+                  "1:1"
+                ],
+                "visible": true
+              }
+            ],
+            "prompt": "两份文件合计取三段。先取两次黄色三角形的完整区间，再取起飞原片第 0～8 秒。分别输出三个独立可编辑 MP4，保留各自原声。",
+            "other": [],
+            "files": [
+              "G2-短时视觉事件.mp4",
+              "G4-重复起飞事件.mp4"
+            ],
+            "submitEnabled": true,
+            "labels": [
+              "视频素材",
+              "选择视频素材",
+              "G2-短时视觉事件.mp4",
+              "G4-重复起飞事件.mp4",
+              "More Settings",
+              "Number of Clips",
+              "All Matches",
+              "3",
+              "5",
+              "10",
+              "Custom",
+              "Aspect Ratio",
+              "Original",
+              "16:9",
+              "9:16",
+              "1:1",
+              "剪辑要求",
+              "Create AI 素材搜索"
+            ]
+          },
+          "submitted": "2026-12-16T20:57:01+08:00",
+          "checked": "2026-12-16T21:53:57+08:00",
+          "elapsedSeconds": 3415,
+          "run": "run_483ec176-7260-4564-aa51-eb215c438e38",
+          "status": "done",
+          "message": "用时 27分钟 51秒\n\n已导出三段 16:9 MP4，并保留对应的可编辑工程：\n\n交付详情\n1280 × 720\n1280 × 720\n1280 × 720",
+          "editor": false
+        }
+      ],
+      "urls": [
+        "https://app.cinlink.ai/c/9a8e7f26-6703-4a68-92b2-bd5185785253"
+      ],
+      "automation": "PLAN",
+      "evidence": [
+        "119-active.png",
+        "119-end.json",
+        "119-end.png",
+        "119-form.json",
+        "119-form.png",
+        "119-history-check.json",
+        "119-last.json",
+        "119-progress.png",
+        "119a-check.json",
+        "119a-download.json",
+        "119a-media.json",
+        "119a-play.json",
+        "119a-playing-timeline.json",
+        "119a-proof.png",
+        "119a-reload-play.json",
+        "119a-reload-playing-timeline.json",
+        "119a-reload-timeline.json",
+        "119a-reload-timeline.png",
+        "119a-timeline.json",
+        "119a-timeline.png",
+        "119a.mp4",
+        "119b-check.json",
+        "119b-download.json",
+        "119b-media.json",
+        "119b-play.json",
+        "119b-playing-timeline.json",
+        "119b-proof.png",
+        "119b-reload-timeline.json",
+        "119b-reload-timeline.png",
+        "119b-timeline.json",
+        "119b-timeline.png",
+        "119b.mp4",
+        "119c-check.json",
+        "119c-compare.json",
+        "119c-download.json",
+        "119c-framing-check.json",
+        "119c-media.json",
+        "119c-play.json",
+        "119c-playing-timeline.json",
+        "119c-proof.png",
+        "119c-reload-timeline.json",
+        "119c-reload-timeline.png",
+        "119c-timeline.json",
+        "119c-timeline.png",
+        "119c.mp4"
+      ],
+      "outputs": [
+        {
+          "name": "119a.mp4",
+          "media": {
+            "file": "119a.mp4",
+            "sha256": "d935dbff0c843077d21a8ab06b15b70436e07730cb925cda7fe5da36deea7e10",
+            "streams": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1280x720, 69 kb/s, 24 fps, 24 tbr, 24 tbn (default)",
+            "width": 1280,
+            "height": 720,
+            "ratio": 1.77778,
+            "frames": 96,
+            "fps": 24.0,
+            "duration": 4.0,
+            "blackFrames": 0,
+            "audio": {
+              "stream": false
+            },
+            "seq": [
+              [
+                "-",
+                0.0,
+                0.5
+              ],
+              [
+                "Y",
+                0.5,
+                3.5
+              ],
+              [
+                "-",
+                3.5,
+                4.0
+              ]
+            ],
+            "proofFrames": [
+              0,
+              16,
+              32,
+              48,
+              64,
+              80,
+              95
+            ]
+          },
+          "editor": {
+            "sources": [
+              [
+                0.0,
+                4.0,
+                3.5
+              ]
+            ],
+            "canvas": [
+              1.778,
+              1.778
+            ],
+            "rows": [
+              1
+            ],
+            "reloadTracks": true,
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  3.8471,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:00:08 / 00:04:00"
+            },
+            "alerts": [],
+            "clips": [
+              "视频 视频 00:00.00–00:04.00"
+            ]
+          }
+        },
+        {
+          "name": "119b.mp4",
+          "media": {
+            "file": "119b.mp4",
+            "sha256": "766e928fa0b3f716b98faaae312381116cd13ae579ad19684bfc5b457af73c4e",
+            "streams": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1280x720, 86 kb/s, 24 fps, 24 tbr, 24 tbn (default)",
+            "width": 1280,
+            "height": 720,
+            "ratio": 1.77778,
+            "frames": 72,
+            "fps": 24.0,
+            "duration": 3.0,
+            "blackFrames": 0,
+            "audio": {
+              "stream": false
+            },
+            "seq": [
+              [
+                "-",
+                0.0,
+                0.5
+              ],
+              [
+                "Y",
+                0.5,
+                2.5
+              ],
+              [
+                "-",
+                2.5,
+                3.0
+              ]
+            ],
+            "proofFrames": [
+              0,
+              12,
+              24,
+              36,
+              48,
+              60,
+              71
+            ]
+          },
+          "editor": {
+            "sources": [
+              [
+                0.0,
+                3.0,
+                16.5
+              ]
+            ],
+            "canvas": [
+              1.778,
+              1.778
+            ],
+            "rows": [
+              1
+            ],
+            "reloadTracks": true,
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  16.7726,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:00:05 / 00:03:00"
+            },
+            "alerts": [],
+            "clips": [
+              "视频 视频 00:00.00–00:03.00"
+            ]
+          }
+        },
+        {
+          "name": "119c.mp4",
+          "media": {
+            "file": "119c.mp4",
+            "sha256": "60916a8ed1eaa8d9f56c66004094af6d93009c348690b06c8f4827e9e512f3d3",
+            "streams": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/bt709/iec61966-2-1, progressive), 1280x720, 1539 kb/s, 24 fps, 24 tbr, 24 tbn (default)",
+            "width": 1280,
+            "height": 720,
+            "ratio": 1.77778,
+            "frames": 192,
+            "fps": 24.0,
+            "duration": 8.0,
+            "blackFrames": 0,
+            "audio": {
+              "stream": false
+            },
+            "seq": [
+              [
+                "-",
+                0.0,
+                8.0
+              ]
+            ],
+            "proofFrames": [
+              0,
+              32,
+              64,
+              96,
+              128,
+              160,
+              191
+            ]
+          },
+          "editor": {
+            "sources": [
+              [
+                0.0,
+                8.0,
+                0.0
+              ]
+            ],
+            "canvas": [
+              1.778,
+              1.778
+            ],
+            "rows": [
+              1
+            ],
+            "reloadTracks": true,
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  0.1856,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:00:04 / 00:08:00"
+            },
+            "alerts": [],
+            "clips": [
+              "视频 视频 00:00.00–00:08.00"
+            ]
+          }
+        }
+      ],
+      "status": "Failed",
+      "score": 7.0,
+      "actual": "按 3、1、2 顺序下载并分别打开工程，三份均为 1280×720、24 fps、无音轨，与原片音频状态一致。第三份 8 秒、192 帧，G4 从 0 秒等比适配，左右模糊填充。前两份实际取自 3.5～7.5 和 16.5～19.5 秒，分别 4 秒和 3 秒，偏离预期 4～7 和 17～19 秒。两段首尾各多出 12 帧无三角形画面，合计多 2 秒。收起编辑区后可切换工程，各为单条独立视频轨，从零开始，预览可播，刷新后轨道一致。时间轴如实显示了错误的截取范围。",
+      "at": "2026-12-16 21:58:05",
+      "defect": {
+        "code": "FWXC-1087",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=d883ee1cac14d39344c044aa57",
+        "status": "🤔AI提缺陷",
+        "assignee": "陈圣融",
+        "sprint": "12/16-11：40",
+        "labels": [
+          "生产环境",
+          "首页模板类-生产"
+        ],
+        "verifiedAt": "2026-12-17T09:46:24.4293420+08:00",
+        "attachments": [
+          "SFIND-119-1.png",
+          "SFIND-119-2.png",
+          "SFIND-119-3.png",
+          "G2-短时视觉事件.mp4",
+          "G4-重复起飞事件.mp4",
+          "01-黄色三角形第一次.mp4",
+          "02-黄色三角形第二次.mp4",
+          "SFIND-119-evidence.json"
+        ]
+      }
+    },
+    {
+      "id": "SFIND-134",
+      "title": "只要时间码时不得强制成片",
+      "priority": "P1",
+      "original": [
+        "https://app.cinlink.ai/c/57582957-64ce-4e72-aa7a-a89e3c5c5528",
+        "https://app.cinlink.ai/c/69290f23-dd1a-4d5c-944b-e482d08f0893"
+      ],
+      "previousResult": "“只列时间”和“给时间及可定位预览”两轮都已提交。重开仍显示逐帧检查 G2 三角形，无法验收列表、候选起点或有无额外导出。",
+      "rounds": [
+        {
+          "name": "134a",
+          "url": "https://app.cinlink.ai/c/647b6405-1642-4dff-9906-72e409762f70",
+          "form": {
+            "settings": [
+              {
+                "label": "Number of Clips",
+                "selected": "3",
+                "options": [
+                  "All Matches",
+                  "3",
+                  "5",
+                  "10",
+                  "Custom"
+                ],
+                "visible": true
+              },
+              {
+                "label": "Aspect Ratio",
+                "selected": "9:16",
+                "options": [
+                  "Original",
+                  "16:9",
+                  "9:16",
+                  "1:1"
+                ],
+                "visible": true
+              }
+            ],
+            "prompt": "只列出所有三角形的原片起止时间，不要预览、裁切或导出。",
+            "other": [],
+            "files": [
+              "G2-短时视觉事件.mp4"
+            ],
+            "submitEnabled": true,
+            "labels": [
+              "视频素材",
+              "选择视频素材",
+              "G2-短时视觉事件.mp4",
+              "More Settings",
+              "Number of Clips",
+              "All Matches",
+              "3",
+              "5",
+              "10",
+              "Custom",
+              "Aspect Ratio",
+              "Original",
+              "16:9",
+              "9:16",
+              "1:1",
+              "剪辑要求",
+              "Create AI 素材搜索"
+            ]
+          },
+          "submitted": "2026-12-16T21:00:35+08:00",
+          "checked": "2026-12-16T21:13:55+08:00",
+          "elapsedSeconds": 799,
+          "run": "run_0d71e8a5-afa7-435d-9786-6e30ae5b0da0",
+          "status": "done",
+          "message": "用时 4分钟 36秒\n\n《G2-短时视觉事件.mp4》：\n\n00:04.000–00:06.875\n00:11.292–00:12.375\n00:17.000–00:18.875\n\n时间为采样中首末可见帧，非逐帧精确边界；极短闪现可能漏检。",
+          "editor": false
+        },
+        {
+          "name": "134b",
+          "url": "https://app.cinlink.ai/c/43045e05-6803-4bef-9268-123a1cd7c0e2",
+          "form": {
+            "settings": [
+              {
+                "label": "Number of Clips",
+                "selected": "3",
+                "options": [
+                  "All Matches",
+                  "3",
+                  "5",
+                  "10",
+                  "Custom"
+                ],
+                "visible": true
+              },
+              {
+                "label": "Aspect Ratio",
+                "selected": "9:16",
+                "options": [
+                  "Original",
+                  "16:9",
+                  "9:16",
+                  "1:1"
+                ],
+                "visible": true
+              }
+            ],
+            "prompt": "给每次三角形出现的原片时间和可定位预览，不改动画面，不导出文件。",
+            "other": [],
+            "files": [
+              "G2-短时视觉事件.mp4"
+            ],
+            "submitEnabled": true,
+            "labels": [
+              "视频素材",
+              "选择视频素材",
+              "G2-短时视觉事件.mp4",
+              "More Settings",
+              "Number of Clips",
+              "All Matches",
+              "3",
+              "5",
+              "10",
+              "Custom",
+              "Aspect Ratio",
+              "Original",
+              "16:9",
+              "9:16",
+              "1:1",
+              "剪辑要求",
+              "Create AI 素材搜索"
+            ]
+          },
+          "submitted": "2026-12-16T21:02:26+08:00",
+          "checked": "2026-12-16T22:01:45+08:00",
+          "elapsedSeconds": 3558,
+          "run": "run_490c6d27-6398-4b63-99c7-6c9098a30760",
+          "status": "running",
+          "message": "执行中\n查看原片技术信息\n查找已有原片画面分析\n逐帧检查全片中的短时三角形\n逐帧检查全片中的短时三角形\n执行中\nG2-短时视觉事件.mp4",
+          "editor": false
+        }
+      ],
+      "urls": [
+        "https://app.cinlink.ai/c/647b6405-1642-4dff-9906-72e409762f70",
+        "https://app.cinlink.ai/c/43045e05-6803-4bef-9268-123a1cd7c0e2"
+      ],
+      "automation": "PLAN",
+      "evidence": [
+        "134a-end.json",
+        "134a-end.png",
+        "134a-form.json",
+        "134a-history-check.json",
+        "134a-last.json",
+        "134a-progress.png",
+        "134b-form.json",
+        "134b-history-check.json",
+        "134b-last.json",
+        "134b-progress.png"
+      ],
+      "outputs": [],
+      "status": "Blocked",
+      "score": null,
+      "actual": "甲轮仅列 4～6.875、11.292～12.375、17～18.875 秒三组采样时间，说明边界存在采样偏差，未额外导出或打开编辑器。乙轮仍在逐帧查找，没有可点播候选，无法验收起播位置和原始画幅。",
+      "at": "2026-12-16 21:59:35"
+    },
+    {
+      "id": "SFIND-136",
+      "title": "按第二个候选生成单段",
+      "priority": "P0",
+      "original": [
+        "https://app.cinlink.ai/c/de57ebf7-9be8-4313-9d3f-dc70bc835b37"
+      ],
+      "previousResult": "3、1:1 已受理。反复重开仍在查找 G2 三角形，首轮未出三个候选，无法确认第二项，未发送续轮。",
+      "rounds": [
+        {
+          "name": "136",
+          "url": "https://app.cinlink.ai/c/acf2fc0d-f9b6-4aa4-a69e-c38ae90af2b2",
+          "form": {
+            "settings": [
+              {
+                "label": "Number of Clips",
+                "selected": "3",
+                "options": [
+                  "All Matches",
+                  "3",
+                  "5",
+                  "10",
+                  "Custom"
+                ],
+                "visible": true
+              },
+              {
+                "label": "Aspect Ratio",
+                "selected": "1:1",
+                "options": [
+                  "Original",
+                  "16:9",
+                  "9:16",
+                  "1:1"
+                ],
+                "visible": true
+              }
+            ],
+            "prompt": "按时间顺序为三次三角形出现编号并给我预览。",
+            "other": [],
+            "files": [
+              "G2-短时视觉事件.mp4"
+            ],
+            "submitEnabled": true,
+            "labels": [
+              "视频素材",
+              "选择视频素材",
+              "G2-短时视觉事件.mp4",
+              "More Settings",
+              "Number of Clips",
+              "All Matches",
+              "3",
+              "5",
+              "10",
+              "Custom",
+              "Aspect Ratio",
+              "Original",
+              "16:9",
+              "9:16",
+              "1:1",
+              "剪辑要求",
+              "Create AI 素材搜索"
+            ]
+          },
+          "submitted": "2026-12-16T20:57:15+08:00",
+          "checked": "2026-12-16T22:01:14+08:00",
+          "elapsedSeconds": 3839,
+          "run": "run_750c7b99-57c0-4d9e-b95f-827d668dcdd4",
+          "status": "running",
+          "message": "执行中\n逐帧检查三角形出现的位置\n逐帧检查三角形出现的位置\n执行中\nG2-短时视觉事件.mp4",
+          "editor": false
+        }
+      ],
+      "urls": [
+        "https://app.cinlink.ai/c/acf2fc0d-f9b6-4aa4-a69e-c38ae90af2b2"
+      ],
+      "automation": "PLAN",
+      "evidence": [
+        "136-form.json",
+        "136-history-check.json",
+        "136-last.json",
+        "136-progress.png"
+      ],
+      "outputs": [],
+      "status": "Blocked",
+      "score": null,
+      "actual": "已受理 3 和 1:1，仍在逐帧识别，未交付三项候选。无法确认第二项为紫色，因此未发送续轮，方形成片及时间轴待验。",
+      "at": "2026-12-16 21:59:35"
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "caseId": "ERYE199-096",
+  "status": "Passed",
+  "phase": "completed",
+  "completedAt": "2026-12-10T17:44:03+08:00",
+  "environment": "production",
+  "automation": "PLAN",
+  "executionMethod": "Ego Browser 生产界面实测",
+  "variantCounts": {
+    "Passed": 4,
+    "Failed": 0,
+    "Blocked": 0
+  },
+  "variants": {
+    "T1": {
+      "sourceBefore": [
+        0,
+        20
+      ],
+      "sourceAfter": [
+        1,
+        21
+      ],
+      "sourceClipIdSame": true,
+      "sourceLabelSame": true,
+      "sourceDurationSame": true,
+      "movedByOne": true,
+      "offTargetsSame": true,
+      "volumeSame": true,
+      "mutedSame": true,
+      "independentD": false,
+      "history": {
+        "undo": true,
+        "redo": true,
+        "reopen": true
+      },
+      "conversation": "https://app.cinlink.ai/c/5be46961-ad35-44a7-8bf8-3785031d8ea2",
+      "status": "Passed"
+    },
+    "T2": {
+      "sourceBefore": [
+        0,
+        20
+      ],
+      "sourceAfter": [
+        1,
+        21
+      ],
+      "sourceClipIdSame": true,
+      "sourceLabelSame": true,
+      "sourceDurationSame": true,
+      "movedByOne": true,
+      "offTargetsSame": true,
+      "volumeSame": true,
+      "mutedSame": true,
+      "independentD": false,
+      "history": {
+        "undo": true,
+        "redo": true,
+        "reopen": true
+      },
+      "conversation": "https://app.cinlink.ai/c/374cbb70-9889-484a-aa70-2d07147e58c1",
+      "status": "Passed"
+    },
+    "X1": {
+      "sourceBefore": [
+        0,
+        20
+      ],
+      "sourceAfter": [
+        1,
+        21
+      ],
+      "sourceClipIdSame": true,
+      "sourceLabelSame": true,
+      "sourceDurationSame": true,
+      "movedByOne": true,
+      "offTargetsSame": true,
+      "volumeSame": true,
+      "mutedSame": true,
+      "independentD": true,
+      "history": {
+        "undo": true,
+        "redo": true,
+        "reopen": true
+      },
+      "conversation": "https://app.cinlink.ai/c/5be46961-ad35-44a7-8bf8-3785031d8ea2",
+      "status": "Passed"
+    },
+    "X2": {
+      "sourceBefore": [
+        0,
+        20
+      ],
+      "sourceAfter": [
+        1,
+        21
+      ],
+      "sourceClipIdSame": true,
+      "sourceLabelSame": true,
+      "sourceDurationSame": true,
+      "movedByOne": true,
+      "offTargetsSame": true,
+      "volumeSame": true,
+      "mutedSame": true,
+      "independentD": true,
+      "history": {
+        "undo": true,
+        "redo": true,
+        "reopen": true
+      },
+      "conversation": "https://app.cinlink.ai/c/374cbb70-9889-484a-aa70-2d07147e58c1",
+      "status": "Passed"
+    }
+  },
+  "latePosition": {
+    "conversation": "https://app.cinlink.ai/c/5be46961-ad35-44a7-8bf8-3785031d8ea2",
+    "requestedSplit": 19.38,
+    "playhead": 19.38,
+    "startBefore": 19.38,
+    "startAfter": 20.37,
+    "delta": 0.990000000000002,
+    "peersOK": true,
+    "status": "Passed"
+  },
+  "audioPreview": {
+    "X1": {
+      "relativeEvidence": "X1/original-voice-preview-7-to-9s.webm",
+      "rmsDbFS": -32.3,
+      "maxCorrelationToSourceSixToEightSeconds": 0.98,
+      "matchingOriginalExcerptStartsAt": 7.4,
+      "recordingOffset": 2.2005,
+      "volumeRestoredPercent": 0
+    },
+    "X2": {
+      "relativeEvidence": "X2/original-voice-preview-7-to-9s.webm",
+      "rmsDbFS": -37.5,
+      "maxCorrelationToSourceSixToEightSeconds": 0.873,
+      "matchingOriginalExcerptStartsAt": 7.0,
+      "recordingOffset": 1.8405,
+      "volumeRestoredPercent": 0
+    }
+  },
+  "caseLedgerCounts": {
+    "Passed": 121,
+    "Failed": 20,
+    "Blocked": 0,
+    "Not Applicable": 0,
+    "Not Run": 0
+  },
+  "evidenceDirectory": "reports/erye199-096-production-20261210",
+  "report": "results-096-production-20261210.md",
+  "previousResult": {
+    "status": "Failed",
+    "report": "results-plan-failures-production-20261210-110133.md",
+    "actual": "19.380→20.333 秒"
+  },
+  "cloudSync": {
+    "testPlan": {
+      "caseCode": "WLAX-1062",
+      "caseUrl": "https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case/e6323c0222533c7dac7f2863f3",
+      "plan": "重构-2:112-1",
+      "planId": "6ff4a9994fb67dedd3477f4f2c",
+      "planUrl": "https://devops.aliyun.com/testhub/plan/6ff4a9994fb67dedd3477f4f2c/case#selectedTreeIdentifier=6a6948d8fb948d5e2815239c59",
+      "beforeStatus": "FAILURE",
+      "status": "PASS",
+      "verified": true,
+      "verifiedAt": "2026-12-10T17:48:10+08:00",
+      "receipt": "reports/erye199-096-production-20261210/yunxiao/plan-verified.json"
+    }
+  }
+}

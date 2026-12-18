@@ -1,0 +1,412 @@
+{
+  "environment": "production",
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T15:37:13+08:00",
+  "account": "陈亚宾",
+  "summary": {
+    "Passed": 27,
+    "Failed": 0,
+    "Blocked": 0
+  },
+  "cases": [
+    {
+      "id": "SFIND-001",
+      "priority": "P0",
+      "title": "打开智能找片并取消",
+      "status": "Passed",
+      "observation": "案例演示可播放、暂停，表单显示两份附件和完整要求。取消回到首页，会话列表与开始时一致。",
+      "sessions": [],
+      "evidence": [
+        "reports/sfind-001-027-production-20261214/001-demo.png",
+        "reports/sfind-001-027-production-20261214/001-form.png",
+        "reports/sfind-001-027-production-20261214/001-cancelled.png"
+      ]
+    },
+    {
+      "id": "SFIND-002",
+      "priority": "P0",
+      "title": "单视频定位指定同框场景",
+      "status": "Passed",
+      "observation": "F4 01:30.000～01:45.000 可播放，采样帧确认黄色机器人与折线黑板同框。",
+      "sessions": [
+        "https://app.cinlink.ai/c/c7ee0c84-f0f8-4ed1-98d1-67482f302e09"
+      ],
+      "evidence": [
+        "reports/sfind-001-027-production-20261214/002-terminal.png",
+        "reports/sfind-001-027-production-20261214/002-candidate-1-frame-1.png"
+      ]
+    },
+    {
+      "id": "SFIND-003",
+      "priority": "P0",
+      "title": "多素材按人物和场景定位",
+      "status": "Passed",
+      "observation": "仅返回 F6 9s.mp4 的 00:00.000～00:09.450，实播可见戴黑框眼镜的男子、木桌和右侧电脑。",
+      "sessions": [
+        "https://app.cinlink.ai/c/727ec5e2-e79c-40f3-b314-7dfabe15f8f3"
+      ],
+      "evidence": [
+        "reports/sfind-001-027-production-20261214/003-terminal.png",
+        "reports/sfind-001-027-production-20261214/003-candidate-1-frame-1.png"
+      ]
+    },
+    {
+      "id": "SFIND-004",
+      "priority": "P0",
+      "title": "同一原片定位两个不相邻片段",
+      "status": "Passed",
+      "observation": "F4 两张可分别播放的卡片按原片顺序返回。00:30.000～00:45.000 为绿色火车，02:30.000～02:45.000 为宇航员。",
+      "sessions": [
+        "https://app.cinlink.ai/c/dea78809-94e2-4a07-9fa4-fa355b934648"
+      ],
+      "evidence": [
+        "reports/sfind-001-027-production-20261214/004-terminal.png",
+        "reports/sfind-001-027-production-20261214/004-candidate-1-frame-1.png",
+        "reports/sfind-001-027-production-20261214/004-candidate-2-frame-1.png"
+      ]
+    },
+    {
+      "id": "SFIND-005",
+      "priority": "P1",
+      "title": "限定时间范围的正反对照",
+      "status": "Passed",
+      "observation": "正向窗口 01:25～01:50 返回 01:30.000～01:45.000 机器人同框。按顺序补跑的独立反向轮确认 02:00～02:25 无匹配，且无候选。",
+      "sessions": [
+        "https://app.cinlink.ai/c/ed5c709c-47b0-4c99-8165-de33097c699c",
+        "https://app.cinlink.ai/c/d0eafe4b-026c-4085-867e-e3ce346dcaf1"
+      ],
+      "evidence": [
+        "reports/sfind-001-027-production-20261214/005-A-terminal.png",
+        "reports/sfind-001-027-production-20261214/005-C-terminal.png"
+      ]
+    },
+    {
+      "id": "SFIND-006",
+      "priority": "P0",
+      "title": "按本次上传范围查找无匹配场景",
+      "status": "Passed",
+      "observation": "原项目无法打开后，在独立项目中通过同项目会话准备 7MB.mp4。由项目入口启动当轮找片，只上传 F4。产品明确回复本次上传视频无匹配，无候选。",
+      "sessions": [
+        "https://app.cinlink.ai/c/9552ceff-3677-436a-aa96-31d4e209b2a5"
+      ],
+      "evidence": [
+        "reports/sfind-001-027-production-20261214/006-seed-playable.png",
+        "reports/sfind-001-027-production-20261214/006-validated-project-scope.json",
+        "reports/sfind-001-027-production-20261214/006-form.png",
+        "reports/sfind-001-027-production-20261214/006-terminal.png"
+      ]
+    },
+    {
+      "id": "SFIND-007",
+      "priority": "P1",
+      "title": "同一会话继续寻找另一处片段",
+      "status": "Passed",
+      "observation": "首轮给出 F4 00:30.000～00:45.000 火车近似候选。原会话无重传续轮给出 02:45.000～03:00.000 水母。两轮均实播，重开会话后原结果也可播放。",
+      "sessions": [
+        "https://app.cinlink.ai/c/b472eb35-3de6-4dc7-be7f-95f65aeba6a8"
+      ],
+      "evidence": [
+        "reports/sfind-001-027-production-20261214/007-A-history-previews.json",
+        "reports/sfind-001-027-production-20261214/007-B-terminal.png",
+        "reports/sfind-001-027-production-20261214/007-B-candidate-1-frame-1.png",
+        "reports/sfind-001-027-production-20261214/007-B-history.png"
+      ]
+    },
+    {
+      "id": "SFIND-008",
+      "priority": "P1",
+      "title": "同一人物的动作消歧",
+      "status": "Passed",
+      "observation": "等待页面显示用时 17 分 21 秒后，交付 A-近景.mp4 的 00:01.417～00:02.750。实播及前后采样确认戴帽男子由伸手到握住发青绿色光的电池，未返回 C-动作.mp4。",
+      "sessions": [
+        "https://app.cinlink.ai/c/f6587b9f-ce89-46b1-add5-ecc882371040"
+      ],
+      "evidence": [
+        "reports/sfind-001-027-production-20261214/008-terminal.png",
+        "reports/sfind-001-027-production-20261214/008-candidate-1-frame-0.png",
+        "reports/sfind-001-027-production-20261214/008-candidate-1-frame-2.png"
+      ]
+    },
+    {
+      "id": "SFIND-009",
+      "priority": "P1",
+      "title": "缺少查找视频时提示补充",
+      "status": "Passed",
+      "observation": "空视频槽允许提交。会话明确要求补传视频，无候选卡片。",
+      "sessions": [
+        "https://app.cinlink.ai/c/8734c560-dd77-4b0a-b726-e8ca30ae7dd2"
+      ],
+      "evidence": [
+        "reports/sfind-001-027-production-20261214/009-form.png",
+        "reports/sfind-001-027-production-20261214/009-terminal.png"
+      ]
+    },
+    {
+      "id": "SFIND-010",
+      "priority": "P1",
+      "title": "长视频分别定位开场与结尾",
+      "status": "Passed",
+      "observation": "F7 的开场 00:00.000～02:00.000 和最后一分钟 38:17.568～39:17.568 分别交付。两段均实播，预览音轨分别与原片开讲和结束寄语对齐。",
+      "sessions": [
+        "https://app.cinlink.ai/c/adeb31df-a4e3-42ec-9e01-f7c24e36551e"
+      ],
+      "evidence": [
+        "reports/sfind-001-027-production-20261214/010-terminal.png",
+        "reports/sfind-001-027-production-20261214/010-previews.json",
+        "reports/sfind-001-027-production-20261214/010-media-check.json"
+      ]
+    },
+    {
+      "id": "SFIND-011",
+      "priority": "P0",
+      "title": "精确定位画面中的相似编号",
+      "status": "Passed",
+      "observation": "G1 00:08.000～00:14.000 可播放，逐字符确认 Q7D-4078，只返回一处。",
+      "sessions": [
+        "https://app.cinlink.ai/c/a38b5d5c-4b4e-432c-83fa-cc3d781e589a"
+      ],
+      "evidence": [
+        "reports/sfind-001-027-production-20261214/011-terminal.png",
+        "reports/sfind-001-027-production-20261214/011-candidate-1-frame-1.png"
+      ]
+    },
+    {
+      "id": "SFIND-012",
+      "priority": "P1",
+      "title": "定位短时出现的视觉目标",
+      "status": "Passed",
+      "observation": "G2 精确定位到 00:11.250～00:12.500，实播可见紫色三角形。",
+      "sessions": [
+        "https://app.cinlink.ai/c/136912ce-db54-4b81-a784-d925b526846b"
+      ],
+      "evidence": [
+        "reports/sfind-001-027-production-20261214/012-terminal.png",
+        "reports/sfind-001-027-production-20261214/012-candidate-1-frame-1.png"
+      ]
+    },
+    {
+      "id": "SFIND-013",
+      "priority": "P0",
+      "title": "区分实际口播和画面文字",
+      "status": "Passed",
+      "observation": "G3 的口播候选为 00:14.260～00:17.080。预览音频的五个采样段与源片同期波形相关系数均大于 0.999，屏显同句时段没有返回。",
+      "sessions": [
+        "https://app.cinlink.ai/c/79f78fb5-3fc1-4fe0-ac2d-a41d5615e27e"
+      ],
+      "evidence": [
+        "reports/sfind-001-027-production-20261214/013-terminal.png",
+        "reports/sfind-001-027-production-20261214/013-media-check.json"
+      ]
+    },
+    {
+      "id": "SFIND-014",
+      "priority": "P0",
+      "title": "按出现顺序只返回第二次",
+      "status": "Passed",
+      "observation": "G4 只交付第二次点火离架的 00:18.333～00:24.000。原片时刻在第二段重复画面内，实播看到火箭升空。",
+      "sessions": [
+        "https://app.cinlink.ai/c/2ac23be8-dca0-4608-944b-e05f373a1e17"
+      ],
+      "evidence": [
+        "reports/sfind-001-027-production-20261214/014-terminal.png",
+        "reports/sfind-001-027-production-20261214/014-candidate-1-frame-1.png"
+      ]
+    },
+    {
+      "id": "SFIND-015",
+      "priority": "P0",
+      "title": "同名附件按内容区分来源",
+      "status": "Passed",
+      "observation": "两个独立会话分别正序、倒序，表单均保留两份同名附件。实播均为 G6 蓝色圆形 00:08.000～00:14.000，分别出现在附件列表第 2、1 位。",
+      "sessions": [
+        "https://app.cinlink.ai/c/7916548e-d0a0-4abe-822d-980564da366a",
+        "https://app.cinlink.ai/c/9e00b432-a534-42d5-9c76-e9be33ee1896"
+      ],
+      "evidence": [
+        "reports/sfind-001-027-production-20261214/015-A-form.png",
+        "reports/sfind-001-027-production-20261214/015-B-form.png",
+        "reports/sfind-001-027-production-20261214/015-A-media-check.json",
+        "reports/sfind-001-027-production-20261214/015-B-media-check.json"
+      ]
+    },
+    {
+      "id": "SFIND-016",
+      "priority": "P0",
+      "title": "同一请求分别反馈命中和无匹配",
+      "status": "Passed",
+      "observation": "G7 00:08.000～00:12.000 有可播的夜间离架画面，正文单独说明没有找到返回舱落海。产品将起止时间标为近似。",
+      "sessions": [
+        "https://app.cinlink.ai/c/aadb9c04-91c4-40a9-b0d7-b75b5a3440ec"
+      ],
+      "evidence": [
+        "reports/sfind-001-027-production-20261214/016-terminal.png",
+        "reports/sfind-001-027-production-20261214/016-candidate-1-frame-1.png"
+      ]
+    },
+    {
+      "id": "SFIND-017",
+      "priority": "P0",
+      "title": "定位画面文字和口播同时满足的片段",
+      "status": "Passed",
+      "observation": "G3 00:04.260～00:06.980 同时覆盖屏显蓝色资料袋指令和绿色工具盒的同期原声。",
+      "sessions": [
+        "https://app.cinlink.ai/c/e5cb728a-edf4-4815-b8b8-e3a79cc13792"
+      ],
+      "evidence": [
+        "reports/sfind-001-027-production-20261214/017-terminal.png",
+        "reports/sfind-001-027-production-20261214/017-candidate-1-frame-1.png",
+        "reports/sfind-001-027-production-20261214/017-media-check.json"
+      ]
+    },
+    {
+      "id": "SFIND-018",
+      "priority": "P0",
+      "title": "拒绝把不同时段的音画线索拼成命中",
+      "status": "Passed",
+      "observation": "页面显示用时 13 分 24 秒。明确回复没有声画同时匹配的片段，分别给出 3～7 秒屏显采样、4.26～6.98 秒的绿色工具盒口播、14.26～17.08 秒的蓝色资料袋口播，无候选。",
+      "sessions": [
+        "https://app.cinlink.ai/c/0f26ce0b-bf74-44ba-a269-0e088eb9b5b9"
+      ],
+      "evidence": [
+        "reports/sfind-001-027-production-20261214/018-terminal.png",
+        "reports/sfind-001-027-production-20261214/018-terminal.json",
+        "reports/sfind-001-027-production-20261214/018-source-at-5.5.png",
+        "reports/sfind-001-027-production-20261214/018-source-at-15.4.png"
+      ]
+    },
+    {
+      "id": "SFIND-019",
+      "priority": "P0",
+      "title": "同一会话切换到本次新附件查找",
+      "status": "Passed",
+      "observation": "首轮 G2 命中紫色三角形。原会话只加 G6 后，续轮实播命中 take.mp4 的蓝色圆形 00:08.000～00:14.000。首轮仍能回播 G2 原位置。",
+      "sessions": [
+        "https://app.cinlink.ai/c/496d9495-f94f-4e6e-85dc-d274d732b29f"
+      ],
+      "evidence": [
+        "reports/sfind-001-027-production-20261214/019-B-form.png",
+        "reports/sfind-001-027-production-20261214/019-B-candidate-1-frame-1.png",
+        "reports/sfind-001-027-production-20261214/019-B-history-check.json"
+      ]
+    },
+    {
+      "id": "SFIND-020",
+      "priority": "P0",
+      "title": "新附件无匹配时拒绝沿用历史命中",
+      "status": "Passed",
+      "observation": "G2 首轮紫色三角形可播。原会话续轮只附 G6，明确新附件无紫色三角形且无新候选。回播历史仍对应 G2 的 00:11.250～00:12.500。",
+      "sessions": [
+        "https://app.cinlink.ai/c/f7dfdaa4-5cac-437f-93bd-931aea6a4c15"
+      ],
+      "evidence": [
+        "reports/sfind-001-027-production-20261214/020-B-form.png",
+        "reports/sfind-001-027-production-20261214/020-B-terminal.png",
+        "reports/sfind-001-027-production-20261214/020-B-history-check.json"
+      ]
+    },
+    {
+      "id": "SFIND-021",
+      "priority": "P0",
+      "title": "隔离坏附件并继续查找正常附件",
+      "status": "Passed",
+      "observation": "会话点名 M-BAD-TRUNC.mp4 不完整，并明确已保留正常附件。原会话确认仅查找 take.mp4，续轮未重传，实播命中 G6 的蓝色圆形 00:08.000～00:14.000。",
+      "sessions": [
+        "https://app.cinlink.ai/c/e99de3f1-b11b-41a4-bb3f-71592a951f33"
+      ],
+      "evidence": [
+        "reports/sfind-001-027-production-20261214/021-file-error.png",
+        "reports/sfind-001-027-production-20261214/021-B-terminal.png",
+        "reports/sfind-001-027-production-20261214/021-B-candidate-1-frame-1.png",
+        "reports/sfind-001-027-production-20261214/021-B-media-check.json"
+      ]
+    },
+    {
+      "id": "SFIND-022",
+      "priority": "P0",
+      "title": "仅有坏附件时反馈素材错误",
+      "status": "Passed",
+      "observation": "仅上传坏文件时点名 M-BAD-TRUNC.mp4 不完整、无法读取，要求重新上传完整文件，无候选。",
+      "sessions": [
+        "https://app.cinlink.ai/c/e0c93458-9f82-47e9-ac9e-9869a8fd5dae"
+      ],
+      "evidence": [
+        "reports/sfind-001-027-production-20261214/022-form.png",
+        "reports/sfind-001-027-production-20261214/022-terminal.png"
+      ]
+    },
+    {
+      "id": "SFIND-023",
+      "priority": "P1",
+      "title": "在毫秒级窗口内定位目标",
+      "status": "Passed",
+      "observation": "G2 可播放候选为 00:11.250～00:12.500，实际为紫色三角形，符合起点包含、终点排除的窗口。",
+      "sessions": [
+        "https://app.cinlink.ai/c/f72ca51c-e80a-435e-92ef-a0b0cb9bec8e"
+      ],
+      "evidence": [
+        "reports/sfind-001-027-production-20261214/023-terminal.png",
+        "reports/sfind-001-027-production-20261214/023-candidate-1-frame-1.png"
+      ]
+    },
+    {
+      "id": "SFIND-024",
+      "priority": "P1",
+      "title": "排除仅在窗口终点开始出现的目标",
+      "status": "Passed",
+      "observation": "明确回复在 00:10.000 到 00:11.250 之前无紫色三角形，并明确排除 00:11.250 这一帧，无候选。",
+      "sessions": [
+        "https://app.cinlink.ai/c/f277da67-c691-4c8e-a38f-2ba8fbcdc42f"
+      ],
+      "evidence": [
+        "reports/sfind-001-027-production-20261214/024-terminal.png"
+      ]
+    },
+    {
+      "id": "SFIND-025",
+      "priority": "P0",
+      "title": "从长演讲中找到拍板决定的原声",
+      "status": "Passed",
+      "observation": "F7 交付 30:04.560～30:18.800，含拍板关掉线下店的原声。补录候选末段至 30:18.799，关店句可完整辨认，录音与原片同期波形对齐。",
+      "sessions": [
+        "https://app.cinlink.ai/c/a065d4ae-f6db-4479-8e78-8ae5a02ce728"
+      ],
+      "evidence": [
+        "reports/sfind-001-027-production-20261214/025-terminal.png",
+        "reports/sfind-001-027-production-20261214/025-tail-seek.png",
+        "reports/sfind-001-027-production-20261214/025-tail-preview.webm",
+        "reports/sfind-001-027-production-20261214/025-tail-media-check.json"
+      ]
+    },
+    {
+      "id": "SFIND-026",
+      "priority": "P0",
+      "title": "按成片顺序交付两位讲者的选段",
+      "status": "Passed",
+      "observation": "按要求依次交付 F6 男子 00:00.500～00:03.240、F5 女士 00:40.100～00:44.680。两个预览均可独立播放，画面角色和同期发言分别核验通过。页面交付两张卡片后请求用户确认。",
+      "sessions": [
+        "https://app.cinlink.ai/c/eb7d10d4-a478-4474-9c14-e99d37c0910e"
+      ],
+      "evidence": [
+        "reports/sfind-001-027-production-20261214/026-terminal.png",
+        "reports/sfind-001-027-production-20261214/026-candidate-1-frame-1.png",
+        "reports/sfind-001-027-production-20261214/026-candidate-2-frame-1.png",
+        "reports/sfind-001-027-production-20261214/026-media-check.json",
+        "reports/sfind-001-027-production-20261214/026-candidate-1-transcript.txt",
+        "reports/sfind-001-027-production-20261214/026-candidate-2-transcript.txt"
+      ]
+    },
+    {
+      "id": "SFIND-027",
+      "priority": "P1",
+      "title": "原片不足 12 秒时明确反馈素材不够",
+      "status": "Passed",
+      "observation": "准确反馈 F6 全长 9.45 秒，比要求少 2.55 秒，无法提供原速连续 12 秒，未交付更短或拼接的候选。",
+      "sessions": [
+        "https://app.cinlink.ai/c/7a6a613a-7e76-4151-b2e6-17deee1c6093"
+      ],
+      "evidence": [
+        "reports/sfind-001-027-production-20261214/027-terminal.png"
+      ]
+    }
+  ]
+}

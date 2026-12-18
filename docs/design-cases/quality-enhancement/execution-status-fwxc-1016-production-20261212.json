@@ -1,0 +1,54 @@
+{
+  "serialNumber": "FWXC-1016",
+  "originalResult": "Failed",
+  "verifiedBusiness": true,
+  "sessionId": "dc985080-e347-4e39-abba-98c4c11db699",
+  "outcome": "原场景 QENH-017 的必验项失败：坏图已被点名拒绝，显示「浏览器无法读取此媒体格式」和「重试」，缺少重新上传或替换坏文件的指引。原通用发送待确认未复现。有效换件对照实际交付 3438×1440 PNG。原 QENH-018 独立续轮及扩散将在同一修复轮继续。",
+  "evidence": [
+    "reports/fixed-monitor-20261211-095242/execution/1016/o1-draft.png",
+    "reports/fixed-monitor-20261211-095242/execution/1016/o1-latest-ui.txt",
+    "reports/fixed-monitor-20261211-095242/execution/1016/o1-latest.png",
+    "reports/fixed-monitor-20261211-095242/execution/1016/o1-recovery-terminal.png",
+    "reports/fixed-monitor-20261211-095242/execution/1016/o1-recovery-output.png",
+    "reports/fixed-monitor-20261211-095242/execution/1016/o1-recovery-image-audit.txt"
+  ],
+  "atBeijing": "2026-12-12T11:43:32+08:00",
+  "environment": "production",
+  "browser": "Google Chrome",
+  "caseIds": [
+    "QENH-017",
+    "QENH-018"
+  ],
+  "cloudStatus": "❌AI未通过",
+  "cloudReadbackVerified": true,
+  "scenarios": {
+    "QENH-017": {
+      "negative": "Failed",
+      "replacement": "Passed"
+    },
+    "QENH-018": {
+      "result": "Failed",
+      "sessionId": "4c927b68-2e9e-467b-924e-06d48fc4b95d",
+      "previousArtifactPreserved": true,
+      "evidence": [
+        "reports/fixed-monitor-20261211-095242/execution/1016/o2-bad-video-latest.png",
+        "reports/fixed-monitor-20261211-095242/execution/1016/o2-baseline-video-audit.json",
+        "reports/fixed-monitor-20261211-095242/execution/1016/o2-old-playback.json",
+        "reports/fixed-monitor-20261211-095242/execution/1016/o2-history-sha256.txt"
+      ]
+    }
+  },
+  "expansions": {
+    "E1": {
+      "result": "Failed",
+      "sessionId": "5b7ff6b3-edb8-47ee-8058-77daeef2e196",
+      "evidence": "reports/fixed-monitor-20261211-095242/execution/1016/e1-terminal.png"
+    },
+    "E2": {
+      "result": "Failed",
+      "sessionId": "ca106e0b-4074-40ee-b1e6-5fb9aa5a5831",
+      "evidence": "reports/fixed-monitor-20261211-095242/execution/1016/e2-terminal.png"
+    }
+  },
+  "completedAtBeijing": "2026-12-12T11:51:00+08:00"
+}

@@ -1,0 +1,21 @@
+{
+  "case": "ERYE199-047",
+  "defect": "FWXC-846",
+  "original": "Passed",
+  "cloudStatus": "✅AI通过",
+  "environment": "production",
+  "browser": "Google Chrome",
+  "accountDisplayName": "陈亚宾 Creator",
+  "report": "docs/defects/fixed-monitor-20261210-175908.md",
+  "automation": "PLAN",
+  "expansions": [
+    "Passed",
+    "Passed"
+  ],
+  "uncovered": [
+    "historical multi-format batch; original UI now single-select",
+    "reopening after failed export"
+  ],
+  "completedAtBeijing": "2026-12-10T18:36:02+08:00",
+  "cloudFinalReadback": "reports/fixed-monitor-20261210-175908/cloud/FWXC-846/final-readback.json"
+}

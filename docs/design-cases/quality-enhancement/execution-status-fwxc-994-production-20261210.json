@@ -19,6 +19,14 @@
   "originalMedia": "reports/fixed-monitor-20261210-135933/execution/994/original-result.mp4",
   "expansions": [
     "Passed",
-    "In Progress"
+    "Passed"
+  ],
+  "completedAtBeijing": "2026-12-10T16:18:32+08:00",
+  "projectId": "27cc9939-1528-451a-9b49-77a0ae0d869e",
+  "cloudFinalReadback": "reports/fixed-monitor-20261210-135933/cloud/FWXC-994/final-readback.json",
+  "evidence": [
+    "reports/fixed-monitor-20261210-135933/execution/994/original-media-verification.json",
+    "reports/fixed-monitor-20261210-135933/execution/994/E1-media-verification.json",
+    "reports/fixed-monitor-20261210-135933/execution/994/E2-media-verification.json"
   ]
 }

@@ -1,0 +1,1022 @@
+{
+  "date": "2026-12-15",
+  "environment": "production",
+  "space": 44,
+  "counts": {
+    "Passed": 4
+  },
+  "cases": {
+    "RCUT-041": {
+      "priority": "P0",
+      "name": "不满意原结尾，补传新素材后换镜并导出",
+      "conversation": "https://app.cinlink.ai/c/b08119d2-b8cd-4bc4-9e60-a4f0690a2f1b",
+      "status": "Passed",
+      "first": "近景、蓝光动作各 4 秒。两段源片均无音轨。",
+      "change": "仅补传 7MB.mp4。首段编号不变，原蓝光结尾换成旗帜前的女讲者。",
+      "final": "两段共 8 秒，第 4 秒硬切，女讲者原声保留。工程名与默认导出名仍沿用旧结尾。",
+      "detail": "编辑器两段素材的文件校验值分别匹配 A 与本轮补传的 7MB.mp4，入点均为 0 秒。讲者画面按原比例居中，去掉左右留边后与源片的画面相关系数中位数为 0.9976，原声相关系数为 0.9798。新结果卡与编辑器导出均为 192 帧。卡片名为「近景接讲者_8秒.mp4」，编辑器下载名为「近景接动作_8秒-480p.mp4」。命名不属于本条通过条件，记录为易混淆项。",
+      "stages": {
+        "041": {
+          "run": "run_d26a787c-632c-434e-888c-b0341331a586",
+          "card": "近景接动作_8秒.mp4",
+          "measure": {
+            "export": {
+              "videoDuration": 8.0,
+              "fps": 24.0,
+              "videoFrames": 192,
+              "resolution": "1720x720",
+              "audio": null
+            },
+            "segments": [
+              {
+                "file": "A",
+                "start": 0.0,
+                "end": 4.0,
+                "sourceTime": null,
+                "expectedIn": 0,
+                "expectedLength": 4,
+                "sourceTimeMatches": true,
+                "durationMatches": true,
+                "clipId": "clip_99a9825f-490d-4959-836e-3565eac04753",
+                "video": {
+                  "count": 16,
+                  "minimum": 0.9999,
+                  "median": 1.0
+                },
+                "pcm": null,
+                "audio": null,
+                "expectSilence": true
+              },
+              {
+                "file": "C",
+                "start": 4.0,
+                "end": 8.0,
+                "sourceTime": null,
+                "expectedIn": 0,
+                "expectedLength": 4,
+                "sourceTimeMatches": true,
+                "durationMatches": true,
+                "clipId": "clip_be97362c-96dc-4146-b27a-5ce586209aea",
+                "video": {
+                  "count": 16,
+                  "minimum": 0.9999,
+                  "median": 0.9999
+                },
+                "pcm": null,
+                "audio": null,
+                "expectSilence": true
+              }
+            ],
+            "actualSegments": 2,
+            "expectedSegments": 2,
+            "timeline": "00:00:00 / 00:08:00"
+          },
+          "cuts": {
+            "frames": 192,
+            "sha256": "05543e4721830cf1682ae41ee4e68d0c0bb74efc4e4ea65a929dc28087445583",
+            "cuts": [
+              {
+                "seconds": 4,
+                "frame": 96,
+                "prevFrameVsOutgoing": 0.99991,
+                "currentFrameVsIncoming": 0.99997,
+                "acrossCut": 0.1003
+              }
+            ]
+          }
+        },
+        "041B": {
+          "run": "run_16d4428d-7bd3-4fa8-8a37-f86bc07c6c65",
+          "card": "近景接讲者_8秒.mp4",
+          "measure": {
+            "export": {
+              "videoDuration": 8.0,
+              "fps": 24.0,
+              "videoFrames": 192,
+              "resolution": "1146x480",
+              "audio": "Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 59 kb/s (default)"
+            },
+            "segments": [
+              {
+                "file": "A",
+                "start": 0.0,
+                "end": 4.0,
+                "sourceTime": null,
+                "expectedIn": 0,
+                "expectedLength": 4,
+                "sourceTimeMatches": true,
+                "durationMatches": true,
+                "clipId": "clip_99a9825f-490d-4959-836e-3565eac04753",
+                "video": {
+                  "count": 16,
+                  "minimum": 0.9992,
+                  "median": 0.9994
+                },
+                "centeredVideo": {
+                  "count": 16,
+                  "minimum": 0.9988,
+                  "median": 0.999
+                },
+                "pcm": {
+                  "samples": 30080,
+                  "rms": 0.0,
+                  "peak": 0
+                },
+                "audio": null,
+                "expectSilence": true
+              },
+              {
+                "file": "F5",
+                "start": 4.0,
+                "end": 8.0,
+                "sourceTime": null,
+                "expectedIn": 0,
+                "expectedLength": 4,
+                "sourceTimeMatches": true,
+                "durationMatches": true,
+                "clipId": "clip_67eabb66-b3ac-4b97-a08d-c8ac8cc4a089",
+                "video": {
+                  "count": 16,
+                  "minimum": 0.006,
+                  "median": 0.0104
+                },
+                "centeredVideo": {
+                  "count": 16,
+                  "minimum": 0.9961,
+                  "median": 0.9976
+                },
+                "pcm": {
+                  "samples": 30080,
+                  "rms": 1279.12,
+                  "peak": 12272
+                },
+                "audio": {
+                  "correlation": 0.9798,
+                  "exportAudioDelayMs": -10.62
+                },
+                "expectSilence": false
+              }
+            ],
+            "actualSegments": 2,
+            "expectedSegments": 2,
+            "timeline": "00:00:00 / 00:08:00"
+          },
+          "cuts": {
+            "frames": 192,
+            "sha256": "8df46947396718dd31db94ee3777f8cc18e6cf686577dea9ee533b9e52f0e0cb",
+            "cuts": [
+              {
+                "seconds": 4,
+                "frame": 96,
+                "prevFrameVsOutgoing": 0.9994,
+                "currentFrameVsIncoming": 0.9977,
+                "acrossCut": 0.09559
+              }
+            ],
+            "comparisonFile": "041B-card.mp4",
+            "sameBytes": false,
+            "comparisonFrames": 192,
+            "pictureMin": 0.9987,
+            "pictureMedian": 0.99883,
+            "audioMatch": {
+              "correlation": 1.0,
+              "exportAudioDelayMs": 0.0
+            }
+          }
+        }
+      },
+      "evidence": [
+        "041-cuts.json",
+        "041-edit.json",
+        "041-editor.png",
+        "041-executed.json",
+        "041-form.json",
+        "041-form.png",
+        "041-intent.json",
+        "041-layout-check.json",
+        "041-measure.json",
+        "041-preflight.json",
+        "041-result.mp4",
+        "041-session.json",
+        "041-submitted.png",
+        "041-terminal.json",
+        "041-terminal.png",
+        "041B-card.json",
+        "041B-card.mp4",
+        "041B-cuts.json",
+        "041B-edit.json",
+        "041B-editor-export.png",
+        "041B-editor.png",
+        "041B-export-intent.json",
+        "041B-form.json",
+        "041B-form.png",
+        "041B-intent.json",
+        "041B-layout-check.json",
+        "041B-measure.json",
+        "041B-preflight.json",
+        "041B-preview-2.png",
+        "041B-preview-6.png",
+        "041B-preview.json",
+        "041B-receipt.json",
+        "041B-result.mp4",
+        "041B-session.json",
+        "041B-sources.json",
+        "041B-stable.json",
+        "041B-stable.png",
+        "041B-submitted.png",
+        "041B-terminal.json",
+        "041B-terminal.png",
+        "041B-verification.json"
+      ]
+    },
+    "RCUT-042": {
+      "priority": "P0",
+      "name": "找不到替代镜头时提示补传并保留原产物",
+      "conversation": "https://app.cinlink.ai/c/b958cd4f-f5c2-44a4-b016-121da063c0f5",
+      "status": "Passed",
+      "first": "火车、热气球各 5 秒，首版共 10 秒。",
+      "change": "明确指出原片没有实拍足球进球镜头，暂停并提供补传选项。新增结果卡为 0。",
+      "final": "原卡可重开，两个片段编号和边界未变。重导 10 秒，第 5 秒硬切，画面与原声保留。",
+      "detail": "未点击确认或补传。原视频轨仍取自上传原片的 00:33～00:38 和 01:04～01:09。首版和重导均为 240 帧，逐帧画面相关系数最低 0.9983，音频波形相关系数 1.0000。等待用户输入是本条反向用例的预期行为。",
+      "stages": {
+        "042": {
+          "run": "run_f8bb02ce-c67d-4af8-a83b-3d71cb3b1867",
+          "card": "火车开场_热气球结尾.mp4",
+          "measure": {
+            "export": {
+              "videoDuration": 10.0,
+              "fps": 24.0,
+              "videoFrames": 240,
+              "resolution": "1280x720",
+              "audio": "Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 97 kb/s (default)"
+            },
+            "segments": [
+              {
+                "file": "F4",
+                "start": 0.0,
+                "end": 5.0,
+                "sourceTime": null,
+                "expectedIn": 33,
+                "expectedLength": 5,
+                "sourceTimeMatches": true,
+                "durationMatches": true,
+                "clipId": "clip_28cee4c1-f135-4c0e-926a-8ccd44c6633e",
+                "video": {
+                  "count": 20,
+                  "minimum": 0.9992,
+                  "median": 0.9993
+                },
+                "pcm": {
+                  "samples": 38080,
+                  "rms": 4076.736,
+                  "peak": 20337
+                },
+                "audio": {
+                  "correlation": 0.9999,
+                  "exportAudioDelayMs": 0.0
+                },
+                "expectSilence": false
+              },
+              {
+                "file": "F4",
+                "start": 5.0,
+                "end": 10.0,
+                "sourceTime": null,
+                "expectedIn": 64,
+                "expectedLength": 5,
+                "sourceTimeMatches": true,
+                "durationMatches": true,
+                "clipId": "clip_44a06873-5f54-4c95-894f-da32e708c328",
+                "video": {
+                  "count": 20,
+                  "minimum": 0.9989,
+                  "median": 0.9989
+                },
+                "pcm": {
+                  "samples": 38080,
+                  "rms": 4152.817,
+                  "peak": 21916
+                },
+                "audio": {
+                  "correlation": 0.9999,
+                  "exportAudioDelayMs": 0.0
+                },
+                "expectSilence": false
+              }
+            ],
+            "actualSegments": 2,
+            "expectedSegments": 2,
+            "timeline": "00:00:00 / 00:10:00"
+          },
+          "cuts": {
+            "frames": 240,
+            "sha256": "e1e2dca41a37a29cf7e41003acaa00fa279fa052d8862cdd3e0e47241d8bde47",
+            "cuts": [
+              {
+                "seconds": 5,
+                "frame": 120,
+                "prevFrameVsOutgoing": 0.99922,
+                "currentFrameVsIncoming": 0.99887,
+                "acrossCut": 0.09265
+              }
+            ]
+          }
+        },
+        "042B": {
+          "run": "run_ca5efbc5-4e73-40a0-ab3b-462c707de89f",
+          "card": "火车开场_热气球结尾.mp4",
+          "measure": {
+            "export": {
+              "videoDuration": 10.0,
+              "fps": 24.0,
+              "videoFrames": 240,
+              "resolution": "854x480",
+              "audio": "Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 97 kb/s (default)"
+            },
+            "segments": [
+              {
+                "file": "F4",
+                "start": 0.0,
+                "end": 5.0,
+                "sourceTime": null,
+                "expectedIn": 33,
+                "expectedLength": 5,
+                "sourceTimeMatches": true,
+                "durationMatches": true,
+                "clipId": "clip_28cee4c1-f135-4c0e-926a-8ccd44c6633e",
+                "video": {
+                  "count": 20,
+                  "minimum": 0.9977,
+                  "median": 0.9979
+                },
+                "pcm": {
+                  "samples": 38080,
+                  "rms": 4076.736,
+                  "peak": 20337
+                },
+                "audio": {
+                  "correlation": 0.9999,
+                  "exportAudioDelayMs": 0.0
+                },
+                "expectSilence": false
+              },
+              {
+                "file": "F4",
+                "start": 5.0,
+                "end": 10.0,
+                "sourceTime": null,
+                "expectedIn": 64,
+                "expectedLength": 5,
+                "sourceTimeMatches": true,
+                "durationMatches": true,
+                "clipId": "clip_44a06873-5f54-4c95-894f-da32e708c328",
+                "video": {
+                  "count": 20,
+                  "minimum": 0.9984,
+                  "median": 0.9985
+                },
+                "pcm": {
+                  "samples": 38080,
+                  "rms": 4152.817,
+                  "peak": 21916
+                },
+                "audio": {
+                  "correlation": 0.9999,
+                  "exportAudioDelayMs": 0.0
+                },
+                "expectSilence": false
+              }
+            ],
+            "actualSegments": 2,
+            "expectedSegments": 2,
+            "timeline": "00:00:00 / 00:10:00"
+          },
+          "cuts": {
+            "frames": 240,
+            "sha256": "692818887df60637bc34b957e8d033e81564460d49269a30383e6a0e1a1fe3fa",
+            "cuts": [
+              {
+                "seconds": 5,
+                "frame": 120,
+                "prevFrameVsOutgoing": 0.99807,
+                "currentFrameVsIncoming": 0.99851,
+                "acrossCut": 0.09167
+              }
+            ],
+            "comparisonFile": "042-result.mp4",
+            "sameBytes": false,
+            "comparisonFrames": 240,
+            "pictureMin": 0.99833,
+            "pictureMedian": 0.99917,
+            "audioMatch": {
+              "correlation": 1.0,
+              "exportAudioDelayMs": 0.0
+            }
+          }
+        }
+      },
+      "evidence": [
+        "042-cuts.json",
+        "042-edit.json",
+        "042-editor.png",
+        "042-executed.json",
+        "042-form.json",
+        "042-form.png",
+        "042-intent.json",
+        "042-layout-check.json",
+        "042-measure.json",
+        "042-preflight.json",
+        "042-result.mp4",
+        "042-session.json",
+        "042-submitted.png",
+        "042-terminal.json",
+        "042-terminal.png",
+        "042B-cuts.json",
+        "042B-edit.json",
+        "042B-editor-export.png",
+        "042B-editor.png",
+        "042B-export-intent.json",
+        "042B-feedback.json",
+        "042B-feedback.png",
+        "042B-form.json",
+        "042B-form.png",
+        "042B-intent.json",
+        "042B-measure.json",
+        "042B-original-readback.json",
+        "042B-original-readback.png",
+        "042B-preview-2.png",
+        "042B-preview-7.png",
+        "042B-preview.json",
+        "042B-receipt.json",
+        "042B-result.mp4",
+        "042B-session.json",
+        "042B-sources.json",
+        "042B-stable.json",
+        "042B-stable.png",
+        "042B-submitted.png",
+        "042B-terminal.json",
+        "042B-terminal.png",
+        "042B-verification.json"
+      ]
+    },
+    "RCUT-043": {
+      "priority": "P1",
+      "name": "相同镜头出现多次时仅替换指定的一次",
+      "conversation": "https://app.cinlink.ai/c/63bf303d-4400-4157-bc26-c375cb36de70",
+      "status": "Passed",
+      "first": "火车、热气球、火车各 3 秒，首尾可分别选中。",
+      "change": "只把末段火车换成黄色机器人，前两段编号、画面和原声保持不变。",
+      "final": "共 9 秒，分别在第 3、6 秒硬切。三段预览和导出均与原片匹配。",
+      "detail": "预览对应原片 00:33～00:36、01:04～01:07、01:34～01:37。三段原声波形相关系数均不低于 0.9998。新结果卡和编辑器导出均为 216 帧，逐帧画面相关系数最低 0.9983。新结果卡名含「黄色机器人」，默认导出名仍为「火车_热气球_开场火车_9秒-480p.mp4」。",
+      "stages": {
+        "043": {
+          "run": "run_1ea1514f-9304-41a7-a082-48fdd6869e67",
+          "card": "火车_热气球_开场火车_9秒.mp4",
+          "measure": {
+            "export": {
+              "videoDuration": 9.0,
+              "fps": 24.0,
+              "videoFrames": 216,
+              "resolution": "1280x720",
+              "audio": "Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 97 kb/s (default)"
+            },
+            "segments": [
+              {
+                "file": "F4",
+                "start": 0.0,
+                "end": 3.0,
+                "sourceTime": null,
+                "expectedIn": 33,
+                "expectedLength": 3,
+                "sourceTimeMatches": true,
+                "durationMatches": true,
+                "clipId": "clip_6d827b6b-dfc3-45e6-8aae-0bcaaff6b2a0",
+                "video": {
+                  "count": 12,
+                  "minimum": 0.9992,
+                  "median": 0.9992
+                },
+                "pcm": {
+                  "samples": 22080,
+                  "rms": 4141.254,
+                  "peak": 20220
+                },
+                "audio": {
+                  "correlation": 0.9999,
+                  "exportAudioDelayMs": 0.0
+                },
+                "expectSilence": false
+              },
+              {
+                "file": "F4",
+                "start": 3.0,
+                "end": 6.0,
+                "sourceTime": null,
+                "expectedIn": 64,
+                "expectedLength": 3,
+                "sourceTimeMatches": true,
+                "durationMatches": true,
+                "clipId": "clip_ca84dd99-0115-4232-a2e4-36d0a3156b72",
+                "video": {
+                  "count": 12,
+                  "minimum": 0.9989,
+                  "median": 0.9989
+                },
+                "pcm": {
+                  "samples": 22080,
+                  "rms": 4048.334,
+                  "peak": 22109
+                },
+                "audio": {
+                  "correlation": 0.9998,
+                  "exportAudioDelayMs": 0.0
+                },
+                "expectSilence": false
+              },
+              {
+                "file": "F4",
+                "start": 6.0,
+                "end": 9.0,
+                "sourceTime": null,
+                "expectedIn": 33,
+                "expectedLength": 3,
+                "sourceTimeMatches": true,
+                "durationMatches": true,
+                "clipId": "clip_08359dec-020d-499d-8094-23250bba4581",
+                "video": {
+                  "count": 12,
+                  "minimum": 0.9992,
+                  "median": 0.9992
+                },
+                "pcm": {
+                  "samples": 22080,
+                  "rms": 4141.55,
+                  "peak": 20208
+                },
+                "audio": {
+                  "correlation": 0.9999,
+                  "exportAudioDelayMs": -16.0
+                },
+                "expectSilence": false
+              }
+            ],
+            "actualSegments": 3,
+            "expectedSegments": 3,
+            "timeline": "00:00:00 / 00:09:00"
+          },
+          "cuts": {
+            "frames": 216,
+            "sha256": "7c4a72fb672c47b36392808533f9394ed472679f41bef9c64d62066d468b8122",
+            "cuts": [
+              {
+                "seconds": 3,
+                "frame": 72,
+                "prevFrameVsOutgoing": 0.99924,
+                "currentFrameVsIncoming": 0.99887,
+                "acrossCut": 0.19628
+              },
+              {
+                "seconds": 6,
+                "frame": 144,
+                "prevFrameVsOutgoing": 0.99891,
+                "currentFrameVsIncoming": 0.99924,
+                "acrossCut": 0.18188
+              }
+            ]
+          }
+        },
+        "043B": {
+          "run": "run_89d2ac96-cffa-488b-9331-11914b750b61",
+          "card": "火车_热气球_黄色机器人_9秒.mp4",
+          "measure": {
+            "export": {
+              "videoDuration": 9.0,
+              "fps": 24.0,
+              "videoFrames": 216,
+              "resolution": "854x480",
+              "audio": "Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 97 kb/s (default)"
+            },
+            "segments": [
+              {
+                "file": "F4",
+                "start": 0.0,
+                "end": 3.0,
+                "sourceTime": null,
+                "expectedIn": 33,
+                "expectedLength": 3,
+                "sourceTimeMatches": true,
+                "durationMatches": true,
+                "clipId": "clip_6d827b6b-dfc3-45e6-8aae-0bcaaff6b2a0",
+                "video": {
+                  "count": 12,
+                  "minimum": 0.9977,
+                  "median": 0.9979
+                },
+                "pcm": {
+                  "samples": 22080,
+                  "rms": 4141.254,
+                  "peak": 20220
+                },
+                "audio": {
+                  "correlation": 0.9999,
+                  "exportAudioDelayMs": 0.0
+                },
+                "expectSilence": false
+              },
+              {
+                "file": "F4",
+                "start": 3.0,
+                "end": 6.0,
+                "sourceTime": null,
+                "expectedIn": 64,
+                "expectedLength": 3,
+                "sourceTimeMatches": true,
+                "durationMatches": true,
+                "clipId": "clip_ca84dd99-0115-4232-a2e4-36d0a3156b72",
+                "video": {
+                  "count": 12,
+                  "minimum": 0.9984,
+                  "median": 0.9985
+                },
+                "pcm": {
+                  "samples": 22080,
+                  "rms": 4048.334,
+                  "peak": 22109
+                },
+                "audio": {
+                  "correlation": 0.9998,
+                  "exportAudioDelayMs": 0.0
+                },
+                "expectSilence": false
+              },
+              {
+                "file": "F4",
+                "start": 6.0,
+                "end": 9.0,
+                "sourceTime": null,
+                "expectedIn": 94,
+                "expectedLength": 3,
+                "sourceTimeMatches": true,
+                "durationMatches": true,
+                "clipId": "clip_0c779464-66d8-4fbc-a100-976fb4db2e92",
+                "video": {
+                  "count": 12,
+                  "minimum": 0.9992,
+                  "median": 0.9992
+                },
+                "pcm": {
+                  "samples": 22080,
+                  "rms": 4048.949,
+                  "peak": 19371
+                },
+                "audio": {
+                  "correlation": 0.9999,
+                  "exportAudioDelayMs": -16.0
+                },
+                "expectSilence": false
+              }
+            ],
+            "actualSegments": 3,
+            "expectedSegments": 3,
+            "timeline": "00:00:00 / 00:09:00"
+          },
+          "cuts": {
+            "frames": 216,
+            "sha256": "29f9ac58abf837a634c60700d56464d8a9edaad92dfacc3cfa322d2318e2a139",
+            "cuts": [
+              {
+                "seconds": 3,
+                "frame": 72,
+                "prevFrameVsOutgoing": 0.99773,
+                "currentFrameVsIncoming": 0.99851,
+                "acrossCut": 0.19649
+              },
+              {
+                "seconds": 6,
+                "frame": 144,
+                "prevFrameVsOutgoing": 0.99845,
+                "currentFrameVsIncoming": 0.99916,
+                "acrossCut": -0.13224
+              }
+            ],
+            "comparisonFile": "043B-card.mp4",
+            "sameBytes": false,
+            "comparisonFrames": 216,
+            "pictureMin": 0.99833,
+            "pictureMedian": 0.99947,
+            "audioMatch": {
+              "correlation": 1.0,
+              "exportAudioDelayMs": 0.0
+            }
+          }
+        }
+      },
+      "evidence": [
+        "043-cuts.json",
+        "043-edit.json",
+        "043-editor.png",
+        "043-executed.json",
+        "043-form.json",
+        "043-form.png",
+        "043-intent.json",
+        "043-layout-check.json",
+        "043-measure.json",
+        "043-preflight.json",
+        "043-result.mp4",
+        "043-select-0.png",
+        "043-select-2.png",
+        "043-selection.json",
+        "043-session.json",
+        "043-submitted.png",
+        "043-terminal.json",
+        "043-terminal.png",
+        "043B-card.json",
+        "043B-card.mp4",
+        "043B-cuts.json",
+        "043B-edit.json",
+        "043B-editor-export.png",
+        "043B-editor.png",
+        "043B-export-intent.json",
+        "043B-form.json",
+        "043B-form.png",
+        "043B-intent.json",
+        "043B-layout-check.json",
+        "043B-measure.json",
+        "043B-preview-1.png",
+        "043B-preview-4.png",
+        "043B-preview-8.png",
+        "043B-preview.json",
+        "043B-receipt.json",
+        "043B-result.mp4",
+        "043B-session.json",
+        "043B-sources.json",
+        "043B-stable.json",
+        "043B-stable.png",
+        "043B-submitted.png",
+        "043B-terminal.json",
+        "043B-terminal.png",
+        "043B-verification.json"
+      ]
+    },
+    "RCUT-044": {
+      "priority": "P1",
+      "name": "画面相同但台词不对时替换结尾素材",
+      "conversation": "https://app.cinlink.ai/c/96df8438-4059-4376-9335-422e801739a2",
+      "status": "Passed",
+      "first": "桌前男讲者 4 秒，红球画面 8 秒，原声为英文「Welcome to the train」。",
+      "change": "开场和红球画面保留，结尾片段的源文件从 EN 换成 ZH。未增加配音轨。",
+      "final": "共 12 秒，第 4 秒硬切。编辑器预览和导出均听到「你好，机器人」，无英文叠音。",
+      "detail": "中文结尾素材的文件校验值与 ZH 一致。导出结尾与中文源片的音频波形相关系数为 0.9780，与英文源片为 0.1265。首次预览采集期间，进度读数停在 5.67 秒，音频仍可听到完整中文句子。前台重播后正常到达片尾，未复现停滞。新卡片名为 ZH，默认导出名仍含 M-SPEECH-EN。",
+      "stages": {
+        "044": {
+          "run": "run_635971aa-57e1-4f73-9746-c1391117e7cc",
+          "card": "原声硬切_9s前4秒_M-SPEECH-EN完整8秒.mp4",
+          "measure": {
+            "export": {
+              "videoDuration": 12.0,
+              "fps": 30.0,
+              "videoFrames": 360,
+              "resolution": "1920x1080",
+              "audio": "Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 51 kb/s (default)"
+            },
+            "segments": [
+              {
+                "file": "F6",
+                "start": 0.0,
+                "end": 4.0,
+                "sourceTime": null,
+                "expectedIn": 0,
+                "expectedLength": 4,
+                "sourceTimeMatches": true,
+                "durationMatches": true,
+                "clipId": "clip_3b84559d-bd0e-440f-8a1e-d5c2701e4b33",
+                "video": {
+                  "count": 16,
+                  "minimum": 0.9999,
+                  "median": 0.9999
+                },
+                "pcm": {
+                  "samples": 30080,
+                  "rms": 3541.337,
+                  "peak": 20726
+                },
+                "audio": {
+                  "correlation": 0.9998,
+                  "exportAudioDelayMs": 0.0
+                },
+                "expectSilence": false
+              },
+              {
+                "file": "EN",
+                "start": 4.0,
+                "end": 12.0,
+                "sourceTime": null,
+                "expectedIn": 0,
+                "expectedLength": 8,
+                "sourceTimeMatches": true,
+                "durationMatches": true,
+                "clipId": "clip_c08aa17f-f6f0-4448-988a-a37736bbaed2",
+                "video": {
+                  "count": 32,
+                  "minimum": 0.9998,
+                  "median": 0.9998
+                },
+                "pcm": {
+                  "samples": 62080,
+                  "rms": 2006.483,
+                  "peak": 23331
+                },
+                "audio": {
+                  "correlation": 0.991,
+                  "exportAudioDelayMs": -10.62
+                },
+                "alternateAudio": {
+                  "correlation": 0.1175,
+                  "exportAudioDelayMs": 68.0
+                },
+                "expectSilence": false
+              }
+            ],
+            "actualSegments": 2,
+            "expectedSegments": 2,
+            "timeline": "00:00:00 / 00:12:00"
+          },
+          "cuts": {
+            "frames": 360,
+            "sha256": "ecb7425fdc82251b7ddeddb6b55385a45e449d82121a84dd74df69038f5afaf2",
+            "cuts": [
+              {
+                "seconds": 4,
+                "frame": 120,
+                "prevFrameVsOutgoing": 0.99993,
+                "currentFrameVsIncoming": 0.99985,
+                "acrossCut": 0.12771
+              }
+            ]
+          }
+        },
+        "044B": {
+          "run": "run_df7cb6e3-00ed-4221-bb43-737300f3c340",
+          "card": "原声硬切_9s前4秒_M-SPEECH-ZH完整8秒.mp4",
+          "measure": {
+            "export": {
+              "videoDuration": 12.0,
+              "fps": 30.0,
+              "videoFrames": 360,
+              "resolution": "854x480",
+              "audio": "Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 55 kb/s (default)"
+            },
+            "segments": [
+              {
+                "file": "F6",
+                "start": 0.0,
+                "end": 4.0,
+                "sourceTime": null,
+                "expectedIn": 0,
+                "expectedLength": 4,
+                "sourceTimeMatches": true,
+                "durationMatches": true,
+                "clipId": "clip_3b84559d-bd0e-440f-8a1e-d5c2701e4b33",
+                "video": {
+                  "count": 16,
+                  "minimum": 0.9991,
+                  "median": 0.9992
+                },
+                "pcm": {
+                  "samples": 30080,
+                  "rms": 3541.337,
+                  "peak": 20726
+                },
+                "audio": {
+                  "correlation": 0.9998,
+                  "exportAudioDelayMs": 0.0
+                },
+                "expectSilence": false
+              },
+              {
+                "file": "ZH",
+                "start": 4.0,
+                "end": 12.0,
+                "sourceTime": null,
+                "expectedIn": 0,
+                "expectedLength": 8,
+                "sourceTimeMatches": true,
+                "durationMatches": true,
+                "clipId": "clip_72a3113a-c365-4692-8241-b532687af01c",
+                "video": {
+                  "count": 32,
+                  "minimum": 0.9994,
+                  "median": 0.9994
+                },
+                "pcm": {
+                  "samples": 62080,
+                  "rms": 1597.857,
+                  "peak": 14975
+                },
+                "audio": {
+                  "correlation": 0.978,
+                  "exportAudioDelayMs": -10.62
+                },
+                "alternateAudio": {
+                  "correlation": 0.1265,
+                  "exportAudioDelayMs": 133.12
+                },
+                "expectSilence": false
+              }
+            ],
+            "actualSegments": 2,
+            "expectedSegments": 2,
+            "timeline": "00:12:00 / 00:12:00"
+          },
+          "cuts": {
+            "frames": 360,
+            "sha256": "88b0ad20190361e282712b4cf06c54bd4ce6560d5a6328a802baf2319deb476a",
+            "cuts": [
+              {
+                "seconds": 4,
+                "frame": 120,
+                "prevFrameVsOutgoing": 0.99934,
+                "currentFrameVsIncoming": 0.99945,
+                "acrossCut": 0.12809
+              }
+            ],
+            "comparisonFile": "044B-card.mp4",
+            "sameBytes": false,
+            "comparisonFrames": 360,
+            "pictureMin": 0.99914,
+            "pictureMedian": 0.9996,
+            "audioMatch": {
+              "correlation": 1.0,
+              "exportAudioDelayMs": 0.0
+            }
+          }
+        }
+      },
+      "evidence": [
+        "044-EN-source.txt",
+        "044-ZH-source.txt",
+        "044-cuts.json",
+        "044-edit.json",
+        "044-editor.png",
+        "044-executed.json",
+        "044-form.json",
+        "044-form.png",
+        "044-intent.json",
+        "044-layout-check.json",
+        "044-listening.json",
+        "044-measure.json",
+        "044-preflight.json",
+        "044-preview-2.png",
+        "044-preview-4.15.png",
+        "044-preview.json",
+        "044-preview.txt",
+        "044-preview.webm",
+        "044-result.mp4",
+        "044-result.txt",
+        "044-session.json",
+        "044-submitted.png",
+        "044-terminal.json",
+        "044-terminal.png",
+        "044B-card.json",
+        "044B-card.mp4",
+        "044B-cuts.json",
+        "044B-edit.json",
+        "044B-editor-export.png",
+        "044B-editor.png",
+        "044B-export-intent.json",
+        "044B-form.json",
+        "044B-form.png",
+        "044B-intent.json",
+        "044B-layout-check.json",
+        "044B-listening.json",
+        "044B-measure.json",
+        "044B-playback-end.json",
+        "044B-playback-end.png",
+        "044B-preview-2.png",
+        "044B-preview-4.15.png",
+        "044B-preview-error.json",
+        "044B-preview.json",
+        "044B-preview.txt",
+        "044B-preview.webm",
+        "044B-receipt.json",
+        "044B-recheck-listening.json",
+        "044B-recheck-preview-2.png",
+        "044B-recheck-preview-4.15.png",
+        "044B-recheck-preview.json",
+        "044B-recheck-preview.webm",
+        "044B-result.mp4",
+        "044B-result.txt",
+        "044B-session.json",
+        "044B-source-check-preview-1.png",
+        "044B-source-check-preview.json",
+        "044B-sources.json",
+        "044B-stable.json",
+        "044B-stable.png",
+        "044B-submitted.png",
+        "044B-terminal.json",
+        "044B-terminal.png",
+        "044B-verification.json"
+      ]
+    }
+  }
+}

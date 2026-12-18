@@ -1,0 +1,464 @@
+{
+  "environment": "production",
+  "verifiedAt": "2026-12-18 11:28 Asia/Shanghai",
+  "issue": "FWXC-1102",
+  "originalIssueReproduced": false,
+  "cloudUpdated": false,
+  "counts": {
+    "Passed": 2,
+    "Failed": 1
+  },
+  "sha256": {
+    "055.mp4": "db78bc248c7eed879ef0fda05fa0918022fcf42e401f9667350c0a711b16ff5e",
+    "055-re.mp4": "7d64c0d97eac831afa7401f56adff48a6a41fec1d9775d8ecc8f9e6e3626eb94",
+    "raw/055-retry-1.bin-page": "7d64c0d97eac831afa7401f56adff48a6a41fec1d9775d8ecc8f9e6e3626eb94"
+  },
+  "cases": [
+    {
+      "id": "MBEAT-055",
+      "status": "Passed",
+      "score": 9.5,
+      "session": "https://app.cinlink.ai/c/9bbcbeaa-f540-470f-9821-64d00dc640ad",
+      "scoreParts": [
+        4,
+        2.5,
+        3
+      ],
+      "initial": {
+        "k": "055",
+        "size": [
+          1920,
+          1080
+        ],
+        "fps": 30.0,
+        "seconds": 30.0,
+        "audioSeconds": 30.036,
+        "music": "W",
+        "audioOffsets": [
+          [
+            0.0,
+            0.9999
+          ],
+          [
+            0.0,
+            0.9998
+          ],
+          [
+            0.0,
+            0.9997
+          ]
+        ],
+        "timeline": [
+          [
+            "ed-track-row ed-track-image",
+            "图片 图片 00:10.80–00:12.67"
+          ],
+          [
+            "ed-track-row ed-track-image",
+            "图片 图片 00:25.80–00:30.00"
+          ],
+          [
+            "ed-track-row ed-track-video",
+            "视频 视频 00:00.00–00:10.80"
+          ],
+          [
+            "ed-track-row ed-track-video",
+            "视频 视频 00:12.67–00:25.80"
+          ],
+          [
+            "ed-track-row ed-track-audio",
+            "背景音乐 音频 00:00.00–00:30.00"
+          ]
+        ],
+        "reopened": true,
+        "alerts": [],
+        "played": true,
+        "clips": [
+          [
+            0.0,
+            10.8
+          ],
+          [
+            10.8,
+            12.67
+          ],
+          [
+            12.67,
+            25.8
+          ],
+          [
+            25.8,
+            30.0
+          ]
+        ],
+        "mids": [
+          [
+            "A",
+            0.9
+          ],
+          [
+            "B",
+            0.9
+          ],
+          [
+            "C",
+            0.84
+          ],
+          [
+            "D",
+            0.93
+          ]
+        ],
+        "beats": [
+          {
+            "cut": 10.8,
+            "nearestLowBandRise": 10.83,
+            "deltaMs": 30.0
+          },
+          {
+            "cut": 12.67,
+            "nearestLowBandRise": 12.705,
+            "deltaMs": 35.0
+          },
+          {
+            "cut": 25.8,
+            "nearestLowBandRise": 25.81,
+            "deltaMs": 10.0
+          }
+        ],
+        "musicSecondsCorr": [
+          0.99982,
+          0.99989,
+          0.99984,
+          0.99989,
+          0.9998,
+          0.99987,
+          0.99973,
+          0.99983,
+          0.99985,
+          0.99981,
+          0.99986,
+          0.99987,
+          0.99985,
+          0.99981,
+          0.99988,
+          0.99977,
+          0.99968,
+          0.99982,
+          0.99977,
+          0.99975,
+          0.99978,
+          0.9997,
+          0.99963,
+          0.99971,
+          0.99974,
+          0.99977,
+          0.99973,
+          0.99975,
+          0.99972,
+          0.99973
+        ],
+        "musicCorr": 0.99979,
+        "blackFrames": 0,
+        "cuts": [
+          {
+            "frame": 324,
+            "sec": 10.8,
+            "vsTrackFrames": 0.0,
+            "delta": 22.12
+          },
+          {
+            "frame": 380,
+            "sec": 12.66667,
+            "vsTrackFrames": -0.1,
+            "delta": 46.55
+          },
+          {
+            "frame": 774,
+            "sec": 25.8,
+            "vsTrackFrames": 0.0,
+            "delta": 26.09
+          }
+        ],
+        "measuredBeats": [
+          {
+            "cut": 10.8,
+            "nearestLowBandRise": 10.83,
+            "deltaMs": 30.0
+          },
+          {
+            "cut": 12.666666666666666,
+            "nearestLowBandRise": 12.705,
+            "deltaMs": 38.3
+          },
+          {
+            "cut": 25.8,
+            "nearestLowBandRise": 25.81,
+            "deltaMs": 10.0
+          }
+        ],
+        "thresholdMs": 66.67,
+        "segments": [
+          {
+            "ref": "A",
+            "at": 0.0,
+            "duration": 10.8,
+            "meanFrameDelta": 1.2312,
+            "changedFrames": 123,
+            "maxDelta": 20.882
+          },
+          {
+            "ref": "B",
+            "at": 10.8,
+            "duration": 1.8667,
+            "meanFrameDelta": 0.0012,
+            "changedFrames": 0,
+            "maxDelta": 0.036
+          },
+          {
+            "ref": "C",
+            "at": 12.6667,
+            "duration": 13.1333,
+            "meanFrameDelta": 5.0396,
+            "changedFrames": 311,
+            "maxDelta": 36.995
+          },
+          {
+            "ref": "D",
+            "at": 25.8,
+            "duration": 4.2,
+            "meanFrameDelta": 0.0013,
+            "changedFrames": 0,
+            "maxDelta": 0.046
+          }
+        ]
+      },
+      "reExport": {
+        "k": "055-re",
+        "size": [
+          1920,
+          1080
+        ],
+        "fps": 30.0,
+        "seconds": 30.0,
+        "audioSeconds": 30.036,
+        "music": "W",
+        "audioOffsets": [
+          [
+            0.0,
+            0.9999
+          ],
+          [
+            0.0,
+            0.9998
+          ],
+          [
+            0.0,
+            0.9997
+          ]
+        ],
+        "timeline": [
+          [
+            "ed-track-row ed-track-image",
+            "图片 图片 00:10.80–00:12.67"
+          ],
+          [
+            "ed-track-row ed-track-image",
+            "图片 图片 00:25.80–00:30.00"
+          ],
+          [
+            "ed-track-row ed-track-video",
+            "视频 视频 00:00.00–00:10.80"
+          ],
+          [
+            "ed-track-row ed-track-video",
+            "视频 视频 00:12.67–00:25.80"
+          ],
+          [
+            "ed-track-row ed-track-audio",
+            "背景音乐 音频 00:00.00–00:30.00"
+          ]
+        ],
+        "reopened": true,
+        "alerts": [],
+        "played": null,
+        "clips": [
+          [
+            0.0,
+            10.8
+          ],
+          [
+            10.8,
+            12.67
+          ],
+          [
+            12.67,
+            25.8
+          ],
+          [
+            25.8,
+            30.0
+          ]
+        ],
+        "mids": [
+          [
+            "A",
+            0.9
+          ],
+          [
+            "B",
+            0.9
+          ],
+          [
+            "C",
+            0.84
+          ],
+          [
+            "D",
+            0.93
+          ]
+        ],
+        "beats": [
+          {
+            "cut": 10.8,
+            "nearestLowBandRise": 10.83,
+            "deltaMs": 30.0
+          },
+          {
+            "cut": 12.67,
+            "nearestLowBandRise": 12.705,
+            "deltaMs": 35.0
+          },
+          {
+            "cut": 25.8,
+            "nearestLowBandRise": 25.81,
+            "deltaMs": 10.0
+          }
+        ],
+        "musicSecondsCorr": [
+          0.99982,
+          0.99989,
+          0.99984,
+          0.99989,
+          0.9998,
+          0.99987,
+          0.99973,
+          0.99983,
+          0.99985,
+          0.99981,
+          0.99986,
+          0.99987,
+          0.99985,
+          0.99981,
+          0.99988,
+          0.99977,
+          0.99968,
+          0.99982,
+          0.99977,
+          0.99975,
+          0.99978,
+          0.9997,
+          0.99963,
+          0.99971,
+          0.99974,
+          0.99977,
+          0.99973,
+          0.99975,
+          0.99972,
+          0.99973
+        ],
+        "musicCorr": 0.99979,
+        "blackFrames": 0,
+        "cuts": [
+          {
+            "frame": 324,
+            "sec": 10.8,
+            "vsTrackFrames": 0.0,
+            "delta": 22.12
+          },
+          {
+            "frame": 380,
+            "sec": 12.66667,
+            "vsTrackFrames": -0.1,
+            "delta": 46.55
+          },
+          {
+            "frame": 774,
+            "sec": 25.8,
+            "vsTrackFrames": 0.0,
+            "delta": 26.09
+          }
+        ],
+        "measuredBeats": [
+          {
+            "cut": 10.8,
+            "nearestLowBandRise": 10.83,
+            "deltaMs": 30.0
+          },
+          {
+            "cut": 12.666666666666666,
+            "nearestLowBandRise": 12.705,
+            "deltaMs": 38.3
+          },
+          {
+            "cut": 25.8,
+            "nearestLowBandRise": 25.81,
+            "deltaMs": 10.0
+          }
+        ],
+        "thresholdMs": 66.67,
+        "segments": [
+          {
+            "ref": "A",
+            "at": 0.0,
+            "duration": 10.8,
+            "meanFrameDelta": 1.2312,
+            "changedFrames": 123,
+            "maxDelta": 20.882
+          },
+          {
+            "ref": "B",
+            "at": 10.8,
+            "duration": 1.8667,
+            "meanFrameDelta": 0.0012,
+            "changedFrames": 0,
+            "maxDelta": 0.036
+          },
+          {
+            "ref": "C",
+            "at": 12.6667,
+            "duration": 13.1333,
+            "meanFrameDelta": 5.0396,
+            "changedFrames": 311,
+            "maxDelta": 36.995
+          },
+          {
+            "ref": "D",
+            "at": 25.8,
+            "duration": 4.2,
+            "meanFrameDelta": 0.0013,
+            "changedFrames": 0,
+            "maxDelta": 0.046
+          }
+        ]
+      },
+      "timeline": "三轨，首开和重开各 8/8 定位正常。",
+      "actual": "五份素材仅进入对应槽，成片顺序及 W30 音轨正确。"
+    },
+    {
+      "id": "MBEAT-060",
+      "status": "Passed",
+      "score": null,
+      "session": null,
+      "actual": "两次错放均点名拒绝，原有 A 和 M4 保留，取消后首页没有残留。"
+    },
+    {
+      "id": "MBEAT-061",
+      "status": "Failed",
+      "score": null,
+      "session": null,
+      "reproduced": "2/2",
+      "actual": "同时拖入 M1、M4 后两首均列出，无单选提示，创建可用。重选 M1 后恢复。未提交，未证实双曲实际混音。"
+    }
+  ]
+}

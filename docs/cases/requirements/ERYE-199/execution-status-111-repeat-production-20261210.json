@@ -1,0 +1,1166 @@
+{
+  "case": "ERYE199-111",
+  "environment": "production",
+  "profile": "X2",
+  "status": "Passed",
+  "stages": [
+    {
+      "number": 0,
+      "tag": "0-saved-baseline",
+      "phase": {
+        "V": [
+          {
+            "start": 0,
+            "end": 20,
+            "sourceIn": 0,
+            "sourceOut": 20
+          }
+        ],
+        "B": [
+          {
+            "start": 0,
+            "end": 20,
+            "sourceIn": 0,
+            "sourceOut": 20
+          }
+        ],
+        "D": [
+          {
+            "start": 6,
+            "end": 18,
+            "sourceIn": 0,
+            "sourceOut": 12
+          }
+        ],
+        "T": [
+          {
+            "start": 0.16,
+            "end": 7.3581666666666665,
+            "sourceIn": 0.16,
+            "sourceOut": 7.3581666666666665
+          },
+          {
+            "start": 8.6,
+            "end": 11.513958333333333,
+            "sourceIn": 8.6,
+            "sourceOut": 11.513958333333333
+          },
+          {
+            "start": 12,
+            "end": 17.078958333333333,
+            "sourceIn": 12,
+            "sourceOut": 17.078958333333333
+          },
+          {
+            "start": 17.96,
+            "end": 18.9906875,
+            "sourceIn": 17.96,
+            "sourceOut": 18.9906875
+          },
+          {
+            "start": 19.38,
+            "end": 19.814604166666665,
+            "sourceIn": 19.38,
+            "sourceOut": 19.814604166666665
+          }
+        ],
+        "C1": "试图破坏我们的医疗保障，正式提出请求，要求废除我们国家的整部医疗保障法。",
+        "C1visible": "译文字幕 试图破坏我们的医疗保障，正式提出请求，要求废除我们国家的整部医疗保障法。\nefforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law. 00:00.16–00:07.36",
+        "C1stored": "试图破坏我们的医疗保障，正式提出请求，要求废除我们国家的整部医疗保障法。\nefforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law.",
+        "history": {
+          "snapshot_id": "revision_4fb2db90-b8cc-4961-9ca7-b7ec6d1fda21",
+          "version_no": 9,
+          "can_undo": true,
+          "can_redo": false
+        },
+        "revision": 9
+      }
+    },
+    {
+      "number": 1,
+      "tag": "1-V-B-move",
+      "phase": {
+        "V": [
+          {
+            "start": 1,
+            "end": 21,
+            "sourceIn": 0,
+            "sourceOut": 20
+          }
+        ],
+        "B": [
+          {
+            "start": 1,
+            "end": 21,
+            "sourceIn": 0,
+            "sourceOut": 20
+          }
+        ],
+        "D": [
+          {
+            "start": 6,
+            "end": 18,
+            "sourceIn": 0,
+            "sourceOut": 12
+          }
+        ],
+        "T": [
+          {
+            "start": 0.16,
+            "end": 7.3581666666666665,
+            "sourceIn": 0.16,
+            "sourceOut": 7.3581666666666665
+          },
+          {
+            "start": 8.6,
+            "end": 11.513958333333333,
+            "sourceIn": 8.6,
+            "sourceOut": 11.513958333333333
+          },
+          {
+            "start": 12,
+            "end": 17.078958333333333,
+            "sourceIn": 12,
+            "sourceOut": 17.078958333333333
+          },
+          {
+            "start": 17.96,
+            "end": 18.9906875,
+            "sourceIn": 17.96,
+            "sourceOut": 18.9906875
+          },
+          {
+            "start": 19.38,
+            "end": 19.814604166666665,
+            "sourceIn": 19.38,
+            "sourceOut": 19.814604166666665
+          }
+        ],
+        "C1": "试图破坏我们的医疗保障，正式提出请求，要求废除我们国家的整部医疗保障法。",
+        "C1visible": "译文字幕 试图破坏我们的医疗保障，正式提出请求，要求废除我们国家的整部医疗保障法。\nefforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law. 00:00.16–00:07.36",
+        "C1stored": "试图破坏我们的医疗保障，正式提出请求，要求废除我们国家的整部医疗保障法。\nefforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law.",
+        "history": {
+          "snapshot_id": "revision_983159c1-4399-4fe7-84ee-04b5b5908bf0",
+          "version_no": 10,
+          "can_undo": true,
+          "can_redo": false
+        },
+        "revision": 10
+      }
+    },
+    {
+      "number": 2,
+      "tag": "2-D-trim",
+      "phase": {
+        "V": [
+          {
+            "start": 1,
+            "end": 21,
+            "sourceIn": 0,
+            "sourceOut": 20
+          }
+        ],
+        "B": [
+          {
+            "start": 1,
+            "end": 21,
+            "sourceIn": 0,
+            "sourceOut": 20
+          }
+        ],
+        "D": [
+          {
+            "start": 6,
+            "end": 17.499998474121092,
+            "sourceIn": 0,
+            "sourceOut": 11.499998474121092
+          }
+        ],
+        "T": [
+          {
+            "start": 0.16,
+            "end": 7.3581666666666665,
+            "sourceIn": 0.16,
+            "sourceOut": 7.3581666666666665
+          },
+          {
+            "start": 8.6,
+            "end": 11.513958333333333,
+            "sourceIn": 8.6,
+            "sourceOut": 11.513958333333333
+          },
+          {
+            "start": 12,
+            "end": 17.078958333333333,
+            "sourceIn": 12,
+            "sourceOut": 17.078958333333333
+          },
+          {
+            "start": 17.96,
+            "end": 18.9906875,
+            "sourceIn": 17.96,
+            "sourceOut": 18.9906875
+          },
+          {
+            "start": 19.38,
+            "end": 19.814604166666665,
+            "sourceIn": 19.38,
+            "sourceOut": 19.814604166666665
+          }
+        ],
+        "C1": "试图破坏我们的医疗保障，正式提出请求，要求废除我们国家的整部医疗保障法。",
+        "C1visible": "译文字幕 试图破坏我们的医疗保障，正式提出请求，要求废除我们国家的整部医疗保障法。\nefforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law. 00:00.16–00:07.36",
+        "C1stored": "试图破坏我们的医疗保障，正式提出请求，要求废除我们国家的整部医疗保障法。\nefforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law.",
+        "history": {
+          "snapshot_id": "revision_52b4a478-7c22-4c06-aef1-40bfd54ac537",
+          "version_no": 11,
+          "can_undo": true,
+          "can_redo": false
+        },
+        "revision": 11
+      }
+    },
+    {
+      "number": 3,
+      "tag": "3-T-split",
+      "phase": {
+        "V": [
+          {
+            "start": 1,
+            "end": 21,
+            "sourceIn": 0,
+            "sourceOut": 20
+          }
+        ],
+        "B": [
+          {
+            "start": 1,
+            "end": 21,
+            "sourceIn": 0,
+            "sourceOut": 20
+          }
+        ],
+        "D": [
+          {
+            "start": 6,
+            "end": 17.499998474121092,
+            "sourceIn": 0,
+            "sourceOut": 11.499998474121092
+          }
+        ],
+        "T": [
+          {
+            "start": 0.16,
+            "end": 7.3581666666666665,
+            "sourceIn": 0.16,
+            "sourceOut": 7.3581666666666665
+          },
+          {
+            "start": 8.6,
+            "end": 10.04,
+            "sourceIn": 8.6,
+            "sourceOut": 10.04
+          },
+          {
+            "start": 10.04,
+            "end": 11.513958333333333,
+            "sourceIn": 10.04,
+            "sourceOut": 11.513958333333333
+          },
+          {
+            "start": 12,
+            "end": 17.078958333333333,
+            "sourceIn": 12,
+            "sourceOut": 17.078958333333333
+          },
+          {
+            "start": 17.96,
+            "end": 18.9906875,
+            "sourceIn": 17.96,
+            "sourceOut": 18.9906875
+          },
+          {
+            "start": 19.38,
+            "end": 19.814604166666665,
+            "sourceIn": 19.38,
+            "sourceOut": 19.814604166666665
+          }
+        ],
+        "C1": "试图破坏我们的医疗保障，正式提出请求，要求废除我们国家的整部医疗保障法。",
+        "C1visible": "译文字幕 试图破坏我们的医疗保障，正式提出请求，要求废除我们国家的整部医疗保障法。\nefforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law. 00:00.16–00:07.36",
+        "C1stored": "试图破坏我们的医疗保障，正式提出请求，要求废除我们国家的整部医疗保障法。\nefforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law.",
+        "history": {
+          "snapshot_id": "revision_dd2c9fce-8db2-477f-9375-af601e4c6569",
+          "version_no": 12,
+          "can_undo": true,
+          "can_redo": false
+        },
+        "revision": 12
+      }
+    },
+    {
+      "number": 4,
+      "tag": "4-C1-edit",
+      "phase": {
+        "V": [
+          {
+            "start": 1,
+            "end": 21,
+            "sourceIn": 0,
+            "sourceOut": 20
+          }
+        ],
+        "B": [
+          {
+            "start": 1,
+            "end": 21,
+            "sourceIn": 0,
+            "sourceOut": 20
+          }
+        ],
+        "D": [
+          {
+            "start": 6,
+            "end": 17.499998474121092,
+            "sourceIn": 0,
+            "sourceOut": 11.499998474121092
+          }
+        ],
+        "T": [
+          {
+            "start": 0.16,
+            "end": 7.3581666666666665,
+            "sourceIn": 0.16,
+            "sourceOut": 7.3581666666666665
+          },
+          {
+            "start": 8.6,
+            "end": 10.04,
+            "sourceIn": 8.6,
+            "sourceOut": 10.04
+          },
+          {
+            "start": 10.04,
+            "end": 11.513958333333333,
+            "sourceIn": 10.04,
+            "sourceOut": 11.513958333333333
+          },
+          {
+            "start": 12,
+            "end": 17.078958333333333,
+            "sourceIn": 12,
+            "sourceOut": 17.078958333333333
+          },
+          {
+            "start": 17.96,
+            "end": 18.9906875,
+            "sourceIn": 17.96,
+            "sourceOut": 18.9906875
+          },
+          {
+            "start": 19.38,
+            "end": 19.814604166666665,
+            "sourceIn": 19.38,
+            "sourceOut": 19.814604166666665
+          }
+        ],
+        "C1": "恢复核验111",
+        "C1visible": "译文字幕 恢复核验111\nefforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law. 00:00.16–00:07.36",
+        "C1stored": "恢复核验111\nefforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law.",
+        "history": {
+          "snapshot_id": "revision_fd4deb78-bc98-4919-9fa3-f9d21e283722",
+          "version_no": 13,
+          "can_undo": true,
+          "can_redo": false
+        },
+        "revision": 13
+      }
+    }
+  ],
+  "undo": [
+    {
+      "action": "撤销",
+      "ordinal": 1,
+      "expected": 3,
+      "actual": 3,
+      "matches": true,
+      "beforeRevision": 13,
+      "afterRevision": 14,
+      "observed": {
+        "V": [
+          {
+            "start": 1,
+            "end": 21,
+            "sourceIn": 0,
+            "sourceOut": 20
+          }
+        ],
+        "B": [
+          {
+            "start": 1,
+            "end": 21,
+            "sourceIn": 0,
+            "sourceOut": 20
+          }
+        ],
+        "D": [
+          {
+            "start": 6,
+            "end": 17.499998474121092,
+            "sourceIn": 0,
+            "sourceOut": 11.499998474121092
+          }
+        ],
+        "T": [
+          {
+            "start": 0.16,
+            "end": 7.3581666666666665,
+            "sourceIn": 0.16,
+            "sourceOut": 7.3581666666666665
+          },
+          {
+            "start": 8.6,
+            "end": 10.04,
+            "sourceIn": 8.6,
+            "sourceOut": 10.04
+          },
+          {
+            "start": 10.04,
+            "end": 11.513958333333333,
+            "sourceIn": 10.04,
+            "sourceOut": 11.513958333333333
+          },
+          {
+            "start": 12,
+            "end": 17.078958333333333,
+            "sourceIn": 12,
+            "sourceOut": 17.078958333333333
+          },
+          {
+            "start": 17.96,
+            "end": 18.9906875,
+            "sourceIn": 17.96,
+            "sourceOut": 18.9906875
+          },
+          {
+            "start": 19.38,
+            "end": 19.814604166666665,
+            "sourceIn": 19.38,
+            "sourceOut": 19.814604166666665
+          }
+        ],
+        "C1": "试图破坏我们的医疗保障，正式提出请求，要求废除我们国家的整部医疗保障法。",
+        "C1visible": "译文字幕 试图破坏我们的医疗保障，正式提出请求，要求废除我们国家的整部医疗保障法。\nefforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law. 00:00.16–00:07.36",
+        "C1stored": "试图破坏我们的医疗保障，正式提出请求，要求废除我们国家的整部医疗保障法。\nefforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law.",
+        "history": {
+          "snapshot_id": "revision_dd2c9fce-8db2-477f-9375-af601e4c6569",
+          "version_no": 12,
+          "can_undo": true,
+          "can_redo": true
+        },
+        "revision": 14
+      },
+      "evidence": "undo-1"
+    },
+    {
+      "action": "撤销",
+      "ordinal": 2,
+      "expected": 2,
+      "actual": 2,
+      "matches": true,
+      "beforeRevision": 14,
+      "afterRevision": 15,
+      "observed": {
+        "V": [
+          {
+            "start": 1,
+            "end": 21,
+            "sourceIn": 0,
+            "sourceOut": 20
+          }
+        ],
+        "B": [
+          {
+            "start": 1,
+            "end": 21,
+            "sourceIn": 0,
+            "sourceOut": 20
+          }
+        ],
+        "D": [
+          {
+            "start": 6,
+            "end": 17.499998474121092,
+            "sourceIn": 0,
+            "sourceOut": 11.499998474121092
+          }
+        ],
+        "T": [
+          {
+            "start": 0.16,
+            "end": 7.3581666666666665,
+            "sourceIn": 0.16,
+            "sourceOut": 7.3581666666666665
+          },
+          {
+            "start": 8.6,
+            "end": 11.513958333333333,
+            "sourceIn": 8.6,
+            "sourceOut": 11.513958333333333
+          },
+          {
+            "start": 12,
+            "end": 17.078958333333333,
+            "sourceIn": 12,
+            "sourceOut": 17.078958333333333
+          },
+          {
+            "start": 17.96,
+            "end": 18.9906875,
+            "sourceIn": 17.96,
+            "sourceOut": 18.9906875
+          },
+          {
+            "start": 19.38,
+            "end": 19.814604166666665,
+            "sourceIn": 19.38,
+            "sourceOut": 19.814604166666665
+          }
+        ],
+        "C1": "试图破坏我们的医疗保障，正式提出请求，要求废除我们国家的整部医疗保障法。",
+        "C1visible": "译文字幕 试图破坏我们的医疗保障，正式提出请求，要求废除我们国家的整部医疗保障法。\nefforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law. 00:00.16–00:07.36",
+        "C1stored": "试图破坏我们的医疗保障，正式提出请求，要求废除我们国家的整部医疗保障法。\nefforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law.",
+        "history": {
+          "snapshot_id": "revision_52b4a478-7c22-4c06-aef1-40bfd54ac537",
+          "version_no": 11,
+          "can_undo": true,
+          "can_redo": true
+        },
+        "revision": 15
+      },
+      "evidence": "undo-2"
+    },
+    {
+      "action": "撤销",
+      "ordinal": 3,
+      "expected": 1,
+      "actual": 1,
+      "matches": true,
+      "beforeRevision": 15,
+      "afterRevision": 16,
+      "observed": {
+        "V": [
+          {
+            "start": 1,
+            "end": 21,
+            "sourceIn": 0,
+            "sourceOut": 20
+          }
+        ],
+        "B": [
+          {
+            "start": 1,
+            "end": 21,
+            "sourceIn": 0,
+            "sourceOut": 20
+          }
+        ],
+        "D": [
+          {
+            "start": 6,
+            "end": 18,
+            "sourceIn": 0,
+            "sourceOut": 12
+          }
+        ],
+        "T": [
+          {
+            "start": 0.16,
+            "end": 7.3581666666666665,
+            "sourceIn": 0.16,
+            "sourceOut": 7.3581666666666665
+          },
+          {
+            "start": 8.6,
+            "end": 11.513958333333333,
+            "sourceIn": 8.6,
+            "sourceOut": 11.513958333333333
+          },
+          {
+            "start": 12,
+            "end": 17.078958333333333,
+            "sourceIn": 12,
+            "sourceOut": 17.078958333333333
+          },
+          {
+            "start": 17.96,
+            "end": 18.9906875,
+            "sourceIn": 17.96,
+            "sourceOut": 18.9906875
+          },
+          {
+            "start": 19.38,
+            "end": 19.814604166666665,
+            "sourceIn": 19.38,
+            "sourceOut": 19.814604166666665
+          }
+        ],
+        "C1": "试图破坏我们的医疗保障，正式提出请求，要求废除我们国家的整部医疗保障法。",
+        "C1visible": "译文字幕 试图破坏我们的医疗保障，正式提出请求，要求废除我们国家的整部医疗保障法。\nefforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law. 00:00.16–00:07.36",
+        "C1stored": "试图破坏我们的医疗保障，正式提出请求，要求废除我们国家的整部医疗保障法。\nefforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law.",
+        "history": {
+          "snapshot_id": "revision_983159c1-4399-4fe7-84ee-04b5b5908bf0",
+          "version_no": 10,
+          "can_undo": true,
+          "can_redo": true
+        },
+        "revision": 16
+      },
+      "evidence": "undo-3"
+    },
+    {
+      "action": "撤销",
+      "ordinal": 4,
+      "expected": 0,
+      "actual": 0,
+      "matches": true,
+      "beforeRevision": 16,
+      "afterRevision": 17,
+      "observed": {
+        "V": [
+          {
+            "start": 0,
+            "end": 20,
+            "sourceIn": 0,
+            "sourceOut": 20
+          }
+        ],
+        "B": [
+          {
+            "start": 0,
+            "end": 20,
+            "sourceIn": 0,
+            "sourceOut": 20
+          }
+        ],
+        "D": [
+          {
+            "start": 6,
+            "end": 18,
+            "sourceIn": 0,
+            "sourceOut": 12
+          }
+        ],
+        "T": [
+          {
+            "start": 0.16,
+            "end": 7.3581666666666665,
+            "sourceIn": 0.16,
+            "sourceOut": 7.3581666666666665
+          },
+          {
+            "start": 8.6,
+            "end": 11.513958333333333,
+            "sourceIn": 8.6,
+            "sourceOut": 11.513958333333333
+          },
+          {
+            "start": 12,
+            "end": 17.078958333333333,
+            "sourceIn": 12,
+            "sourceOut": 17.078958333333333
+          },
+          {
+            "start": 17.96,
+            "end": 18.9906875,
+            "sourceIn": 17.96,
+            "sourceOut": 18.9906875
+          },
+          {
+            "start": 19.38,
+            "end": 19.814604166666665,
+            "sourceIn": 19.38,
+            "sourceOut": 19.814604166666665
+          }
+        ],
+        "C1": "试图破坏我们的医疗保障，正式提出请求，要求废除我们国家的整部医疗保障法。",
+        "C1visible": "译文字幕 试图破坏我们的医疗保障，正式提出请求，要求废除我们国家的整部医疗保障法。\nefforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law. 00:00.16–00:07.36",
+        "C1stored": "试图破坏我们的医疗保障，正式提出请求，要求废除我们国家的整部医疗保障法。\nefforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law.",
+        "history": {
+          "snapshot_id": "revision_4fb2db90-b8cc-4961-9ca7-b7ec6d1fda21",
+          "version_no": 9,
+          "can_undo": true,
+          "can_redo": true
+        },
+        "revision": 17
+      },
+      "evidence": "undo-4"
+    }
+  ],
+  "redo": [
+    {
+      "action": "重做",
+      "ordinal": 1,
+      "expected": 1,
+      "actual": 1,
+      "matches": true,
+      "beforeRevision": 17,
+      "afterRevision": 18,
+      "observed": {
+        "V": [
+          {
+            "start": 1,
+            "end": 21,
+            "sourceIn": 0,
+            "sourceOut": 20
+          }
+        ],
+        "B": [
+          {
+            "start": 1,
+            "end": 21,
+            "sourceIn": 0,
+            "sourceOut": 20
+          }
+        ],
+        "D": [
+          {
+            "start": 6,
+            "end": 18,
+            "sourceIn": 0,
+            "sourceOut": 12
+          }
+        ],
+        "T": [
+          {
+            "start": 0.16,
+            "end": 7.3581666666666665,
+            "sourceIn": 0.16,
+            "sourceOut": 7.3581666666666665
+          },
+          {
+            "start": 8.6,
+            "end": 11.513958333333333,
+            "sourceIn": 8.6,
+            "sourceOut": 11.513958333333333
+          },
+          {
+            "start": 12,
+            "end": 17.078958333333333,
+            "sourceIn": 12,
+            "sourceOut": 17.078958333333333
+          },
+          {
+            "start": 17.96,
+            "end": 18.9906875,
+            "sourceIn": 17.96,
+            "sourceOut": 18.9906875
+          },
+          {
+            "start": 19.38,
+            "end": 19.814604166666665,
+            "sourceIn": 19.38,
+            "sourceOut": 19.814604166666665
+          }
+        ],
+        "C1": "试图破坏我们的医疗保障，正式提出请求，要求废除我们国家的整部医疗保障法。",
+        "C1visible": "译文字幕 试图破坏我们的医疗保障，正式提出请求，要求废除我们国家的整部医疗保障法。\nefforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law. 00:00.16–00:07.36",
+        "C1stored": "试图破坏我们的医疗保障，正式提出请求，要求废除我们国家的整部医疗保障法。\nefforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law.",
+        "history": {
+          "snapshot_id": "revision_983159c1-4399-4fe7-84ee-04b5b5908bf0",
+          "version_no": 10,
+          "can_undo": true,
+          "can_redo": true
+        },
+        "revision": 18
+      },
+      "evidence": "redo-1"
+    },
+    {
+      "action": "重做",
+      "ordinal": 2,
+      "expected": 2,
+      "actual": 2,
+      "matches": true,
+      "beforeRevision": 18,
+      "afterRevision": 19,
+      "observed": {
+        "V": [
+          {
+            "start": 1,
+            "end": 21,
+            "sourceIn": 0,
+            "sourceOut": 20
+          }
+        ],
+        "B": [
+          {
+            "start": 1,
+            "end": 21,
+            "sourceIn": 0,
+            "sourceOut": 20
+          }
+        ],
+        "D": [
+          {
+            "start": 6,
+            "end": 17.499998474121092,
+            "sourceIn": 0,
+            "sourceOut": 11.499998474121092
+          }
+        ],
+        "T": [
+          {
+            "start": 0.16,
+            "end": 7.3581666666666665,
+            "sourceIn": 0.16,
+            "sourceOut": 7.3581666666666665
+          },
+          {
+            "start": 8.6,
+            "end": 11.513958333333333,
+            "sourceIn": 8.6,
+            "sourceOut": 11.513958333333333
+          },
+          {
+            "start": 12,
+            "end": 17.078958333333333,
+            "sourceIn": 12,
+            "sourceOut": 17.078958333333333
+          },
+          {
+            "start": 17.96,
+            "end": 18.9906875,
+            "sourceIn": 17.96,
+            "sourceOut": 18.9906875
+          },
+          {
+            "start": 19.38,
+            "end": 19.814604166666665,
+            "sourceIn": 19.38,
+            "sourceOut": 19.814604166666665
+          }
+        ],
+        "C1": "试图破坏我们的医疗保障，正式提出请求，要求废除我们国家的整部医疗保障法。",
+        "C1visible": "译文字幕 试图破坏我们的医疗保障，正式提出请求，要求废除我们国家的整部医疗保障法。\nefforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law. 00:00.16–00:07.36",
+        "C1stored": "试图破坏我们的医疗保障，正式提出请求，要求废除我们国家的整部医疗保障法。\nefforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law.",
+        "history": {
+          "snapshot_id": "revision_52b4a478-7c22-4c06-aef1-40bfd54ac537",
+          "version_no": 11,
+          "can_undo": true,
+          "can_redo": true
+        },
+        "revision": 19
+      },
+      "evidence": "redo-2"
+    },
+    {
+      "action": "重做",
+      "ordinal": 3,
+      "expected": 3,
+      "actual": 3,
+      "matches": true,
+      "beforeRevision": 19,
+      "afterRevision": 20,
+      "observed": {
+        "V": [
+          {
+            "start": 1,
+            "end": 21,
+            "sourceIn": 0,
+            "sourceOut": 20
+          }
+        ],
+        "B": [
+          {
+            "start": 1,
+            "end": 21,
+            "sourceIn": 0,
+            "sourceOut": 20
+          }
+        ],
+        "D": [
+          {
+            "start": 6,
+            "end": 17.499998474121092,
+            "sourceIn": 0,
+            "sourceOut": 11.499998474121092
+          }
+        ],
+        "T": [
+          {
+            "start": 0.16,
+            "end": 7.3581666666666665,
+            "sourceIn": 0.16,
+            "sourceOut": 7.3581666666666665
+          },
+          {
+            "start": 8.6,
+            "end": 10.04,
+            "sourceIn": 8.6,
+            "sourceOut": 10.04
+          },
+          {
+            "start": 10.04,
+            "end": 11.513958333333333,
+            "sourceIn": 10.04,
+            "sourceOut": 11.513958333333333
+          },
+          {
+            "start": 12,
+            "end": 17.078958333333333,
+            "sourceIn": 12,
+            "sourceOut": 17.078958333333333
+          },
+          {
+            "start": 17.96,
+            "end": 18.9906875,
+            "sourceIn": 17.96,
+            "sourceOut": 18.9906875
+          },
+          {
+            "start": 19.38,
+            "end": 19.814604166666665,
+            "sourceIn": 19.38,
+            "sourceOut": 19.814604166666665
+          }
+        ],
+        "C1": "试图破坏我们的医疗保障，正式提出请求，要求废除我们国家的整部医疗保障法。",
+        "C1visible": "译文字幕 试图破坏我们的医疗保障，正式提出请求，要求废除我们国家的整部医疗保障法。\nefforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law. 00:00.16–00:07.36",
+        "C1stored": "试图破坏我们的医疗保障，正式提出请求，要求废除我们国家的整部医疗保障法。\nefforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law.",
+        "history": {
+          "snapshot_id": "revision_dd2c9fce-8db2-477f-9375-af601e4c6569",
+          "version_no": 12,
+          "can_undo": true,
+          "can_redo": true
+        },
+        "revision": 20
+      },
+      "evidence": "redo-3"
+    },
+    {
+      "action": "重做",
+      "ordinal": 4,
+      "expected": 4,
+      "actual": 4,
+      "matches": true,
+      "beforeRevision": 20,
+      "afterRevision": 21,
+      "observed": {
+        "V": [
+          {
+            "start": 1,
+            "end": 21,
+            "sourceIn": 0,
+            "sourceOut": 20
+          }
+        ],
+        "B": [
+          {
+            "start": 1,
+            "end": 21,
+            "sourceIn": 0,
+            "sourceOut": 20
+          }
+        ],
+        "D": [
+          {
+            "start": 6,
+            "end": 17.499998474121092,
+            "sourceIn": 0,
+            "sourceOut": 11.499998474121092
+          }
+        ],
+        "T": [
+          {
+            "start": 0.16,
+            "end": 7.3581666666666665,
+            "sourceIn": 0.16,
+            "sourceOut": 7.3581666666666665
+          },
+          {
+            "start": 8.6,
+            "end": 10.04,
+            "sourceIn": 8.6,
+            "sourceOut": 10.04
+          },
+          {
+            "start": 10.04,
+            "end": 11.513958333333333,
+            "sourceIn": 10.04,
+            "sourceOut": 11.513958333333333
+          },
+          {
+            "start": 12,
+            "end": 17.078958333333333,
+            "sourceIn": 12,
+            "sourceOut": 17.078958333333333
+          },
+          {
+            "start": 17.96,
+            "end": 18.9906875,
+            "sourceIn": 17.96,
+            "sourceOut": 18.9906875
+          },
+          {
+            "start": 19.38,
+            "end": 19.814604166666665,
+            "sourceIn": 19.38,
+            "sourceOut": 19.814604166666665
+          }
+        ],
+        "C1": "恢复核验111",
+        "C1visible": "译文字幕 恢复核验111\nefforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law. 00:00.16–00:07.36",
+        "C1stored": "恢复核验111\nefforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law.",
+        "history": {
+          "snapshot_id": "revision_fd4deb78-bc98-4919-9fa3-f9d21e283722",
+          "version_no": 13,
+          "can_undo": true,
+          "can_redo": false
+        },
+        "revision": 21
+      },
+      "evidence": "redo-4"
+    }
+  ],
+  "projectId": "project_594575d6-9d51-44d4-b8bc-d332cc7c9733",
+  "conversation": "https://app.cinlink.ai/c/478cea8f-90eb-4bcb-b88c-fa979702d32a",
+  "originalRunIds": [
+    "run_2bca3e16-e8c4-429c-9cc2-76873c501193"
+  ],
+  "previousSession": {
+    "projectId": "project_7a040cbb-5e0c-4bdd-a174-0c963450e6f1",
+    "conversation": "https://app.cinlink.ai/c/44baedb1-da96-4bb4-b779-fd43bc421342"
+  },
+  "split": {
+    "index": 1,
+    "original": {
+      "start": 8.6,
+      "end": 11.513958333333333,
+      "sourceIn": 8.6,
+      "sourceOut": 11.513958333333333,
+      "rate": 1
+    },
+    "point": 10.033333333333333
+  },
+  "preview": {
+    "afterSplit": {
+      "recorded": true,
+      "start": 9.033333333333333,
+      "end": 11.033333333333333,
+      "file": "3-T-split-preview.webm"
+    },
+    "afterReopen": {
+      "recorded": true,
+      "start": 9.033333333333333,
+      "end": 11.033333333333333,
+      "file": "final-reopened-preview.webm"
+    }
+  },
+  "reopen": {
+    "matches": true,
+    "actual": 4,
+    "observed": {
+      "V": [
+        {
+          "start": 1,
+          "end": 21,
+          "sourceIn": 0,
+          "sourceOut": 20
+        }
+      ],
+      "B": [
+        {
+          "start": 1,
+          "end": 21,
+          "sourceIn": 0,
+          "sourceOut": 20
+        }
+      ],
+      "D": [
+        {
+          "start": 6,
+          "end": 17.499998474121092,
+          "sourceIn": 0,
+          "sourceOut": 11.499998474121092
+        }
+      ],
+      "T": [
+        {
+          "start": 0.16,
+          "end": 7.3581666666666665,
+          "sourceIn": 0.16,
+          "sourceOut": 7.3581666666666665
+        },
+        {
+          "start": 8.6,
+          "end": 10.04,
+          "sourceIn": 8.6,
+          "sourceOut": 10.04
+        },
+        {
+          "start": 10.04,
+          "end": 11.513958333333333,
+          "sourceIn": 10.04,
+          "sourceOut": 11.513958333333333
+        },
+        {
+          "start": 12,
+          "end": 17.078958333333333,
+          "sourceIn": 12,
+          "sourceOut": 17.078958333333333
+        },
+        {
+          "start": 17.96,
+          "end": 18.9906875,
+          "sourceIn": 17.96,
+          "sourceOut": 18.9906875
+        },
+        {
+          "start": 19.38,
+          "end": 19.814604166666665,
+          "sourceIn": 19.38,
+          "sourceOut": 19.814604166666665
+        }
+      ],
+      "C1": "恢复核验111",
+      "C1visible": "译文字幕 恢复核验111\nefforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law. 00:00.16–00:07.36",
+      "C1stored": "恢复核验111\nefforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law.",
+      "history": {
+        "snapshot_id": "revision_fd4deb78-bc98-4919-9fa3-f9d21e283722",
+        "version_no": 13,
+        "can_undo": true,
+        "can_redo": false
+      },
+      "revision": 21
+    }
+  },
+  "runsUnchanged": true,
+  "noOldDubbingDuplicate": true,
+  "completedAt": "2026-12-10T19:04:48+08:00",
+  "automation": "PLAN",
+  "previewMeasurements": {
+    "afterSplit": {
+      "duration": 2.1,
+      "meanDbFS": -23.0,
+      "clip": "../../../../reports/erye199-111-repeat-production-20261210/X2/3-T-split-preview.webm"
+    },
+    "afterReopen": {
+      "duration": 2.04,
+      "meanDbFS": -22.9,
+      "clip": "../../../../reports/erye199-111-repeat-production-20261210/X2/final-reopened-preview.webm"
+    }
+  },
+  "caseLedgerCounts": {
+    "Passed": 125,
+    "Failed": 16,
+    "Blocked": 0,
+    "Not Applicable": 0,
+    "Not Run": 0
+  },
+  "previousResult": {
+    "status": "Passed",
+    "report": "results-111-production-20261210.md"
+  },
+  "evidenceFile": "../../../../reports/erye199-111-repeat-production-20261210/X2/outcome.json"
+}

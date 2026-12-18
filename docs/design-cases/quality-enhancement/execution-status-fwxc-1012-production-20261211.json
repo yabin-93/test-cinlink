@@ -1,0 +1,20 @@
+{
+  "serialNumber": "FWXC-1012",
+  "caseId": "QENH-009",
+  "environment": "production",
+  "browser": "Google Chrome",
+  "originalResult": "Passed",
+  "cloudStatus": "✅AI通过",
+  "cloudReadbackVerified": true,
+  "report": "docs/defects/fixed-monitor-20261211-095242.md",
+  "originalSession": "41a215e9-3860-4e19-bb55-3e792c48aaf7",
+  "evidence": "reports/fixed-monitor-20261211-095242/execution/1012",
+  "expansions": {
+    "E1": "Passed",
+    "E2": "Passed"
+  },
+  "expansionSessions": [
+    "e5ce840f-91d4-4050-a8e5-99abeb4611dd",
+    "cd08c89c-d484-4382-9a35-83927e542d09"
+  ]
+}

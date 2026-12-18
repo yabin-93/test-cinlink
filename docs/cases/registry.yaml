@@ -1534,10 +1534,10 @@ ERYE199-094:
   legacy_id: "ECMT-026"
   definition_version: "v1-merged-erye199-20261118"
   automation_command: "node tools/editor/erye199/run-native-audio-operations.mjs --case 094 --space 10 --report reports/erye199-090-095-production-20261119"
-  execution_report: "docs/cases/requirements/ERYE-199/results-090-095-production-20261119.md"
-  execution_status: "Failed"
+  execution_report: "docs/cases/requirements/ERYE-199/results-094-production-20261210.md"
+  execution_status: "Passed"
   execution_in_progress: false
-  execution_note: "本批31参数变体逐项记录，含090重新执行。"
+  execution_note: "2026-12-10 生产新会话，T1、T2、X1、X2 全部通过。"
   defect_id: "FWXC-718"
   defect_ids: ["FWXC-718", "FWXC-719"]
   defect_url: "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=556390519ca90daa318f72da8e"
@@ -1572,7 +1572,8 @@ ERYE199-095:
 ERYE199-096:
   status: PLAN
   script: ""
-  execution_status: "Not Run"
+  execution_status: "Passed"
+  execution_report: "docs/cases/requirements/ERYE-199/results-096-production-20261210.md"
   specification: "docs/cases/requirements/ERYE-199/cases.md#erye199-card-multitrack"
   legacy_id: "ECMT-028"
   definition_version: "v1-merged-erye199-20261118"
@@ -1612,7 +1613,8 @@ ERYE199-098:
 ERYE199-099:
   status: PLAN
   script: ""
-  execution_status: "Not Run"
+  execution_status: "Passed"
+  execution_report: "docs/cases/requirements/ERYE-199/results-099-production-20261210.md"
   specification: "docs/cases/requirements/ERYE-199/cases.md#erye199-card-multitrack"
   legacy_id: "ECMT-031"
   definition_version: "v1-merged-erye199-20261118"
@@ -1676,7 +1678,8 @@ ERYE199-106:
 ERYE199-107:
   status: PLAN
   script: ""
-  execution_status: "Not Run"
+  execution_status: "Passed"
+  execution_report: "docs/cases/requirements/ERYE-199/results-107-production-20261210.md"
   specification: "docs/cases/requirements/ERYE-199/cases.md#erye199-card-multitrack"
   legacy_id: "ECMT-039"
   definition_version: "v1-merged-erye199-20261118"
@@ -1684,7 +1687,8 @@ ERYE199-107:
 ERYE199-108:
   status: PLAN
   script: ""
-  execution_status: "Not Run"
+  execution_status: "Passed"
+  execution_report: "docs/cases/requirements/ERYE-199/results-108-production-20261210.md"
   specification: "docs/cases/requirements/ERYE-199/cases.md#erye199-card-multitrack"
   legacy_id: "ECMT-040"
   definition_version: "v1-merged-erye199-20261118"
@@ -1712,7 +1716,8 @@ ERYE199-110:
 ERYE199-111:
   status: PLAN
   script: ""
-  execution_status: "Not Run"
+  execution_status: "Passed"
+  execution_report: "docs/cases/requirements/ERYE-199/results-111-repeat-production-20261210.md"
   specification: "docs/cases/requirements/ERYE-199/cases.md#erye199-card-multitrack"
   legacy_id: "ECMT-043"
   definition_version: "v1-merged-erye199-20261118"
@@ -1887,7 +1892,9 @@ ERYE199-133:
 ERYE199-134:
   status: PLAN
   script: ""
-  execution_status: "Not Run"
+  execution_status: "Failed"
+  execution_report: "docs/cases/requirements/ERYE-199/results-134-rerun-production-20261211.md"
+  execution_note: "生产复测6通过2未通过，X1与X2删除首句译声后配音面板同步缺失首句文案，保存重开仍缺失。"
   specification: "docs/cases/requirements/ERYE-199/cases.md#erye199-editor-existing-feature-gaps"
   definition_version: "v1-existing-feature-gaps-r5-r6-20261118"
   latest_regression_report: "docs/defects/FWXC-778-ego-production-retest-20261130.md"
@@ -1923,21 +1930,27 @@ ERYE199-137:
 ERYE199-138:
   status: PLAN
   script: ""
-  execution_status: "Not Run"
+  execution_status: "Failed"
+  execution_report: "docs/cases/requirements/ERYE-199/results-138-repeat-new-conversation-production-20261211.md"
+  execution_note: "Q2 落入 Q 原轨，固定 Q 被移入新轨，视频轨总数仍为 3。错误落轨保存重开仍在，工程已复位。"
   specification: "docs/cases/requirements/ERYE-199/cases.md#erye199-editor-existing-feature-gaps"
   definition_version: "v1-existing-feature-gaps-r5-r6-20261118"
 
 ERYE199-139:
   status: PLAN
   script: ""
-  execution_status: "Not Run"
+  execution_status: "Failed"
+  execution_report: "docs/cases/requirements/ERYE-199/results-139-rerun-production-20261211.md"
+  execution_note: "K 进入 N1 原轨，N1 与 N2 被移到新轨，音频轨仍为 6 条。分开试听有声音，测试工程已复位。"
   specification: "docs/cases/requirements/ERYE-199/cases.md#erye199-editor-existing-feature-gaps"
   definition_version: "v1-existing-feature-gaps-r5-r6-20261118"
 
 ERYE199-140:
   status: PLAN
   script: ""
-  execution_status: "Not Run"
+  execution_status: "Failed"
+  execution_report: "docs/cases/requirements/ERYE-199/results-140-rerun-production-20261211.md"
+  execution_note: "首尾相接两组通过，完全重叠两组均发生固定片段换轨。四组撤销、重做和重开已核验，工程已复位。"
   specification: "docs/cases/requirements/ERYE-199/cases.md#erye199-editor-existing-feature-gaps"
   definition_version: "v1-existing-feature-gaps-r5-r6-20261118"
 
@@ -2363,6 +2376,126 @@ ERYE196-034:
   execution_scope: headed_chrome_prod_direct_20261203
   execution_report: docs/cases/requirements/ERYE-196/results-033-034-chrome-prod-20261203.md#erye196-034
   case_revision: "2026-12-03-tp-34"
+  revision_document: "docs/cases/requirements/ERYE-196/functional-test-points.md"
+
+ERYE196-035:
+  case_set: "ERYE196-TP-20261127"
+  status: PLAN
+  script: ""
+  execution_status: "Failed"
+  execution_scope: headed_chrome_prod_direct_20261216
+  execution_report: docs/cases/requirements/ERYE-196/results-035-046-chrome-prod-20261216.md#erye196-035
+  case_revision: "2026-12-16-tp-35"
+  revision_document: "docs/cases/requirements/ERYE-196/functional-test-points.md"
+
+ERYE196-036:
+  case_set: "ERYE196-TP-20261127"
+  status: PLAN
+  script: ""
+  execution_status: "Blocked"
+  execution_scope: headed_chrome_prod_direct_20261216
+  execution_report: docs/cases/requirements/ERYE-196/results-035-046-chrome-prod-20261216.md#erye196-036
+  case_revision: "2026-12-16-tp-36"
+  revision_document: "docs/cases/requirements/ERYE-196/functional-test-points.md"
+
+ERYE196-037:
+  case_set: "ERYE196-TP-20261127"
+  status: PLAN
+  script: ""
+  execution_status: "Failed"
+  execution_scope: headed_chrome_prod_direct_20261216
+  execution_report: docs/cases/requirements/ERYE-196/results-035-046-chrome-prod-20261216.md#erye196-037
+  case_revision: "2026-12-16-tp-37"
+  revision_document: "docs/cases/requirements/ERYE-196/functional-test-points.md"
+
+ERYE196-038:
+  case_set: "ERYE196-TP-20261127"
+  status: PLAN
+  script: ""
+  execution_status: "Passed"
+  execution_scope: headed_chrome_prod_direct_20261216
+  execution_report: docs/cases/requirements/ERYE-196/results-035-046-chrome-prod-20261216.md#erye196-038
+  case_revision: "2026-12-16-tp-38"
+  revision_document: "docs/cases/requirements/ERYE-196/functional-test-points.md"
+
+ERYE196-039:
+  case_set: "ERYE196-TP-20261127"
+  status: PLAN
+  script: ""
+  execution_status: "Passed"
+  execution_scope: headed_chrome_prod_direct_20261216
+  execution_report: docs/cases/requirements/ERYE-196/results-035-046-chrome-prod-20261216.md#erye196-039
+  case_revision: "2026-12-16-tp-39"
+  revision_document: "docs/cases/requirements/ERYE-196/functional-test-points.md"
+
+ERYE196-040:
+  case_set: "ERYE196-TP-20261127"
+  status: PLAN
+  script: ""
+  execution_status: "Failed"
+  execution_scope: headed_chrome_prod_direct_20261216
+  execution_report: docs/cases/requirements/ERYE-196/results-035-046-chrome-prod-20261216.md#erye196-040
+  case_revision: "2026-12-16-tp-40"
+  revision_document: "docs/cases/requirements/ERYE-196/functional-test-points.md"
+
+ERYE196-041:
+  case_set: "ERYE196-TP-20261127"
+  status: PLAN
+  script: ""
+  execution_status: "Failed"
+  execution_scope: headed_chrome_prod_direct_20261216
+  execution_report: docs/cases/requirements/ERYE-196/results-035-046-chrome-prod-20261216.md#erye196-041
+  case_revision: "2026-12-16-tp-41"
+  revision_document: "docs/cases/requirements/ERYE-196/functional-test-points.md"
+
+ERYE196-042:
+  case_set: "ERYE196-TP-20261127"
+  status: PLAN
+  script: ""
+  execution_status: "Blocked"
+  execution_scope: headed_chrome_prod_direct_20261216
+  execution_report: docs/cases/requirements/ERYE-196/results-035-046-chrome-prod-20261216.md#erye196-042
+  case_revision: "2026-12-16-tp-42"
+  revision_document: "docs/cases/requirements/ERYE-196/functional-test-points.md"
+
+ERYE196-043:
+  case_set: "ERYE196-TP-20261127"
+  status: PLAN
+  script: ""
+  execution_status: "Passed"
+  execution_scope: headed_chrome_prod_direct_20261216
+  execution_report: docs/cases/requirements/ERYE-196/results-035-046-chrome-prod-20261216.md#erye196-043
+  case_revision: "2026-12-16-tp-43"
+  revision_document: "docs/cases/requirements/ERYE-196/functional-test-points.md"
+
+ERYE196-044:
+  case_set: "ERYE196-TP-20261127"
+  status: PLAN
+  script: ""
+  execution_status: "Blocked"
+  execution_scope: headed_chrome_prod_direct_20261216
+  execution_report: docs/cases/requirements/ERYE-196/results-035-046-chrome-prod-20261216.md#erye196-044
+  case_revision: "2026-12-16-tp-44"
+  revision_document: "docs/cases/requirements/ERYE-196/functional-test-points.md"
+
+ERYE196-045:
+  case_set: "ERYE196-TP-20261127"
+  status: PLAN
+  script: ""
+  execution_status: "Passed"
+  execution_scope: headed_chrome_prod_direct_20261216
+  execution_report: docs/cases/requirements/ERYE-196/results-035-046-chrome-prod-20261216.md#erye196-045
+  case_revision: "2026-12-16-tp-45"
+  revision_document: "docs/cases/requirements/ERYE-196/functional-test-points.md"
+
+ERYE196-046:
+  case_set: "ERYE196-TP-20261127"
+  status: PLAN
+  script: ""
+  execution_status: "Failed"
+  execution_scope: headed_chrome_prod_direct_20261216
+  execution_report: docs/cases/requirements/ERYE-196/results-035-046-chrome-prod-20261216.md#erye196-046
+  case_revision: "2026-12-16-tp-46"
   revision_document: "docs/cases/requirements/ERYE-196/functional-test-points.md"
 
 

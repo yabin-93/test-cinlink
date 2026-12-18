@@ -1,0 +1,562 @@
+{
+  "id": "ERYE199-120",
+  "yunxiaoCase": "WLAX-1086",
+  "definitionVersion": "v1-existing-feature-gaps-r5-r6-20261118",
+  "date": "2026-12-11",
+  "environment": "production",
+  "executionStatus": "Failed",
+  "automationStatus": "PLAN",
+  "primaryVariantCount": 2,
+  "primaryPassed": 0,
+  "primaryFailed": 2,
+  "preparation": {
+    "newConversationResult": "Failed to write blobs (IOError)",
+    "runId": null,
+    "fallback": "Reopened and verified both existing production QA baselines against their saved six-track states",
+    "evidence": "reports/erye199-120-rerun-production-20261211-1141/X1/prepare/terminal-before-fallback.json"
+  },
+  "relatedDefect": "FWXC-780",
+  "yunxiaoWrites": 0,
+  "variants": [
+    {
+      "variant": "X1",
+      "shortcut": "Ctrl+C / Ctrl+V",
+      "status": "Failed",
+      "conversation": "https://app.cinlink.ai/c/e2df067b-90b2-43b0-b194-2d502f652f52",
+      "checks": {
+        "baseline": {
+          "verified": true,
+          "trackCount": 6,
+          "emptyAfter30": true,
+          "marker": [
+            18,
+            30
+          ],
+          "nativeNarrationCount": 5
+        },
+        "selection": {
+          "verified": true,
+          "types": [
+            "视频",
+            "原生BGM",
+            "独立音频D",
+            "原声",
+            "首句译声",
+            "首条字幕"
+          ],
+          "count": 6
+        },
+        "target": {
+          "verified": true,
+          "label": "选择工具",
+          "time": 30
+        },
+        "paste": {
+          "verified": true,
+          "playhead": 30,
+          "originalsUnchanged": true,
+          "newMedia": [],
+          "newSubtitle": [],
+          "expectedMedia": [
+            {
+              "source": "asset_872b30bd-9572-4881-84b3-68c6451fd988",
+              "role": "video",
+              "position": 30,
+              "in": 0,
+              "out": 20,
+              "matches": 0
+            },
+            {
+              "source": "asset_b9f5b6df-768e-4172-a963-c4a78a632b5d",
+              "role": "background",
+              "position": 30,
+              "in": 0,
+              "out": 20,
+              "matches": 0
+            },
+            {
+              "source": "asset_a6076cdb-0e26-415a-abcf-d863e4f31e59",
+              "role": "background",
+              "position": 36,
+              "in": 0,
+              "out": 12,
+              "matches": 0
+            },
+            {
+              "source": "asset_515ab8f7-ffc5-45fe-a762-8fe40aa61366",
+              "role": "source",
+              "position": 30,
+              "in": 0,
+              "out": 20,
+              "matches": 0
+            },
+            {
+              "source": "asset_49bd45fe-eb55-4026-b6f3-6425ca09ee9e",
+              "role": "narration",
+              "position": 30.16,
+              "in": 0.16,
+              "out": 5.384145833333333,
+              "matches": 0
+            }
+          ],
+          "subtitleMatch": false,
+          "action": {
+            "keys": [
+              {
+                "type": "keydown",
+                "key": "c",
+                "ctrl": true,
+                "meta": false,
+                "isTrusted": true,
+                "target": "原文字幕 他们正式提出申请，试图废除我国整部医疗保健法，破坏我们的医疗保障。 00:00.16–00:05.38",
+                "defaultPrevented": false
+              },
+              {
+                "type": "keydown",
+                "key": "v",
+                "ctrl": true,
+                "meta": false,
+                "isTrusted": true,
+                "target": "选择工具",
+                "defaultPrevented": false
+              }
+            ],
+            "dialogs": [],
+            "alerts": []
+          }
+        },
+        "reopenNoPaste": {
+          "savedStateUnchanged": true,
+          "noNewSubtitles": true,
+          "originalsUnchanged": true
+        }
+      },
+      "unexecuted": [
+        "副本预览和试听",
+        "完整粘贴的撤销、重做及重开",
+        "字幕副本编辑隔离"
+      ],
+      "evidence": [
+        "reports/erye199-120-rerun-production-20261211-1141/X1/120-before-paste-30s.png",
+        "reports/erye199-120-rerun-production-20261211-1141/X1/120-after-paste.png",
+        "reports/erye199-120-rerun-production-20261211-1141/X1/120-reopen-no-paste.png",
+        "reports/erye199-120-rerun-production-20261211-1141/X1/120-action-events.json",
+        "reports/erye199-120-rerun-production-20261211-1141/X1/120-outcome.json"
+      ]
+    },
+    {
+      "variant": "X2",
+      "shortcut": "Ctrl+C / Ctrl+V",
+      "status": "Failed",
+      "conversation": "https://app.cinlink.ai/c/bc320e50-e45b-45a2-a581-75b87d85fe84",
+      "checks": {
+        "baseline": {
+          "verified": true,
+          "trackCount": 6,
+          "emptyAfter30": true,
+          "marker": [
+            18,
+            30
+          ],
+          "nativeNarrationCount": 5
+        },
+        "selection": {
+          "verified": true,
+          "types": [
+            "视频",
+            "原生BGM",
+            "独立音频D",
+            "原声",
+            "首句译声",
+            "首条字幕"
+          ],
+          "count": 6
+        },
+        "target": {
+          "verified": true,
+          "label": "选择工具",
+          "time": 30
+        },
+        "paste": {
+          "verified": true,
+          "playhead": 30,
+          "originalsUnchanged": true,
+          "newMedia": [],
+          "newSubtitle": [],
+          "expectedMedia": [
+            {
+              "source": "asset_090b78fd-900d-4057-9f6c-b8b321461e9c",
+              "role": "video",
+              "position": 30,
+              "in": 0,
+              "out": 20,
+              "matches": 0
+            },
+            {
+              "source": "asset_373ca164-e188-4645-bb0b-9b5a9098b99a",
+              "role": "background",
+              "position": 30,
+              "in": 0,
+              "out": 20,
+              "matches": 0
+            },
+            {
+              "source": "asset_a6076cdb-0e26-415a-abcf-d863e4f31e59",
+              "role": "background",
+              "position": 36,
+              "in": 0,
+              "out": 12,
+              "matches": 0
+            },
+            {
+              "source": "asset_3d0bbcd9-d8c4-46a1-b186-68f9e510149e",
+              "role": "source",
+              "position": 30,
+              "in": 0,
+              "out": 20,
+              "matches": 0
+            },
+            {
+              "source": "asset_7b71a7d6-0f71-4e35-a5fc-0c6bb254d342",
+              "role": "narration",
+              "position": 30.16,
+              "in": 0.16,
+              "out": 7.3581666666666665,
+              "matches": 0
+            }
+          ],
+          "subtitleMatch": false,
+          "action": {
+            "keys": [
+              {
+                "type": "keydown",
+                "key": "c",
+                "ctrl": true,
+                "meta": false,
+                "isTrusted": true,
+                "target": "译文字幕 试图破坏我们的医疗保障，正式提出请求，要求废除我们国家的整部医疗保障法。\nefforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law. 00:00.16–00:07.36",
+                "defaultPrevented": false
+              },
+              {
+                "type": "keydown",
+                "key": "v",
+                "ctrl": true,
+                "meta": false,
+                "isTrusted": true,
+                "target": "选择工具",
+                "defaultPrevented": false
+              }
+            ],
+            "dialogs": [],
+            "alerts": []
+          }
+        },
+        "reopenNoPaste": {
+          "savedStateUnchanged": true,
+          "noNewSubtitles": true,
+          "originalsUnchanged": true
+        }
+      },
+      "unexecuted": [
+        "副本预览和试听",
+        "完整粘贴的撤销、重做及重开",
+        "字幕副本编辑隔离"
+      ],
+      "evidence": [
+        "reports/erye199-120-rerun-production-20261211-1141/X2/120-before-paste-30s.png",
+        "reports/erye199-120-rerun-production-20261211-1141/X2/120-after-paste.png",
+        "reports/erye199-120-rerun-production-20261211-1141/X2/120-reopen-no-paste.png",
+        "reports/erye199-120-rerun-production-20261211-1141/X2/120-action-events.json",
+        "reports/erye199-120-rerun-production-20261211-1141/X2/120-outcome.json"
+      ]
+    },
+    {
+      "variant": "X1",
+      "shortcut": "macOS Command+C/Command+V",
+      "status": "Failed",
+      "conversation": "https://app.cinlink.ai/c/e2df067b-90b2-43b0-b194-2d502f652f52",
+      "checks": {
+        "baseline": {
+          "verified": true,
+          "trackCount": 6,
+          "emptyAfter30": true,
+          "marker": [
+            18,
+            30
+          ],
+          "nativeNarrationCount": 5
+        },
+        "selection": {
+          "verified": true,
+          "types": [
+            "视频",
+            "原生BGM",
+            "独立音频D",
+            "原声",
+            "首句译声",
+            "首条字幕"
+          ],
+          "count": 6
+        },
+        "target": {
+          "verified": true,
+          "label": "选择工具",
+          "time": 30
+        },
+        "paste": {
+          "verified": true,
+          "playhead": 30,
+          "originalsUnchanged": true,
+          "newMedia": [],
+          "newSubtitle": [],
+          "expectedMedia": [
+            {
+              "source": "asset_872b30bd-9572-4881-84b3-68c6451fd988",
+              "role": "video",
+              "position": 30,
+              "in": 0,
+              "out": 20,
+              "matches": 0
+            },
+            {
+              "source": "asset_b9f5b6df-768e-4172-a963-c4a78a632b5d",
+              "role": "background",
+              "position": 30,
+              "in": 0,
+              "out": 20,
+              "matches": 0
+            },
+            {
+              "source": "asset_a6076cdb-0e26-415a-abcf-d863e4f31e59",
+              "role": "background",
+              "position": 36,
+              "in": 0,
+              "out": 12,
+              "matches": 0
+            },
+            {
+              "source": "asset_515ab8f7-ffc5-45fe-a762-8fe40aa61366",
+              "role": "source",
+              "position": 30,
+              "in": 0,
+              "out": 20,
+              "matches": 0
+            },
+            {
+              "source": "asset_49bd45fe-eb55-4026-b6f3-6425ca09ee9e",
+              "role": "narration",
+              "position": 30.16,
+              "in": 0.16,
+              "out": 5.384145833333333,
+              "matches": 0
+            }
+          ],
+          "subtitleMatch": false,
+          "action": {
+            "keys": [
+              {
+                "type": "keydown",
+                "key": "c",
+                "ctrl": false,
+                "meta": true,
+                "isTrusted": true,
+                "target": "选择工具",
+                "defaultPrevented": false
+              },
+              {
+                "type": "copy",
+                "key": null,
+                "ctrl": false,
+                "meta": false,
+                "isTrusted": true,
+                "target": "选择工具",
+                "defaultPrevented": false
+              },
+              {
+                "type": "keydown",
+                "key": "v",
+                "ctrl": false,
+                "meta": true,
+                "isTrusted": true,
+                "target": "选择工具",
+                "defaultPrevented": false
+              },
+              {
+                "type": "paste",
+                "key": null,
+                "ctrl": false,
+                "meta": false,
+                "isTrusted": true,
+                "target": "选择工具",
+                "defaultPrevented": false
+              }
+            ],
+            "dialogs": [],
+            "alerts": []
+          }
+        },
+        "reopenNoPaste": {
+          "savedStateUnchanged": true,
+          "noNewSubtitles": true,
+          "originalsUnchanged": true
+        }
+      },
+      "unexecuted": [
+        "副本预览和试听",
+        "完整粘贴的撤销、重做及重开",
+        "字幕副本编辑隔离"
+      ],
+      "evidence": [
+        "reports/erye199-120-rerun-production-20261211-1141/X1-macos/120-before-paste-30s.png",
+        "reports/erye199-120-rerun-production-20261211-1141/X1-macos/120-after-paste.png",
+        "reports/erye199-120-rerun-production-20261211-1141/X1-macos/120-reopen-no-paste.png",
+        "reports/erye199-120-rerun-production-20261211-1141/X1-macos/120-action-events.json",
+        "reports/erye199-120-rerun-production-20261211-1141/X1-macos/120-outcome.json"
+      ]
+    },
+    {
+      "variant": "X2",
+      "shortcut": "macOS Command+C/Command+V",
+      "status": "Failed",
+      "conversation": "https://app.cinlink.ai/c/bc320e50-e45b-45a2-a581-75b87d85fe84",
+      "checks": {
+        "baseline": {
+          "verified": true,
+          "trackCount": 6,
+          "emptyAfter30": true,
+          "marker": [
+            18,
+            30
+          ],
+          "nativeNarrationCount": 5
+        },
+        "selection": {
+          "verified": true,
+          "types": [
+            "视频",
+            "原生BGM",
+            "独立音频D",
+            "原声",
+            "首句译声",
+            "首条字幕"
+          ],
+          "count": 6
+        },
+        "target": {
+          "verified": true,
+          "label": "选择工具",
+          "time": 30
+        },
+        "paste": {
+          "verified": true,
+          "playhead": 30,
+          "originalsUnchanged": true,
+          "newMedia": [],
+          "newSubtitle": [],
+          "expectedMedia": [
+            {
+              "source": "asset_090b78fd-900d-4057-9f6c-b8b321461e9c",
+              "role": "video",
+              "position": 30,
+              "in": 0,
+              "out": 20,
+              "matches": 0
+            },
+            {
+              "source": "asset_373ca164-e188-4645-bb0b-9b5a9098b99a",
+              "role": "background",
+              "position": 30,
+              "in": 0,
+              "out": 20,
+              "matches": 0
+            },
+            {
+              "source": "asset_a6076cdb-0e26-415a-abcf-d863e4f31e59",
+              "role": "background",
+              "position": 36,
+              "in": 0,
+              "out": 12,
+              "matches": 0
+            },
+            {
+              "source": "asset_3d0bbcd9-d8c4-46a1-b186-68f9e510149e",
+              "role": "source",
+              "position": 30,
+              "in": 0,
+              "out": 20,
+              "matches": 0
+            },
+            {
+              "source": "asset_7b71a7d6-0f71-4e35-a5fc-0c6bb254d342",
+              "role": "narration",
+              "position": 30.16,
+              "in": 0.16,
+              "out": 7.3581666666666665,
+              "matches": 0
+            }
+          ],
+          "subtitleMatch": false,
+          "action": {
+            "keys": [
+              {
+                "type": "keydown",
+                "key": "c",
+                "ctrl": false,
+                "meta": true,
+                "isTrusted": true,
+                "target": "选择工具",
+                "defaultPrevented": false
+              },
+              {
+                "type": "copy",
+                "key": null,
+                "ctrl": false,
+                "meta": false,
+                "isTrusted": true,
+                "target": "选择工具",
+                "defaultPrevented": false
+              },
+              {
+                "type": "keydown",
+                "key": "v",
+                "ctrl": false,
+                "meta": true,
+                "isTrusted": true,
+                "target": "选择工具",
+                "defaultPrevented": false
+              },
+              {
+                "type": "paste",
+                "key": null,
+                "ctrl": false,
+                "meta": false,
+                "isTrusted": true,
+                "target": "选择工具",
+                "defaultPrevented": false
+              }
+            ],
+            "dialogs": [],
+            "alerts": []
+          }
+        },
+        "reopenNoPaste": {
+          "savedStateUnchanged": true,
+          "noNewSubtitles": true,
+          "originalsUnchanged": true
+        }
+      },
+      "unexecuted": [
+        "副本预览和试听",
+        "完整粘贴的撤销、重做及重开",
+        "字幕副本编辑隔离"
+      ],
+      "evidence": [
+        "reports/erye199-120-rerun-production-20261211-1141/X2-macos/120-before-paste-30s.png",
+        "reports/erye199-120-rerun-production-20261211-1141/X2-macos/120-after-paste.png",
+        "reports/erye199-120-rerun-production-20261211-1141/X2-macos/120-reopen-no-paste.png",
+        "reports/erye199-120-rerun-production-20261211-1141/X2-macos/120-action-events.json",
+        "reports/erye199-120-rerun-production-20261211-1141/X2-macos/120-outcome.json"
+      ]
+    }
+  ]
+}

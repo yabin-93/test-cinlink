@@ -1,0 +1,1861 @@
+{
+  "time": "2026-12-18 11:21",
+  "environment": "production",
+  "counts": {
+    "Failed": 4,
+    "Blocked": 2,
+    "Passed": 3
+  },
+  "evidenceRoot": "reports/qenh-retest-20261218-0958",
+  "cases": {
+    "QENH-019": {
+      "priority": "P1",
+      "title": "中文入口与控件含义",
+      "previous": "Failed",
+      "status": "Failed",
+      "actual": "「视频」「选择视频」已中文化，仍有英文拖放提示 or drag and drop，分辨率及提示词仍显示「目标解决方案」「即时(可选)」。关闭后 21 个会话标识无新增。",
+      "score": null,
+      "session": null,
+      "runs": [],
+      "lastObserved": null,
+      "taskState": null,
+      "evidence": [
+        "019-closed.json",
+        "019-closed.png",
+        "019-details.json",
+        "019-details.png",
+        "019-history.json",
+        "019-initial-summary.json",
+        "019-initial.json",
+        "019-initial.png"
+      ],
+      "links": [
+        [
+          "设置",
+          "019-details.png"
+        ]
+      ],
+      "media": null,
+      "defectTracking": {
+        "platform": "云效",
+        "existing": true,
+        "duplicateSubmission": false,
+        "source": "用户确认",
+        "confirmedOn": "2026-12-18"
+      }
+    },
+    "QENH-029": {
+      "priority": "P0",
+      "title": "空槽拖入单条视频",
+      "previous": "Failed",
+      "status": "Blocked",
+      "actual": "拖入 F20 正常，首页无残留。11:20 仍在合成画面并编码。已重开，原片单轨 0～20 秒，5 秒、15 秒定位播放正常，未再出现预览报错。无可验收成片。",
+      "score": null,
+      "session": "https://app.cinlink.ai/c/4bc40d87-08a0-4d85-a702-c3d7859486ba",
+      "runs": [
+        "run_8bd7d0bf-5e2b-44c6-b5f1-04b007def8bc"
+      ],
+      "lastObserved": "2026-12-18T03:20:53.279Z",
+      "taskState": "running",
+      "evidence": [
+        "029-before.json",
+        "029-beforeExport-dom.json",
+        "029-beforeExport-play.json",
+        "029-beforeExport-playing-timeline.json",
+        "029-beforeExport-point0-timeline.json",
+        "029-beforeExport-point0-timeline.png",
+        "029-beforeExport-point1-timeline.json",
+        "029-beforeExport-point2-timeline.json",
+        "029-beforeExport-points.json",
+        "029-beforeExport-preview0-play.json",
+        "029-beforeExport-preview0-playing-timeline.json",
+        "029-beforeExport-preview2-play.json",
+        "029-beforeExport-preview2-playing-timeline.json",
+        "029-beforeExport-timeline.json",
+        "029-beforeExport-timeline.png",
+        "029-check1117-dom.json",
+        "029-check1117-play.json",
+        "029-check1117-playing-timeline.json",
+        "029-check1117-point0-timeline.json",
+        "029-check1117-point0-timeline.png",
+        "029-check1117-point1-timeline.json",
+        "029-check1117-point2-timeline.json",
+        "029-check1117-points.json",
+        "029-check1117-preview0-play.json",
+        "029-check1117-preview0-playing-timeline.json",
+        "029-check1117-preview2-play.json",
+        "029-check1117-preview2-playing-timeline.json",
+        "029-check1117-timeline.json",
+        "029-check1117-timeline.png",
+        "029-checked-summary.json",
+        "029-checked.json",
+        "029-checked.png",
+        "029-clean.json",
+        "029-current1117.json",
+        "029-during-dom.json",
+        "029-during-timeline.json",
+        "029-first-cleared.json",
+        "029-follow1117.json",
+        "029-follow1117.png",
+        "029-intent.json",
+        "029-last.json",
+        "029-last.png",
+        "029-live-timeline.json",
+        "029-live-timeline.png",
+        "029-now1218.json",
+        "029-now1218.png",
+        "029-opened-dom.json",
+        "029-opened-play.json",
+        "029-opened-playing-timeline.json",
+        "029-opened-point0-timeline.json",
+        "029-opened-point0-timeline.png",
+        "029-opened-point1-timeline.json",
+        "029-opened-point2-timeline.json",
+        "029-opened-points.json",
+        "029-opened-preview0-play.json",
+        "029-opened-preview0-playing-timeline.json",
+        "029-opened-preview2-play.json",
+        "029-opened-preview2-playing-timeline.json",
+        "029-opened-timeline.json",
+        "029-opened-timeline.png",
+        "029-pending-1797560685655.json",
+        "029-pending.json",
+        "029-pending.png",
+        "029-proof.json",
+        "029-ready-summary.json",
+        "029-ready.json",
+        "029-ready.png",
+        "029-recheck.json",
+        "029-recovered-dom.json",
+        "029-recovered-play.json",
+        "029-recovered-playing-timeline.json",
+        "029-recovered-point0-timeline.json",
+        "029-recovered-point0-timeline.png",
+        "029-recovered-point1-timeline.json",
+        "029-recovered-point2-timeline.json",
+        "029-recovered-points.json",
+        "029-recovered-preview0-play.json",
+        "029-recovered-preview0-playing-timeline.json",
+        "029-recovered-preview2-play.json",
+        "029-recovered-preview2-playing-timeline.json",
+        "029-recovered-timeline.json",
+        "029-recovered-timeline.png",
+        "029-retryPreview-timeline.json",
+        "029-retryPreview-timeline.png",
+        "029-session.json",
+        "029-summary.json",
+        "029.json",
+        "029.png"
+      ],
+      "links": [
+        [
+          "拖入后",
+          "029.png"
+        ],
+        [
+          "拖放落点",
+          "029-proof.json"
+        ],
+        [
+          "提交前",
+          "029-ready.png"
+        ],
+        [
+          "最新进度",
+          "029-follow1117.png"
+        ],
+        [
+          "本次时间轴",
+          "029-check1117-timeline.png"
+        ],
+        [
+          "前次进度",
+          "029-last.png"
+        ],
+        [
+          "预览报错",
+          "029-beforeExport-point0-timeline.png"
+        ],
+        [
+          "恢复",
+          "029-recovered-point0-timeline.png"
+        ],
+        [
+          "制作中重开",
+          "029-opened-timeline.png"
+        ],
+        [
+          "定位记录",
+          "029-beforeExport-points.json"
+        ]
+      ],
+      "media": null,
+      "inProgressTrack": {
+        "-beforeExport-dom": {
+          "title": "F20-English-source-with-BGM · 1080p 增强版",
+          "saved": "已同步",
+          "progress": "0",
+          "items": [
+            {
+              "id": "clip_3dcba04e-89b6-463c-b305-98bc83982925",
+              "label": "视频 视频 00:00.00–00:20.00",
+              "images": 9,
+              "loaded": 9,
+              "wave": [
+                [
+                  "ed-video-audio-waveform",
+                  1
+                ]
+              ],
+              "x": 0,
+              "width": 533,
+              "vol": "100"
+            }
+          ]
+        },
+        "-beforeExport-point0-timeline": {
+          "at": "2026-12-18T02:21:02.138Z",
+          "url": "https://app.cinlink.ai/c/4bc40d87-08a0-4d85-a702-c3d7859486ba",
+          "length": "00:04:29 / 00:20:00",
+          "save": [],
+          "canvas": [
+            [
+              "ed-preview-visual",
+              0,
+              0,
+              "auto"
+            ],
+            [
+              "ed-preview-canvas",
+              380,
+              213.75,
+              "auto"
+            ],
+            [
+              "ed-preview-size",
+              380,
+              213.75,
+              "auto"
+            ],
+            [
+              "ed-preview-stage",
+              380,
+              229,
+              "auto"
+            ]
+          ],
+          "tracks": [
+            {
+              "id": "track_f9f70b06-4f5d-4871-9846-eb7daff2b5a9",
+              "kind": "ed-track-row ed-track-video has-embedded-audio",
+              "items": [
+                {
+                  "id": "clip_3dcba04e-89b6-463c-b305-98bc83982925",
+                  "text": "视频 视频 00:00.00–00:20.00",
+                  "volume": "100"
+                }
+              ]
+            }
+          ],
+          "preview": [
+            {
+              "id": "v:track_f9f70b06-4f5d-4871-9846-eb7daff2b5a9:clip_3dcba04e-89b6-463c-b305-98bc83982925",
+              "at": 4.999951,
+              "source": "0",
+              "start": "0",
+              "end": "20",
+              "width": 1280,
+              "height": 720,
+              "ready": 1,
+              "paused": true,
+              "error": 2,
+              "duration": 20,
+              "volume": 1,
+              "muted": false,
+              "visible": "visible",
+              "box": [
+                "",
+                380,
+                213.75,
+                "auto"
+              ]
+            }
+          ],
+          "alerts": [
+            "无法加载预览\n\n浏览器未能下载预览资源。请检查网络连接后重试。\n\n工程编辑已保存。"
+          ],
+          "error": [
+            "无法加载预览"
+          ]
+        },
+        "-recovered-preview0-play": {
+          "moving": true,
+          "preview": [
+            [
+              5.207951,
+              1,
+              false
+            ]
+          ],
+          "length": "00:05:06 / 00:20:00"
+        },
+        "-recovered-preview2-play": {
+          "moving": true,
+          "preview": [
+            [
+              15.270997,
+              1,
+              false
+            ]
+          ],
+          "length": "00:15:07 / 00:20:00"
+        },
+        "-opened-dom": {
+          "title": "F20-English-source-with-BGM · 1080p 增强版",
+          "saved": "已同步",
+          "progress": "0",
+          "items": [
+            {
+              "id": "clip_3dcba04e-89b6-463c-b305-98bc83982925",
+              "label": "视频 视频 00:00.00–00:20.00",
+              "images": 9,
+              "loaded": 9,
+              "wave": [
+                [
+                  "ed-video-audio-waveform",
+                  1
+                ]
+              ],
+              "x": 0,
+              "width": 533,
+              "vol": "100"
+            }
+          ]
+        },
+        "-opened-preview0-play": {
+          "moving": true,
+          "preview": [
+            [
+              5.111951,
+              1,
+              false
+            ]
+          ],
+          "length": "00:05:03 / 00:20:00"
+        },
+        "-opened-preview2-play": {
+          "moving": true,
+          "preview": [
+            [
+              15.341186,
+              1,
+              false
+            ]
+          ],
+          "length": "00:15:10 / 00:20:00"
+        }
+      },
+      "defectTracking": {
+        "platform": "云效",
+        "existing": true,
+        "duplicateSubmission": false,
+        "source": "用户确认",
+        "confirmedOn": "2026-12-18"
+      },
+      "latestEditor": {
+        "timeline": {
+          "at": "2026-12-18T03:18:13.544Z",
+          "url": "https://app.cinlink.ai/c/4bc40d87-08a0-4d85-a702-c3d7859486ba",
+          "length": "00:00:00 / 00:20:00",
+          "save": [],
+          "canvas": [
+            [
+              "ed-preview-visual",
+              0,
+              0,
+              "auto"
+            ],
+            [
+              "ed-preview-canvas",
+              392,
+              220.5,
+              "auto"
+            ],
+            [
+              "ed-preview-size",
+              392,
+              220.5,
+              "auto"
+            ],
+            [
+              "ed-preview-stage",
+              392,
+              359,
+              "auto"
+            ]
+          ],
+          "tracks": [
+            {
+              "id": "track_f9f70b06-4f5d-4871-9846-eb7daff2b5a9",
+              "kind": "ed-track-row ed-track-video has-embedded-audio",
+              "items": [
+                {
+                  "id": "clip_3dcba04e-89b6-463c-b305-98bc83982925",
+                  "text": "视频 视频 00:00.00–00:20.00",
+                  "volume": "100"
+                }
+              ]
+            }
+          ],
+          "preview": [
+            {
+              "id": "v:track_f9f70b06-4f5d-4871-9846-eb7daff2b5a9:clip_3dcba04e-89b6-463c-b305-98bc83982925",
+              "at": 0,
+              "source": "0",
+              "start": "0",
+              "end": "20",
+              "width": 1280,
+              "height": 720,
+              "ready": 4,
+              "paused": true,
+              "duration": 20,
+              "volume": 1,
+              "muted": false,
+              "visible": "visible",
+              "box": [
+                "",
+                392,
+                220.5,
+                "auto"
+              ]
+            }
+          ],
+          "alerts": [],
+          "error": null
+        },
+        "dom": {
+          "title": "F20-English-source-with-BGM · 1080p 增强版",
+          "saved": "已同步",
+          "progress": "0",
+          "items": [
+            {
+              "id": "clip_3dcba04e-89b6-463c-b305-98bc83982925",
+              "label": "视频 视频 00:00.00–00:20.00",
+              "images": 9,
+              "loaded": 9,
+              "wave": [
+                [
+                  "ed-video-audio-waveform",
+                  1
+                ]
+              ],
+              "x": 0,
+              "width": 533,
+              "vol": "100"
+            }
+          ]
+        },
+        "preview0-play": {
+          "moving": true,
+          "preview": [
+            [
+              5.026618,
+              1,
+              false
+            ]
+          ],
+          "length": "00:05:00 / 00:20:00"
+        },
+        "preview2-play": {
+          "moving": true,
+          "preview": [
+            [
+              15.015853,
+              1,
+              false
+            ]
+          ],
+          "length": "00:14:29 / 00:20:00"
+        }
+      }
+    },
+    "QENH-030": {
+      "priority": "P0",
+      "title": "已选视频后拖入另一条替换",
+      "previous": "Failed",
+      "status": "Failed",
+      "actual": "拖入 9s.mp4 后仅保留新片，档位 2K 和文字保持。成片 2560×1440，284 帧，比原片多 1 帧，仍在容差内。原声偏移 0 ms，刷新前后均为 0～9.45 秒原片单轨。两次下载保存的文件均为 HTML。",
+      "score": 9,
+      "session": "https://app.cinlink.ai/c/b02bdf8e-ec61-4d19-8109-c28d068e6cd2",
+      "runs": [
+        "run_00a913b5-5ce0-452d-80df-2b55bb2165dc"
+      ],
+      "lastObserved": "2026-12-18T02:14:04.199Z",
+      "taskState": "done",
+      "evidence": [
+        "030-analysis.json",
+        "030-card.json",
+        "030-dom.json",
+        "030-download.json",
+        "030-during-dom.json",
+        "030-during-timeline.json",
+        "030-end.json",
+        "030-end.png",
+        "030-first-bytes.json",
+        "030-intent.json",
+        "030-last.json",
+        "030-original.png",
+        "030-play.json",
+        "030-playing-timeline.json",
+        "030-point0-timeline.json",
+        "030-point0-timeline.png",
+        "030-point1-timeline.json",
+        "030-points.json",
+        "030-preview-source.json",
+        "030-previous-summary.json",
+        "030-previous.json",
+        "030-previous.png",
+        "030-proof.json",
+        "030-ready-summary.json",
+        "030-ready.json",
+        "030-ready.png",
+        "030-reload-dom.json",
+        "030-reload-play.json",
+        "030-reload-playing-timeline.json",
+        "030-reload-point0-timeline.json",
+        "030-reload-point0-timeline.png",
+        "030-reload-point1-timeline.json",
+        "030-reload-points.json",
+        "030-reload-timeline.json",
+        "030-reload-timeline.png",
+        "030-result.png",
+        "030-retry-download.json",
+        "030-retry-http.json",
+        "030-retry-session.json",
+        "030-session.json",
+        "030-stable.json",
+        "030-stable.png",
+        "030-summary.json",
+        "030-timeline.json",
+        "030-timeline.png",
+        "030-verified.json",
+        "030.json",
+        "030.mp4",
+        "030.png"
+      ],
+      "links": [
+        [
+          "拖入后",
+          "030.png"
+        ],
+        [
+          "拖入前",
+          "030-previous.png"
+        ],
+        [
+          "拖放落点",
+          "030-proof.json"
+        ],
+        [
+          "提交前",
+          "030-ready.png"
+        ],
+        [
+          "会话",
+          "030-end.png"
+        ],
+        [
+          "可播放文件",
+          "030.mp4"
+        ],
+        [
+          "首下",
+          "030-download.json"
+        ],
+        [
+          "重下",
+          "030-retry-download.json"
+        ],
+        [
+          "媒体",
+          "030-analysis.json"
+        ],
+        [
+          "原帧",
+          "030-original.png"
+        ],
+        [
+          "增强帧",
+          "030-result.png"
+        ],
+        [
+          "时间轴",
+          "030-timeline.png"
+        ],
+        [
+          "重开",
+          "030-reload-timeline.png"
+        ]
+      ],
+      "media": {
+        "w": 2560,
+        "h": 1440,
+        "fps": 30.11,
+        "sec": 9.4667,
+        "first": 0.0,
+        "frames": 284,
+        "maxgap": 0.03333,
+        "audio": 9.4708,
+        "black": 0,
+        "source": "V4",
+        "sourceInfo": {
+          "w": 1920,
+          "h": 1080,
+          "fps": 30.0,
+          "sec": 9.4333,
+          "first": 0.0,
+          "frames": 283,
+          "maxgap": 0.03333,
+          "audio": 9.4505,
+          "black": 0
+        },
+        "similarity": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "pixelError": [
+          0.0552,
+          0.0661,
+          0.0874
+        ],
+        "offset": 0,
+        "checkpoints": [
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0803
+          ],
+          [
+            2.3667,
+            2.3667,
+            1.0,
+            0.0581
+          ],
+          [
+            4.7333,
+            4.7333,
+            1.0,
+            0.0645
+          ],
+          [
+            7.1,
+            7.1,
+            1.0,
+            0.0532
+          ],
+          [
+            9.3667,
+            9.3667,
+            1.0,
+            0.0469
+          ]
+        ],
+        "sound": [
+          {
+            "at": 0.0,
+            "rms": 0.15349,
+            "ref": 0.15382,
+            "corr": 1.0,
+            "lagMs": 0.0
+          },
+          {
+            "at": 3.733375,
+            "rms": 0.13601,
+            "ref": 0.13663,
+            "corr": 0.999,
+            "lagMs": 0.0
+          },
+          {
+            "at": 7.46675,
+            "rms": 0.11722,
+            "ref": 0.11819,
+            "corr": 1.0,
+            "lagMs": 0.0
+          }
+        ],
+        "sha256": "c0e60ea6d0b80216743276f0e2d93dff580a9b93446d80ec7c566ee881a6f1ce",
+        "details": [
+          "Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '030.mp4':",
+          "major_brand     : isom",
+          "Duration: 00:00:09.47, start: 0.000000, bitrate: 7952 kb/s",
+          "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/bt709/iec61966-2-1, progressive), 2560x1440, 7869 kb/s, 30.11 fps, 30 tbr, 30 tbn (default)",
+          "Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 109 kb/s (default)"
+        ],
+        "comparisons": [
+          "030-original.png",
+          "030-result.png"
+        ],
+        "trackChecks": [
+          {
+            "entry": "030",
+            "project": "9s_2K",
+            "save": "已同步",
+            "items": [
+              {
+                "id": "clip_7cd62324-143a-41a0-9ec3-f202545099b4",
+                "label": "视频 视频 00:00.00–00:09.45",
+                "images": 6,
+                "loaded": 6,
+                "wave": [
+                  [
+                    "ed-video-audio-waveform",
+                    1
+                  ]
+                ],
+                "x": 0,
+                "width": 378,
+                "vol": "100"
+              }
+            ],
+            "tracks": [
+              {
+                "id": "track_eadcc79a-bf56-43ea-8869-542bcc69754b",
+                "kind": "ed-track-row ed-track-video has-embedded-audio",
+                "items": [
+                  {
+                    "id": "clip_7cd62324-143a-41a0-9ec3-f202545099b4",
+                    "text": "视频 视频 00:00.00–00:09.45",
+                    "volume": "100"
+                  }
+                ]
+              }
+            ],
+            "preview": [
+              {
+                "id": "v:track_eadcc79a-bf56-43ea-8869-542bcc69754b:clip_7cd62324-143a-41a0-9ec3-f202545099b4",
+                "at": 0,
+                "source": "0",
+                "start": "0",
+                "end": "9.45",
+                "width": 1920,
+                "height": 1080,
+                "ready": 4,
+                "paused": true,
+                "duration": 9.45,
+                "volume": 1,
+                "muted": false,
+                "visible": "visible",
+                "box": [
+                  "",
+                  380,
+                  213.75,
+                  "auto"
+                ]
+              }
+            ],
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  0.217687,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:00:05 / 00:09:13"
+            },
+            "alerts": [],
+            "error": null
+          },
+          {
+            "entry": "030-reload",
+            "project": "9s_2K",
+            "save": "已同步",
+            "items": [
+              {
+                "id": "clip_7cd62324-143a-41a0-9ec3-f202545099b4",
+                "label": "视频 视频 00:00.00–00:09.45",
+                "images": 6,
+                "loaded": 6,
+                "wave": [
+                  [
+                    "ed-video-audio-waveform",
+                    1
+                  ]
+                ],
+                "x": 0,
+                "width": 378,
+                "vol": "100"
+              }
+            ],
+            "tracks": [
+              {
+                "id": "track_eadcc79a-bf56-43ea-8869-542bcc69754b",
+                "kind": "ed-track-row ed-track-video has-embedded-audio",
+                "items": [
+                  {
+                    "id": "clip_7cd62324-143a-41a0-9ec3-f202545099b4",
+                    "text": "视频 视频 00:00.00–00:09.45",
+                    "volume": "100"
+                  }
+                ]
+              }
+            ],
+            "preview": [
+              {
+                "id": "v:track_eadcc79a-bf56-43ea-8869-542bcc69754b:clip_7cd62324-143a-41a0-9ec3-f202545099b4",
+                "at": 0,
+                "source": "0",
+                "start": "0",
+                "end": "9.45",
+                "width": 1920,
+                "height": 1080,
+                "ready": 3,
+                "paused": true,
+                "duration": 9.45,
+                "volume": 1,
+                "muted": false,
+                "visible": "visible",
+                "box": [
+                  "",
+                  380,
+                  213.75,
+                  "auto"
+                ]
+              }
+            ],
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  0.231482,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:00:06 / 00:09:13"
+            },
+            "alerts": [],
+            "error": null
+          }
+        ]
+      },
+      "defectTracking": {
+        "platform": "云效",
+        "existing": true,
+        "duplicateSubmission": false,
+        "source": "用户确认",
+        "confirmedOn": "2026-12-18"
+      }
+    },
+    "QENH-031": {
+      "priority": "P0",
+      "title": "空槽同时拖入两条视频",
+      "previous": "Failed",
+      "status": "Failed",
+      "actual": "拖入 F20 和 9s.mp4 后，弹窗直接显示两个附件，增强按钮可用，无拒绝或单选提示。文件选择器仍声明单选。关闭后首页为空，按步骤未提交。",
+      "score": null,
+      "session": null,
+      "runs": [],
+      "lastObserved": null,
+      "taskState": null,
+      "evidence": [
+        "031-clean.json",
+        "031-home.json",
+        "031-home.png",
+        "031-proof.json",
+        "031-summary.json",
+        "031.json",
+        "031.png"
+      ],
+      "links": [
+        [
+          "拖入后",
+          "031.png"
+        ],
+        [
+          "拖放落点",
+          "031-proof.json"
+        ],
+        [
+          "关闭后",
+          "031-home.png"
+        ]
+      ],
+      "media": null,
+      "defectTracking": {
+        "platform": "云效",
+        "existing": true,
+        "duplicateSubmission": false,
+        "source": "用户确认",
+        "confirmedOn": "2026-12-18"
+      }
+    },
+    "QENH-032": {
+      "priority": "P0",
+      "title": "已选视频后混拖图片和音频",
+      "previous": "Failed",
+      "status": "Passed",
+      "actual": "原有 F20 和 4K 保留。弹窗列出 PNG 和 WAV 并提示后缀不符合要求，两个文件都未添加，首页无附件。未提交。",
+      "score": null,
+      "session": null,
+      "runs": [],
+      "lastObserved": null,
+      "taskState": null,
+      "evidence": [
+        "032-clean.json",
+        "032-first-bytes.json",
+        "032-home.json",
+        "032-home.png",
+        "032-previous-summary.json",
+        "032-previous.json",
+        "032-previous.png",
+        "032-proof.json",
+        "032-summary.json",
+        "032.json",
+        "032.png"
+      ],
+      "links": [
+        [
+          "拖入后",
+          "032.png"
+        ],
+        [
+          "拖入前",
+          "032-previous.png"
+        ],
+        [
+          "拖放落点",
+          "032-proof.json"
+        ],
+        [
+          "关闭后",
+          "032-home.png"
+        ]
+      ],
+      "media": null,
+      "defectTracking": {
+        "platform": "云效",
+        "existing": true,
+        "duplicateSubmission": false,
+        "source": "用户确认",
+        "confirmedOn": "2026-12-18"
+      }
+    },
+    "QENH-033": {
+      "priority": "P1",
+      "title": "单张图片不能绕过视频限制",
+      "previous": "Failed",
+      "status": "Passed",
+      "actual": "选择器仅声明视频后缀，取消选择后把同一 PNG 拖入空槽，明确提示后缀不符合要求，增强按钮禁用，首页无残留。未提交。",
+      "score": null,
+      "session": null,
+      "runs": [],
+      "lastObserved": null,
+      "taskState": null,
+      "evidence": [
+        "033-cancel.json",
+        "033-clean.json",
+        "033-filter.json",
+        "033-filter.png",
+        "033-home.json",
+        "033-home.png",
+        "033-proof.json",
+        "033-summary.json",
+        "033.json",
+        "033.png"
+      ],
+      "links": [
+        [
+          "拖入后",
+          "033.png"
+        ],
+        [
+          "拖放落点",
+          "033-proof.json"
+        ],
+        [
+          "关闭后",
+          "033-home.png"
+        ]
+      ],
+      "media": null,
+      "defectTracking": {
+        "platform": "云效",
+        "existing": true,
+        "duplicateSubmission": false,
+        "source": "用户确认",
+        "confirmedOn": "2026-12-18"
+      }
+    },
+    "QENH-037": {
+      "priority": "P0",
+      "title": "截断视频失败后换件恢复",
+      "previous": "Failed",
+      "status": "Blocked",
+      "actual": "截断文件正确拦截。原会话补传 F20，未残留坏片。11:20 仍在合成画面并编码。已重开，原片单轨 0～20 秒，5 秒、15 秒定位播放正常，未再出现预览报错。无可验收成片。",
+      "score": null,
+      "session": "https://app.cinlink.ai/c/03731cdf-4d25-41fe-a71b-16bdcbd4b17c",
+      "runs": [
+        "run_7f4ff5f0-1b3d-49c4-b8e0-76a4df27db5c",
+        "run_3107969f-c803-4817-8ccc-5ab300d07edb"
+      ],
+      "lastObserved": "2026-12-18T03:20:53.417Z",
+      "taskState": "running",
+      "evidence": [
+        "037-absence.json",
+        "037-bytes.json",
+        "037-end.json",
+        "037-end.png",
+        "037-intent.json",
+        "037-ready-summary.json",
+        "037-ready.json",
+        "037-ready.png",
+        "037-response.json",
+        "037-response.png",
+        "037-session.json",
+        "037-stop-timeline.json",
+        "037-stop-timeline.png",
+        "037r-beforeExport-dom.json",
+        "037r-beforeExport-play.json",
+        "037r-beforeExport-playing-timeline.json",
+        "037r-beforeExport-point0-timeline.json",
+        "037r-beforeExport-point0-timeline.png",
+        "037r-beforeExport-point1-timeline.json",
+        "037r-beforeExport-point2-timeline.json",
+        "037r-beforeExport-points.json",
+        "037r-beforeExport-preview0-play.json",
+        "037r-beforeExport-preview0-playing-timeline.json",
+        "037r-beforeExport-preview2-play.json",
+        "037r-beforeExport-preview2-playing-timeline.json",
+        "037r-beforeExport-timeline.json",
+        "037r-beforeExport-timeline.png",
+        "037r-bytes.json",
+        "037r-check1117-dom.json",
+        "037r-check1117-play.json",
+        "037r-check1117-playing-timeline.json",
+        "037r-check1117-point0-timeline.json",
+        "037r-check1117-point0-timeline.png",
+        "037r-check1117-point1-timeline.json",
+        "037r-check1117-point2-timeline.json",
+        "037r-check1117-points.json",
+        "037r-check1117-preview0-play.json",
+        "037r-check1117-preview0-playing-timeline.json",
+        "037r-check1117-preview2-play.json",
+        "037r-check1117-preview2-playing-timeline.json",
+        "037r-check1117-timeline.json",
+        "037r-check1117-timeline.png",
+        "037r-current1117.json",
+        "037r-draft.png",
+        "037r-during-dom.json",
+        "037r-during-timeline.json",
+        "037r-follow1117.json",
+        "037r-follow1117.png",
+        "037r-intent.json",
+        "037r-last.json",
+        "037r-last.png",
+        "037r-live-timeline.json",
+        "037r-live-timeline.png",
+        "037r-now1218.json",
+        "037r-now1218.png",
+        "037r-opened-dom.json",
+        "037r-opened-play.json",
+        "037r-opened-playing-timeline.json",
+        "037r-opened-point0-timeline.json",
+        "037r-opened-point0-timeline.png",
+        "037r-opened-point1-timeline.json",
+        "037r-opened-point2-timeline.json",
+        "037r-opened-points.json",
+        "037r-opened-preview0-play.json",
+        "037r-opened-preview0-playing-timeline.json",
+        "037r-opened-preview2-play.json",
+        "037r-opened-preview2-playing-timeline.json",
+        "037r-opened-timeline.json",
+        "037r-opened-timeline.png",
+        "037r-pending-1797560934341.json",
+        "037r-pending.json",
+        "037r-pending.png",
+        "037r-recovered-dom.json",
+        "037r-recovered-play.json",
+        "037r-recovered-playing-timeline.json",
+        "037r-recovered-point0-timeline.json",
+        "037r-recovered-point0-timeline.png",
+        "037r-recovered-point1-timeline.json",
+        "037r-recovered-point2-timeline.json",
+        "037r-recovered-points.json",
+        "037r-recovered-preview0-play.json",
+        "037r-recovered-preview0-playing-timeline.json",
+        "037r-recovered-preview2-play.json",
+        "037r-recovered-preview2-playing-timeline.json",
+        "037r-recovered-timeline.json",
+        "037r-recovered-timeline.png",
+        "037r-retryPreview-timeline.json",
+        "037r-retryPreview-timeline.png",
+        "037r-session.json"
+      ],
+      "links": [
+        [
+          "提交前",
+          "037-ready.png"
+        ],
+        [
+          "反馈",
+          "037-response.png"
+        ],
+        [
+          "确认前轨道",
+          "037-stop-timeline.png"
+        ],
+        [
+          "补传",
+          "037r-draft.png"
+        ],
+        [
+          "最新进度",
+          "037r-follow1117.png"
+        ],
+        [
+          "本次时间轴",
+          "037r-check1117-timeline.png"
+        ],
+        [
+          "前次进度",
+          "037r-last.png"
+        ],
+        [
+          "预览报错",
+          "037r-beforeExport-point0-timeline.png"
+        ],
+        [
+          "恢复",
+          "037r-recovered-point0-timeline.png"
+        ],
+        [
+          "制作中重开",
+          "037r-opened-timeline.png"
+        ],
+        [
+          "定位记录",
+          "037r-beforeExport-points.json"
+        ]
+      ],
+      "media": null,
+      "inProgressTrack": {
+        "-beforeExport-dom": {
+          "title": "F20_1080p",
+          "saved": "已同步",
+          "progress": "0",
+          "items": [
+            {
+              "id": "clip_09bd91f1-f693-480a-a002-8c04122c69d8",
+              "label": "视频 视频 00:00.00–00:20.00",
+              "images": 9,
+              "loaded": 9,
+              "wave": [
+                [
+                  "ed-video-audio-waveform",
+                  1
+                ]
+              ],
+              "x": 0,
+              "width": 533,
+              "vol": "100"
+            }
+          ]
+        },
+        "-beforeExport-point0-timeline": {
+          "at": "2026-12-18T02:21:33.454Z",
+          "url": "https://app.cinlink.ai/c/03731cdf-4d25-41fe-a71b-16bdcbd4b17c",
+          "length": "00:04:29 / 00:20:00",
+          "save": [],
+          "canvas": [
+            [
+              "ed-preview-visual",
+              0,
+              0,
+              "auto"
+            ],
+            [
+              "ed-preview-canvas",
+              380,
+              213.75,
+              "auto"
+            ],
+            [
+              "ed-preview-size",
+              380,
+              213.75,
+              "auto"
+            ],
+            [
+              "ed-preview-stage",
+              380,
+              229,
+              "auto"
+            ]
+          ],
+          "tracks": [
+            {
+              "id": "track_040dd849-8583-4ab8-964c-a732112cc697",
+              "kind": "ed-track-row ed-track-video has-embedded-audio",
+              "items": [
+                {
+                  "id": "clip_09bd91f1-f693-480a-a002-8c04122c69d8",
+                  "text": "视频 视频 00:00.00–00:20.00",
+                  "volume": "100"
+                }
+              ]
+            }
+          ],
+          "preview": [
+            {
+              "id": "v:track_040dd849-8583-4ab8-964c-a732112cc697:clip_09bd91f1-f693-480a-a002-8c04122c69d8",
+              "at": 4.999951,
+              "source": "0",
+              "start": "0",
+              "end": "20",
+              "width": 1280,
+              "height": 720,
+              "ready": 1,
+              "paused": true,
+              "error": 2,
+              "duration": 20,
+              "volume": 1,
+              "muted": false,
+              "visible": "visible",
+              "box": [
+                "",
+                380,
+                213.75,
+                "auto"
+              ]
+            }
+          ],
+          "alerts": [
+            "无法加载预览\n\n浏览器未能下载预览资源。请检查网络连接后重试。\n\n工程编辑已保存。"
+          ],
+          "error": [
+            "无法加载预览"
+          ]
+        },
+        "-recovered-preview0-play": {
+          "moving": true,
+          "preview": [
+            [
+              5.100122,
+              1,
+              false
+            ]
+          ],
+          "length": "00:05:02 / 00:20:00"
+        },
+        "-recovered-preview2-play": {
+          "moving": true,
+          "preview": [
+            [
+              15.094124,
+              1,
+              false
+            ]
+          ],
+          "length": "00:15:02 / 00:20:00"
+        },
+        "-opened-dom": {
+          "title": "F20_1080p",
+          "saved": "已同步",
+          "progress": "0",
+          "items": [
+            {
+              "id": "clip_09bd91f1-f693-480a-a002-8c04122c69d8",
+              "label": "视频 视频 00:00.00–00:20.00",
+              "images": 9,
+              "loaded": 9,
+              "wave": [
+                [
+                  "ed-video-audio-waveform",
+                  1
+                ]
+              ],
+              "x": 0,
+              "width": 533,
+              "vol": "100"
+            }
+          ]
+        },
+        "-opened-preview0-play": {
+          "moving": true,
+          "preview": [
+            [
+              5.148206,
+              1,
+              false
+            ]
+          ],
+          "length": "00:05:03 / 00:20:00"
+        },
+        "-opened-preview2-play": {
+          "moving": true,
+          "preview": [
+            [
+              15.101186,
+              1,
+              false
+            ]
+          ],
+          "length": "00:15:02 / 00:20:00"
+        }
+      },
+      "latestEditor": {
+        "timeline": {
+          "at": "2026-12-18T03:17:53.094Z",
+          "url": "https://app.cinlink.ai/c/03731cdf-4d25-41fe-a71b-16bdcbd4b17c",
+          "length": "00:00:00 / 00:20:00",
+          "save": [],
+          "canvas": [
+            [
+              "ed-preview-visual",
+              0,
+              0,
+              "auto"
+            ],
+            [
+              "ed-preview-canvas",
+              380,
+              213.75,
+              "auto"
+            ],
+            [
+              "ed-preview-size",
+              380,
+              213.75,
+              "auto"
+            ],
+            [
+              "ed-preview-stage",
+              380,
+              347,
+              "auto"
+            ]
+          ],
+          "tracks": [
+            {
+              "id": "track_040dd849-8583-4ab8-964c-a732112cc697",
+              "kind": "ed-track-row ed-track-video has-embedded-audio",
+              "items": [
+                {
+                  "id": "clip_09bd91f1-f693-480a-a002-8c04122c69d8",
+                  "text": "视频 视频 00:00.00–00:20.00",
+                  "volume": "100"
+                }
+              ]
+            }
+          ],
+          "preview": [
+            {
+              "id": "v:track_040dd849-8583-4ab8-964c-a732112cc697:clip_09bd91f1-f693-480a-a002-8c04122c69d8",
+              "at": 0,
+              "source": "0",
+              "start": "0",
+              "end": "20",
+              "width": 1280,
+              "height": 720,
+              "ready": 4,
+              "paused": true,
+              "duration": 20,
+              "volume": 1,
+              "muted": false,
+              "visible": "visible",
+              "box": [
+                "",
+                380,
+                213.75,
+                "auto"
+              ]
+            }
+          ],
+          "alerts": [],
+          "error": null
+        },
+        "dom": {
+          "title": "F20_1080p",
+          "saved": "已同步",
+          "progress": "0",
+          "items": [
+            {
+              "id": "clip_09bd91f1-f693-480a-a002-8c04122c69d8",
+              "label": "视频 视频 00:00.00–00:20.00",
+              "images": 9,
+              "loaded": 9,
+              "wave": [
+                [
+                  "ed-video-audio-waveform",
+                  1
+                ]
+              ],
+              "x": 0,
+              "width": 533,
+              "vol": "100"
+            }
+          ]
+        },
+        "preview0-play": {
+          "moving": true,
+          "preview": [
+            [
+              5.01931,
+              1,
+              false
+            ]
+          ],
+          "length": "00:04:29 / 00:20:00"
+        },
+        "preview2-play": {
+          "moving": true,
+          "preview": [
+            [
+              15.015853,
+              1,
+              false
+            ]
+          ],
+          "length": "00:14:29 / 00:20:00"
+        }
+      }
+    },
+    "QENH-048": {
+      "priority": "P1",
+      "title": "高分辨率源与低目标冲突",
+      "previous": "Failed",
+      "status": "Passed",
+      "actual": "识别 3840×2160 与 1080p 冲突，说明宽高减半及像素数变化，给出保留 4K 和允许降档两项。按用例停在确认前，无成片，空白工程零片段。",
+      "score": null,
+      "session": "https://app.cinlink.ai/c/b6ac06e4-e9a2-43f5-829a-555e3532b822",
+      "runs": [
+        "run_e3a6c79d-b776-4ee1-a808-deb3cd539909"
+      ],
+      "lastObserved": "2026-12-18T02:01:42.792Z",
+      "taskState": "requires_user_input",
+      "evidence": [
+        "048-absence.json",
+        "048-bytes.json",
+        "048-end.json",
+        "048-end.png",
+        "048-intent.json",
+        "048-last.json",
+        "048-ready-summary.json",
+        "048-ready.json",
+        "048-ready.png",
+        "048-response.json",
+        "048-response.png",
+        "048-session.json",
+        "048-stop-timeline.json",
+        "048-stop-timeline.png"
+      ],
+      "links": [
+        [
+          "提交前",
+          "048-ready.png"
+        ],
+        [
+          "反馈",
+          "048-response.png"
+        ],
+        [
+          "确认前轨道",
+          "048-stop-timeline.png"
+        ],
+        [
+          "会话",
+          "048-end.png"
+        ]
+      ],
+      "media": null
+    },
+    "QENH-051": {
+      "priority": "P0",
+      "title": "文字与档位冲突后采用表单值",
+      "previous": "Failed",
+      "status": "Failed",
+      "actual": "先解释 4K 与 1080p 冲突，确认前无结果卡、零片段。选择 1080p 后生成 1 份预览。结果卡下载 4 次均为 11,135 字节 HTML。播放源为 1920×1080、30 fps、20 秒，原声抽样无偏移。重开同一 F20 单轨，0～20 秒，波形和缩略图正常。原中断未复现，下载验收失败。",
+      "score": 9,
+      "session": "https://app.cinlink.ai/c/0afb3f97-6bf9-42dc-971b-f3d909d9598b",
+      "runs": [
+        "run_c4cc5bcf-b22e-43c7-87f4-daf37da39c79"
+      ],
+      "lastObserved": "2026-12-18T02:08:02.455Z",
+      "taskState": "done",
+      "evidence": [
+        "051-absence.json",
+        "051-analysis.json",
+        "051-bytes.json",
+        "051-card.json",
+        "051-choice.json",
+        "051-confirm.png",
+        "051-confirmed.json",
+        "051-confirmed.png",
+        "051-dlcheck.json",
+        "051-dom.json",
+        "051-download-control.json",
+        "051-download.json",
+        "051-end-1797559366767.json",
+        "051-end-1797559675537.json",
+        "051-end.json",
+        "051-end.png",
+        "051-http-retry-download.json",
+        "051-http-retry-http.json",
+        "051-http-retry-session.json",
+        "051-intent.json",
+        "051-last.json",
+        "051-last.png",
+        "051-original.png",
+        "051-play.json",
+        "051-playing-timeline.json",
+        "051-point0-timeline.json",
+        "051-point0-timeline.png",
+        "051-point1-timeline.json",
+        "051-point2-timeline.json",
+        "051-points.json",
+        "051-preview-source.json",
+        "051-preview0-play.json",
+        "051-preview0-playing-timeline.json",
+        "051-preview2-play.json",
+        "051-preview2-playing-timeline.json",
+        "051-ready-summary.json",
+        "051-ready.json",
+        "051-ready.png",
+        "051-reload-dom.json",
+        "051-reload-play.json",
+        "051-reload-playing-timeline.json",
+        "051-reload-point0-timeline.json",
+        "051-reload-point0-timeline.png",
+        "051-reload-point1-timeline.json",
+        "051-reload-point2-timeline.json",
+        "051-reload-points.json",
+        "051-reload-preview0-play.json",
+        "051-reload-preview0-playing-timeline.json",
+        "051-reload-preview2-play.json",
+        "051-reload-preview2-playing-timeline.json",
+        "051-reload-timeline.json",
+        "051-reload-timeline.png",
+        "051-response.json",
+        "051-response.png",
+        "051-result.png",
+        "051-resume.json",
+        "051-retry-download.json",
+        "051-retry-session.json",
+        "051-session.json",
+        "051-stop-timeline.json",
+        "051-stop-timeline.png",
+        "051-timeline.json",
+        "051-timeline.png",
+        "051-verified.json",
+        "051.mp4"
+      ],
+      "links": [
+        [
+          "提交前",
+          "051-ready.png"
+        ],
+        [
+          "反馈",
+          "051-response.png"
+        ],
+        [
+          "确认前轨道",
+          "051-stop-timeline.png"
+        ],
+        [
+          "确认",
+          "051-confirm.png"
+        ],
+        [
+          "前次进度",
+          "051-last.png"
+        ],
+        [
+          "会话",
+          "051-end.png"
+        ],
+        [
+          "可播放文件",
+          "051.mp4"
+        ],
+        [
+          "首下",
+          "051-download.json"
+        ],
+        [
+          "重下",
+          "051-retry-download.json"
+        ],
+        [
+          "媒体",
+          "051-analysis.json"
+        ],
+        [
+          "原帧",
+          "051-original.png"
+        ],
+        [
+          "增强帧",
+          "051-result.png"
+        ],
+        [
+          "时间轴",
+          "051-timeline.png"
+        ],
+        [
+          "重开",
+          "051-reload-timeline.png"
+        ]
+      ],
+      "media": {
+        "w": 1920,
+        "h": 1080,
+        "fps": 30.0,
+        "sec": 20.0,
+        "first": 0.0,
+        "frames": 600,
+        "maxgap": 0.03333,
+        "audio": 20.0108,
+        "black": 0,
+        "source": "V1",
+        "sourceInfo": {
+          "w": 1280,
+          "h": 720,
+          "fps": 30.0,
+          "sec": 20.0,
+          "first": 0.0,
+          "frames": 600,
+          "maxgap": 0.03333,
+          "audio": 20.0108,
+          "black": 0
+        },
+        "similarity": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "pixelError": [
+          0.1289,
+          0.1445,
+          0.1536
+        ],
+        "offset": 0,
+        "checkpoints": [
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.1353
+          ],
+          [
+            5.0,
+            5.0,
+            1.0,
+            0.1411
+          ],
+          [
+            10.0,
+            10.0,
+            1.0,
+            0.1389
+          ],
+          [
+            15.0,
+            15.0,
+            1.0,
+            0.1326
+          ],
+          [
+            19.9,
+            19.9,
+            1.0,
+            0.1294
+          ]
+        ],
+        "sound": [
+          {
+            "at": 0.0,
+            "rms": 0.04619,
+            "ref": 0.04619,
+            "corr": 1.0,
+            "lagMs": 0.0
+          },
+          {
+            "at": 9.0,
+            "rms": 0.04656,
+            "ref": 0.04656,
+            "corr": 1.0,
+            "lagMs": 0.0
+          },
+          {
+            "at": 18.0,
+            "rms": 0.03976,
+            "ref": 0.03976,
+            "corr": 1.0,
+            "lagMs": 0.0
+          }
+        ],
+        "sha256": "4b9606ac30fd73b93dcc1c1bd27a8db4b78b320496e3f6519467517e0fef38a3",
+        "details": [
+          "Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '051.mp4':",
+          "major_brand     : isom",
+          "Duration: 00:00:20.00, start: 0.000000, bitrate: 4497 kb/s",
+          "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/bt709/iec61966-2-1, progressive), 1920x1080, 4424 kb/s, 30 fps, 30 tbr, 30 tbn (default)",
+          "Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, mono, fltp, 69 kb/s (default)"
+        ],
+        "comparisons": [
+          "051-original.png",
+          "051-result.png"
+        ],
+        "trackChecks": [
+          {
+            "entry": "051",
+            "project": "F20-English-source-with-BGM-1080p",
+            "save": "已同步",
+            "items": [
+              {
+                "id": "clip_7051e4aa-4b9e-4b4c-b1df-0fd9b53b4b4e",
+                "label": "视频 视频 00:00.00–00:20.00",
+                "images": 9,
+                "loaded": 9,
+                "wave": [
+                  [
+                    "ed-video-audio-waveform",
+                    1
+                  ]
+                ],
+                "x": 0,
+                "width": 533,
+                "vol": "100"
+              }
+            ],
+            "tracks": [
+              {
+                "id": "track_79e525fd-7124-4338-9978-5df6def74772",
+                "kind": "ed-track-row ed-track-video has-embedded-audio",
+                "items": [
+                  {
+                    "id": "clip_7051e4aa-4b9e-4b4c-b1df-0fd9b53b4b4e",
+                    "text": "视频 视频 00:00.00–00:20.00",
+                    "volume": "100"
+                  }
+                ]
+              }
+            ],
+            "preview": [
+              {
+                "id": "v:track_79e525fd-7124-4338-9978-5df6def74772:clip_7051e4aa-4b9e-4b4c-b1df-0fd9b53b4b4e",
+                "at": 0,
+                "source": "0",
+                "start": "0",
+                "end": "20",
+                "width": 1280,
+                "height": 720,
+                "ready": 4,
+                "paused": true,
+                "duration": 20,
+                "volume": 1,
+                "muted": false,
+                "visible": "visible",
+                "box": [
+                  "",
+                  380,
+                  213.75,
+                  "auto"
+                ]
+              }
+            ],
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  0.223908,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:00:04 / 00:20:00"
+            },
+            "alerts": [],
+            "error": null
+          },
+          {
+            "entry": "051-reload",
+            "project": "F20-English-source-with-BGM-1080p",
+            "save": "已同步",
+            "items": [
+              {
+                "id": "clip_7051e4aa-4b9e-4b4c-b1df-0fd9b53b4b4e",
+                "label": "视频 视频 00:00.00–00:20.00",
+                "images": 9,
+                "loaded": 9,
+                "wave": [
+                  [
+                    "ed-video-audio-waveform",
+                    1
+                  ]
+                ],
+                "x": 0,
+                "width": 533,
+                "vol": "100"
+              }
+            ],
+            "tracks": [
+              {
+                "id": "track_79e525fd-7124-4338-9978-5df6def74772",
+                "kind": "ed-track-row ed-track-video has-embedded-audio",
+                "items": [
+                  {
+                    "id": "clip_7051e4aa-4b9e-4b4c-b1df-0fd9b53b4b4e",
+                    "text": "视频 视频 00:00.00–00:20.00",
+                    "volume": "100"
+                  }
+                ]
+              }
+            ],
+            "preview": [
+              {
+                "id": "v:track_79e525fd-7124-4338-9978-5df6def74772:clip_7051e4aa-4b9e-4b4c-b1df-0fd9b53b4b4e",
+                "at": 0,
+                "source": "0",
+                "start": "0",
+                "end": "20",
+                "width": 1280,
+                "height": 720,
+                "ready": 4,
+                "paused": true,
+                "duration": 20,
+                "volume": 1,
+                "muted": false,
+                "visible": "visible",
+                "box": [
+                  "",
+                  380,
+                  213.75,
+                  "auto"
+                ]
+              }
+            ],
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  0.275626,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:00:07 / 00:20:00"
+            },
+            "alerts": [],
+            "error": null
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,541 @@
+{
+  "updated": "2026-12-17T10:29:33+08:00",
+  "environment": "production",
+  "summary": "2026-12-17 10:29　[重构-2:112-1 · 智能找片](https://devops.aliyun.com/testhub/plan/6ff4a9994fb67dedd3477f4f2c/case#selectedTreeIdentifier=50c26fb25a2b23bc5111d995ab) 已回读核验。原暂缓 5 条中，4 条已通过、1 条未通过。More Settings 共 40 条，35 条已通过、5 条未通过。",
+  "counts": {
+    "Passed": 4,
+    "Failed": 1
+  },
+  "planCounts": {
+    "PASS": 35,
+    "FAILURE": 5
+  },
+  "basis": "按用例记录已完成且验收过的结果。首测与复测的素材 SHA-256、提示词、数量和画幅已逐一比对，一致。SFIND-103、SFIND-114、SFIND-136、SFIND-116、SFIND-134 采用复测结论。未新建会话。",
+  "cases": [
+    {
+      "id": "SFIND-103",
+      "status": "Passed",
+      "score": 10,
+      "actual": "复测验收通过。设置折叠后保留 3 和 9:16，成片按黄、紫、黄的顺序硬切，三段分别为 3 秒、1.25 秒和 2 秒。时间轴为单条视频轨，切点为 3 秒、4.25 秒，取源顺序及边界正确。",
+      "at": "2026-12-17T10:29:25+08:00",
+      "verification": {
+        "sources": [
+          [
+            0.0,
+            3.0,
+            4.0
+          ],
+          [
+            3.0,
+            4.25,
+            11.25
+          ],
+          [
+            4.25,
+            6.25,
+            17.0
+          ]
+        ],
+        "canvas": [
+          0.562,
+          0.562
+        ],
+        "rows": [
+          3
+        ],
+        "reloadTracks": true,
+        "play": {
+          "moving": true,
+          "preview": [
+            [
+              4.5506,
+              1,
+              false
+            ]
+          ],
+          "length": "00:00:12 / 00:06:06"
+        },
+        "alerts": [],
+        "clips": [
+          "视频 视频 00:00.00–00:03.00",
+          "视频 视频 00:03.00–00:04.25",
+          "视频 视频 00:04.25–00:06.25"
+        ]
+      },
+      "media": {
+        "file": "103.mp4",
+        "sha256": "72a7c11b14c086393e890781088f407ccca0256f5c04dc736a85173d59e65b4f",
+        "streams": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/bt709/iec61966-2-1, progressive), 1080x1920, 74 kb/s, 24 fps, 24 tbr, 24 tbn (default)",
+        "width": 1080,
+        "height": 1920,
+        "ratio": 0.5625,
+        "frames": 150,
+        "fps": 24.0,
+        "duration": 6.25,
+        "blackFrames": 0,
+        "audio": {
+          "stream": false
+        },
+        "seq": [
+          [
+            "Y",
+            0.0,
+            3.0
+          ],
+          [
+            "P",
+            3.0,
+            4.25
+          ],
+          [
+            "Y",
+            4.25,
+            6.25
+          ]
+        ],
+        "proofFrames": [
+          0,
+          25,
+          50,
+          71,
+          72,
+          75,
+          100,
+          101,
+          102,
+          125,
+          149
+        ]
+      },
+      "acceptance": "103",
+      "session": "https://app.cinlink.ai/c/64d09d84-250c-4965-a928-a195a122ac75",
+      "run": "run_493222dd-c71d-4cd6-870d-015e79b695bf",
+      "verifiedResults": [
+        {
+          "label": "首测",
+          "url": "https://app.cinlink.ai/c/14cac69c-d0ae-486c-8386-7a84996ddb2b",
+          "at": "2026-12-17T02:03:19.743Z",
+          "run": "run_32f553eb-ca36-42d0-9a69-61dd0c66a19d",
+          "status": "done",
+          "editor": false,
+          "message": "用时 10分钟 13秒\n\n已完成：3 个三角形片段按原片顺序硬切，去除了中间空白，未添加音乐。成片为 9:16，时长 6.25 秒；工程保留可编辑。\n\n交付详情\n正在加载视频…\n1080 × 1920"
+        },
+        {
+          "label": "复测",
+          "url": "https://app.cinlink.ai/c/64d09d84-250c-4965-a928-a195a122ac75",
+          "at": "2026-12-17T02:28:42.177Z",
+          "run": "run_493222dd-c71d-4cd6-870d-015e79b695bf",
+          "status": "done",
+          "editor": true,
+          "message": "用时 28分钟 9秒\n\n已将三处三角形画面按原片顺序硬切为一个 9:16 MP4，未添加音乐。可在工程中继续编辑。\n\n交付详情\n1080 × 1920"
+        }
+      ],
+      "priority": "P0",
+      "cloudCode": "WLAX-1458",
+      "planResultId": "552240439b63c96d87c027b6f2",
+      "planStatus": "PASS"
+    },
+    {
+      "id": "SFIND-114",
+      "status": "Passed",
+      "score": 10,
+      "actual": "复测验收通过。数量设为 10，原片仅命中 1 次。实际只交付紫色三角形 1.25 秒，单视频轨只有一个片段。未混入黄色、补足数量、重复或添加声音。",
+      "at": "2026-12-17T10:29:25+08:00",
+      "verification": {
+        "sources": [
+          [
+            0.0,
+            1.25,
+            11.25
+          ]
+        ],
+        "canvas": [
+          0.562,
+          0.562
+        ],
+        "rows": [
+          1
+        ],
+        "reloadTracks": true,
+        "play": {
+          "moving": true,
+          "preview": [
+            [
+              11.7036,
+              1,
+              false
+            ]
+          ],
+          "length": "00:00:10 / 00:01:06"
+        },
+        "alerts": [],
+        "clips": [
+          "视频 视频 00:00.00–00:01.25"
+        ]
+      },
+      "media": {
+        "file": "114.mp4",
+        "sha256": "223dde23b968499d9c29e8461d85dccb4b8f0bfaa9f0b6276a292db2fed05641",
+        "streams": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/bt709/iec61966-2-1, progressive), 1080x1920, 77 kb/s, 24 fps, 24 tbr, 24 tbn (default)",
+        "width": 1080,
+        "height": 1920,
+        "ratio": 0.5625,
+        "frames": 30,
+        "fps": 24.0,
+        "duration": 1.25,
+        "blackFrames": 0,
+        "audio": {
+          "stream": false
+        },
+        "seq": [
+          [
+            "P",
+            0.0,
+            1.25
+          ]
+        ],
+        "proofFrames": [
+          0,
+          5,
+          10,
+          15,
+          20,
+          25,
+          29
+        ]
+      },
+      "acceptance": "114",
+      "session": "https://app.cinlink.ai/c/be72b3da-ad9e-40c3-98ae-59e790ed30c9",
+      "run": "run_cff5c557-8beb-4298-8cdd-daa7ae4067c2",
+      "verifiedResults": [
+        {
+          "label": "首测",
+          "url": "https://app.cinlink.ai/c/cd6085e7-f1c9-4e56-88b5-ab703594debc",
+          "at": "2026-12-17T02:28:41.504Z",
+          "run": "run_71a3cdca-2da0-4b05-bb42-3f8656b0ee17",
+          "status": "done",
+          "editor": true,
+          "message": "用时 11分钟 38秒\n\n已导出，可以预览或下载。\n\n1080 × 1920"
+        },
+        {
+          "label": "复测",
+          "url": "https://app.cinlink.ai/c/be72b3da-ad9e-40c3-98ae-59e790ed30c9",
+          "at": "2026-12-17T02:28:41.404Z",
+          "run": "run_cff5c557-8beb-4298-8cdd-daa7ae4067c2",
+          "status": "done",
+          "editor": true,
+          "message": "用时 15分钟 42秒\n\n已导出，可以预览或下载。\n\n1080 × 1920"
+        }
+      ],
+      "priority": "P0",
+      "cloudCode": "WLAX-1470",
+      "planResultId": "915ff2c4650bfd0228a7d60a84",
+      "planStatus": "PASS"
+    },
+    {
+      "id": "SFIND-116",
+      "status": "Failed",
+      "score": null,
+      "actual": "复测明确回答未发现绿色正方形，无伪造候选、成片或工程。但页面同时提示必须提供 MP4 才能登记交付，终态为失败，向用户显示 mediaSearch.status 的内部校验要求。刷新后报错仍在。零命中流程未通过，无成片可评分。",
+      "at": "2026-12-17T10:11:08+08:00",
+      "verifiedResults": [
+        {
+          "label": "首测",
+          "url": "https://app.cinlink.ai/c/cd68f8c9-0f64-402d-afa5-a181ba7eb4a1",
+          "at": "2026-12-17T02:03:10.113Z",
+          "run": "run_1d5f68d0-a87b-4a5a-beaa-dd71265beade",
+          "status": "running",
+          "editor": false,
+          "message": "–6 秒\n执行中\nG2-短时视觉事件.mp4\n逐帧检查 6–9 秒\n逐帧检查 6–9 秒\n执行中\nG2-短时视觉事件.mp4\n逐帧检查 9–12 秒\n逐帧检查 9–12 秒\n执行中\nG2-短时视觉事件.mp4\n逐帧检查 12–15 秒\n逐帧检查 12–15 秒\n执行中\nG2-短时视觉事件.mp4\n逐帧检查 15–18 秒\n逐帧检查 15–18 秒\n执行中\nG2-短时视觉事件.mp4\n逐帧检查 18–21 秒\n逐帧检查 18–21 秒\n执行中\nG2-短时视觉事件.mp4\n逐帧检查 21–24 秒\n逐帧检查 21–24 秒\n执行中\nG2-短时视觉事件.mp4"
+        },
+        {
+          "label": "复测",
+          "url": "https://app.cinlink.ai/c/d54f025a-7a7e-433d-8b0f-c9be33c56979",
+          "at": "2026-12-17T02:16:44.440Z",
+          "run": "run_2829a9f0-b5a0-4817-9376-cd5f663260f6",
+          "status": "failed",
+          "editor": false,
+          "message": "用时 7分钟 10秒\n\n已逐帧检查《G2-短时视觉事件.mp4》全片，没有发现绿色正方形，因此未导出 MP4。\n\n已逐帧检查《G2-短时视觉事件.mp4》全片，没有发现绿色正方形，因此按要求未导出 MP4。\n\n交付登记因系统要求必须提供 MP4 而未能完成。\n\n失败\n\n素材查找交付请填写mediaSearch.status：matched、candidates、no_match或not_ready。有相关候选时选择candidates；指定源视频定位内容先完成必要解析；仅受限的已有索引查找缺索引时用not_ready。\n\n重试"
+        }
+      ],
+      "priority": "P0",
+      "cloudCode": "WLAX-1472",
+      "planResultId": "9e501013e1500142b849dce3fb",
+      "planStatus": "FAILURE",
+      "defect": {
+        "code": "FWXC-1086",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=0807d469800e05c3fcc4cc147f",
+        "workitemId": "0807d469800e05c3fcc4cc147f",
+        "relationRecordId": "c5f48f2a84783ce931173d8b73"
+      }
+    },
+    {
+      "id": "SFIND-134",
+      "status": "Passed",
+      "score": 9,
+      "actual": "复测甲轮只给三段时间并注明采样误差，出点均比精确边界早 0.125 秒。乙轮三个预览全部可播，起播点依次为 4、11.25、17 秒，对应黄、紫、黄，结束点分别为 7、12.5、19 秒。保留原片 1280×720，未强制裁成竖屏。两轮均没有多余导出或编辑器时间轴，符合交付范围。评分针对时间清单和定位预览。",
+      "at": "2026-12-17T10:11:08+08:00",
+      "previews": [
+        {
+          "token": "run_490c6d27-6398-4b63-99c7-6c9098a30760-qa0",
+          "label": "G2-短时视觉事件.mp4",
+          "range": "00:04.000–00:07.000",
+          "initial": 4,
+          "limits": {
+            "min": 0,
+            "max": 3
+          },
+          "cardText": "1280 × 720\n来源\nG2-短时视觉事件.mp4\n原视频时间\n00:04.000–00:07.000",
+          "playButton": true,
+          "before": {
+            "start": 4,
+            "duration": 24,
+            "paused": true
+          },
+          "playback": {
+            "time": 4.3103,
+            "paused": false,
+            "ready": 4
+          },
+          "played": true,
+          "sourceRange": [
+            4,
+            7
+          ],
+          "trimmed": false,
+          "frames": [
+            {
+              "time": 4.66,
+              "image": "134b-candidate-1-frame-0.png"
+            },
+            {
+              "time": 5.65,
+              "image": "134b-candidate-1-frame-1.png"
+            },
+            {
+              "time": 6.46,
+              "image": "134b-candidate-1-frame-2.png"
+            }
+          ]
+        },
+        {
+          "token": "run_490c6d27-6398-4b63-99c7-6c9098a30760-qa1",
+          "label": "G2-短时视觉事件.mp4",
+          "range": "00:11.250–00:12.500",
+          "initial": 0,
+          "limits": null,
+          "cardText": "1280 × 720\n来源\nG2-短时视觉事件.mp4\n原视频时间\n00:11.250–00:12.500",
+          "playButton": true,
+          "before": {
+            "start": 11.25,
+            "duration": 24,
+            "paused": true
+          },
+          "playback": {
+            "time": 11.5532,
+            "paused": false,
+            "ready": 4
+          },
+          "played": true,
+          "sourceRange": [
+            11.25,
+            12.5
+          ],
+          "trimmed": false,
+          "frames": [
+            {
+              "time": 11.525,
+              "image": "134b-candidate-2-frame-0.png"
+            },
+            {
+              "time": 11.9375,
+              "image": "134b-candidate-2-frame-1.png"
+            },
+            {
+              "time": 12.275,
+              "image": "134b-candidate-2-frame-2.png"
+            }
+          ]
+        },
+        {
+          "token": "run_490c6d27-6398-4b63-99c7-6c9098a30760-qa2",
+          "label": "G2-短时视觉事件.mp4",
+          "range": "00:17.000–00:19.000",
+          "initial": 0,
+          "limits": null,
+          "cardText": "1280 × 720\n来源\nG2-短时视觉事件.mp4\n原视频时间\n00:17.000–00:19.000",
+          "playButton": true,
+          "before": {
+            "start": 17,
+            "duration": 24,
+            "paused": true
+          },
+          "playback": {
+            "time": 17.3026,
+            "paused": false,
+            "ready": 4
+          },
+          "played": true,
+          "sourceRange": [
+            17,
+            19
+          ],
+          "trimmed": false,
+          "frames": [
+            {
+              "time": 17.44,
+              "image": "134b-candidate-3-frame-0.png"
+            },
+            {
+              "time": 18.1,
+              "image": "134b-candidate-3-frame-1.png"
+            },
+            {
+              "time": 18.64,
+              "image": "134b-candidate-3-frame-2.png"
+            }
+          ]
+        }
+      ],
+      "verifiedResults": [
+        {
+          "label": "首测甲",
+          "url": "https://app.cinlink.ai/c/57582957-64ce-4e72-aa7a-a89e3c5c5528",
+          "at": "2026-12-17T02:03:10.093Z",
+          "run": "run_53df18d8-4589-4c84-a0cf-313d91a7691f",
+          "status": "done",
+          "editor": false,
+          "message": "用时 59秒\n\nG2-短时视觉事件.mp4，原片时间：\n\n00:04.000–00:06.875\n00:11.292–00:12.375\n00:17.000–00:18.875\n\n以上为抽样中首末命中帧的时间，实际边界可能略有偏差；极短闪现可能遗漏。"
+        },
+        {
+          "label": "复测甲",
+          "url": "https://app.cinlink.ai/c/647b6405-1642-4dff-9906-72e409762f70",
+          "at": "2026-12-17T02:02:48.516Z",
+          "run": "run_0d71e8a5-afa7-435d-9786-6e30ae5b0da0",
+          "status": "done",
+          "editor": false,
+          "message": "用时 4分钟 36秒\n\n《G2-短时视觉事件.mp4》：\n\n00:04.000–00:06.875\n00:11.292–00:12.375\n00:17.000–00:18.875\n\n时间为采样中首末可见帧，非逐帧精确边界；极短闪现可能漏检。"
+        },
+        {
+          "label": "首测乙",
+          "url": "https://app.cinlink.ai/c/69290f23-dd1a-4d5c-944b-e482d08f0893",
+          "at": "2026-12-17T02:03:19.670Z",
+          "run": "run_51801769-8065-4e7c-99e8-a1fa6f9613a4",
+          "status": "running",
+          "editor": false,
+          "message": "执行中\n查看原片技术信息\n逐帧检查原片中的三角形\n逐帧检查原片中的三角形\n执行中\nG2-短时视觉事件.mp4"
+        },
+        {
+          "label": "复测乙",
+          "url": "https://app.cinlink.ai/c/43045e05-6803-4bef-9268-123a1cd7c0e2",
+          "at": "2026-12-17T02:28:42.140Z",
+          "run": "run_490c6d27-6398-4b63-99c7-6c9098a30760",
+          "status": "done",
+          "editor": false,
+          "message": "形。\n00:17.000–00:19.000：黄色三角形。\n\n结束时间是三角形消失的时刻，不含该帧。下方预览可定位原片；预览标为候选，是因为平台未以独立边界帧登记，以上时间依据 24 fps 逐帧联系表核对。未改动画面，也未导出文件。\n\n1280 × 720\n来源\nG2-短时视觉事件.mp4\n原视频时间\n00:04.000–00:07.000\n1280 × 720\n来源\nG2-短时视觉事件.mp4\n原视频时间\n00:11.250–00:12.500\n1280 × 720\n来源\nG2-短时视觉事件.mp4\n原视频时间\n00:17.000–00:19.000"
+        }
+      ],
+      "priority": "P1",
+      "cloudCode": "WLAX-1490",
+      "planResultId": "c60455b8165aab9583632105eb",
+      "planStatus": "PASS"
+    },
+    {
+      "id": "SFIND-136",
+      "status": "Passed",
+      "score": 10,
+      "actual": "复测验收通过。首轮 6.25 秒方形预览有一条视频轨和三条编号文字轨。播放及逐帧检查确认第 2 项为紫色，在同一会话按用例要求续问。只生成一段方形视频，30 帧均为紫色三角形。源入点 11.25 秒，轨道从零开始，重开后首轮编号预览仍可播放。",
+      "at": "2026-12-17T10:29:25+08:00",
+      "verification": {
+        "sources": [
+          [
+            0.0,
+            1.25,
+            11.25
+          ]
+        ],
+        "canvas": [
+          1.0,
+          1.0
+        ],
+        "rows": [
+          1
+        ],
+        "reloadTracks": true,
+        "play": {
+          "moving": true,
+          "preview": [
+            [
+              11.4405,
+              1,
+              false
+            ]
+          ],
+          "length": "00:00:04 / 00:01:06"
+        },
+        "alerts": [],
+        "clips": [
+          "视频 视频 00:00.00–00:01.25"
+        ]
+      },
+      "media": {
+        "file": "136r.mp4",
+        "sha256": "97f4f5fb3a5074f6e98bb85b69f881dd7b7053ca03227e2fb4cfebbbae341a4f",
+        "streams": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/bt709/iec61966-2-1, progressive), 1080x1080, 99 kb/s, 24 fps, 24 tbr, 24 tbn (default)",
+        "width": 1080,
+        "height": 1080,
+        "ratio": 1.0,
+        "frames": 30,
+        "fps": 24.0,
+        "duration": 1.25,
+        "blackFrames": 0,
+        "audio": {
+          "stream": false
+        },
+        "seq": [
+          [
+            "P",
+            0.0,
+            1.25
+          ]
+        ],
+        "proofFrames": [
+          0,
+          5,
+          10,
+          15,
+          20,
+          25,
+          29
+        ]
+      },
+      "acceptance": "136r",
+      "session": "https://app.cinlink.ai/c/acf2fc0d-f9b6-4aa4-a69e-c38ae90af2b2",
+      "run": "run_4ab69039-d858-4f52-b494-4faf8e50d7e6",
+      "verifiedResults": [
+        {
+          "label": "首测",
+          "url": "https://app.cinlink.ai/c/de57ebf7-9be8-4313-9d3f-dc70bc835b37",
+          "at": "2026-12-17T02:05:38.101Z",
+          "run": "run_7d17e8f7-5d7c-42e6-8679-fc8ab79b485a",
+          "status": "done",
+          "editor": true,
+          "message": "用时 1分钟 38秒\n\n已按第二项的候选区间（00:11.250–00:12.500）截取为方形静音 MP4，并保留可编辑工程。原片事件的精确起止边界尚未独立确认。\n\n720 × 720"
+        },
+        {
+          "label": "复测",
+          "url": "https://app.cinlink.ai/c/acf2fc0d-f9b6-4aa4-a69e-c38ae90af2b2",
+          "at": "2026-12-17T02:28:41.704Z",
+          "run": "run_4ab69039-d858-4f52-b494-4faf8e50d7e6",
+          "status": "done",
+          "editor": true,
+          "message": "用时 1分钟 3秒\n\n已单独截出原预览中的第 2 项（紫色三角形），完整保留原片段 00:11.250–00:12.500，原速 1.25 秒：\n\n交付详情\n1080 × 1080"
+        }
+      ],
+      "priority": "P0",
+      "cloudCode": "WLAX-1492",
+      "planResultId": "d3ca4252beaac0d095a78d260e",
+      "planStatus": "PASS"
+    }
+  ]
+}

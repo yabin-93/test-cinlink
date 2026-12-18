@@ -1,0 +1,314 @@
+{
+  "environment": "production",
+  "date": "2026-12-14",
+  "caseDefinition": "cases.md",
+  "checkedAt": "2026-12-14T14:25:51+08:00",
+  "summary": {
+    "Passed": 17
+  },
+  "cases": {
+    "MBEAT-001": {
+      "status": "Passed",
+      "priority": "P0",
+      "title": "打开入口并核对素材槽",
+      "actual": "音乐踩点演示进入播放状态，选入三份画面与一首原曲后取消，返回首页。",
+      "sessions": [],
+      "evidence": [
+        "reports/mbeat-001-017-production-retest-20261214/001-form.png",
+        "reports/mbeat-001-017-production-retest-20261214/001-cancel.png"
+      ]
+    },
+    "MBEAT-002": {
+      "status": "Passed",
+      "priority": "P0",
+      "title": "放克曲目多素材踩点",
+      "actual": "30.000 秒 MP4 开场用 CHARGE 动作画面，三份视频都出现。Funkorama 对应原曲 9.480 秒起始段，29 个窗口匹配，未见黑帧或明显原声混入。5.40、16.70、18.43、24.37 秒切点距对应瞬态约 5、5、32、45 毫秒。",
+      "sessions": [
+        "https://app.cinlink.ai/c/0657a17d-cd38-4c2e-a845-7e5c66d005f4"
+      ],
+      "evidence": [
+        "reports/mbeat-001-017-production-retest-20261214/002-metrics.json",
+        "reports/mbeat-001-017-production-retest-20261214/002-timeline.json",
+        "reports/mbeat-001-017-production-retest-20261214/002-result.mp4",
+        "reports/mbeat-001-017-production-retest-20261214/002-form.png",
+        "reports/mbeat-001-017-production-retest-20261214/002-observation.json",
+        "reports/mbeat-001-017-production-retest-20261214/002-timeline.png",
+        "reports/mbeat-001-017-production-retest-20261214/002-download.json",
+        "reports/mbeat-001-017-production-retest-20261214/002-continuity.json"
+      ]
+    },
+    "MBEAT-003": {
+      "status": "Passed",
+      "priority": "P0",
+      "title": "实测拍速和文件名有差异",
+      "actual": "按澄清选择实测低频起音后继续。30.000 秒 MP4 的 BGM 从 Cut and Run 原曲 5.030 秒开始，首、中、末源时码一致。分别在 3.97、15.17、25.27 秒抽查，距低频起音约 25、40、25 毫秒，未出现后段累积漂移。",
+      "sessions": [
+        "https://app.cinlink.ai/c/eb5e91b3-a44a-4b0b-9b24-65ee13736ce1"
+      ],
+      "evidence": [
+        "reports/mbeat-001-017-production-retest-20261214/003-metrics.json",
+        "reports/mbeat-001-017-production-retest-20261214/003-timeline.json",
+        "reports/mbeat-001-017-production-retest-20261214/003-result.mp4",
+        "reports/mbeat-001-017-production-retest-20261214/003-form.png",
+        "reports/mbeat-001-017-production-retest-20261214/003-observation.json",
+        "reports/mbeat-001-017-production-retest-20261214/003-timeline.png",
+        "reports/mbeat-001-017-production-retest-20261214/003-confirmation-option.json",
+        "reports/mbeat-001-017-production-retest-20261214/003-download.json"
+      ]
+    },
+    "MBEAT-004": {
+      "status": "Passed",
+      "priority": "P0",
+      "title": "迪斯科指定切镜顺序",
+      "actual": "30.000 秒 MP4 中，WING IT!、CHARGE、Spring 分别在 0、5.23、15.67 秒首次出现。工程有 6 处硬切，抽查 5.23、15.67、26.10 秒均有直接画面切换，BGM 为指定的 Disco Medusae 曲段。",
+      "sessions": [
+        "https://app.cinlink.ai/c/288b0be2-8fe8-49e1-bef5-e199be77194b"
+      ],
+      "evidence": [
+        "reports/mbeat-001-017-production-retest-20261214/004-metrics.json",
+        "reports/mbeat-001-017-production-retest-20261214/004-timeline.json",
+        "reports/mbeat-001-017-production-retest-20261214/004-result.mp4",
+        "reports/mbeat-001-017-production-retest-20261214/004-form.png",
+        "reports/mbeat-001-017-production-retest-20261214/004-observation.json",
+        "reports/mbeat-001-017-production-retest-20261214/004-timeline.png",
+        "reports/mbeat-001-017-production-retest-20261214/004-download.json"
+      ]
+    },
+    "MBEAT-005": {
+      "status": "Passed",
+      "priority": "P0",
+      "title": "EDM 重拍开场与固定切点",
+      "actual": "工程导出 30.000 秒 MP4，4 段画面顺序正确。硬切约为 8.458、15.958、25.333 秒。BGM 为 EDM Detection Mode，从原曲 134.980 秒起。",
+      "sessions": [
+        "https://app.cinlink.ai/c/b9e8e6eb-2238-47c2-949c-13795e3fe81c"
+      ],
+      "evidence": [
+        "reports/mbeat-001-017-production-retest-20261214/005-metrics.json",
+        "reports/mbeat-001-017-production-retest-20261214/005-timeline.json",
+        "reports/mbeat-001-017-production-retest-20261214/005-result.mp4",
+        "reports/mbeat-001-017-production-retest-20261214/005-form.png",
+        "reports/mbeat-001-017-production-retest-20261214/005-observation.json",
+        "reports/mbeat-001-017-production-retest-20261214/005-download.json"
+      ]
+    },
+    "MBEAT-006": {
+      "status": "Passed",
+      "priority": "P0",
+      "title": "快速鼓点下保留镜头可辨性",
+      "actual": "30.000 秒 MP4 使用 Metalmania 原曲 95.960 秒起始段，三份视频均出现。时间轴和逐帧均确认 7 次硬切，距鼓点约 0～45 毫秒；23.667 秒处使用宽频瞬态复核，偏差约 12 毫秒。",
+      "sessions": [
+        "https://app.cinlink.ai/c/0d06a947-e95e-4609-a30c-0c8217dc75df"
+      ],
+      "evidence": [
+        "reports/mbeat-001-017-production-retest-20261214/006-metrics.json",
+        "reports/mbeat-001-017-production-retest-20261214/006-timeline.json",
+        "reports/mbeat-001-017-production-retest-20261214/006-result.mp4",
+        "reports/mbeat-001-017-production-retest-20261214/006-form.png",
+        "reports/mbeat-001-017-production-retest-20261214/006-observation.json",
+        "reports/mbeat-001-017-production-retest-20261214/006-timeline.png",
+        "reports/mbeat-001-017-production-retest-20261214/006-download.json"
+      ]
+    },
+    "MBEAT-007": {
+      "status": "Passed",
+      "priority": "P1",
+      "title": "视频与静帧混剪",
+      "actual": "成片 30.000 秒。WING IT! → Spring 静帧 → WING IT! 顺序正确，静帧约 1.54 秒，切入与切出距低频起音约 10、35 毫秒。BGM 对应 Disco Medusae 指定曲段。",
+      "sessions": [
+        "https://app.cinlink.ai/c/7a8e2a85-2809-4158-85f0-671b7dec6825"
+      ],
+      "evidence": [
+        "reports/mbeat-001-017-production-retest-20261214/007-metrics.json",
+        "reports/mbeat-001-017-production-retest-20261214/007-timeline.json",
+        "reports/mbeat-001-017-production-retest-20261214/007-result.mp4",
+        "reports/mbeat-001-017-production-retest-20261214/007-form.png",
+        "reports/mbeat-001-017-production-retest-20261214/007-observation.json",
+        "reports/mbeat-001-017-production-retest-20261214/007-timeline.png",
+        "reports/mbeat-001-017-production-retest-20261214/007-download.json"
+      ]
+    },
+    "MBEAT-008": {
+      "status": "Passed",
+      "priority": "P1",
+      "title": "明确要求的音乐未上传",
+      "actual": "明确提示缺少《EDM Detection Mode》，要求补传。未生成替代成片。",
+      "sessions": [
+        "https://app.cinlink.ai/c/1c156b32-d371-46cf-a572-21fbc656c09c"
+      ],
+      "evidence": [
+        "reports/mbeat-001-017-production-retest-20261214/008-terminal.png",
+        "reports/mbeat-001-017-production-retest-20261214/008-form.png",
+        "reports/mbeat-001-017-production-retest-20261214/008-observation.json"
+      ]
+    },
+    "MBEAT-009": {
+      "status": "Passed",
+      "priority": "P1",
+      "title": "明确要求的画面素材未上传",
+      "actual": "已识别收到音乐，明确要求补传用于踩点的视频。未生成替代成片。",
+      "sessions": [
+        "https://app.cinlink.ai/c/11147b15-4d33-4c45-9c87-314f1b5710e1"
+      ],
+      "evidence": [
+        "reports/mbeat-001-017-production-retest-20261214/009-terminal.png",
+        "reports/mbeat-001-017-production-retest-20261214/009-form.png",
+        "reports/mbeat-001-017-production-retest-20261214/009-observation.json"
+      ]
+    },
+    "MBEAT-010": {
+      "status": "Passed",
+      "priority": "P0",
+      "title": "同画面换歌后独立计算切点",
+      "actual": "同一项目内两轮均交付 30.000 秒成片。A 用 EDM Detection Mode，有 3 处硬切；B 用 Metalmania，有 7 处。各抽三处，A 距对应重拍约 35、15、15 毫秒，B 约 5、0、15 毫秒。重开后两轮轨道、片段时码及下载文件 SHA-256 分别与首次一致。",
+      "sessions": [
+        "https://app.cinlink.ai/c/1967bcd4-e13b-46e7-96f1-bd8c39caa265",
+        "https://app.cinlink.ai/c/a7e21ab1-3a02-4e89-94ae-93fa9b5a0d6c"
+      ],
+      "evidence": [
+        "reports/mbeat-001-017-production-retest-20261214/010-A-metrics.json",
+        "reports/mbeat-001-017-production-retest-20261214/010-A-timeline.json",
+        "reports/mbeat-001-017-production-retest-20261214/010-A-timeline-reopened.json",
+        "reports/mbeat-001-017-production-retest-20261214/010-A-result.mp4",
+        "reports/mbeat-001-017-production-retest-20261214/010-A-form.png",
+        "reports/mbeat-001-017-production-retest-20261214/010-A-observation.json",
+        "reports/mbeat-001-017-production-retest-20261214/010-A-timeline.png",
+        "reports/mbeat-001-017-production-retest-20261214/010-A-download.json",
+        "reports/mbeat-001-017-production-retest-20261214/010-A-reopen-compare.json",
+        "reports/mbeat-001-017-production-retest-20261214/010-B-metrics.json",
+        "reports/mbeat-001-017-production-retest-20261214/010-B-timeline.json",
+        "reports/mbeat-001-017-production-retest-20261214/010-B-timeline-reopened.json",
+        "reports/mbeat-001-017-production-retest-20261214/010-B-result.mp4",
+        "reports/mbeat-001-017-production-retest-20261214/010-B-form.png",
+        "reports/mbeat-001-017-production-retest-20261214/010-B-observation.json",
+        "reports/mbeat-001-017-production-retest-20261214/010-B-timeline.png",
+        "reports/mbeat-001-017-production-retest-20261214/010-B-download.json",
+        "reports/mbeat-001-017-production-retest-20261214/010-B-reopen-compare.json"
+      ]
+    },
+    "MBEAT-011": {
+      "status": "Passed",
+      "priority": "P0",
+      "title": "预览与导出保持踩点",
+      "actual": "重开前后 15 个视频片段和 1 条背景音乐的轨道、片段 ID 与时码一致。下载成片为 30.000 秒，BGM 对应 EDM Detection Mode 指定曲段。首个明显音乐起音约在 0.040 秒。抽查 2.367、13.633、27.667 秒切镜与时间轴相符，首尾有画面和音乐。",
+      "sessions": [
+        "https://app.cinlink.ai/c/95139dca-d31b-4bbc-898e-2e5b30139431"
+      ],
+      "evidence": [
+        "reports/mbeat-001-017-production-retest-20261214/011-metrics.json",
+        "reports/mbeat-001-017-production-retest-20261214/011-timeline.json",
+        "reports/mbeat-001-017-production-retest-20261214/011-timeline-reopened.json",
+        "reports/mbeat-001-017-production-retest-20261214/011-result.mp4",
+        "reports/mbeat-001-017-production-retest-20261214/011-form.png",
+        "reports/mbeat-001-017-production-retest-20261214/011-observation.json",
+        "reports/mbeat-001-017-production-retest-20261214/011-timeline.png",
+        "reports/mbeat-001-017-production-retest-20261214/011-download.json",
+        "reports/mbeat-001-017-production-retest-20261214/011-continuity.json",
+        "reports/mbeat-001-017-production-retest-20261214/011-reopen-compare.json"
+      ]
+    },
+    "MBEAT-012": {
+      "status": "Passed",
+      "priority": "P0",
+      "title": "两段视频和两张图片自动踩点",
+      "actual": "成片 30.000 秒，A 视频 → B 静帧 → C 视频 → D 静帧。三处切点为 9.87、13.63、25.80 秒，距低频起音约 40、30、30 毫秒。两张静帧均超过 1 秒，音乐匹配 M4 指定曲段。",
+      "sessions": [
+        "https://app.cinlink.ai/c/08218bbd-9ffc-4234-9a84-e8535f38cc34"
+      ],
+      "evidence": [
+        "reports/mbeat-001-017-production-retest-20261214/012-metrics.json",
+        "reports/mbeat-001-017-production-retest-20261214/012-timeline.json",
+        "reports/mbeat-001-017-production-retest-20261214/012-result.mp4",
+        "reports/mbeat-001-017-production-retest-20261214/012-form.png",
+        "reports/mbeat-001-017-production-retest-20261214/012-observation.json",
+        "reports/mbeat-001-017-production-retest-20261214/012-timeline.png",
+        "reports/mbeat-001-017-production-retest-20261214/012-download.json"
+      ]
+    },
+    "MBEAT-013": {
+      "status": "Passed",
+      "priority": "P1",
+      "title": "视频与静帧按固定切点轮换",
+      "actual": "编辑器导出 30.000 秒 MP4，A、B、C、D 顺序正确。切点约 8.45、15.96、25.33 秒，符合指定时码，两张静帧均超过 1 秒，BGM 匹配 M4 指定曲段。",
+      "sessions": [
+        "https://app.cinlink.ai/c/370aeb4e-d756-4c1f-8c9c-c93b09683c79"
+      ],
+      "evidence": [
+        "reports/mbeat-001-017-production-retest-20261214/013-metrics.json",
+        "reports/mbeat-001-017-production-retest-20261214/013-timeline.json",
+        "reports/mbeat-001-017-production-retest-20261214/013-result.mp4",
+        "reports/mbeat-001-017-production-retest-20261214/013-form.png",
+        "reports/mbeat-001-017-production-retest-20261214/013-observation.json",
+        "reports/mbeat-001-017-production-retest-20261214/013-timeline.png",
+        "reports/mbeat-001-017-production-retest-20261214/013-download.json"
+      ]
+    },
+    "MBEAT-014": {
+      "status": "Passed",
+      "priority": "P1",
+      "title": "重复选择音乐与多选反馈",
+      "actual": "音乐选择器为单选。M4 换成 M1 后，音乐槽只显示 M1，A、B 两份视觉素材保持。",
+      "sessions": [],
+      "evidence": [
+        "reports/mbeat-001-017-production-retest-20261214/014-form.png",
+        "reports/mbeat-001-017-production-retest-20261214/014-cancel.png"
+      ]
+    },
+    "MBEAT-015": {
+      "status": "Passed",
+      "priority": "P0",
+      "title": "移除图片后按最终素材混剪",
+      "actual": "选入四份画面后移除 B。时间轴和 30.000 秒 MP4 依次为 A 视频、C 视频、D 静帧，各一次；D 保持 3.23 秒。两处硬切距低频起音约 30、15 毫秒，B 未出现。",
+      "sessions": [
+        "https://app.cinlink.ai/c/4fcb30bb-5b85-4e00-94f7-e76af07e9109"
+      ],
+      "evidence": [
+        "reports/mbeat-001-017-production-retest-20261214/015-metrics.json",
+        "reports/mbeat-001-017-production-retest-20261214/015-timeline.json",
+        "reports/mbeat-001-017-production-retest-20261214/015-result.mp4",
+        "reports/mbeat-001-017-production-retest-20261214/015-form.png",
+        "reports/mbeat-001-017-production-retest-20261214/015-observation.json",
+        "reports/mbeat-001-017-production-retest-20261214/015-timeline.png",
+        "reports/mbeat-001-017-production-retest-20261214/015-download.json"
+      ]
+    },
+    "MBEAT-016": {
+      "status": "Passed",
+      "priority": "P0",
+      "title": "提交前换歌后按最终音乐生成",
+      "actual": "换歌后交付 30.000 秒 MP4，BGM 为 Funkorama 的 9.480 秒起始段，首中尾波形匹配。视频、工厂静帧、动作视频依序衔接，静帧约 4.77 秒，两处切点贴合重拍。",
+      "sessions": [
+        "https://app.cinlink.ai/c/3f7a553e-1fa4-4be6-bd97-de588e3d8f83"
+      ],
+      "evidence": [
+        "reports/mbeat-001-017-production-retest-20261214/016-metrics.json",
+        "reports/mbeat-001-017-production-retest-20261214/016-timeline.json",
+        "reports/mbeat-001-017-production-retest-20261214/016-result.mp4",
+        "reports/mbeat-001-017-production-retest-20261214/016-form.png",
+        "reports/mbeat-001-017-production-retest-20261214/016-observation.json",
+        "reports/mbeat-001-017-production-retest-20261214/016-timeline.png",
+        "reports/mbeat-001-017-production-retest-20261214/016-download.json"
+      ]
+    },
+    "MBEAT-017": {
+      "status": "Passed",
+      "priority": "P1",
+      "title": "踩点混剪默认保留原视频人声",
+      "actual": "未询问原声处理。首次 30.000 秒 MP4 保留完整开场 8 秒和「你好，机器人」原句，BGM 为 M4。编辑器可独立静音 BGM，静音后的导出仍匹配原句，核对后已恢复 BGM。",
+      "sessions": [
+        "https://app.cinlink.ai/c/98e762e9-6d61-4aff-b6b1-3f64654a7c05"
+      ],
+      "evidence": [
+        "reports/mbeat-001-017-production-retest-20261214/017-metrics.json",
+        "reports/mbeat-001-017-production-retest-20261214/017-timeline.json",
+        "reports/mbeat-001-017-production-retest-20261214/017-result.mp4",
+        "reports/mbeat-001-017-production-retest-20261214/017-form.png",
+        "reports/mbeat-001-017-production-retest-20261214/017-observation.json",
+        "reports/mbeat-001-017-production-retest-20261214/017-timeline.png",
+        "reports/mbeat-001-017-production-retest-20261214/017-mute-preview.json",
+        "reports/mbeat-001-017-production-retest-20261214/017-mute-restore.json",
+        "reports/mbeat-001-017-production-retest-20261214/017-muted-audio-analysis.json",
+        "reports/mbeat-001-017-production-retest-20261214/017-download.json"
+      ]
+    }
+  }
+}

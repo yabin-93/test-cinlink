@@ -1,0 +1,621 @@
+{
+  "id": "ERYE199-134",
+  "environment": "production",
+  "date": "2026-12-11",
+  "checkedAt": "2026-12-11T15:54:23+08:00",
+  "status": "Failed",
+  "counts": {
+    "Passed": 6,
+    "Failed": 2
+  },
+  "cloudCase": {
+    "id": "WLAX-1099",
+    "url": "https://devops.aliyun.com/testhub/plan/6ff4a9994fb67dedd3477f4f2c/case#selectedTreeIdentifier=6a6948d8fb948d5e2815239c59&openWorkitemIdentifier=0e23089c7bf83ad562dcbecd12",
+    "updatedInThisRun": false
+  },
+  "preview": {
+    "type": "preview mix",
+    "recordings": 12,
+    "verifiedWithAudioSignal": 12,
+    "evidence": "reports/erye199-134-rerun-production-20261211/preview-verification.json"
+  },
+  "variants": [
+    {
+      "mode": "X1",
+      "key": "S",
+      "name": "首条字幕",
+      "url": "https://app.cinlink.ai/c/e2df067b-90b2-43b0-b194-2d502f652f52",
+      "checks": {
+        "target": true,
+        "otherTracks": true,
+        "otherMediaState": true,
+        "undo": true,
+        "redo": true,
+        "reopened": true,
+        "sourceLibrary": true
+      },
+      "evidencePrefix": "S",
+      "target": {
+        "label": "原文字幕 他们正式提出申请，试图废除我国整部医疗保健法，破坏我们的医疗保障。 00:00.16–00:05.38",
+        "id": "asset_dbdc10f2-9e54-4643-a25a-9192bf7ae99e:clip_d520d069-65b9-4a43-8e11-14a9eb6eaa18:display:0:baseline",
+        "span": [
+          0.16,
+          5.38
+        ]
+      },
+      "preview": [
+        {
+          "start": 1,
+          "end": 2.7,
+          "tag": "S-preview-remaining",
+          "recorded": true,
+          "advanced": true
+        }
+      ],
+      "redoTimeline": [
+        {
+          "elapsedMs": 39,
+          "revision": 79,
+          "confirmed": false,
+          "counts": {
+            "S": 5,
+            "V": 1,
+            "O": 1,
+            "B": 1,
+            "T": 5,
+            "A": 2
+          },
+          "expected": false
+        },
+        {
+          "elapsedMs": 431,
+          "revision": 80,
+          "confirmed": true,
+          "counts": {
+            "S": 4,
+            "V": 1,
+            "O": 1,
+            "B": 1,
+            "T": 5,
+            "A": 2
+          },
+          "expected": true
+        }
+      ],
+      "reset": true,
+      "status": "Passed"
+    },
+    {
+      "mode": "X1",
+      "key": "T",
+      "name": "首句译声",
+      "url": "https://app.cinlink.ai/c/e2df067b-90b2-43b0-b194-2d502f652f52",
+      "checks": {
+        "target": true,
+        "otherTracks": true,
+        "otherMediaState": true,
+        "narrationDraft": false,
+        "undo": true,
+        "redo": true,
+        "reopened": true,
+        "sourceLibrary": true,
+        "savedDraft": false
+      },
+      "evidencePrefix": "T",
+      "target": {
+        "label": "配音 他们正式提出申请，试图废除我国整部医疗保健法，破坏我们的医疗保障。 00:00.16–00:05.38",
+        "id": "clip_d520d069-65b9-4a43-8e11-14a9eb6eaa18",
+        "span": [
+          0.16,
+          5.38
+        ]
+      },
+      "preview": [
+        {
+          "start": 1,
+          "end": 2.7,
+          "tag": "T-preview-target",
+          "recorded": true,
+          "advanced": true,
+          "hook": {
+            "installed": true,
+            "taps": 1
+          }
+        },
+        {
+          "start": 9,
+          "end": 10.7,
+          "tag": "T-preview-neighbor",
+          "recorded": true,
+          "advanced": true,
+          "hook": {
+            "installed": true,
+            "taps": 1
+          }
+        }
+      ],
+      "redoTimeline": [
+        {
+          "elapsedMs": 13,
+          "revision": 93,
+          "confirmed": false,
+          "counts": {
+            "S": 5,
+            "V": 1,
+            "O": 1,
+            "B": 1,
+            "T": 5,
+            "A": 2
+          },
+          "expected": false
+        },
+        {
+          "elapsedMs": 399,
+          "revision": 94,
+          "confirmed": true,
+          "counts": {
+            "S": 5,
+            "V": 1,
+            "O": 1,
+            "B": 1,
+            "T": 4,
+            "A": 2
+          },
+          "expected": true
+        }
+      ],
+      "reset": true,
+      "status": "Failed"
+    },
+    {
+      "mode": "X1",
+      "key": "O",
+      "name": "原声",
+      "url": "https://app.cinlink.ai/c/e2df067b-90b2-43b0-b194-2d502f652f52",
+      "checks": {
+        "target": true,
+        "otherTracks": true,
+        "otherMediaState": true,
+        "undo": true,
+        "redo": true,
+        "reopened": true,
+        "sourceLibrary": true
+      },
+      "evidencePrefix": "O",
+      "target": {
+        "label": "原声 分离人声-不处理.wav 00:00.00–00:20.00",
+        "id": "clip_3876238d-493e-4d91-82e9-b71b8b0773c8",
+        "span": [
+          0,
+          20
+        ]
+      },
+      "preview": [
+        {
+          "start": 1,
+          "end": 2.7,
+          "tag": "O-preview-remaining",
+          "recorded": true,
+          "advanced": true,
+          "hook": {
+            "installed": true,
+            "taps": 1
+          }
+        }
+      ],
+      "redoTimeline": [
+        {
+          "elapsedMs": 13,
+          "revision": 97,
+          "confirmed": false,
+          "counts": {
+            "S": 5,
+            "V": 1,
+            "O": 1,
+            "B": 1,
+            "T": 5,
+            "A": 2
+          },
+          "expected": false
+        },
+        {
+          "elapsedMs": 397,
+          "revision": 98,
+          "confirmed": true,
+          "counts": {
+            "S": 5,
+            "V": 1,
+            "O": 0,
+            "B": 1,
+            "T": 5,
+            "A": 2
+          },
+          "expected": true
+        }
+      ],
+      "reset": true,
+      "status": "Passed"
+    },
+    {
+      "mode": "X1",
+      "key": "A",
+      "name": "独立音频",
+      "url": "https://app.cinlink.ai/c/e2df067b-90b2-43b0-b194-2d502f652f52",
+      "checks": {
+        "target": true,
+        "otherTracks": true,
+        "otherMediaState": true,
+        "undo": true,
+        "redo": true,
+        "reopened": true,
+        "sourceLibrary": true
+      },
+      "evidencePrefix": "A",
+      "target": {
+        "label": "背景音乐 音频 00:06.00–00:18.00",
+        "id": "56230cda-e5ec-4176-9c00-60cee56356a2",
+        "span": [
+          6,
+          18
+        ]
+      },
+      "preview": [
+        {
+          "start": 8.9,
+          "end": 10.6,
+          "tag": "A-preview-target",
+          "recorded": true,
+          "advanced": true,
+          "hook": {
+            "installed": true,
+            "taps": 1
+          }
+        },
+        {
+          "start": 18.2,
+          "end": 19.2,
+          "tag": "A-preview-neighbor",
+          "recorded": true,
+          "advanced": true,
+          "hook": {
+            "installed": true,
+            "taps": 1
+          }
+        }
+      ],
+      "redoTimeline": [
+        {
+          "elapsedMs": 17,
+          "revision": 101,
+          "confirmed": false,
+          "counts": {
+            "S": 5,
+            "V": 1,
+            "O": 1,
+            "B": 1,
+            "T": 5,
+            "A": 2
+          },
+          "expected": false
+        },
+        {
+          "elapsedMs": 420,
+          "revision": 102,
+          "confirmed": true,
+          "counts": {
+            "S": 5,
+            "V": 1,
+            "O": 1,
+            "B": 1,
+            "T": 5,
+            "A": 1
+          },
+          "expected": true
+        }
+      ],
+      "reset": true,
+      "status": "Passed"
+    },
+    {
+      "mode": "X2",
+      "key": "S",
+      "name": "首条字幕",
+      "url": "https://app.cinlink.ai/c/bc320e50-e45b-45a2-a581-75b87d85fe84",
+      "checks": {
+        "target": true,
+        "otherTracks": true,
+        "otherMediaState": true,
+        "undo": true,
+        "redo": true,
+        "reopened": true,
+        "sourceLibrary": true
+      },
+      "evidencePrefix": "S",
+      "target": {
+        "label": "译文字幕 试图破坏我们的医疗保障，正式提出请求，要求废除我们国家的整部医疗保障法。\nefforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law. 00:00.16–00:07.36",
+        "id": "asset_02db7bba-0bc2-4a72-8368-e74adbc08e2e:clip_3d8b1c19-dec4-4455-a373-24125722a34b:display:0:0:158",
+        "span": [
+          0.16,
+          7.36
+        ]
+      },
+      "preview": [
+        {
+          "start": 1,
+          "end": 2.7,
+          "tag": "S-preview-remaining",
+          "recorded": true,
+          "advanced": true,
+          "hook": {
+            "installed": true,
+            "taps": 1
+          }
+        }
+      ],
+      "redoTimeline": [
+        {
+          "elapsedMs": 87,
+          "revision": 92,
+          "confirmed": false,
+          "counts": {
+            "S": 5,
+            "V": 1,
+            "O": 1,
+            "B": 1,
+            "T": 5,
+            "A": 2
+          },
+          "expected": false
+        },
+        {
+          "elapsedMs": 475,
+          "revision": 93,
+          "confirmed": true,
+          "counts": {
+            "S": 4,
+            "V": 1,
+            "O": 1,
+            "B": 1,
+            "T": 5,
+            "A": 2
+          },
+          "expected": true
+        }
+      ],
+      "reset": true,
+      "status": "Passed"
+    },
+    {
+      "mode": "X2",
+      "key": "T",
+      "name": "首句译声",
+      "url": "https://app.cinlink.ai/c/bc320e50-e45b-45a2-a581-75b87d85fe84",
+      "checks": {
+        "target": true,
+        "otherTracks": true,
+        "otherMediaState": true,
+        "narrationDraft": false,
+        "undo": true,
+        "redo": true,
+        "reopened": true,
+        "sourceLibrary": true,
+        "savedDraft": false
+      },
+      "evidencePrefix": "T",
+      "target": {
+        "label": "配音 试图破坏我们的医疗保障，正式提出请求，要求废除我们国家的整部医疗保障法。 00:00.16–00:07.36",
+        "id": "clip_3d8b1c19-dec4-4455-a373-24125722a34b",
+        "span": [
+          0.16,
+          7.36
+        ]
+      },
+      "preview": [
+        {
+          "start": 1,
+          "end": 2.7,
+          "tag": "T-preview-target",
+          "recorded": true,
+          "advanced": true,
+          "hook": {
+            "installed": true,
+            "taps": 1
+          }
+        },
+        {
+          "start": 9,
+          "end": 10.7,
+          "tag": "T-preview-neighbor",
+          "recorded": true,
+          "advanced": true,
+          "hook": {
+            "installed": true,
+            "taps": 1
+          }
+        }
+      ],
+      "redoTimeline": [
+        {
+          "elapsedMs": 44,
+          "revision": 96,
+          "confirmed": false,
+          "counts": {
+            "S": 5,
+            "V": 1,
+            "O": 1,
+            "B": 1,
+            "T": 4,
+            "A": 2
+          },
+          "expected": false
+        },
+        {
+          "elapsedMs": 425,
+          "revision": 97,
+          "confirmed": true,
+          "counts": {
+            "S": 5,
+            "V": 1,
+            "O": 1,
+            "B": 1,
+            "T": 4,
+            "A": 2
+          },
+          "expected": true
+        }
+      ],
+      "reset": true,
+      "status": "Failed"
+    },
+    {
+      "mode": "X2",
+      "key": "O",
+      "name": "原声",
+      "url": "https://app.cinlink.ai/c/bc320e50-e45b-45a2-a581-75b87d85fe84",
+      "checks": {
+        "target": true,
+        "otherTracks": true,
+        "otherMediaState": true,
+        "undo": true,
+        "redo": true,
+        "reopened": true,
+        "sourceLibrary": true
+      },
+      "evidencePrefix": "O",
+      "target": {
+        "label": "原声 efforts to sabotage our healthcare by filing a formal request to strike down the entirety of our nation's healthcare law. Regardless of people's opinions of the Affordable Care Act, we know there's no single issue that matters more to hardworking families than healthcare. It's a personal issue. It affects 00:00.00–00:20.00",
+        "id": "clip_b0597d0d-c457-4993-9a73-3abf1090f423",
+        "span": [
+          0,
+          20
+        ]
+      },
+      "preview": [
+        {
+          "start": 1,
+          "end": 2.7,
+          "tag": "O-preview-remaining",
+          "recorded": true,
+          "advanced": true,
+          "hook": {
+            "installed": true,
+            "taps": 1
+          }
+        }
+      ],
+      "redoTimeline": [
+        {
+          "elapsedMs": 8,
+          "revision": 100,
+          "confirmed": false,
+          "counts": {
+            "S": 5,
+            "V": 1,
+            "O": 1,
+            "B": 1,
+            "T": 5,
+            "A": 2
+          },
+          "expected": false
+        },
+        {
+          "elapsedMs": 394,
+          "revision": 101,
+          "confirmed": true,
+          "counts": {
+            "S": 5,
+            "V": 1,
+            "O": 0,
+            "B": 1,
+            "T": 5,
+            "A": 2
+          },
+          "expected": true
+        }
+      ],
+      "reset": true,
+      "status": "Passed"
+    },
+    {
+      "mode": "X2",
+      "key": "A",
+      "name": "独立音频",
+      "url": "https://app.cinlink.ai/c/bc320e50-e45b-45a2-a581-75b87d85fe84",
+      "checks": {
+        "target": true,
+        "otherTracks": true,
+        "otherMediaState": true,
+        "undo": true,
+        "redo": true,
+        "reopened": true,
+        "sourceLibrary": true
+      },
+      "evidencePrefix": "A",
+      "target": {
+        "label": "背景音乐 音频 00:06.00–00:18.00",
+        "id": "b57017cf-0603-45f8-8cdc-a9e2364d2c77",
+        "span": [
+          6,
+          18
+        ]
+      },
+      "preview": [
+        {
+          "start": 8.9,
+          "end": 10.6,
+          "tag": "A-preview-target",
+          "recorded": true,
+          "advanced": true,
+          "hook": {
+            "installed": true,
+            "taps": 1
+          }
+        },
+        {
+          "start": 18.2,
+          "end": 19.2,
+          "tag": "A-preview-neighbor",
+          "recorded": true,
+          "advanced": true,
+          "hook": {
+            "installed": true,
+            "taps": 1
+          }
+        }
+      ],
+      "redoTimeline": [
+        {
+          "elapsedMs": 34,
+          "revision": 104,
+          "confirmed": false,
+          "counts": {
+            "S": 5,
+            "V": 1,
+            "O": 1,
+            "B": 1,
+            "T": 5,
+            "A": 2
+          },
+          "expected": false
+        },
+        {
+          "elapsedMs": 643,
+          "revision": 105,
+          "confirmed": true,
+          "counts": {
+            "S": 5,
+            "V": 1,
+            "O": 1,
+            "B": 1,
+            "T": 5,
+            "A": 1
+          },
+          "expected": true
+        }
+      ],
+      "reset": true,
+      "status": "Passed"
+    }
+  ],
+  "evidenceRoot": "reports/erye199-134-rerun-production-20261211"
+}

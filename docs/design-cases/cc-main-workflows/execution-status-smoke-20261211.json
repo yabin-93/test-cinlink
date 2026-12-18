@@ -1,0 +1,145 @@
+{
+  "runId": "cc-main-smoke-20261211",
+  "date": "2026-12-11",
+  "timezone": "Asia/Shanghai",
+  "environment": "https://app.cinlink.cc/",
+  "scope": "首页七项主功能，验收到会话及交付文件",
+  "report": "docs/design-cases/cc-main-workflows/results-smoke-20261211.md",
+  "evidenceDirectory": "reports/cc-main-smoke-20261211",
+  "cases": [
+    {
+      "key": "IMG",
+      "feature": "AI 生图",
+      "status": "Passed",
+      "artifact": "IMG-output-1.png",
+      "audit": {
+        "sha256": "b2f7268e5f511732d5a27dee389620f9d49dc151fcf1cea92e10db3584cabb51",
+        "decode": true,
+        "width": 1024,
+        "height": 1024,
+        "fps": 25.0,
+        "audio": false
+      }
+    },
+    {
+      "key": "VID",
+      "feature": "AI 生视频",
+      "status": "Passed",
+      "firstAttempt": "Failed",
+      "nativeRetryCount": 1,
+      "artifact": "VID-output-1.mp4",
+      "audit": {
+        "sha256": "02481d025c080ae637d76ce2c35383e3017b8c4a75397478c133de34f46dffce",
+        "decode": true,
+        "width": 1280,
+        "height": 720,
+        "duration": 5.04,
+        "fps": 24.0,
+        "audio": false
+      }
+    },
+    {
+      "key": "ENHV",
+      "feature": "画质增强",
+      "status": "Passed",
+      "branch": "视频 2 倍放大",
+      "artifact": "ENHV-output-1.mp4",
+      "audit": {
+        "sha256": "72fd58afc5abea85ac87eb8135bf7e7ab1e351a55585613308853bd4fb93298d",
+        "decode": true,
+        "width": 1280,
+        "height": 720,
+        "duration": 5.0,
+        "fps": 30.0,
+        "audio": true
+      }
+    },
+    {
+      "key": "SUB",
+      "feature": "添加字幕",
+      "status": "Passed",
+      "branch": "英文字幕成片",
+      "artifact": "SUB-session-output.mp4",
+      "audit": {
+        "sha256": "ef6872e311a5c3dc0f3300d147796c78f2521ef8392e57d2b0de4202c83ee2d8",
+        "decode": true,
+        "width": 640,
+        "height": 360,
+        "duration": 5.78,
+        "fps": 30.0,
+        "audio": true
+      }
+    },
+    {
+      "key": "TRN",
+      "feature": "翻译视频",
+      "status": "Passed",
+      "branch": "英语转简体中文配音及字幕",
+      "artifact": "TRN-session-output.mp4",
+      "audit": {
+        "sha256": "e952db3f230e741abcd67c7814a5a296ea34ea2692d30b9b28d1eacb9691ea76",
+        "decode": true,
+        "width": 640,
+        "height": 360,
+        "duration": 5.78,
+        "fps": 30.0,
+        "audio": true
+      }
+    },
+    {
+      "key": "CUT",
+      "feature": "去口水词",
+      "status": "Blocked",
+      "confirmedCandidates": 6,
+      "selectedDurationSeconds": 1.72,
+      "actual": "index.mp4 · 等待渲染结果",
+      "observedAt": "2026-12-11T14:24:29+08:00",
+      "evidence": [
+        "CUT-after-confirm.png",
+        "CUT-export-final.png",
+        "CUT-watch.ndjson"
+      ]
+    },
+    {
+      "key": "LONG",
+      "feature": "长视频变短",
+      "status": "Passed",
+      "inputCorrectedBeforeSubmit": true,
+      "artifact": "LONG-session-output.mp4",
+      "audit": {
+        "sha256": "95041bcd18dfcb0e1f1b21eda75d79c0d2f959714ef5e62938242fb2e059bb16",
+        "decode": true,
+        "width": 1280,
+        "height": 720,
+        "duration": 60.01,
+        "fps": 30.0,
+        "audio": true
+      }
+    }
+  ],
+  "additionalObservations": [
+    {
+      "key": "ENH",
+      "branch": "图片增强",
+      "status": "Failed",
+      "evidence": "ENH-terminal.png"
+    },
+    {
+      "key": "SUB-SRT",
+      "branch": "单独 SRT 交付",
+      "status": "Failed",
+      "evidence": "SUB-links.json"
+    },
+    {
+      "key": "LONG-DURATION",
+      "branch": "原片与目标时长出现在同一提示词",
+      "status": "Failed",
+      "evidence": "LONG-duration-guard.png"
+    }
+  ],
+  "summary": {
+    "Passed": 6,
+    "Failed": 0,
+    "Blocked": 1
+  }
+}

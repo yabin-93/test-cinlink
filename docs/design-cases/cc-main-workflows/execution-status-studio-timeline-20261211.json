@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-11",
+  "environment": "CinLink CC production Studio",
+  "environment_url": "https://app.cinlink.cc/",
+  "execution_method": "Authenticated Ego Browser UI",
+  "scope": "Studio Timeline editing and track display",
+  "summary": {
+    "total": 14,
+    "passed": 8,
+    "failed": 6,
+    "blocked": 0
+  },
+  "report": "results-studio-timeline-20261211.md",
+  "evidence_root": "../../../reports/cc-studio-timeline-20261211/",
+  "cases": [
+    {
+      "id": "T01",
+      "title": "AI 生视频交付轨道",
+      "status": "failed",
+      "actual": "同一 0.0–5.0 秒视频出现在两个轨道，Lint 报重复。",
+      "evidence": [
+        "T01-ai-duplicate.json",
+        "T01-ai-timeline-lint.png"
+      ],
+      "defect": {
+        "id": "OLEF-200",
+        "url": "https://devops.aliyun.com/projex/project/0854f83ced171ed2af0155eeb4/bug#openWorkitemIdentifier=dbfe78a7d0274ba478c0d60c4b"
+      }
+    },
+    {
+      "id": "T02",
+      "title": "播放头定位与片段选择",
+      "status": "passed",
+      "actual": "点时间轴约 4 秒，预览为 3.990 秒，片段保持选中。",
+      "evidence": [
+        "T02-scrub-selection.json"
+      ]
+    },
+    {
+      "id": "T03",
+      "title": "放大与适应宽度",
+      "status": "passed",
+      "actual": "宽度约 631→1262→631 px，时段和轨道一致。",
+      "evidence": [
+        "T03-comparison.json"
+      ]
+    },
+    {
+      "id": "T04",
+      "title": "轨道隐藏与恢复",
+      "status": "passed",
+      "actual": "隐藏后画面变黑，恢复后绿色源画面重新显示。",
+      "evidence": [
+        "T04-visible.png",
+        "T04-hidden.png",
+        "T04-restored.png"
+      ]
+    },
+    {
+      "id": "T05",
+      "title": "播放头分割",
+      "status": "failed",
+      "actual": "8.975 秒单次操作提示成功，约 10 秒内不刷新，重开后读到两段。",
+      "evidence": [
+        "T05-split-menu.json",
+        "T05-single-action-poll.json",
+        "T12-reopened-settled.json"
+      ],
+      "defect": {
+        "id": "OLEF-201",
+        "url": "https://devops.aliyun.com/projex/project/0854f83ced171ed2af0155eeb4/bug#openWorkitemIdentifier=0d58288f764ea7bb80c9c85b58"
+      }
+    },
+    {
+      "id": "T06",
+      "title": "撤销与重做",
+      "status": "failed",
+      "actual": "移动、裁切、删除后撤销禁用，按 ⌘Z 无法恢复；重做未进入可执行状态。",
+      "evidence": [
+        "T06-moved-undo-disabled.json",
+        "T06-shortcut-undo.json",
+        "T08-head.json",
+        "T13-isolated-delete-early.png",
+        "T06-delete-control-undo.json"
+      ],
+      "defect": {
+        "id": "OLEF-202",
+        "url": "https://devops.aliyun.com/projex/project/0854f83ced171ed2af0155eeb4/bug#openWorkitemIdentifier=2b7e26774cbce0fc7b77a06d16"
+      }
+    },
+    {
+      "id": "T07",
+      "title": "同轨拖动平移",
+      "status": "passed",
+      "actual": "0.0–13.7 秒变为 2.2–15.9 秒，时长和轨道一致。",
+      "evidence": [
+        "T07-before.json",
+        "T07-after.json"
+      ]
+    },
+    {
+      "id": "T08",
+      "title": "裁头与裁尾",
+      "status": "passed",
+      "actual": "0.0–4.0 秒先裁为 0.0–2.6 秒，再裁为 1.1–2.6 秒，邻段不变。",
+      "evidence": [
+        "T08-tail.json",
+        "T08-head.json"
+      ]
+    },
+    {
+      "id": "T09",
+      "title": "复制并粘贴",
+      "status": "failed",
+      "actual": "约 8 秒粘贴后提示成功，当前时间轴未显示，重开后有 8.0–9.4 秒副本。",
+      "evidence": [
+        "T09-poll.json",
+        "T12-reopened-settled.json"
+      ],
+      "defect": {
+        "id": "OLEF-201",
+        "url": "https://devops.aliyun.com/projex/project/0854f83ced171ed2af0155eeb4/bug#openWorkitemIdentifier=0d58288f764ea7bb80c9c85b58"
+      }
+    },
+    {
+      "id": "T10",
+      "title": "制作副本",
+      "status": "failed",
+      "actual": "提示成功后当前时间轴未显示，重开后有 2.6–4.1 秒副本。",
+      "evidence": [
+        "T10-duplicate-early.png",
+        "T10-duplicate-poll.json",
+        "T12-reopened-settled.json"
+      ],
+      "defect": {
+        "id": "OLEF-201",
+        "url": "https://devops.aliyun.com/projex/project/0854f83ced171ed2af0155eeb4/bug#openWorkitemIdentifier=0d58288f764ea7bb80c9c85b58"
+      }
+    },
+    {
+      "id": "T11",
+      "title": "时间轴模式开关",
+      "status": "passed",
+      "actual": "吸附、波纹编辑和联动选择开关均可切换并恢复开启。",
+      "evidence": [
+        "T11-modes-off.json",
+        "T11-linked-off.json",
+        "T11-modes-restored.json"
+      ]
+    },
+    {
+      "id": "T12",
+      "title": "重开后读回已保存编辑",
+      "status": "passed",
+      "actual": "原编辑工程重开后读到 5 段，包含裁切、分割及副本。",
+      "evidence": [
+        "T12-pre-reopen.json",
+        "T12-reopened-settled.json"
+      ]
+    },
+    {
+      "id": "T13",
+      "title": "右键删除片段",
+      "status": "passed",
+      "actual": "重开后的首个工程无法选中片段；新独立工程的唯一片段通过右键删除后立即消失。",
+      "evidence": [
+        "T13-isolated-before.json",
+        "T13-isolated-delete-early.png",
+        "T13-isolated-delete-final.json"
+      ]
+    },
+    {
+      "id": "T14",
+      "title": "重开后继续编辑",
+      "status": "failed",
+      "actual": "片段可见但轨道区不可操作，预览播放和定位控件禁用，重开根合成无恢复。",
+      "evidence": [
+        "T14-reopen-inert.json",
+        "T14-open-composition-poll.json",
+        "T14-open-composition-final.png"
+      ],
+      "defect": {
+        "id": "OLEF-203",
+        "url": "https://devops.aliyun.com/projex/project/0854f83ced171ed2af0155eeb4/bug#openWorkitemIdentifier=d5d1788e0ce45c3ccb431f3cbe"
+      }
+    }
+  ]
+}

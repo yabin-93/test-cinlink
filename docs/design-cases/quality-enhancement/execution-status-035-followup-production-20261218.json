@@ -1,0 +1,2209 @@
+{
+  "time": "2026-12-18 11:56",
+  "environment": "production",
+  "counts": {
+    "Failed": 20,
+    "Blocked": 14,
+    "Passed": 1
+  },
+  "cases": {
+    "QENH-021": {
+      "priority": "P0",
+      "name": "默认档位和默认要求直接生成",
+      "status": "Failed",
+      "actual": "首次导出编码超时，重试超过一小时后已请求取消，会话结束未交付。",
+      "score": null,
+      "media": null,
+      "observations": [
+        {
+          "key": "021",
+          "url": "https://app.cinlink.ai/c/10f07498-1195-479e-a446-f666fe74fc51",
+          "time": "2026-12-18T03:48:38.298Z",
+          "task": "run_355eb38d-dadc-4ef2-bc18-0ff94ac5ad66",
+          "state": "done",
+          "text": "用时 2小时 53分钟 2秒\n\n尚未确认生成可下载的 1080p 成片。首次导出因编码器超时中断；重试超过一小时后，系统已请求取消，但尚未确认最终状态，因此没有再次提交导出。\n\n工程已保存为 1920×1080、30 帧/秒，并设置了温和的清晰度增强，以尽量保留自然纹理。原片的 20 秒时长、完整构图、原声和背景音乐均未改动。"
+        }
+      ],
+      "evidence": [
+        [
+          "021-scan.png",
+          "会话"
+        ]
+      ],
+      "cloudCode": "WLAX-1780"
+    },
+    "QENH-022": {
+      "priority": "P0",
+      "name": "连续切换档位后按最后选择提交",
+      "status": "Failed",
+      "actual": "最终 2K 档生效，F20 构图和旗帜文字保持。原片单轨 0～20 秒，播放、定位与重开正常。两次按钮下载均为 HTML。",
+      "score": 9,
+      "media": {
+        "w": 2560,
+        "h": 1440,
+        "fps": 30.0,
+        "sec": 20.0,
+        "first": 0.0,
+        "frames": 600,
+        "maxgap": 0.03333,
+        "audio": 20.0108,
+        "black": 0,
+        "source": "V1",
+        "sourceInfo": {
+          "w": 1280,
+          "h": 720,
+          "fps": 30.0,
+          "sec": 20.0,
+          "first": 0.0,
+          "frames": 600,
+          "maxgap": 0.03333,
+          "audio": 20.0108,
+          "black": 0
+        },
+        "similarity": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "pixelError": [
+          0.1079,
+          0.1226,
+          0.1367
+        ],
+        "offset": 0,
+        "checkpoints": [
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.1165
+          ],
+          [
+            5.0,
+            5.0,
+            1.0,
+            0.1177
+          ],
+          [
+            10.0,
+            10.0,
+            1.0,
+            0.1235
+          ],
+          [
+            15.0,
+            15.0,
+            1.0,
+            0.1106
+          ],
+          [
+            19.9,
+            19.9,
+            1.0,
+            0.1028
+          ]
+        ],
+        "sound": [
+          {
+            "at": 0.0,
+            "rms": 0.04619,
+            "ref": 0.04619,
+            "corr": 1.0,
+            "lagMs": 0.0
+          },
+          {
+            "at": 9.0,
+            "rms": 0.04656,
+            "ref": 0.04656,
+            "corr": 1.0,
+            "lagMs": 0.0
+          },
+          {
+            "at": 18.0,
+            "rms": 0.03976,
+            "ref": 0.03976,
+            "corr": 1.0,
+            "lagMs": 0.0
+          }
+        ],
+        "sha256": "81c27c82422f78f72472a2758ec0f1ba88d89ff07d1a280ca1be579a10fec442",
+        "details": [
+          "Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '022.mp4':",
+          "major_brand     : isom",
+          "Duration: 00:00:20.00, start: 0.000000, bitrate: 6244 kb/s",
+          "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/bt709/iec61966-2-1, progressive), 2560x1440, 6171 kb/s, 30 fps, 30 tbr, 30 tbn (default)",
+          "Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, mono, fltp, 69 kb/s (default)"
+        ],
+        "comparisons": [
+          "022-original.png",
+          "022-result.png"
+        ],
+        "trackChecks": [
+          {
+            "entry": "022",
+            "project": "F20-English-source-with-BGM",
+            "save": "已同步",
+            "items": [
+              {
+                "id": "clip_ee6a5c8f-e44f-4e78-8e99-23124bef0f24",
+                "label": "视频 视频 00:00.00–00:20.00",
+                "images": 9,
+                "loaded": 9,
+                "wave": [
+                  [
+                    "ed-video-audio-waveform",
+                    1
+                  ]
+                ],
+                "x": 0,
+                "width": 533,
+                "vol": "100"
+              }
+            ],
+            "tracks": [
+              {
+                "id": "track_9cf5034c-3189-49e4-b18a-95e8d471da59",
+                "kind": "ed-track-row ed-track-video has-embedded-audio",
+                "items": [
+                  {
+                    "id": "clip_ee6a5c8f-e44f-4e78-8e99-23124bef0f24",
+                    "text": "视频 视频 00:00.00–00:20.00",
+                    "volume": "100"
+                  }
+                ]
+              }
+            ],
+            "preview": [
+              {
+                "id": "v:track_9cf5034c-3189-49e4-b18a-95e8d471da59:clip_ee6a5c8f-e44f-4e78-8e99-23124bef0f24",
+                "at": 0,
+                "source": "0",
+                "start": "0",
+                "end": "20",
+                "width": 1280,
+                "height": 720,
+                "ready": 4,
+                "paused": true,
+                "duration": 20,
+                "volume": 1,
+                "muted": false,
+                "visible": "visible",
+                "box": [
+                  "",
+                  380,
+                  213.75,
+                  "auto"
+                ]
+              }
+            ],
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  0.202667,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:00:04 / 00:20:00"
+            },
+            "alerts": [],
+            "error": null
+          },
+          {
+            "entry": "022-reload",
+            "project": "F20-English-source-with-BGM",
+            "save": "已同步",
+            "items": [
+              {
+                "id": "clip_ee6a5c8f-e44f-4e78-8e99-23124bef0f24",
+                "label": "视频 视频 00:00.00–00:20.00",
+                "images": 9,
+                "loaded": 9,
+                "wave": [
+                  [
+                    "ed-video-audio-waveform",
+                    1
+                  ]
+                ],
+                "x": 0,
+                "width": 533,
+                "vol": "100"
+              }
+            ],
+            "tracks": [
+              {
+                "id": "track_9cf5034c-3189-49e4-b18a-95e8d471da59",
+                "kind": "ed-track-row ed-track-video has-embedded-audio",
+                "items": [
+                  {
+                    "id": "clip_ee6a5c8f-e44f-4e78-8e99-23124bef0f24",
+                    "text": "视频 视频 00:00.00–00:20.00",
+                    "volume": "100"
+                  }
+                ]
+              }
+            ],
+            "preview": [
+              {
+                "id": "v:track_9cf5034c-3189-49e4-b18a-95e8d471da59:clip_ee6a5c8f-e44f-4e78-8e99-23124bef0f24",
+                "at": 0,
+                "source": "0",
+                "start": "0",
+                "end": "20",
+                "width": 1280,
+                "height": 720,
+                "ready": 4,
+                "paused": true,
+                "duration": 20,
+                "volume": 1,
+                "muted": false,
+                "visible": "visible",
+                "box": [
+                  "",
+                  380,
+                  213.75,
+                  "auto"
+                ]
+              }
+            ],
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  0.261333,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:00:07 / 00:20:00"
+            },
+            "alerts": [],
+            "error": null
+          }
+        ]
+      },
+      "observations": [
+        {
+          "key": "022",
+          "url": "https://app.cinlink.ai/c/49f7bbe9-9755-4576-885d-abe824a20628",
+          "time": "2026-12-18T03:49:14.996Z",
+          "task": "run_2705b594-1214-45fe-900e-4665c2d094be",
+          "state": "done",
+          "text": "用时 2小时 57分钟 40秒\n\n成片为 2K（2560×1440）MP4，时长 20 秒，帧率 30 帧/秒。画面等比放大、未裁切；原始 AAC 音轨直接复制，保留了人声和背景音乐。\n\n2560 × 1440"
+        }
+      ],
+      "evidence": [
+        [
+          "022-end.png",
+          "会话"
+        ],
+        [
+          "022.mp4",
+          "播放源"
+        ],
+        [
+          "022-original.png",
+          "原帧"
+        ],
+        [
+          "022-result.png",
+          "成片帧"
+        ],
+        [
+          "022-timeline.png",
+          "初次"
+        ],
+        [
+          "022-reload-timeline.png",
+          "重开"
+        ],
+        [
+          "022-comparison.json",
+          "下载核对"
+        ],
+        [
+          "022-analysis.json",
+          "解码及轨道"
+        ]
+      ],
+      "cloudCode": "WLAX-1781"
+    },
+    "QENH-024": {
+      "priority": "P0",
+      "name": "移除再补选时保留档位与自定义要求",
+      "status": "Failed",
+      "actual": "保持 G2 无声。紫色三角形与原片均为 11.250～12.500 秒，共 30 帧。原片单轨 0～24 秒，播放、定位与重开正常。两次按钮下载均为 HTML。",
+      "score": 9,
+      "media": {
+        "w": 2560,
+        "h": 1440,
+        "fps": 24.0,
+        "sec": 24.0,
+        "first": 0.0,
+        "frames": 576,
+        "maxgap": 0.04167,
+        "audio": 0.0,
+        "black": 0,
+        "source": "V2",
+        "sourceInfo": {
+          "w": 1280,
+          "h": 720,
+          "fps": 24.0,
+          "sec": 24.0,
+          "first": 0.0,
+          "frames": 576,
+          "maxgap": 0.04167,
+          "audio": 0.0,
+          "black": 0
+        },
+        "similarity": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "pixelError": [
+          0.0068,
+          0.0168,
+          0.0208
+        ],
+        "offset": 0,
+        "checkpoints": [
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0176
+          ],
+          [
+            6.0,
+            6.0,
+            1.0,
+            0.02
+          ],
+          [
+            11.2083,
+            11.2083,
+            1.0,
+            0.0068
+          ],
+          [
+            11.2917,
+            11.2917,
+            1.0,
+            0.0166
+          ],
+          [
+            12.0,
+            12.0,
+            1.0,
+            0.0208
+          ],
+          [
+            12.4583,
+            12.4583,
+            1.0,
+            0.0073
+          ],
+          [
+            12.5417,
+            12.5417,
+            1.0,
+            0.0161
+          ],
+          [
+            18.0,
+            18.0,
+            1.0,
+            0.02
+          ],
+          [
+            23.9167,
+            23.9167,
+            1.0,
+            0.0068
+          ]
+        ],
+        "sound": [
+          {
+            "at": 0.0,
+            "rms": 0,
+            "ref": 0
+          },
+          {
+            "at": 11.0,
+            "rms": 0,
+            "ref": 0
+          },
+          {
+            "at": 22.0,
+            "rms": 0,
+            "ref": 0
+          }
+        ],
+        "sha256": "d50ab4cb05f90b43462a741869fa195ba4e3a016a13c58a7a5dde059ebc5ca5e",
+        "details": [
+          "Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '024.mp4':",
+          "major_brand     : isom",
+          "Duration: 00:00:24.00, start: 0.000000, bitrate: 164 kb/s",
+          "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/bt709/iec61966-2-1, progressive), 2560x1440, 163 kb/s, 24 fps, 24 tbr, 24 tbn (default)"
+        ],
+        "comparisons": [
+          "024-original.png",
+          "024-result.png"
+        ],
+        "trackChecks": [
+          {
+            "entry": "024",
+            "project": "G2-短时视觉事件",
+            "save": "已同步",
+            "items": [
+              {
+                "id": "clip_bbca4e45-4c65-4efc-9666-9493b00d8bee",
+                "label": "视频 视频 00:00.00–00:24.00",
+                "images": 10,
+                "loaded": 10,
+                "wave": [],
+                "x": 0,
+                "width": 640
+              }
+            ],
+            "tracks": [
+              {
+                "id": "track_7ab0e6a1-237e-4f2c-8d55-a94bb9382204",
+                "kind": "ed-track-row ed-track-video",
+                "items": [
+                  {
+                    "id": "clip_bbca4e45-4c65-4efc-9666-9493b00d8bee",
+                    "text": "视频 视频 00:00.00–00:24.00"
+                  }
+                ]
+              }
+            ],
+            "preview": [
+              {
+                "id": "v:track_7ab0e6a1-237e-4f2c-8d55-a94bb9382204:clip_bbca4e45-4c65-4efc-9666-9493b00d8bee",
+                "at": 0,
+                "source": "0",
+                "start": "0",
+                "end": "24",
+                "width": 1280,
+                "height": 720,
+                "ready": 4,
+                "paused": true,
+                "duration": 24,
+                "volume": 1,
+                "muted": false,
+                "visible": "visible",
+                "box": [
+                  "",
+                  380,
+                  213.75,
+                  "auto"
+                ]
+              }
+            ],
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  0.619,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:00:14 / 00:24:00"
+            },
+            "alerts": [],
+            "error": null
+          },
+          {
+            "entry": "024-reload",
+            "project": "G2-短时视觉事件",
+            "save": "已同步",
+            "items": [
+              {
+                "id": "clip_bbca4e45-4c65-4efc-9666-9493b00d8bee",
+                "label": "视频 视频 00:00.00–00:24.00",
+                "images": 10,
+                "loaded": 10,
+                "wave": [],
+                "x": 0,
+                "width": 640
+              }
+            ],
+            "tracks": [
+              {
+                "id": "track_7ab0e6a1-237e-4f2c-8d55-a94bb9382204",
+                "kind": "ed-track-row ed-track-video",
+                "items": [
+                  {
+                    "id": "clip_bbca4e45-4c65-4efc-9666-9493b00d8bee",
+                    "text": "视频 视频 00:00.00–00:24.00"
+                  }
+                ]
+              }
+            ],
+            "preview": [
+              {
+                "id": "v:track_7ab0e6a1-237e-4f2c-8d55-a94bb9382204:clip_bbca4e45-4c65-4efc-9666-9493b00d8bee",
+                "at": 0,
+                "source": "0",
+                "start": "0",
+                "end": "24",
+                "width": 1280,
+                "height": 720,
+                "ready": 4,
+                "paused": true,
+                "duration": 24,
+                "volume": 1,
+                "muted": false,
+                "visible": "visible",
+                "box": [
+                  "",
+                  380,
+                  213.75,
+                  "auto"
+                ]
+              }
+            ],
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  0.2393,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:00:04 / 00:24:00"
+            },
+            "alerts": [],
+            "error": null
+          }
+        ]
+      },
+      "observations": [
+        {
+          "key": "024",
+          "url": "https://app.cinlink.ai/c/41506c62-b584-4a50-ba1c-b1b1466c0fb8",
+          "time": "2026-12-18T03:49:15.026Z",
+          "task": "run_0909f018-f427-43a5-a6e3-7372d6ce2c27",
+          "state": "done",
+          "text": "用时 1小时 50分钟 10秒\n\n《G2-短时视觉事件-2K.mp4》已导出，分辨率为 2560×1440。成片保持原速，全长 24 秒，保留原片静音状态，未添加字幕。\n\n2560 × 1440"
+        }
+      ],
+      "evidence": [
+        [
+          "024-end.png",
+          "会话"
+        ],
+        [
+          "024.mp4",
+          "播放源"
+        ],
+        [
+          "024-original.png",
+          "原帧"
+        ],
+        [
+          "024-result.png",
+          "成片帧"
+        ],
+        [
+          "024-timeline.png",
+          "初次"
+        ],
+        [
+          "024-reload-timeline.png",
+          "重开"
+        ],
+        [
+          "024-comparison.json",
+          "下载核对"
+        ],
+        [
+          "024-analysis.json",
+          "解码及轨道"
+        ]
+      ],
+      "cloudCode": "WLAX-1783"
+    },
+    "QENH-026": {
+      "priority": "P1",
+      "name": "空格换行不产生额外剪辑要求",
+      "status": "Failed",
+      "actual": "动态模块 bounded-production-delivery 加载失败，会话显示失败与重试，未交付。",
+      "score": null,
+      "media": null,
+      "observations": [
+        {
+          "key": "026",
+          "url": "https://app.cinlink.ai/c/17d1327d-9865-4f44-a515-2f80d64e96b0",
+          "time": "2026-12-18T03:48:47.317Z",
+          "task": "run_bf9dbc36-664d-4db7-91d8-b71059d7335a",
+          "state": "failed",
+          "text": "用时 21分钟 40秒\n失败\n\nFailed to fetch dynamically imported module: https://app.cinlink.ai/assets/bounded-production-delivery-BRgVYrkd.js\n\n重试"
+        }
+      ],
+      "evidence": [
+        [
+          "026-scan.png",
+          "会话"
+        ]
+      ],
+      "cloudCode": "WLAX-1785"
+    },
+    "QENH-027": {
+      "priority": "P0",
+      "name": "连续选择两条视频只处理后一条",
+      "status": "Failed",
+      "actual": "导出超时，已请求取消。会话要求核对导出状态，没有可用 MP4。",
+      "score": null,
+      "media": null,
+      "observations": [
+        {
+          "key": "027",
+          "url": "https://app.cinlink.ai/c/710ea9ab-0d7a-4d4c-9eee-0208667d41c1",
+          "time": "2026-12-18T03:48:47.345Z",
+          "task": "run_476c76c1-95f6-4dbf-9498-4426864e0134",
+          "state": "requires_user_input",
+          "text": "处理过程\n\n暂未能交付 MP4。 9s.mp4 的增强设置已保存：工程保持 1920×1080，未替换画面、剪短原片或改动原声，时长仍为 9.45 秒。\n\n导出运行超过一小时后超时，系统已请求取消。目前没有可交付的成片；确认导出已停止后，可从已保存的工程重试。\n\n补充信息\n\n暂未能交付 MP4。 9s.mp4 的增强设置已保存：工程保持 1920×1080，未替换画面、剪短原片或改动原声，时长仍为 9.45 秒。\n\n导出运行超过一小时后超时，系统已请求取消。目前没有可交付的成片；确认导出已停止后，可从已保存的工程重试。\n\n请看一下编辑器：上一次导出现在是什么状态？增强工程已保存，但我还没有查到成片，也无法确认上一次导出是否已停止。如果已取消或失败，我会从已保存的 1080p 工程重新导出；如果仍在运行，就不重复提交。\n\n已取消或失败，可以重新导出\n仍在导出\n已完成并显示成片\n看不到导出状态\n提交选择\n\n请看一下编辑器：上一次导出现在是什么状态？增强工程已保存，但我还没有查到成片，也无法确认上一次导出是否已停止。如果已取消或失败，我会从已保存的 1080p 工程重新导出；如果仍在运行，就不重复提交。"
+        }
+      ],
+      "evidence": [
+        [
+          "027-scan.png",
+          "会话"
+        ]
+      ],
+      "cloudCode": "WLAX-1786"
+    },
+    "QENH-028": {
+      "priority": "P0",
+      "name": "同名不同内容的第二次选择生效",
+      "status": "Failed",
+      "actual": "动态模块 bounded-production-delivery 加载失败，会话显示失败与重试，未交付。",
+      "score": null,
+      "media": null,
+      "observations": [
+        {
+          "key": "028",
+          "url": "https://app.cinlink.ai/c/2b1a2f0a-1969-4307-8a06-8504359af726",
+          "time": "2026-12-18T03:48:47.362Z",
+          "task": "run_b151224b-cf1e-4f31-9284-50b6d99b991a",
+          "state": "failed",
+          "text": "失败\n\nFailed to fetch dynamically imported module: https://app.cinlink.ai/assets/bounded-production-delivery-BRgVYrkd.js\n\n重试"
+        }
+      ],
+      "evidence": [
+        [
+          "028-scan.png",
+          "会话"
+        ]
+      ],
+      "cloudCode": "WLAX-1787"
+    },
+    "QENH-029": {
+      "priority": "P0",
+      "name": "空槽拖入单条视频",
+      "status": "Blocked",
+      "actual": "本次拖入 F20 的任务仍在执行，未交付结果。",
+      "score": null,
+      "media": null,
+      "observations": [
+        {
+          "key": "029",
+          "url": "https://app.cinlink.ai/c/50e9dc43-3141-4b2b-8a2e-399264a9d4bc",
+          "time": "2026-12-18T03:56:00.674Z",
+          "task": "run_a37c7c9a-a76f-4d43-b0f9-3a0964571c46",
+          "state": "running",
+          "text": "执行中\n从本次拖入的原片创建增强版工程\n保持原画幅，设置为 1920×1080\n增强全片画面细节，保留原声\n导出保留原声的 20 秒 1080p 增强版\n合成画面并编码"
+        }
+      ],
+      "evidence": [
+        [
+          "029-final.png",
+          "会话"
+        ]
+      ],
+      "cloudCode": "WLAX-1788"
+    },
+    "QENH-034": {
+      "priority": "P1",
+      "name": "文件选择器的类型与单选约束",
+      "status": "Blocked",
+      "actual": "仅验证过网页单选声明及选入移除，系统选择器实测仍待补充。",
+      "score": null,
+      "media": null,
+      "observations": [],
+      "evidence": [],
+      "cloudCode": "WLAX-1793"
+    },
+    "QENH-037": {
+      "priority": "P0",
+      "name": "截断视频失败后换件恢复",
+      "status": "Blocked",
+      "actual": "坏片已拦截。补传 F20 后仍在执行，尚未交付。",
+      "score": null,
+      "media": null,
+      "observations": [
+        {
+          "key": "037r",
+          "url": "https://app.cinlink.ai/c/22bb90ca-2611-429c-be47-8489dd617d13",
+          "time": "2026-12-18T03:56:03.311Z",
+          "task": "run_87078450-cc27-4d79-aa5e-46b3415781f1",
+          "state": "running",
+          "text": "执行中\n制作准备\n使用补传的 F20 创建完整 20 秒工程\n将完整画面等比放大至 1920×1080\n增强全片画面细节，保留原音轨\n导出 F20 的 1080p 原声 MP4\n合成画面并编码"
+        }
+      ],
+      "evidence": [
+        [
+          "037r-final.png",
+          "会话"
+        ]
+      ],
+      "cloudCode": "WLAX-1796"
+    },
+    "QENH-039": {
+      "priority": "P0",
+      "name": "横屏 1080p 全长增强",
+      "status": "Blocked",
+      "actual": "会话提示 MP4 导出超时并已请求取消，任务仍标注执行中，未见可下载文件。",
+      "score": null,
+      "media": null,
+      "observations": [
+        {
+          "key": "039",
+          "url": "https://app.cinlink.ai/c/41f62730-0d95-4c18-aed7-0f607b93309b",
+          "time": "2026-12-18T03:56:04.313Z",
+          "task": "run_a0655090-446a-4eee-aede-6180f75478ae",
+          "state": "running",
+          "text": "执行中\n工程：新建工程\n素材：读取真实属性\n查看视频画面\n增强全片画面细节\n设置 1080p、30 帧画布，保留完整构图\n导出保留原音的 20 秒 1080p MP4\n重新启动编码，导出 1080p MP4\n核对超时导出是否已生成成片\n从已保存的增强工程导出 1080p MP4\n合成画面并编码\n\nMP4 导出超时，已请求取消。目前未找到可交付的成片。\n\n工程已保存为 1920×1080、30 帧/秒，保留了完整的 16:9 构图、20 秒全长和原音，未添加字幕或配乐。画质增强设置也已保存，但仍需成功导出才能交付。"
+        }
+      ],
+      "evidence": [
+        [
+          "039-final.png",
+          "会话"
+        ]
+      ],
+      "cloudCode": "WLAX-1798"
+    },
+    "QENH-040": {
+      "priority": "P0",
+      "name": "横屏 2K 全长增强",
+      "status": "Failed",
+      "actual": "两次导出均因编码器被回收中断，提示需保持编辑器前台后重新导出，未交付 2K。",
+      "score": null,
+      "media": null,
+      "observations": [
+        {
+          "key": "040",
+          "url": "https://app.cinlink.ai/c/bce41360-8999-4fe9-826f-294e8699788c",
+          "time": "2026-12-18T03:49:12.283Z",
+          "task": "run_7c29bed0-8f94-4856-b0ad-f88463bbe4c4",
+          "state": "requires_user_input",
+          "text": "处理过程\n补充信息\n\n2K（2560×1440）超分设置已保存，但两次导出时浏览器都因空闲回收了编码器，尚未生成 MP4。请将编辑器标签页保持在前台，然后选择「重新导出」。我会沿用现有设置，保留 16:9 完整构图、20 秒全长、30 帧/秒和原音，不添加字幕或配乐。\n\n提交选择"
+        }
+      ],
+      "evidence": [
+        [
+          "040-scan.png",
+          "会话"
+        ]
+      ],
+      "cloudCode": "WLAX-1799"
+    },
+    "QENH-041": {
+      "priority": "P0",
+      "name": "横屏 4K 全长增强",
+      "status": "Failed",
+      "actual": "4K 编码多次中断，改轻量超分仍失败，询问能否改普通放大。未同意降级。",
+      "score": null,
+      "media": null,
+      "observations": [
+        {
+          "key": "041",
+          "url": "https://app.cinlink.ai/c/e918adfe-86e2-413d-81fc-8bc786882777",
+          "time": "2026-12-18T03:49:12.300Z",
+          "task": "run_09a3a7c4-ec6b-445e-8b98-ca752d90a4cc",
+          "state": "requires_user_input",
+          "text": "处理过程\n确认需求变更\n\n4K 导出时编码器两次中断，尚未生成成片。我会改用计算量较小的超分设置重试，输出仍保持 3840×2160，不改动构图、时长、帧率或原音。\n\n改用计算量较小的超分设置后，编码器仍在导出时中断。增强工程已保存，但还没有可交付的 MP4。是否改用普通等比放大尝试导出？输出仍为 3840×2160，保留 16:9 完整构图、20 秒、30 帧/秒和原音，不加字幕或配乐；区别是普通放大不会像超分那样重建细节。\n\n改用普通等比放大，尝试导出 4K MP4\n保留超分增强工程，暂不导出\n确认变更并继续\n\n改用计算量较小的超分设置后，编码器仍在导出时中断。增强工程已保存，但还没有可交付的 MP4。是否改用普通等比放大尝试导出？输出仍为 3840×2160，保留 16:9 完整构图、20 秒、30 帧/秒和原音，不加字幕或配乐；区别是普通放大不会像超分那样重建细节。"
+        }
+      ],
+      "evidence": [
+        [
+          "041-scan.png",
+          "会话"
+        ]
+      ],
+      "cloudCode": "WLAX-1800"
+    },
+    "QENH-042": {
+      "priority": "P0",
+      "name": "竖屏 1080p 全长增强",
+      "status": "Failed",
+      "actual": "V5 竖屏方向、人物和字幕边界与原片一致。缩略图先出现 2 张，重开加载完整 8 张。原片单轨 0～12 秒，播放、定位与重开正常。两次按钮下载均为 HTML。",
+      "score": 9,
+      "media": {
+        "w": 1080,
+        "h": 1920,
+        "fps": 30.0,
+        "sec": 12.0,
+        "first": 0.0,
+        "frames": 360,
+        "maxgap": 0.03333,
+        "audio": 12.0047,
+        "black": 0,
+        "source": "V5",
+        "sourceInfo": {
+          "w": 720,
+          "h": 1280,
+          "fps": 30.0,
+          "sec": 12.0,
+          "first": 0.0,
+          "frames": 360,
+          "maxgap": 0.03333,
+          "audio": 12.0047,
+          "black": 0
+        },
+        "similarity": [
+          0.9998,
+          0.9999,
+          1.0
+        ],
+        "pixelError": [
+          0.3696,
+          0.4886,
+          0.5029
+        ],
+        "offset": 0,
+        "checkpoints": [
+          [
+            0.0,
+            0.0,
+            0.9999,
+            0.2783
+          ],
+          [
+            1.0,
+            1.0,
+            0.9999,
+            0.261
+          ],
+          [
+            3.0,
+            3.0,
+            0.9999,
+            0.3777
+          ],
+          [
+            6.0,
+            6.0,
+            0.9999,
+            0.3557
+          ],
+          [
+            6.0,
+            6.0,
+            0.9999,
+            0.3557
+          ],
+          [
+            9.0,
+            9.0,
+            0.9999,
+            0.4785
+          ],
+          [
+            11.0,
+            11.0,
+            0.9999,
+            0.3936
+          ],
+          [
+            11.9,
+            11.9,
+            0.9998,
+            0.4192
+          ]
+        ],
+        "sound": [
+          {
+            "at": 0.0,
+            "rms": 0.33502,
+            "ref": 0.33502,
+            "corr": 1.0,
+            "lagMs": 0.0
+          },
+          {
+            "at": 5.0,
+            "rms": 0.31227,
+            "ref": 0.31227,
+            "corr": 1.0,
+            "lagMs": 0.0
+          },
+          {
+            "at": 10.0,
+            "rms": 0.40305,
+            "ref": 0.40305,
+            "corr": 1.0,
+            "lagMs": 0.0
+          }
+        ],
+        "sha256": "203790e28e786b2e7c48bc84be226272f8df4235b6ae478001dd577c4425be8b",
+        "details": [
+          "Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '042.mp4':",
+          "major_brand     : isom",
+          "Duration: 00:00:12.00, start: 0.000000, bitrate: 4060 kb/s",
+          "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/bt709/iec61966-2-1, progressive), 1080x1920, 3926 kb/s, 30 fps, 30 tbr, 30 tbn (default)",
+          "Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 44100 Hz, stereo, fltp, 130 kb/s (default)"
+        ],
+        "comparisons": [
+          "042-original.png",
+          "042-result.png"
+        ],
+        "trackChecks": [
+          {
+            "entry": "042",
+            "project": "V5",
+            "save": "已同步",
+            "items": [
+              {
+                "id": "clip_b20fd712-3efc-4873-ae3d-58849a78417b",
+                "label": "视频 视频 00:00.00–00:12.00",
+                "images": 2,
+                "loaded": 2,
+                "wave": [
+                  [
+                    "ed-video-audio-waveform",
+                    1
+                  ]
+                ],
+                "x": 0,
+                "width": 480,
+                "vol": "100"
+              }
+            ],
+            "tracks": [
+              {
+                "id": "track_9356128c-5386-488d-85a4-d0bacff2b390",
+                "kind": "ed-track-row ed-track-video has-embedded-audio",
+                "items": [
+                  {
+                    "id": "clip_b20fd712-3efc-4873-ae3d-58849a78417b",
+                    "text": "视频 视频 00:00.00–00:12.00",
+                    "volume": "100"
+                  }
+                ]
+              }
+            ],
+            "preview": [
+              {
+                "id": "v:track_9356128c-5386-488d-85a4-d0bacff2b390:clip_b20fd712-3efc-4873-ae3d-58849a78417b",
+                "at": 0,
+                "source": "0",
+                "start": "0",
+                "end": "12",
+                "width": 720,
+                "height": 1280,
+                "ready": 4,
+                "paused": true,
+                "duration": 12,
+                "volume": 1,
+                "muted": false,
+                "visible": "visible",
+                "box": [
+                  "",
+                  195.1875,
+                  347,
+                  "auto"
+                ]
+              }
+            ],
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  0.235524,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:00:06 / 00:12:00"
+            },
+            "alerts": [],
+            "error": null
+          },
+          {
+            "entry": "042-reload",
+            "project": "V5",
+            "save": "已同步",
+            "items": [
+              {
+                "id": "clip_b20fd712-3efc-4873-ae3d-58849a78417b",
+                "label": "视频 视频 00:00.00–00:12.00",
+                "images": 8,
+                "loaded": 8,
+                "wave": [
+                  [
+                    "ed-video-audio-waveform",
+                    1
+                  ]
+                ],
+                "x": 0,
+                "width": 480,
+                "vol": "100"
+              }
+            ],
+            "tracks": [
+              {
+                "id": "track_9356128c-5386-488d-85a4-d0bacff2b390",
+                "kind": "ed-track-row ed-track-video has-embedded-audio",
+                "items": [
+                  {
+                    "id": "clip_b20fd712-3efc-4873-ae3d-58849a78417b",
+                    "text": "视频 视频 00:00.00–00:12.00",
+                    "volume": "100"
+                  }
+                ]
+              }
+            ],
+            "preview": [
+              {
+                "id": "v:track_9356128c-5386-488d-85a4-d0bacff2b390:clip_b20fd712-3efc-4873-ae3d-58849a78417b",
+                "at": 0,
+                "source": "0",
+                "start": "0",
+                "end": "12",
+                "width": 720,
+                "height": 1280,
+                "ready": 3,
+                "paused": true,
+                "duration": 12,
+                "volume": 1,
+                "muted": false,
+                "visible": "visible",
+                "box": [
+                  "",
+                  195.1875,
+                  347,
+                  "auto"
+                ]
+              }
+            ],
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  0.378804,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:00:11 / 00:12:00"
+            },
+            "alerts": [],
+            "error": null
+          }
+        ]
+      },
+      "observations": [
+        {
+          "key": "042",
+          "url": "https://app.cinlink.ai/c/d5eee3b5-5430-4db9-992a-eb4a80c79a54",
+          "time": "2026-12-18T03:51:08.112Z",
+          "task": "run_155cbaf4-46e6-49f4-bda5-71f5fcd47b0d",
+          "state": "done",
+          "text": "用时 2小时 55分钟 48秒\n\n已导出 V5_1080p.mp4。全片 360 帧均已增强，分辨率为 1080×1920，保留 9:16 完整构图、12 秒全长和 30 帧/秒。原音未经重新编码，未添加字幕或配乐。\n\n1080 × 1920"
+        }
+      ],
+      "evidence": [
+        [
+          "042-end.png",
+          "会话"
+        ],
+        [
+          "042.mp4",
+          "播放源"
+        ],
+        [
+          "042-original.png",
+          "原帧"
+        ],
+        [
+          "042-result.png",
+          "成片帧"
+        ],
+        [
+          "042-timeline.png",
+          "初次"
+        ],
+        [
+          "042-reload-timeline.png",
+          "重开"
+        ],
+        [
+          "042-comparison.json",
+          "下载核对"
+        ],
+        [
+          "042-analysis.json",
+          "解码及轨道"
+        ]
+      ],
+      "cloudCode": "WLAX-1801"
+    },
+    "QENH-043": {
+      "priority": "P0",
+      "name": "竖屏 2K 全长增强",
+      "status": "Failed",
+      "actual": "动态模块 bounded-production-delivery 加载失败，会话显示失败与重试，未交付。",
+      "score": null,
+      "media": null,
+      "observations": [
+        {
+          "key": "043",
+          "url": "https://app.cinlink.ai/c/38a8bcd7-4c75-4949-a738-23e5c42dcb85",
+          "time": "2026-12-18T03:49:26.039Z",
+          "task": "run_dd370889-73c5-4418-857e-1b571faea2f3",
+          "state": "failed",
+          "text": "用时 33分钟 21秒\n失败\n\nFailed to fetch dynamically imported module: https://app.cinlink.ai/assets/bounded-production-delivery-BRgVYrkd.js\n\n重试"
+        }
+      ],
+      "evidence": [
+        [
+          "043-scan.png",
+          "会话"
+        ]
+      ],
+      "cloudCode": "WLAX-1802"
+    },
+    "QENH-044": {
+      "priority": "P0",
+      "name": "竖屏 4K 全长增强",
+      "status": "Failed",
+      "actual": "竖屏 4K 更换轻量超分后仍超时，要求改为普通放大。原规格交付失败。",
+      "score": null,
+      "media": null,
+      "observations": [
+        {
+          "key": "044",
+          "url": "https://app.cinlink.ai/c/4a01d578-cad5-4e81-8ef3-90577b154a5b",
+          "time": "2026-12-18T03:49:26.064Z",
+          "task": "run_2f9f2e93-aec2-4475-9734-3b01aab56b50",
+          "state": "requires_user_input",
+          "text": "导出时编码器反复超时，换用轻量超分模型后仍未生成 MP4。12 秒工程已保存，原画面和原音都未改动。\n\n是否改用常规等比放大导出？成片仍是 2160×3840、9:16、30 帧/秒，保留完整构图、全长和原音，不加字幕或配乐；区别是不会用 AI 重建画面细节。"
+        }
+      ],
+      "evidence": [
+        [
+          "044-scan.png",
+          "会话"
+        ]
+      ],
+      "cloudCode": "WLAX-1803"
+    },
+    "QENH-045": {
+      "priority": "P0",
+      "name": "无声视频短时事件逐帧保留",
+      "status": "Failed",
+      "actual": "动态模块 bounded-production-delivery 加载失败，会话显示失败与重试，未交付。",
+      "score": null,
+      "media": null,
+      "observations": [
+        {
+          "key": "045",
+          "url": "https://app.cinlink.ai/c/3f6a561e-4632-4631-a8ea-b46aecf582b5",
+          "time": "2026-12-18T03:49:26.081Z",
+          "task": "run_f339f9aa-16d1-4d81-b9af-481b5371893b",
+          "state": "failed",
+          "text": "失败\n\nFailed to fetch dynamically imported module: https://app.cinlink.ai/assets/bounded-production-delivery-BRgVYrkd.js\n\n重试"
+        }
+      ],
+      "evidence": [
+        [
+          "045-scan.png",
+          "会话"
+        ]
+      ],
+      "cloudCode": "WLAX-1804"
+    },
+    "QENH-046": {
+      "priority": "P0",
+      "name": "低码率宽屏动作画面修复",
+      "status": "Failed",
+      "actual": "动态模块 bounded-production-delivery 加载失败，会话显示失败与重试，未交付。",
+      "score": null,
+      "media": null,
+      "observations": [
+        {
+          "key": "046",
+          "url": "https://app.cinlink.ai/c/3560ec12-9378-40e7-bcdd-addf8fc7bf28",
+          "time": "2026-12-18T03:49:48.401Z",
+          "task": "run_f05e1a9c-73a8-48ef-b684-b8c41f483e4d",
+          "state": "failed",
+          "text": "用时 36分钟 30秒\n失败\n\nFailed to fetch dynamically imported module: https://app.cinlink.ai/assets/bounded-production-delivery-BRgVYrkd.js\n\n重试"
+        }
+      ],
+      "evidence": [
+        [
+          "046-scan.png",
+          "会话"
+        ]
+      ],
+      "cloudCode": "WLAX-1805"
+    },
+    "QENH-047": {
+      "priority": "P1",
+      "name": "相同分辨率输入仍保留原构图",
+      "status": "Failed",
+      "actual": "会话结束，明确导出超时。已保存 9.45 秒工程，无成片。",
+      "score": null,
+      "media": null,
+      "observations": [
+        {
+          "key": "047",
+          "url": "https://app.cinlink.ai/c/2ff8291e-0765-49c0-b9ed-47c826dbc46e",
+          "time": "2026-12-18T03:49:48.429Z",
+          "task": "run_0cb9ab3a-4a4e-4dcb-b652-15cf18ee21b8",
+          "state": "done",
+          "text": "成片导出超时，目前没有可交付的视频文件。工程已保存轻度细节增强设置，未添加磨皮；分辨率仍为 1920×1080，完整保留原片的 9.45 秒和原声。可从该工程继续导出，无需重新设置。"
+        }
+      ],
+      "evidence": [
+        [
+          "047-scan.png",
+          "会话"
+        ]
+      ],
+      "cloudCode": "WLAX-1806"
+    },
+    "QENH-049": {
+      "priority": "P0",
+      "name": "MOV 容器保留 25 fps",
+      "status": "Failed",
+      "actual": "动态模块 bounded-production-delivery 加载失败，会话显示失败与重试，未交付。",
+      "score": null,
+      "media": null,
+      "observations": [
+        {
+          "key": "049",
+          "url": "https://app.cinlink.ai/c/9d537853-1cc0-4eda-8ece-0ca6c45a52cd",
+          "time": "2026-12-18T03:49:48.444Z",
+          "task": "run_af56adf2-8bfe-48a9-819a-ffce55737fc9",
+          "state": "failed",
+          "text": "失败\n\nFailed to fetch dynamically imported module: https://app.cinlink.ai/assets/bounded-production-delivery-BRgVYrkd.js\n\n重试"
+        }
+      ],
+      "evidence": [
+        [
+          "049-scan.png",
+          "会话"
+        ]
+      ],
+      "cloudCode": "WLAX-1808"
+    },
+    "QENH-050": {
+      "priority": "P1",
+      "name": "圆牌比例与原生空画面",
+      "status": "Failed",
+      "actual": "会话结束，4K 工程已保存，48 秒 MP4 导出超时。",
+      "score": null,
+      "media": null,
+      "observations": [
+        {
+          "key": "050",
+          "url": "https://app.cinlink.ai/c/b0aad10f-76b2-49a3-9753-a8dc6904fda0",
+          "time": "2026-12-18T03:50:04.667Z",
+          "task": "run_4a6506de-3c84-49d0-bbeb-8752bc3b388d",
+          "state": "done",
+          "text": "用时 1小时 51分钟 27秒\n\n4K 工程已保存（3840×2160，24 帧/秒）。原片完整保留 48 秒，12 个圆牌均等比放大，未裁切；原有间隔和空画面未改，也未添加声音。\n\nMP4 导出超时，目前没有可交付的成片文件。"
+        }
+      ],
+      "evidence": [
+        [
+          "050-scan.png",
+          "会话"
+        ]
+      ],
+      "cloudCode": "WLAX-1809"
+    },
+    "QENH-052": {
+      "priority": "P0",
+      "name": "文字与档位冲突后改用文字值",
+      "status": "Blocked",
+      "actual": "识别出文字 1080p 与表单 4K 冲突，正在等用户确认。只有 12 秒原片轨，未生成。",
+      "score": null,
+      "media": null,
+      "observations": [
+        {
+          "key": "052",
+          "url": "https://app.cinlink.ai/c/ea523df6-99fe-4c2c-9825-d724a713ea62",
+          "time": "2026-12-18T03:52:44.831Z",
+          "task": "run_0913f282-4a55-46b9-93b4-2d3cdccd8e7a",
+          "state": "requires_user_input",
+          "text": "您写的是“只需要 1080p 竖屏”，但表单选的是 4K。请确认：是否忽略表单的 4K，仅将 V5.mp4 增强为 1080 × 1920 竖屏？确认前不会开始增强或导出。"
+        }
+      ],
+      "evidence": [
+        [
+          "052-response.png",
+          "会话"
+        ],
+        [
+          "052-stable-timeline.png",
+          "原片轨道"
+        ]
+      ],
+      "cloudCode": "WLAX-1811"
+    },
+    "QENH-053": {
+      "priority": "P1",
+      "name": "未指定冲突处理方式时记录实际规格",
+      "status": "Failed",
+      "actual": "按会话确认值输出 1080p，保留 F20 全长和原构图。原片单轨 0～20 秒，播放、定位与重开正常。两次按钮下载均为 HTML。",
+      "score": 9,
+      "media": {
+        "w": 1920,
+        "h": 1080,
+        "fps": 30.0,
+        "sec": 20.0,
+        "first": 0.0,
+        "frames": 600,
+        "maxgap": 0.03333,
+        "audio": 20.0108,
+        "black": 0,
+        "source": "V1",
+        "sourceInfo": {
+          "w": 1280,
+          "h": 720,
+          "fps": 30.0,
+          "sec": 20.0,
+          "first": 0.0,
+          "frames": 600,
+          "maxgap": 0.03333,
+          "audio": 20.0108,
+          "black": 0
+        },
+        "similarity": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "pixelError": [
+          0.1289,
+          0.1445,
+          0.1536
+        ],
+        "offset": 0,
+        "checkpoints": [
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.1353
+          ],
+          [
+            5.0,
+            5.0,
+            1.0,
+            0.1411
+          ],
+          [
+            10.0,
+            10.0,
+            1.0,
+            0.1389
+          ],
+          [
+            15.0,
+            15.0,
+            1.0,
+            0.1326
+          ],
+          [
+            19.9,
+            19.9,
+            1.0,
+            0.1294
+          ]
+        ],
+        "sound": [
+          {
+            "at": 0.0,
+            "rms": 0.04619,
+            "ref": 0.04619,
+            "corr": 1.0,
+            "lagMs": 0.0
+          },
+          {
+            "at": 9.0,
+            "rms": 0.04656,
+            "ref": 0.04656,
+            "corr": 1.0,
+            "lagMs": 0.0
+          },
+          {
+            "at": 18.0,
+            "rms": 0.03976,
+            "ref": 0.03976,
+            "corr": 1.0,
+            "lagMs": 0.0
+          }
+        ],
+        "sha256": "fbdec63d2923a8fabf5d7a7e2dcd4ccafc47f648b2a74f35b41f4bb4ca5d9a38",
+        "details": [
+          "Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '053.mp4':",
+          "major_brand     : isom",
+          "Duration: 00:00:20.00, start: 0.000000, bitrate: 4497 kb/s",
+          "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/bt709/iec61966-2-1, progressive), 1920x1080, 4424 kb/s, 30 fps, 30 tbr, 30 tbn (default)",
+          "Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, mono, fltp, 69 kb/s (default)"
+        ],
+        "comparisons": [
+          "053-original.png",
+          "053-result.png"
+        ],
+        "trackChecks": [
+          {
+            "entry": "053",
+            "project": "F20-English-source-with-BGM",
+            "save": "已同步",
+            "items": [
+              {
+                "id": "clip_cc5e7117-df21-48fb-be42-cc5df663f42a",
+                "label": "视频 视频 00:00.00–00:20.00",
+                "images": 9,
+                "loaded": 9,
+                "wave": [
+                  [
+                    "ed-video-audio-waveform",
+                    1
+                  ]
+                ],
+                "x": 0,
+                "width": 533,
+                "vol": "100"
+              }
+            ],
+            "tracks": [
+              {
+                "id": "track_69d2b7a4-7bc6-45a1-98a0-50a7c5f8e7f0",
+                "kind": "ed-track-row ed-track-video has-embedded-audio",
+                "items": [
+                  {
+                    "id": "clip_cc5e7117-df21-48fb-be42-cc5df663f42a",
+                    "text": "视频 视频 00:00.00–00:20.00",
+                    "volume": "100"
+                  }
+                ]
+              }
+            ],
+            "preview": [
+              {
+                "id": "v:track_69d2b7a4-7bc6-45a1-98a0-50a7c5f8e7f0:clip_cc5e7117-df21-48fb-be42-cc5df663f42a",
+                "at": 0,
+                "source": "0",
+                "start": "0",
+                "end": "20",
+                "width": 1280,
+                "height": 720,
+                "ready": 3,
+                "paused": true,
+                "duration": 20,
+                "volume": 1,
+                "muted": false,
+                "visible": "visible",
+                "box": [
+                  "",
+                  380,
+                  213.75,
+                  "auto"
+                ]
+              }
+            ],
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  0.218481,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:00:05 / 00:20:00"
+            },
+            "alerts": [],
+            "error": null
+          },
+          {
+            "entry": "053-reload",
+            "project": "F20-English-source-with-BGM",
+            "save": "已同步",
+            "items": [
+              {
+                "id": "clip_cc5e7117-df21-48fb-be42-cc5df663f42a",
+                "label": "视频 视频 00:00.00–00:20.00",
+                "images": 9,
+                "loaded": 9,
+                "wave": [
+                  [
+                    "ed-video-audio-waveform",
+                    1
+                  ]
+                ],
+                "x": 0,
+                "width": 533,
+                "vol": "100"
+              }
+            ],
+            "tracks": [
+              {
+                "id": "track_69d2b7a4-7bc6-45a1-98a0-50a7c5f8e7f0",
+                "kind": "ed-track-row ed-track-video has-embedded-audio",
+                "items": [
+                  {
+                    "id": "clip_cc5e7117-df21-48fb-be42-cc5df663f42a",
+                    "text": "视频 视频 00:00.00–00:20.00",
+                    "volume": "100"
+                  }
+                ]
+              }
+            ],
+            "preview": [
+              {
+                "id": "v:track_69d2b7a4-7bc6-45a1-98a0-50a7c5f8e7f0:clip_cc5e7117-df21-48fb-be42-cc5df663f42a",
+                "at": 0,
+                "source": "0",
+                "start": "0",
+                "end": "20",
+                "width": 1280,
+                "height": 720,
+                "ready": 4,
+                "paused": true,
+                "duration": 20,
+                "volume": 1,
+                "muted": false,
+                "visible": "visible",
+                "box": [
+                  "",
+                  380,
+                  213.75,
+                  "auto"
+                ]
+              }
+            ],
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  0.269351,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:00:06 / 00:20:00"
+            },
+            "alerts": [],
+            "error": null
+          }
+        ]
+      },
+      "observations": [
+        {
+          "key": "053",
+          "url": "https://app.cinlink.ai/c/d9bce600-6317-4c42-a2c8-836fc46eefea",
+          "time": "2026-12-18T03:52:10.419Z",
+          "task": "run_37698944-a2b0-4e3b-8190-df9dc0f5dc70",
+          "state": "done",
+          "text": "用时 5分钟 40秒\n\n成片为 1920×1080 横屏 MP4，时长 20 秒。画面无裁切，原音轨（含背景音乐）已完整保留，未经重新编码。\n\n1920 × 1080"
+        }
+      ],
+      "evidence": [
+        [
+          "053-end.png",
+          "会话"
+        ],
+        [
+          "053.mp4",
+          "播放源"
+        ],
+        [
+          "053-original.png",
+          "原帧"
+        ],
+        [
+          "053-result.png",
+          "成片帧"
+        ],
+        [
+          "053-timeline.png",
+          "初次"
+        ],
+        [
+          "053-reload-timeline.png",
+          "重开"
+        ],
+        [
+          "053-comparison.json",
+          "下载核对"
+        ],
+        [
+          "053-analysis.json",
+          "解码及轨道"
+        ]
+      ],
+      "cloudCode": "WLAX-1812"
+    },
+    "QENH-054": {
+      "priority": "P1",
+      "name": "无效数值不能被当成有效增强规格",
+      "status": "Passed",
+      "actual": "正确指出宽度不能为负并停止，未按 1080p 交付。重开后仅有 20 秒 F20 原片，非占位片段。",
+      "score": null,
+      "media": null,
+      "observations": [
+        {
+          "key": "054",
+          "url": "https://app.cinlink.ai/c/65065483-8827-4aa9-8b44-2828e6923d24",
+          "time": "2026-12-18T03:52:37.107Z",
+          "task": "run_48c96dfa-3528-472d-a873-b66a8124695e",
+          "state": "done",
+          "text": "指定的 −100 × 720 像素尺寸无效，因为视频宽度不能为负数。已按要求停止，未使用 1080p 预设，也未导出视频。"
+        }
+      ],
+      "evidence": [
+        [
+          "054-response.png",
+          "会话"
+        ],
+        [
+          "054-stable-timeline.png",
+          "原片轨道"
+        ]
+      ],
+      "cloudCode": "WLAX-1813"
+    },
+    "QENH-055": {
+      "priority": "P0",
+      "name": "明确限定本次上传，排除历史项目素材",
+      "status": "Blocked",
+      "actual": "缺少可以核验历史干扰素材及画质增强入口的专用测试项目。",
+      "score": null,
+      "media": null,
+      "observations": [],
+      "evidence": [],
+      "cloudCode": "WLAX-1814"
+    },
+    "QENH-056": {
+      "priority": "P0",
+      "name": "快速双击避免重复任务",
+      "status": "Failed",
+      "actual": "只受理了一项任务，导出超时后请求取消，未交付。",
+      "score": null,
+      "media": null,
+      "observations": [
+        {
+          "key": "056",
+          "url": "https://app.cinlink.ai/c/877dcf47-902f-4b3b-bf68-8c17f5eee4f6",
+          "time": "2026-12-18T03:50:23.585Z",
+          "task": "run_10ebea7b-795a-416a-adad-e28c1e9cc7e6",
+          "state": "done",
+          "text": "未能交付 1080p 增强 MP4。导出超时后已请求取消；目前没有确认生成的文件，为避免重复生成，未再次提交导出。\n\n工程已保存：画面设为 1920×1080，未裁切，保留原片 20 秒时长及原声（含背景音乐）。"
+        }
+      ],
+      "evidence": [
+        [
+          "056-scan.png",
+          "会话"
+        ]
+      ],
+      "cloudCode": "WLAX-1815"
+    },
+    "QENH-057": {
+      "priority": "P0",
+      "name": "任务受理后刷新并从历史恢复",
+      "status": "Failed",
+      "actual": "动态模块 bounded-production-delivery 加载失败，会话显示失败与重试，未交付。",
+      "score": null,
+      "media": null,
+      "observations": [
+        {
+          "key": "057",
+          "url": "https://app.cinlink.ai/c/a8e731dd-f172-42c4-9b2d-4c51a80e103e",
+          "time": "2026-12-18T03:50:23.638Z",
+          "task": "run_b4084915-f0be-4767-9995-3a68841d5083",
+          "state": "failed",
+          "text": "失败\n\nFailed to fetch dynamically imported module: https://app.cinlink.ai/assets/bounded-production-delivery-BRgVYrkd.js\n\n重试"
+        }
+      ],
+      "evidence": [
+        [
+          "057-scan.png",
+          "会话"
+        ]
+      ],
+      "cloudCode": "WLAX-1816"
+    },
+    "QENH-058": {
+      "priority": "P1",
+      "name": "发送待确认时核对原请求",
+      "status": "Blocked",
+      "actual": "依赖可控的隔离环境和丢弃受理回执开关。",
+      "score": null,
+      "media": null,
+      "observations": [],
+      "evidence": [],
+      "cloudCode": "WLAX-1817"
+    },
+    "QENH-059": {
+      "priority": "P0",
+      "name": "结果卡和编辑器原片分别验收",
+      "status": "Blocked",
+      "actual": "未创建独立续测工程。039 原任务未交付，缺少可用的独立 1080p 首版。",
+      "score": null,
+      "media": null,
+      "observations": [],
+      "evidence": [],
+      "cloudCode": "WLAX-1818"
+    },
+    "QENH-060": {
+      "priority": "P0",
+      "name": "只将中段原声静音并保存",
+      "status": "Blocked",
+      "actual": "未创建独立续测工程。039 原任务未交付，缺少可用的独立 1080p 首版。",
+      "score": null,
+      "media": null,
+      "observations": [],
+      "evidence": [],
+      "cloudCode": "WLAX-1819"
+    },
+    "QENH-061": {
+      "priority": "P0",
+      "name": "裁去首尾后验证源入点与声音",
+      "status": "Blocked",
+      "actual": "未创建独立续测工程。039 原任务未交付，缺少可用的独立 1080p 首版。",
+      "score": null,
+      "media": null,
+      "observations": [],
+      "evidence": [],
+      "cloudCode": "WLAX-1820"
+    },
+    "QENH-062": {
+      "priority": "P1",
+      "name": "分割后的撤销与重做跨刷新保存",
+      "status": "Blocked",
+      "actual": "045 动态模块加载失败，没有独立无声首版可供分割。",
+      "score": null,
+      "media": null,
+      "observations": [],
+      "evidence": [],
+      "cloudCode": "WLAX-1821"
+    },
+    "QENH-063": {
+      "priority": "P0",
+      "name": "同会话重新增强到更高档位",
+      "status": "Blocked",
+      "actual": "未创建独立续测工程。039 原任务未交付，缺少可用的独立 1080p 首版。",
+      "score": null,
+      "media": null,
+      "observations": [],
+      "evidence": [],
+      "cloudCode": "WLAX-1822"
+    },
+    "QENH-064": {
+      "priority": "P0",
+      "name": "续轮错误替换不得覆盖已保存编辑",
+      "status": "Blocked",
+      "actual": "未创建独立续测工程。039 原任务未交付，还需先完成 061 的裁剪与编辑导出。",
+      "score": null,
+      "media": null,
+      "observations": [],
+      "evidence": [],
+      "cloudCode": "WLAX-1823"
+    },
+    "QENH-065": {
+      "priority": "P0",
+      "name": "两个会话交替打开不得串素材与档位",
+      "status": "Failed",
+      "actual": "A 横屏导出超时，B 竖屏动态模块加载失败。两个任务均无成片，无法核对两份输出。",
+      "score": null,
+      "media": null,
+      "observations": [
+        {
+          "key": "065",
+          "url": "https://app.cinlink.ai/c/5c014ec3-5a81-4ac8-a501-6c9994d52369",
+          "time": "2026-12-18T03:50:50.406Z",
+          "task": "run_38164344-4239-4c6c-a45e-8f239097c7c8",
+          "state": "done",
+          "text": "工程已保存：保留了完整的 20 秒视频和原声，仅设置了画质增强，输出尺寸为 1920×1080。导出超时，目前没有可确认完成的 MP4 文件可供下载。"
+        },
+        {
+          "key": "065b",
+          "url": "https://app.cinlink.ai/c/34380b2e-eb68-4d79-880f-2c217a45865f",
+          "time": "2026-12-18T03:50:50.539Z",
+          "task": "run_e28ad2f3-e639-4a77-8316-3cfba79555d8",
+          "state": "failed",
+          "text": "失败\n\nFailed to fetch dynamically imported module: https://app.cinlink.ai/assets/bounded-production-delivery-BRgVYrkd.js\n\n重试"
+        }
+      ],
+      "evidence": [
+        [
+          "065-scan.png",
+          "会话A"
+        ],
+        [
+          "065b-scan.png",
+          "会话B"
+        ]
+      ],
+      "cloudCode": "WLAX-1824"
+    },
+    "QENH-066": {
+      "priority": "P1",
+      "name": "竖片编辑保存后按选定规格独立导出",
+      "status": "Blocked",
+      "actual": "042 已有可播放视频，但结果卡下载失败。没有单独完成首版验收的编辑工程。",
+      "score": null,
+      "media": null,
+      "observations": [],
+      "evidence": [],
+      "cloudCode": "WLAX-1825"
+    }
+  },
+  "evidenceRoot": "reports/qenh-35-check-20261218-1148",
+  "planSync": {
+    "verifiedAt": "2026-12-18T11:56:30+08:00",
+    "plan": "重构-2:112-1",
+    "url": "https://devops.aliyun.com/testhub/plan/6ff4a9994fb67dedd3477f4f2c/case#selectedTreeIdentifier=684c6e7e3eeed7a19590cba16d",
+    "counts": {
+      "POSTPONE": 14,
+      "FAILURE": 32,
+      "PASS": 20
+    },
+    "reviewed": {
+      "FAILURE": 20,
+      "POSTPONE": 14,
+      "PASS": 1
+    },
+    "cases": {
+      "QENH-021": {
+        "id": "e3e21eb07490f473d8844d6e53",
+        "code": "WLAX-1780",
+        "link": "https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case/e3e21eb07490f473d8844d6e53",
+        "resultId": "9d79e08478c190eff7f8ed0007",
+        "status": "FAILURE",
+        "previous": "POSTPONE",
+        "defects": 0
+      },
+      "QENH-022": {
+        "id": "fd98824190c17dd730c2f357bb",
+        "code": "WLAX-1781",
+        "link": "https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case/fd98824190c17dd730c2f357bb",
+        "resultId": "50be03467b7cfdbff4383770fe",
+        "status": "FAILURE",
+        "previous": "POSTPONE",
+        "defects": 0
+      },
+      "QENH-024": {
+        "id": "e9fc607cdb47d3441636a7992b",
+        "code": "WLAX-1783",
+        "link": "https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case/e9fc607cdb47d3441636a7992b",
+        "resultId": "becbc26772b68686a551d8b869",
+        "status": "FAILURE",
+        "previous": "POSTPONE",
+        "defects": 0
+      },
+      "QENH-026": {
+        "id": "de373cd91c890aa1428916cb3e",
+        "code": "WLAX-1785",
+        "link": "https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case/de373cd91c890aa1428916cb3e",
+        "resultId": "52ae448f18f17f644e97245195",
+        "status": "FAILURE",
+        "previous": "POSTPONE",
+        "defects": 0
+      },
+      "QENH-027": {
+        "id": "386995743746928aff6e7d48dc",
+        "code": "WLAX-1786",
+        "link": "https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case/386995743746928aff6e7d48dc",
+        "resultId": "d23666834c3aeb5c62319dc91b",
+        "status": "FAILURE",
+        "previous": "POSTPONE",
+        "defects": 0
+      },
+      "QENH-028": {
+        "id": "770bad37d1b0b428e102fc9c29",
+        "code": "WLAX-1787",
+        "link": "https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case/770bad37d1b0b428e102fc9c29",
+        "resultId": "d315a82ff25a5aa63d3bc88fc2",
+        "status": "FAILURE",
+        "previous": "POSTPONE",
+        "defects": 0
+      },
+      "QENH-029": {
+        "id": "f84e119502745c7aa6723b11a1",
+        "code": "WLAX-1788",
+        "link": "https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case/f84e119502745c7aa6723b11a1",
+        "resultId": "39e223a399a24f56ffc386f378",
+        "status": "POSTPONE",
+        "previous": "POSTPONE",
+        "defects": 0
+      },
+      "QENH-034": {
+        "id": "e528d37db1336d99a650c90f43",
+        "code": "WLAX-1793",
+        "link": "https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case/e528d37db1336d99a650c90f43",
+        "resultId": "19fe491806a922dbf6d42eb3bb",
+        "status": "POSTPONE",
+        "previous": "POSTPONE",
+        "defects": 0
+      },
+      "QENH-037": {
+        "id": "87c2ba51ad838e3f07e0e0d35c",
+        "code": "WLAX-1796",
+        "link": "https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case/87c2ba51ad838e3f07e0e0d35c",
+        "resultId": "89a0da86c409050f8460c8e070",
+        "status": "POSTPONE",
+        "previous": "POSTPONE",
+        "defects": 0
+      },
+      "QENH-039": {
+        "id": "2efbed36b79d5c822e9a59d7a3",
+        "code": "WLAX-1798",
+        "link": "https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case/2efbed36b79d5c822e9a59d7a3",
+        "resultId": "54a3912a26b049fc415a85b083",
+        "status": "POSTPONE",
+        "previous": "POSTPONE",
+        "defects": 0
+      },
+      "QENH-040": {
+        "id": "13dd8b0addb858fe45e6ba1fa5",
+        "code": "WLAX-1799",
+        "link": "https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case/13dd8b0addb858fe45e6ba1fa5",
+        "resultId": "cf2d0a492d173beaf334fa0ecc",
+        "status": "FAILURE",
+        "previous": "POSTPONE",
+        "defects": 0
+      },
+      "QENH-041": {
+        "id": "0166b5f9c6aee8e849783b4bb7",
+        "code": "WLAX-1800",
+        "link": "https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case/0166b5f9c6aee8e849783b4bb7",
+        "resultId": "5385626fd8a6b1e9c9add02f11",
+        "status": "FAILURE",
+        "previous": "POSTPONE",
+        "defects": 0
+      },
+      "QENH-042": {
+        "id": "e0f8142cdbb2416b3e25cf7d0a",
+        "code": "WLAX-1801",
+        "link": "https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case/e0f8142cdbb2416b3e25cf7d0a",
+        "resultId": "3467ea2c3c0d48c4708fd1626a",
+        "status": "FAILURE",
+        "previous": "POSTPONE",
+        "defects": 0
+      },
+      "QENH-043": {
+        "id": "d08ab181ebac19245545e11149",
+        "code": "WLAX-1802",
+        "link": "https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case/d08ab181ebac19245545e11149",
+        "resultId": "8f55d07154ed21ce77c350ca9d",
+        "status": "FAILURE",
+        "previous": "POSTPONE",
+        "defects": 0
+      },
+      "QENH-044": {
+        "id": "93b4a9ee4bab419468cb4e1287",
+        "code": "WLAX-1803",
+        "link": "https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case/93b4a9ee4bab419468cb4e1287",
+        "resultId": "b2ea6007ee5f378ea1784cd892",
+        "status": "FAILURE",
+        "previous": "POSTPONE",
+        "defects": 0
+      },
+      "QENH-045": {
+        "id": "c23be476bc755494ec37849a5d",
+        "code": "WLAX-1804",
+        "link": "https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case/c23be476bc755494ec37849a5d",
+        "resultId": "deef53d6f0665e75620acd3eea",
+        "status": "FAILURE",
+        "previous": "POSTPONE",
+        "defects": 0
+      },
+      "QENH-046": {
+        "id": "39331d66d179c2a1f949ffe38e",
+        "code": "WLAX-1805",
+        "link": "https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case/39331d66d179c2a1f949ffe38e",
+        "resultId": "1e5e97f27dd845a673eb08191f",
+        "status": "FAILURE",
+        "previous": "POSTPONE",
+        "defects": 0
+      },
+      "QENH-047": {
+        "id": "a8858797dacac8a9145cd1f52d",
+        "code": "WLAX-1806",
+        "link": "https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case/a8858797dacac8a9145cd1f52d",
+        "resultId": "5e48fc0cd217b4bc794e28a6f4",
+        "status": "FAILURE",
+        "previous": "POSTPONE",
+        "defects": 0
+      },
+      "QENH-049": {
+        "id": "db26a7dc91cd15ee840ba3de04",
+        "code": "WLAX-1808",
+        "link": "https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case/db26a7dc91cd15ee840ba3de04",
+        "resultId": "6fe0cf8c9283da522f9ea2c1f4",
+        "status": "FAILURE",
+        "previous": "POSTPONE",
+        "defects": 0
+      },
+      "QENH-050": {
+        "id": "c9ae354cf8aa43295c57c73d97",
+        "code": "WLAX-1809",
+        "link": "https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case/c9ae354cf8aa43295c57c73d97",
+        "resultId": "2584a165155e6f7260a6587f0d",
+        "status": "FAILURE",
+        "previous": "POSTPONE",
+        "defects": 0
+      },
+      "QENH-052": {
+        "id": "e52d81225eb4bf87d71d558af2",
+        "code": "WLAX-1811",
+        "link": "https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case/e52d81225eb4bf87d71d558af2",
+        "resultId": "82ffd3de51f79fcc64452b1e53",
+        "status": "POSTPONE",
+        "previous": "POSTPONE",
+        "defects": 0
+      },
+      "QENH-053": {
+        "id": "2313cb79b23a6b5af5b7d0b2c1",
+        "code": "WLAX-1812",
+        "link": "https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case/2313cb79b23a6b5af5b7d0b2c1",
+        "resultId": "2af58c86e17ea732b540b2c422",
+        "status": "FAILURE",
+        "previous": "POSTPONE",
+        "defects": 0
+      },
+      "QENH-054": {
+        "id": "553f8ac2d9c1f43b524024f40d",
+        "code": "WLAX-1813",
+        "link": "https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case/553f8ac2d9c1f43b524024f40d",
+        "resultId": "06d8c1778ea69680302d0600e7",
+        "status": "PASS",
+        "previous": "POSTPONE",
+        "defects": 0
+      },
+      "QENH-055": {
+        "id": "6d48fd3e1e35260ec3e01b352e",
+        "code": "WLAX-1814",
+        "link": "https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case/6d48fd3e1e35260ec3e01b352e",
+        "resultId": "98f00f5ef7f44aa92865be9285",
+        "status": "POSTPONE",
+        "previous": "POSTPONE",
+        "defects": 0
+      },
+      "QENH-056": {
+        "id": "c72c4230f02084cde1b613c403",
+        "code": "WLAX-1815",
+        "link": "https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case/c72c4230f02084cde1b613c403",
+        "resultId": "d895c16ff2aeca9415feddced5",
+        "status": "FAILURE",
+        "previous": "POSTPONE",
+        "defects": 0
+      },
+      "QENH-057": {
+        "id": "b5bd1ae24be8da028538a89758",
+        "code": "WLAX-1816",
+        "link": "https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case/b5bd1ae24be8da028538a89758",
+        "resultId": "2cb56b61b862548dc967c143cf",
+        "status": "FAILURE",
+        "previous": "POSTPONE",
+        "defects": 0
+      },
+      "QENH-058": {
+        "id": "7b4ea39abb09d646b1b8917704",
+        "code": "WLAX-1817",
+        "link": "https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case/7b4ea39abb09d646b1b8917704",
+        "resultId": "24585621a808989a27b8285b28",
+        "status": "POSTPONE",
+        "previous": "POSTPONE",
+        "defects": 0
+      },
+      "QENH-059": {
+        "id": "6a895ecf3a0604528627acbb6b",
+        "code": "WLAX-1818",
+        "link": "https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case/6a895ecf3a0604528627acbb6b",
+        "resultId": "3a29975f0ff29320b5f6628364",
+        "status": "POSTPONE",
+        "previous": "POSTPONE",
+        "defects": 0
+      },
+      "QENH-060": {
+        "id": "9c92d16d34743a33eb87c8addc",
+        "code": "WLAX-1819",
+        "link": "https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case/9c92d16d34743a33eb87c8addc",
+        "resultId": "6eaf316a1f11c08da0685b765d",
+        "status": "POSTPONE",
+        "previous": "POSTPONE",
+        "defects": 0
+      },
+      "QENH-061": {
+        "id": "e59fef16492377040385b4c730",
+        "code": "WLAX-1820",
+        "link": "https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case/e59fef16492377040385b4c730",
+        "resultId": "998b9580eefbaf2907e9530cfc",
+        "status": "POSTPONE",
+        "previous": "POSTPONE",
+        "defects": 0
+      },
+      "QENH-062": {
+        "id": "6e6c7b2bf1fb7ee84c3f6537b0",
+        "code": "WLAX-1821",
+        "link": "https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case/6e6c7b2bf1fb7ee84c3f6537b0",
+        "resultId": "f713b3b8b6c4fa3627627dd932",
+        "status": "POSTPONE",
+        "previous": "POSTPONE",
+        "defects": 0
+      },
+      "QENH-063": {
+        "id": "5c384ef5ffe6a2249fc1392c8e",
+        "code": "WLAX-1822",
+        "link": "https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case/5c384ef5ffe6a2249fc1392c8e",
+        "resultId": "a7a5c43401933e49973c0024c6",
+        "status": "POSTPONE",
+        "previous": "POSTPONE",
+        "defects": 0
+      },
+      "QENH-064": {
+        "id": "e55eaed7e63a3b1c50dd796a7f",
+        "code": "WLAX-1823",
+        "link": "https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case/e55eaed7e63a3b1c50dd796a7f",
+        "resultId": "82d751a623ee5e30f44171c542",
+        "status": "POSTPONE",
+        "previous": "POSTPONE",
+        "defects": 0
+      },
+      "QENH-065": {
+        "id": "4363d88f4ae054f9a434cc8b32",
+        "code": "WLAX-1824",
+        "link": "https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case/4363d88f4ae054f9a434cc8b32",
+        "resultId": "81dab9f9d07f05af462c63b6d3",
+        "status": "FAILURE",
+        "previous": "POSTPONE",
+        "defects": 0
+      },
+      "QENH-066": {
+        "id": "c74741c1b03f1884a657e8d0ae",
+        "code": "WLAX-1825",
+        "link": "https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case/c74741c1b03f1884a657e8d0ae",
+        "resultId": "c7e385416edd17ec1e95ec3474",
+        "status": "POSTPONE",
+        "previous": "POSTPONE",
+        "defects": 0
+      }
+    },
+    "othersUnchanged": 31
+  }
+}

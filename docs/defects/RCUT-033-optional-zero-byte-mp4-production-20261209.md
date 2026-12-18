@@ -10,3 +10,7 @@
 
 - 表单列出有效素材和可选空 MP4，「开始创作」可点击。 [033-form.png](../../reports/rcut-031-034-production-20261209/033-form.png)
 - 会话显示「发送待确认」，结果区只有有效素材原片预览。 [033-terminal.png](../../reports/rcut-031-034-production-20261209/033-terminal.png)
+
+<!-- RCUT-006-033-YUNXIAO-20261214 -->
+2026-12-14 新会话复测确认已交付有效素材的 4 秒 MP4，点名跳过文件的提示仍缺失。复测结论和 2 张嵌图已提交到 [FWXC-975](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=1a5f6cc512e9adbc8911355bcf) 的评论 25038898，并完成回读。 [本轮提交记录](RCUT-006-033-feedback-production-20261214.md)
+<!-- /RCUT-006-033-YUNXIAO-20261214 -->

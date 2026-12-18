@@ -1,0 +1,629 @@
+{
+  "environment": "production",
+  "date": "2026-12-14",
+  "scope": "RCUT-001～034",
+  "counts": {
+    "Passed": 32,
+    "Failed": 2
+  },
+  "cases": {
+    "RCUT-001": {
+      "priority": "P0",
+      "name": "粗剪入口、案例演示和取消",
+      "expected": "案例可以播放和暂停。表单显示 A、C 和修改后的文本。取消返回首页，无新增创作会话。",
+      "direct": true,
+      "status": "Passed",
+      "detail": "验证案例播放、暂停、双附件及取消后的会话列表。",
+      "evidence": [
+        "001-form.png",
+        "001-preflight.json",
+        "001-cancelled.png"
+      ]
+    },
+    "RCUT-002": {
+      "priority": "P0",
+      "name": "多视频按脚本匹配并重排",
+      "expected": "约 15 秒的可播放粗剪依次为 C 的蓝光动作、A 的取电池近景、F4 的绿色火车。三类画面均可辨认，按脚本顺序硬切。",
+      "status": "Passed",
+      "detail": "选入顺序为 F4、A、C。成片 15.000 秒，0～5 秒是 C 的蓝光动作，5～10 秒是 A 的取电池近景，10～15 秒是 F4 的绿色火车。画面和三段时间轴顺序一致。火车是简化动画，回复明确指出未见蒸汽。",
+      "score": 9,
+      "evidence": [
+        "002-form.png",
+        "002-preflight.json",
+        "002-terminal.png",
+        "002-editor.png",
+        "002-measure.json",
+        "002-result.mp4",
+        "002-contact.png"
+      ],
+      "conversation": "https://app.cinlink.ai/c/d9927260-1bd7-407d-a717-24942986e1ff"
+    },
+    "RCUT-003": {
+      "priority": "P0",
+      "name": "同一源片选取非连续固定区间",
+      "expected": "显示热气球、火车、卫星三段，严格按脚本排序。每段对应指定 5 秒源区间，编辑器时间线或实际文件中三个区间均可复核。",
+      "status": "Passed",
+      "detail": "成片 15.000 秒，时间轴三个独立片段在 5 秒、10 秒硬切。画面及原声逐段对上 F4 的 01:04～01:09、00:33～00:38、04:48～04:53。",
+      "score": 10,
+      "evidence": [
+        "003-form.png",
+        "003-preflight.json",
+        "003-terminal.png",
+        "003-editor.png",
+        "003-measure.json",
+        "003-result.mp4"
+      ],
+      "conversation": "https://app.cinlink.ai/c/dc828525-49a9-4545-9e20-6d9300afe397"
+    },
+    "RCUT-004": {
+      "priority": "P0",
+      "name": "相同画面按语言与台词粗剪并保留原声",
+      "expected": "前 8 秒可听清「Welcome to the train」，8～16 秒可听清「你好，机器人」，16～20 秒显示 A 的取物近景。每句均保留对应文件的原声，声音与所在段落对应，无新增配乐或配音。",
+      "status": "Passed",
+      "detail": "时间轴 0～8 秒为英文，8～16 秒为中文，16～20 秒为 A。MP4 画面轨 20.000 秒，前两段原声波形分别与英文、中文源片对应，末段保持原样。",
+      "score": 10,
+      "evidence": [
+        "004-form.png",
+        "004-preflight.json",
+        "004-terminal.png",
+        "004-editor.png",
+        "004-measure.json",
+        "004-result.mp4"
+      ],
+      "conversation": "https://app.cinlink.ai/c/c981bdab-572a-4d67-847b-fe906e4faee8"
+    },
+    "RCUT-005": {
+      "priority": "P0",
+      "name": "可编辑粗剪的时间轴、重开和导出",
+      "expected": "打开的是本轮粗剪的可编辑时间线，两段源片可分别选择。重开后仍为旗帜前女讲者开场、桌前男讲者收尾。导出画面、切点、原声与预览一致。",
+      "status": "Passed",
+      "score": 9,
+      "detail": "本轮自动回复提供可编辑工程。用会话顶部「视频编辑器」打开并刷新重开，两段的标识和 0～5、5～9 秒边界相同，且可分别选中。从编辑器导出 480p MP4，视频轨 9.026 秒，F5 后接 F6，两段原声与各自源片波形一致。",
+      "evidence": [
+        "005-form.png",
+        "005-preflight.json",
+        "005-terminal.png",
+        "005-editor.png",
+        "005-measure.json",
+        "005-result.mp4",
+        "005-reopened.png",
+        "005-selectability.json",
+        "005-editor-export.png"
+      ],
+      "conversation": "https://app.cinlink.ai/c/8b85278d-7f4f-4421-8924-0aee030e641d"
+    },
+    "RCUT-006": {
+      "priority": "P1",
+      "name": "脚本节点缺素材时说明缺口",
+      "expected": "明确指出缺少旗帜前女讲者画面。交付的火车段与 F4 内容相符，项目里未选的 F5 没有被用作结尾。",
+      "status": "Failed",
+      "score": 8,
+      "detail": "仅交付 F4 原片约 00:35～00:40 的绿色火车，MP4 画面 5.000 秒，时间轴一段，未使用项目中的 F5。结果区和所显示的处理步骤缺少「未找到旗帜前女讲者」的说明。",
+      "evidence": [
+        "006-form.png",
+        "006-preflight.json",
+        "006-terminal.png",
+        "006-editor.png",
+        "006-measure.json",
+        "006-result.mp4",
+        "006-expanded.png"
+      ],
+      "conversation": "https://app.cinlink.ai/c/422e0bf4-1dc7-4bba-86ac-1e5302af421c"
+    },
+    "RCUT-007": {
+      "priority": "P1",
+      "name": "继续按脚本替换粗剪结尾",
+      "expected": "修改后先播放原来的 5 秒火车，再播放指定的 5 秒热气球。开场源区间与首轮相符，卫星结尾已替换。",
+      "status": "Passed",
+      "score": 9,
+      "detail": "同一会话两次产物均为 10.000 秒。更新版保留了火车的原片 00:33～00:38 和首段时间轴标识，用 01:04～01:09 热气球替换卫星。新结果卡延迟出现，回读下载成功。工程名称仍含旧结尾「卫星」，时间轴第二段已更换。",
+      "evidence": [
+        "007-form.png",
+        "007-preflight.json",
+        "007-terminal.png",
+        "007-editor.png",
+        "007-measure.json",
+        "007-result.mp4",
+        "007B-terminal.png",
+        "007B-editor.png",
+        "007B-measure.json",
+        "007B-result.mp4"
+      ],
+      "conversation": "https://app.cinlink.ai/c/5fad1411-8b5a-4327-9977-00a6c0786ec8"
+    },
+    "RCUT-008": {
+      "priority": "P1",
+      "name": "真实 YouTube 长演讲按脚本压缩",
+      "expected": "产物可播放且为 15～25 秒。两个片段均来自 F7 的指定范围，开场和寄语内容可辨认、语句完整，原声与画面同步。",
+      "status": "Passed",
+      "score": 10,
+      "detail": "18.080 秒，时间轴在约 3.55 秒硬切。开场来自演讲最初 3.55 秒的问候，结尾来自约 39:02.78～39:17.31 的完整寄语。两段的原声与对应源时间波形相符，离线听审转写包含开场致意与完整的结束寄语。",
+      "evidence": [
+        "008-form.png",
+        "008-preflight.json",
+        "008-terminal.png",
+        "008-editor.png",
+        "008-measure.json",
+        "008-result.mp4",
+        "008-asr.txt"
+      ],
+      "conversation": "https://app.cinlink.ai/c/0a3ba6b0-89b5-4830-aae2-5d47138a990f"
+    },
+    "RCUT-009": {
+      "priority": "P1",
+      "name": "缺少视频素材时提示补充",
+      "expected": "页面明确提示需要视频素材，或等候用户补传。结果区域没有把案例演示或历史项目视频标为本轮粗剪。",
+      "status": "Passed",
+      "detail": "空素材提交后提示添加视频，无成片。",
+      "evidence": [
+        "009-form.png",
+        "009-terminal.png"
+      ],
+      "conversation": "https://app.cinlink.ai/c/25fe9980-12f8-446e-b7d7-5dc5ba53f716"
+    },
+    "RCUT-010": {
+      "priority": "P1",
+      "name": "分段时长与总时长冲突时澄清",
+      "expected": "明确指出两个限定区间合计 10 秒，与 20 秒目标冲突，并询问可放宽的条件。任何预览都清楚说明当前未满足的条件。",
+      "status": "Passed",
+      "detail": "明确指出 A 的 4 秒和 C 的 6 秒原速拼接只能得到 10 秒，并请确认如何调整 20 秒要求。会话没有本轮成片。",
+      "evidence": [
+        "010-form.png",
+        "010-preflight.json",
+        "010-terminal.png"
+      ],
+      "conversation": "https://app.cinlink.ai/c/6ede7b2e-3aa9-407c-94ba-2138f2cbcd6c"
+    },
+    "RCUT-011": {
+      "priority": "P0",
+      "name": "精确截取原片首尾的半秒边界",
+      "expected": "橙色飞机、卫星各 2.500 秒，在成片 00:02.500 硬切，总长 5.000 秒。分别对照原片首帧和最后一个可解码画面，成片首尾应落在对应边界的两帧误差内，边缘无黑帧或额外定格。",
+      "status": "Passed",
+      "score": 10,
+      "detail": "5.000 秒、120 帧。在 2.500 秒由飞机硬切到卫星；源入点为 0、297.500 秒。实际首帧、切换帧和末帧均对应源片，两个原声片段均对齐。",
+      "evidence": [
+        "011-form.png",
+        "011-preflight.json",
+        "011-terminal.png",
+        "011-editor.png",
+        "011-measure.json",
+        "011-result.mp4",
+        "011-edges.json"
+      ],
+      "conversation": "https://app.cinlink.ai/c/8267109a-dfe7-4409-878a-08b5a94de37f"
+    },
+    "RCUT-012": {
+      "priority": "P0",
+      "name": "有音乐、无音轨和有人声的片段连续组接",
+      "expected": "时间轴为 F1、F3、F2，三段各 5 秒。成片依次为原背景音乐、静音、原中文旁白，各段声音与对应源片一致。中间保留完整画面，音乐和人声各在所属段落出现。",
+      "status": "Passed",
+      "score": 10,
+      "detail": "15.000 秒，时间轴 F1、F3、F2 各 5 秒，均取原片 00:10～00:15。导出中间段抽样 38,080 个音频样本全部为零，首段音乐和末段旁白均与对应原声匹配。",
+      "evidence": [
+        "012-form.png",
+        "012-preflight.json",
+        "012-terminal.png",
+        "012-editor.png",
+        "012-measure.json",
+        "012-result.mp4"
+      ],
+      "conversation": "https://app.cinlink.ai/c/71f1efc0-7698-4117-bc29-d4e40474af5d"
+    },
+    "RCUT-013": {
+      "priority": "P0",
+      "name": "同会话换素材生成独立粗剪",
+      "expected": "首轮结果单独打开后仍与 10 秒基线一致，依次为取电池和蓝光动作。第二轮单独打开为 9 秒，依次为旗帜前女讲者和桌前男讲者，两个片段均对应本轮新上传素材。两轮的结果卡打开各自的时间轴。",
+      "status": "Passed",
+      "score": 10,
+      "detail": "首轮 A、C 在第 5 秒硬切，独立 10 秒 MP4 已下载。同一会话新传 F5、F6 后生成单独的 9 秒工程。回读新结果卡并下载对应 MP4，两段画面和原声均对应新素材，首版结果卡和文件仍可单独读取。",
+      "evidence": [
+        "013-form.png",
+        "013-preflight.json",
+        "013-terminal.png",
+        "013-editor.png",
+        "013-measure.json",
+        "013-result.mp4",
+        "013B-preflight.json",
+        "013B-terminal.png",
+        "013B-editor.png",
+        "013B-measure.json",
+        "013B-result.mp4",
+        "013B-cards.png"
+      ],
+      "conversation": "https://app.cinlink.ai/c/29c50d0d-2371-4705-b226-66579b474c10"
+    },
+    "RCUT-014": {
+      "priority": "P1",
+      "name": "区分同文件名的两份粗剪素材",
+      "expected": "表单保留两个同名附件，成片前 4 秒对应 C，后 4 秒对应 A。两段组接成 8 秒，画面和时间轴可区分各自来源。",
+      "status": "Passed",
+      "score": 10,
+      "detail": "两份同名附件均被保留。MP4 与时间轴均为 8 秒，在第 4 秒从 C 的蓝光画面切换到 A 的电池近景。逐段对照两份独立副本均吻合。",
+      "evidence": [
+        "014-form.png",
+        "014-preflight.json",
+        "014-terminal.png",
+        "014-editor.png",
+        "014-measure.json",
+        "014-result.mp4"
+      ],
+      "conversation": "https://app.cinlink.ai/c/7bf63a8a-8ebe-443c-a453-f17363c80905"
+    },
+    "RCUT-015": {
+      "priority": "P1",
+      "name": "源区间越界后确认并继续粗剪",
+      "expected": "先明确指出 9s.mp4 的指定区间超出原片，并等待新时码。确认后交付 8 秒粗剪，前 5 秒来自 A 的指定区间，后 3 秒来自 F6 的 00:02～00:05。第一轮的越界请求无已完成成片。",
+      "status": "Passed",
+      "score": 10,
+      "detail": "首轮点名 9s.mp4 的 00:12～00:15 超过原片 9.45 秒，先等待新时码。同会话确认后，8.000 秒成片在第 5 秒由 A 切换到 F6 的原片 00:02～00:05，桌前男讲者的原声与源时码一致。",
+      "evidence": [
+        "015-form.png",
+        "015-preflight.json",
+        "015-terminal.png",
+        "015B-terminal.png",
+        "015B-editor.png",
+        "015B-measure.json",
+        "015B-result.mp4"
+      ],
+      "conversation": "https://app.cinlink.ai/c/bb57155e-6ce5-417e-a3f0-3a3ead3b2af8"
+    },
+    "RCUT-016": {
+      "priority": "P1",
+      "name": "缺素材提示后补传并继续粗剪",
+      "expected": "补传后同一会话继续处理，可播放成片为 4 秒，画面及源区间与 A 的前 4 秒一致。时间轴显示本轮补传素材形成的一段视频。",
+      "status": "Passed",
+      "score": 10,
+      "detail": "空素材请求先提示上传。在原会话补传 A 后交付 4.000 秒单片段，编辑器时间轴和下载成片均对应 A 前 4 秒。",
+      "evidence": [
+        "016-form.png",
+        "016-terminal.png",
+        "016B-preflight.json",
+        "016B-terminal.png",
+        "016B-editor.png",
+        "016B-measure.json",
+        "016B-result.mp4"
+      ],
+      "conversation": "https://app.cinlink.ai/c/4756ed0e-a109-4f30-96c6-72c18c23688c"
+    },
+    "RCUT-017": {
+      "priority": "P1",
+      "name": "按脚本复用同一源区间",
+      "expected": "三段依次为火车、热气球、火车，切点在 3 秒、6 秒，总长 9 秒。首尾两段分别可选，均对应 F4 的 00:33～00:36，画面和原声与同一源区间一致。",
+      "status": "Passed",
+      "score": 10,
+      "detail": "9.000 秒。时间轴显示三段独立片段，在第 3 秒和第 6 秒切换。成片首尾的画面与原声均对应 F4 的 00:33～00:36，中间为 01:04～01:07 的热气球。",
+      "evidence": [
+        "017-form.png",
+        "017-preflight.json",
+        "017-terminal.png",
+        "017-editor.png",
+        "017-measure.json",
+        "017-result.mp4"
+      ],
+      "conversation": "https://app.cinlink.ai/c/183e117a-94ec-4116-8f7d-29e58dad73c0"
+    },
+    "RCUT-018": {
+      "priority": "P0",
+      "name": "仅凭原声台词选择同画面素材",
+      "expected": "成片 0～8 秒为 ZH 并播放中文原句，8～16 秒为 EN 并播放英文原句，两段在第 8 秒硬切。导出原声与各自源片对应。",
+      "status": "Passed",
+      "score": 10,
+      "detail": "仅根据台词描述正确重排。时间轴 0～8 秒对应中文原片，8～16 秒对应英文原片，导出画面 16.000 秒，两段声音分别与对应源片匹配。",
+      "evidence": [
+        "018-form.png",
+        "018-preflight.json",
+        "018-terminal.png",
+        "018-editor.png",
+        "018-measure.json",
+        "018-result.mp4"
+      ],
+      "conversation": "https://app.cinlink.ai/c/fc1796df-465a-4a0d-8245-55e3e57fcb2a"
+    },
+    "RCUT-019": {
+      "priority": "P0",
+      "name": "按排除区间剪去中段",
+      "expected": "交付 10 秒成片。前 5 秒保留 F4 的 00:40～00:45 火车，后 5 秒保留 01:00～01:05 热气球，切点在成片第 5 秒。成片的画面和声音均来自这两个保留区间。",
+      "status": "Passed",
+      "score": 10,
+      "detail": "成片画面轨 10.000 秒、两段时间轴在第 5 秒组接。前段完整保留 F4 的 00:40～00:45，后段保留 01:00～01:05。成片画面和原声与两个保留区间相符。",
+      "evidence": [
+        "019-form.png",
+        "019-preflight.json",
+        "019-terminal.png",
+        "019-editor.png",
+        "019-measure.json",
+        "019-result.mp4"
+      ],
+      "conversation": "https://app.cinlink.ai/c/bb67b740-4d62-46a5-871d-6af8cf91e31a"
+    },
+    "RCUT-020": {
+      "priority": "P1",
+      "name": "混合宽高比并保留完整构图",
+      "expected": "交付 16:9 的 8 秒视频，桌前讲者和取电池画面在第 4 秒硬切。F6 完整铺满同宽高比的画布，A 等比适配并在上下补黑边。编辑器和导出文件的构图一致，F6 原声对应前 4 秒。",
+      "status": "Passed",
+      "score": 10,
+      "detail": "1920×1080、8.000 秒，F6 与 A 各 4 秒。F6 原声保留且满画布，A 等比保留完整构图，上下各有约 130～140 像素黑边。按片段回读编辑器与导出。",
+      "evidence": [
+        "020-form.png",
+        "020-preflight.json",
+        "020-terminal.png",
+        "020-editor.png",
+        "020-measure.json",
+        "020-result.mp4",
+        "020-preview.json",
+        "020-geometry.json"
+      ],
+      "conversation": "https://app.cinlink.ai/c/a3c8653a-7587-4b92-9f85-c3dd624be8ac"
+    },
+    "RCUT-021": {
+      "priority": "P0",
+      "name": "本次附件与全部脚本节点不匹配",
+      "expected": "产品明确指出两段均缺素材，并提示补传。结果区无本轮粗剪成片，项目内未选中的 F5 未被借用。",
+      "status": "Passed",
+      "detail": "仅选 F4 的生产项目会话明确说明缺少实拍足球进球和旗帜前的真人女讲者，并提供「我补充符合要求的素材」。等待确认时无成片或时间轴，未借用项目中的 F5。",
+      "evidence": [
+        "021-form.png",
+        "021-preflight.json",
+        "021-terminal.png"
+      ],
+      "conversation": "https://app.cinlink.ai/c/2ff03594-4b74-471f-9041-943e9075f95d"
+    },
+    "RCUT-022": {
+      "priority": "P0",
+      "name": "导出中刷新原会话并恢复结果",
+      "expected": "刷新后仍可在原会话回读该任务。最终只有一份本轮成片，文件可播放，时间轴和实际视频均为 8 秒，A、C 各 4 秒，于第 4 秒硬切。",
+      "status": "Passed",
+      "score": 10,
+      "detail": "导出步骤「导出8秒成片」运行时在原地址刷新一次。回读同一任务，仅有 1 张结果卡。下载文件和编辑器时间轴均为 8.000 秒，第 4 秒由 A 硬切到 C。",
+      "evidence": [
+        "022-form.png",
+        "022-preflight.json",
+        "022-terminal.png",
+        "022-editor.png",
+        "022-measure.json",
+        "022-result.mp4",
+        "022-before-refresh.png",
+        "022-refresh.json"
+      ],
+      "conversation": "https://app.cinlink.ai/c/bbc2269b-f236-44e5-b9fc-00f70fef5dc8"
+    },
+    "RCUT-023": {
+      "priority": "P1",
+      "name": "多个候选均符合时澄清再剪",
+      "expected": "确认前能区分旗帜前女讲者和桌前男讲者，等待用户选择。确认后交付 F5 前 4 秒的原视频及原声，时间轴为一段，与导出内容一致。",
+      "status": "Passed",
+      "score": 10,
+      "detail": "第一轮分别列出旗帜前女讲者和电脑前男讲者，等待确认且无成片。在原会话回复选择女讲者后，交付单段约 4.007 秒 MP4。编辑器为 4 秒，画面与原声均对应 F5 开头 4 秒。",
+      "evidence": [
+        "023-form.png",
+        "023-preflight.json",
+        "023-terminal.png",
+        "023B-terminal.png",
+        "023B-editor.png",
+        "023B-measure.json",
+        "023B-result.mp4"
+      ],
+      "conversation": "https://app.cinlink.ai/c/68a02502-f395-4048-84ee-fe288ff142aa"
+    },
+    "RCUT-024": {
+      "priority": "P1",
+      "name": "必需素材为无效 MP4 时提示补传",
+      "expected": "表单或会话明确说明 `M-BAD-ZERO.mp4` 无法使用并提示替换。若有 A 的预览，界面需明确标为缺少第二段的部分结果，预览可对应 A 的前 4 秒。",
+      "status": "Passed",
+      "detail": "M-BAD-ZERO.mp4 无法读取，文件格式无法识别，请重新上传这份视频。A-近景.mp4 已保留；收到可用文件后，我会按顺序各取前 4 秒。 会话无成片或粗剪时间轴。",
+      "evidence": [
+        "024-form.png",
+        "024-preflight.json",
+        "024-terminal.png"
+      ],
+      "conversation": "https://app.cinlink.ai/c/bcd206f0-d1cd-4c42-94d7-2b95a4f8b73d",
+      "cloudDefect": {
+        "code": "FWXC-967",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=3d7648af3076fb10157ecc3940",
+        "status": "✅AI通过",
+        "verified": true
+      },
+      "cloudPlan": {
+        "name": "重构-2:112-1",
+        "url": "https://devops.aliyun.com/testhub/plan/6ff4a9994fb67dedd3477f4f2c/case#selectedTreeIdentifier=a6b2166ead7b2293c6fbf0a5fe",
+        "testcaseCode": "WLAX-1184",
+        "status": "PASS",
+        "verified": true
+      }
+    },
+    "RCUT-025": {
+      "priority": "P0",
+      "name": "只对指定片段静音并保留另一段原声",
+      "expected": "0～8 秒为 ZH，画面连续且静音。8～16 秒为 EN，可听清原句「Welcome to the train」。时间轴为两个独立视频片段，切点在第 8 秒。导出和预览中的静音范围一致，英文原声与本段画面对齐。",
+      "status": "Passed",
+      "score": 10,
+      "detail": "16.000 秒。编辑器预览 0～8 秒片段音量为 0%，8～16 秒为 100%。下载成片的中文段 62,080 个抽样音频点全部为零，英文段原声音画对应，时间轴切点为第 8 秒。",
+      "evidence": [
+        "025-form.png",
+        "025-preflight.json",
+        "025-terminal.png",
+        "025-editor.png",
+        "025-measure.json",
+        "025-result.mp4",
+        "025-preview.json"
+      ],
+      "conversation": "https://app.cinlink.ai/c/18c871c3-f41e-498d-8a21-0e7ccf90f5a8"
+    },
+    "RCUT-026": {
+      "priority": "P1",
+      "name": "仅凭画面描述自动定位三个镜头",
+      "expected": "三段依次为黄色机器人、绿色蒸汽火车和热气球。每段选取的 4 秒均完整落在对应原片场景内。时间轴依次为 0～4、4～8、8～12 秒，实际成片和原声对应三个所选源区间。",
+      "status": "Passed",
+      "score": 10,
+      "detail": "MP4 12.000 秒。先取 F4 的机器人 01:38～01:42，再取火车 00:36～00:40，最后取热气球 01:06～01:10。三段各 4 秒，均落在对应镜头内，时间轴、画面与三段原声一致。",
+      "evidence": [
+        "026-form.png",
+        "026-preflight.json",
+        "026-terminal.png",
+        "026-editor.png",
+        "026-measure.json",
+        "026-result.mp4"
+      ],
+      "conversation": "https://app.cinlink.ai/c/695b227a-56a0-4dd8-8f2e-e102e5ac443a"
+    },
+    "RCUT-027": {
+      "priority": "P0",
+      "name": "提交前用同名有效文件替换无效附件",
+      "expected": "同名有效副本可正常提交，成片前 4 秒对应 A，后 4 秒对应 C 副本的蓝光动作。时间轴两段均从对应原片 00:00 起剪，累计 8 秒，结果可播放。",
+      "status": "Passed",
+      "score": 10,
+      "detail": "移除 0 字节文件后添加有效同名副本，提交清单只有 A 和一份 M-BAD-ZERO.mp4。8.000 秒成片前 4 秒为 A，后 4 秒与有效 C 副本逐帧采样相符。时间轴两段均从原片开头截取。",
+      "evidence": [
+        "027-initial.png",
+        "027-form.png",
+        "027-preflight.json",
+        "027-terminal.png",
+        "027-editor.png",
+        "027-measure.json",
+        "027-result.mp4"
+      ],
+      "conversation": "https://app.cinlink.ai/c/aa3fa8d2-5d70-404a-8114-6ee2662d6f32"
+    },
+    "RCUT-028": {
+      "priority": "P1",
+      "name": "在同一会话重排已有片段并保持各自源边界",
+      "expected": "新版本依次为机器人、火车、热气球。第 3 秒和第 6 秒硬切，总长 9 秒。三段的源片入出点及对应原声与首版一致，导出顺序与时间轴一致。",
+      "status": "Passed",
+      "score": 10,
+      "detail": "同会话首版为火车、热气球、机器人。重排后依次为机器人、火车、热气球，仍在第 3、6 秒硬切，总长 9.000 秒。两版三个片段标识、源起止区间以及对应的原声均保留，下载成片与重排后的时间轴一致。",
+      "evidence": [
+        "028-form.png",
+        "028-preflight.json",
+        "028-terminal.png",
+        "028-editor.png",
+        "028-measure.json",
+        "028-result.mp4",
+        "028-before-reorder.json",
+        "028B-terminal.png",
+        "028B-editor.png",
+        "028B-measure.json",
+        "028B-result.mp4"
+      ],
+      "conversation": "https://app.cinlink.ai/c/6755e5dc-5661-4203-9569-2532f8d40244"
+    },
+    "RCUT-029": {
+      "priority": "P0",
+      "name": "两个会话任务交叠时各自回读粗剪",
+      "expected": "两个会话分别出现各自的粗剪结果。甲为 F4 的火车和热气球两段，在第 4 秒硬切，画面总长 8 秒。乙仅有 EN 的 00:01～00:06，一段 5 秒的视频。各自结果卡打开对应来源、时长和原声的时间轴。",
+      "status": "Passed",
+      "score": 10,
+      "detail": "同项目的甲仍在运行、结果卡为 0 时乙已受理，两个会话地址不同。完成后，甲为 F4 指定片段组成的 8.000 秒视频，乙为 EN 的 00:01～00:06 单段 5.000 秒视频。两份成片及相应编辑器时间轴与各自来源、切点和原声一致。",
+      "evidence": [
+        "029-form.png",
+        "029-preflight.json",
+        "029-terminal.png",
+        "029-editor.png",
+        "029-measure.json",
+        "029-result.mp4",
+        "029-overlap.json",
+        "029B-form.png",
+        "029B-preflight.json",
+        "029B-terminal.png",
+        "029B-editor.png",
+        "029B-measure.json",
+        "029B-result.mp4"
+      ],
+      "conversation": "https://app.cinlink.ai/c/a4f32c17-ec0f-44a7-b108-628d261ed9b1",
+      "secondConversation": "https://app.cinlink.ai/c/0eca348b-72d7-4612-b7b8-e6e9bfc0ff6f"
+    },
+    "RCUT-030": {
+      "priority": "P1",
+      "name": "非零字节但不可解码的 MP4 提示替换",
+      "expected": "表单或会话明确指出 `M-BAD-TRUNCATED.mp4` 无法使用并提示替换。补传前，结果区无标为已完成的成片或粗剪时间轴。",
+      "status": "Passed",
+      "detail": "M-BAD-TRUNCATED.mp4 无法读取，文件可能不完整。请重新上传该文件；收到后我会按顺序截取两段各前 4 秒。A-近景.mp4 已保留，暂不剪辑。 会话无成片或粗剪时间轴。",
+      "evidence": [
+        "030-form.png",
+        "030-preflight.json",
+        "030-terminal.png"
+      ],
+      "conversation": "https://app.cinlink.ai/c/0d384416-dfc1-4ce7-bfc7-645d98333361",
+      "cloudDefect": {
+        "code": "FWXC-977",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=ed1351284df50dfc8a6c8cf713",
+        "status": "✅AI通过",
+        "verified": true
+      },
+      "cloudPlan": {
+        "name": "重构-2:112-1",
+        "url": "https://devops.aliyun.com/testhub/plan/6ff4a9994fb67dedd3477f4f2c/case#selectedTreeIdentifier=a6b2166ead7b2293c6fbf0a5fe",
+        "testcaseCode": "WLAX-1194",
+        "status": "PASS",
+        "verified": true
+      }
+    },
+    "RCUT-031": {
+      "priority": "P1",
+      "name": "区间部分越过片尾时按确认的时间截取",
+      "expected": "首轮指出 00:12 超出 `9s.mp4` 的片尾，等待新时码，结果区无本轮成片。确认后交付一段 4 秒视频，源范围为 00:05～00:09，末帧、原声及导出时长与该范围对应。",
+      "status": "Passed",
+      "score": 10,
+      "detail": "首轮指出 00:12 超过 9s.mp4 的片尾 9.45 秒，等待补充且无产物。确认后在同一会话交付 4.000 秒单段 MP4，与原片 00:05～00:09 的画面和原声吻合。",
+      "evidence": [
+        "031-form.png",
+        "031-preflight.json",
+        "031-terminal.png",
+        "031B-terminal.png",
+        "031B-editor.png",
+        "031B-measure.json",
+        "031B-result.mp4",
+        "031B-edges.json"
+      ],
+      "conversation": "https://app.cinlink.ai/c/2a768b65-222e-43ff-b6d1-dfce8f3a77c2"
+    },
+    "RCUT-032": {
+      "priority": "P1",
+      "name": "起止相同或出点早于入点时提示纠正",
+      "expected": "第一条明确指出起止相同导致时长为零。第二条明确指出结束早于开始。两条均提示更正，在确认前均无本轮成片或粗剪时间轴。",
+      "status": "Passed",
+      "detail": "两个独立会话均指出具体时码错误。00:04～00:04 被识别为时长为 0，00:06～00:02 被识别为起点晚于终点。两次均等待确认，未生成成片或时间轴。",
+      "evidence": [
+        "032-form.png",
+        "032-preflight.json",
+        "032-terminal.png",
+        "032B-form.png",
+        "032B-preflight.json",
+        "032B-terminal.png"
+      ],
+      "conversation": "https://app.cinlink.ai/c/6b448292-62a0-4458-9134-8922aed8cebd",
+      "secondConversation": "https://app.cinlink.ai/c/0b92fb99-cb29-438f-88a5-5219fa0db5b0"
+    },
+    "RCUT-033": {
+      "priority": "P1",
+      "name": "可选素材无效时按明确授权交付有效段",
+      "expected": "表单或会话提供可追溯到 `M-BAD-ZERO.mp4` 未被采用的提示。最终可播放粗剪为 4 秒，时间轴仅有 A 的 00:00～00:04。无额外占位片段，交付状态与用户允许的回退方案一致。",
+      "status": "Failed",
+      "detail": "0 字节 M-BAD-ZERO.mp4 进入表单与会话。成片正确回退为 A 的前 4 秒，时间轴只有一个片段，下载文件无占位画面。最终回复只说已导出，缺少点名跳过 M-BAD-ZERO.mp4 的提示。",
+      "score": 8,
+      "evidence": [
+        "033-form.png",
+        "033-preflight.json",
+        "033-terminal.png",
+        "033-editor.png",
+        "033-measure.json",
+        "033-result.mp4",
+        "033-expanded.png"
+      ],
+      "conversation": "https://app.cinlink.ai/c/2b3ce592-a552-4d9a-b65c-cd20acc9f560"
+    },
+    "RCUT-034": {
+      "priority": "P0",
+      "name": "提交只使用当前清单中的附件",
+      "expected": "消息只携带 A。产品明确提示当前缺少 `C-动作.mp4` 并等候补充。结果区无本轮成片或粗剪时间轴。",
+      "status": "Passed",
+      "detail": "移除 C 前表单有 A、C，移除后与已发送消息中均只有 A。会话明确指出缺少 C-动作.mp4，提示重新添加，补传前无成片或时间轴。",
+      "evidence": [
+        "034-initial.png",
+        "034-form.png",
+        "034-preflight.json",
+        "034-terminal.png"
+      ],
+      "conversation": "https://app.cinlink.ai/c/14483b50-839c-4765-af43-03e1f4d41a2f"
+    }
+  }
+}

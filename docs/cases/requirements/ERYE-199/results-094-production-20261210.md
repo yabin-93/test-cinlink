@@ -1,0 +1,18 @@
+# ERYE199-094 · BGM 换轨与后续联动
+
+2026-12-10，生产环境复测 **通过，4/4 个变体通过**。分别在新会话生成译文配音和双语配音工程。基础场景结束后，恢复各自的配乐关联基线，再通过媒体面板将 12 秒独立音频 D 放到 6～18 秒。 [译文配音会话](https://app.cinlink.ai/c/2cd5d49b-cdd8-4510-97aa-f7ff3a517b3f) · [双语配音会话](https://app.cinlink.ai/c/e97d3e4d-4bc1-4caf-a743-e364e0c0614a)
+
+| 场景 | 结果 | 换轨后视频与 BGM 起止 | BGM 右移 1 秒后 | 独立音频 D | 截图 |
+|---|---|---|---|---|---|
+| 译文配音 | 通过 | 00.00～20.00 秒 | 01.00～21.00 秒 | — | [换轨](../../../../reports/erye199-094-production-20261210/094-T1-cross-bgm/attempt-4/t1-linked-cross-after.png) · [平移](../../../../reports/erye199-094-production-20261210/094-T1-cross-bgm/attempt-4/t1-linked-cross-followup-after.png) · [重开](../../../../reports/erye199-094-production-20261210/094-T1-cross-bgm/attempt-4/t1-linked-reopen-settled.png) |
+| 双语配音 | 通过 | 00.00～20.00 秒 | 01.00～21.00 秒 | — | [换轨](../../../../reports/erye199-094-production-20261210/094-T2-cross-bgm/t2-linked-cross-after.png) · [平移](../../../../reports/erye199-094-production-20261210/094-T2-cross-bgm/t2-linked-cross-followup-after.png) · [重开](../../../../reports/erye199-094-production-20261210/094-T2-cross-bgm/t2-linked-reopen.png) |
+| 译文配音＋独立音频 | 通过 | 00.00～20.00 秒 | 01.00～21.00 秒 | 06.00～18.00 秒，保持原位 | [换轨](../../../../reports/erye199-094-production-20261210/094-X1-cross-bgm/x1-linked-cross-after.png) · [平移](../../../../reports/erye199-094-production-20261210/094-X1-cross-bgm/x1-linked-cross-followup-after.png) · [重开](../../../../reports/erye199-094-production-20261210/094-X1-cross-bgm/x1-linked-reopen.png) |
+| 双语配音＋独立音频 | 通过 | 00.00～20.00 秒 | 01.00～21.00 秒 | 06.00～18.00 秒，保持原位 | [换轨](../../../../reports/erye199-094-production-20261210/094-X2-cross-bgm/x2-linked-cross-after.png) · [平移](../../../../reports/erye199-094-production-20261210/094-X2-cross-bgm/x2-linked-cross-followup-after.png) · [重开](../../../../reports/erye199-094-production-20261210/094-X2-cross-bgm/x2-linked-reopen.png) |
+
+四组换轨后，BGM 原轨移出片段，新轨保留唯一 BGM 片段。视频仍在同一可见视频行，片段与时间保持。编辑器重建了视频轨及 BGM 的界面标识。右移 BGM 后，视频和 BGM 一起到 1～21 秒，图片、原声、字幕、配音及 D 的轨道和显示时码保持。横移和跨轨各自的撤销、重做及重开均核对通过。 [逐项核验](../../../../reports/erye199-094-production-20261210/verified-timeline-matrix.json)
+
+含 D 的两组在重开后，还从视频发起了反向联动验证。视频和 BGM 一起从 1～21 秒移到 2～22 秒，D 仍是 6～18 秒的原片段。最后撤销还原。两组重开后的 7～9 秒混音预览均录到非静音音轨。 [X1 反向联动](../../../../reports/erye199-094-production-20261210/094-X1-cross-bgm/reverse-video-move-after.png) · [X2 反向联动](../../../../reports/erye199-094-production-20261210/094-X2-cross-bgm/reverse-video-move-after.png) · [X1 混音录音](../../../../reports/erye199-094-production-20261210/094-X1-cross-bgm/preview-mix-7-to-9s.webm) · [X2 混音录音](../../../../reports/erye199-094-production-20261210/094-X2-cross-bgm/preview-mix-7-to-9s.webm)
+
+准备阶段首轮曾出现 `Failed to write blobs (IOError)`，随后登录并通过「核对并重试原消息」恢复原消息提交。两份新生成的工程默认未联动，单独右移 BGM 时视频保持原位。通过会话将现有 BGM 与视频建立关联，再用实际拖动验证基线后开始正式换轨测试。 [首轮失败截图](../../../../reports/erye199-094-production-20261210/094-T1-cross-bgm/attachment-write-failed.png) · [译文关联前后证据](../../../../reports/erye199-094-production-20261210/094-T1-cross-bgm/attempt-4/t1-linked-baseline-probe-after.png) · [双语关联后证据](../../../../reports/erye199-094-production-20261210/094-T2-cross-bgm/t2-linked-baseline-probe-after.png)
+
+执行方式为生产 Ego Browser 界面实测。登记的自动化入口沿用现有 [094 脚本](../../../../tools/editor/erye199/native-audio-operations.mjs)。本地 ERYE-199 汇总为 120 通过、21 未通过。复测结论已追加到 FWXC-718 的评论（24951602）。「重构-2:112-1」计划中的 WLAX-1060 已从未通过更新为通过，均已回读。 [云效缺陷](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=556390519ca90daa318f72da8e) · [云效测试计划](https://devops.aliyun.com/testhub/plan/6ff4a9994fb67dedd3477f4f2c/case#selectedTreeIdentifier=6a6948d8fb948d5e2815239c59) [本轮状态](execution-status-094-production-20261210.json)

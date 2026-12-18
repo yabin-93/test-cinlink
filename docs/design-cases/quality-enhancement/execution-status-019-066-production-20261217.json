@@ -1,0 +1,3252 @@
+{
+  "time": "2026-12-17 19:26",
+  "environment": "production",
+  "space": 91,
+  "evidenceRoot": "reports/qenh-019-066-production-20261217",
+  "counts": {
+    "Failed": 9,
+    "Passed": 6,
+    "Blocked": 33
+  },
+  "cases": {
+    "QENH-019": {
+      "priority": "P1",
+      "name": "中文入口与控件含义",
+      "category": "正向",
+      "status": "Failed",
+      "actual": "打开、展开及关闭后回到首页。素材区域为「Video」「选择Video」，分辨率标为「目标解决方案」，可选文字标为「即时(可选)」。未提交。",
+      "score": null,
+      "session": null,
+      "task": null,
+      "taskState": null,
+      "form": {},
+      "media": null,
+      "automation": "PLAN",
+      "evidence": [
+        "019-closed.json",
+        "019-closed.png",
+        "019-details.json",
+        "019-details.png",
+        "019-form.json",
+        "019-initial-summary.json",
+        "019-initial.json",
+        "019-initial.png"
+      ],
+      "rounds": [],
+      "defectTracking": {
+        "platform": "云效",
+        "existing": true,
+        "duplicateSubmission": false,
+        "source": "用户确认",
+        "confirmedOn": "2026-12-18"
+      }
+    },
+    "QENH-020": {
+      "priority": "P1",
+      "name": "示例播放与真实素材隔离",
+      "category": "正向",
+      "status": "Passed",
+      "actual": "12 秒示例正常播放，5.24 秒暂停，定位 6 秒可见 Before 和 Enhanced · simulated。选中时只有 F20，移除并关闭后弹窗和首页附件均为空。",
+      "score": null,
+      "session": null,
+      "task": null,
+      "taskState": null,
+      "form": {},
+      "media": null,
+      "automation": "PLAN",
+      "evidence": [
+        "020-bytes.json",
+        "020-chosen-summary.json",
+        "020-chosen.json",
+        "020-chosen.png",
+        "020-cleared-summary.json",
+        "020-cleared.json",
+        "020-cleared.png",
+        "020-demo.json",
+        "020-demo.png",
+        "020-outside.json",
+        "020-paused.json",
+        "020-paused.png",
+        "020-seek.json",
+        "020-seek.png"
+      ],
+      "rounds": []
+    },
+    "QENH-021": {
+      "priority": "P0",
+      "name": "默认档位和默认要求直接生成",
+      "category": "正向",
+      "status": "Blocked",
+      "actual": "默认档位与预填文字一致。发送记录匹配 F20-English-source-with-BGM.mp4，1080p。18:59 执行中，准备导出工程。未完成终态与交付验收。",
+      "score": null,
+      "session": "https://app.cinlink.ai/c/10f07498-1195-479e-a446-f666fe74fc51",
+      "task": "run_355eb38d-dadc-4ef2-bc18-0ff94ac5ad66",
+      "taskState": "running",
+      "form": {
+        "choices": [
+          [
+            "1080p",
+            "",
+            "true",
+            "",
+            false
+          ],
+          [
+            "2K",
+            "",
+            "false",
+            "",
+            false
+          ],
+          [
+            "4K",
+            "",
+            "false",
+            "",
+            false
+          ]
+        ],
+        "files": [
+          "F20-English-source-with-BGM.mp4"
+        ],
+        "home": [],
+        "prompt": "提升画面清晰度，保留自然纹理与细节。",
+        "enabled": true,
+        "alerts": []
+      },
+      "media": null,
+      "automation": "PLAN",
+      "evidence": [
+        "021-bytes.json",
+        "021-check.png",
+        "021-default.json",
+        "021-default.png",
+        "021-form-summary.json",
+        "021-form.json",
+        "021-form.png",
+        "021-intent.json",
+        "021-pending-1797504218534.json",
+        "021-pending-1797505174413.json",
+        "021-pending.json",
+        "021-pending.png",
+        "021-read.json",
+        "021-ready-summary.json",
+        "021-ready.json",
+        "021-ready.png",
+        "021-review.json",
+        "021-review.png",
+        "021-session.json",
+        "021-setting-summary.json",
+        "021-setting.json",
+        "021-setting.png"
+      ],
+      "rounds": [
+        {
+          "key": "021",
+          "submitted": "17:15",
+          "receipt": "17:16",
+          "observed": "18:59",
+          "url": "https://app.cinlink.ai/c/10f07498-1195-479e-a446-f666fe74fc51",
+          "run": "run_355eb38d-dadc-4ef2-bc18-0ff94ac5ad66",
+          "state": "running",
+          "last": "执行中\n工程：新建工程\n素材：读取真实属性\n查看视频画面\n温和提升全片清晰度，保留自然纹理\n设置 1080p 输出，保留完整构图\n导出 1080p 画质增强成片\n准备导出工程"
+        }
+      ]
+    },
+    "QENH-022": {
+      "priority": "P0",
+      "name": "连续切换档位后按最后选择提交",
+      "category": "正向",
+      "status": "Blocked",
+      "actual": "4K → 1080p → 2K，折叠两次后最终仍选中 2K。发送记录匹配 F20-English-source-with-BGM.mp4，2K。19:00 执行中，准备导出工程。未完成终态与交付验收。",
+      "score": null,
+      "session": "https://app.cinlink.ai/c/49f7bbe9-9755-4576-885d-abe824a20628",
+      "task": "run_2705b594-1214-45fe-900e-4665c2d094be",
+      "taskState": "running",
+      "form": {
+        "choices": [
+          [
+            "1080p",
+            "",
+            "false",
+            "",
+            false
+          ],
+          [
+            "2K",
+            "",
+            "true",
+            "",
+            false
+          ],
+          [
+            "4K",
+            "",
+            "false",
+            "",
+            false
+          ]
+        ],
+        "files": [
+          "F20-English-source-with-BGM.mp4"
+        ],
+        "home": [],
+        "prompt": "保持原片构图、20 秒全长、30 帧每秒及人声和音乐，交付 MP4。",
+        "enabled": true,
+        "alerts": []
+      },
+      "media": null,
+      "automation": "PLAN",
+      "evidence": [
+        "022-1080p-summary.json",
+        "022-1080p.json",
+        "022-2K-summary.json",
+        "022-2K.json",
+        "022-4K-summary.json",
+        "022-4K.json",
+        "022-bytes.json",
+        "022-cycle0-summary.json",
+        "022-cycle0.json",
+        "022-cycle1-summary.json",
+        "022-cycle1.json",
+        "022-intent.json",
+        "022-pending-1797504491597.json",
+        "022-pending-1797505207671.json",
+        "022-pending.json",
+        "022-pending.png",
+        "022-ready-summary.json",
+        "022-ready.json",
+        "022-ready.png",
+        "022-session.json"
+      ],
+      "rounds": [
+        {
+          "key": "022",
+          "submitted": "17:16",
+          "receipt": "17:18",
+          "observed": "19:00",
+          "url": "https://app.cinlink.ai/c/49f7bbe9-9755-4576-885d-abe824a20628",
+          "run": "run_2705b594-1214-45fe-900e-4665c2d094be",
+          "state": "running",
+          "last": "执行中\n工程：新建工程\n素材：读取真实属性\n查看视频画面\n将原片等比放大至 2K（2560×1440）\n保留原声，导出 20 秒、30 帧/秒的 2K MP4\n准备导出工程"
+        }
+      ]
+    },
+    "QENH-023": {
+      "priority": "P0",
+      "name": "放弃草稿后重开不得复用旧视频",
+      "category": "反向",
+      "status": "Passed",
+      "actual": "放弃 F20、4K 和旧文字后，重开恢复空槽及默认 1080p，仅发送 G2。MP4 为 1920×1080、24 秒、24 fps，576 帧、无音轨、无黑帧，11.29～12.46 秒抽帧保留紫色三角形。重开为同一 1280×720 原片单轨，0～24 秒，无波形，缩略图及播放正常。图形边缘改善不明显，4+2+3。",
+      "score": 9,
+      "session": "https://app.cinlink.ai/c/3cb8b2c4-989b-484a-81f3-0e4b3df00dd1",
+      "task": "run_4f762360-2234-40ca-9224-f2716993048f",
+      "taskState": "done",
+      "form": {
+        "choices": [
+          [
+            "1080p",
+            "",
+            "true",
+            "",
+            false
+          ],
+          [
+            "2K",
+            "",
+            "false",
+            "",
+            false
+          ],
+          [
+            "4K",
+            "",
+            "false",
+            "",
+            false
+          ]
+        ],
+        "files": [
+          "G2-短时视觉事件.mp4"
+        ],
+        "home": [],
+        "prompt": "保持原始时长、帧率和无声状态，保留紫色三角形。",
+        "enabled": true,
+        "alerts": []
+      },
+      "media": {
+        "w": 1920,
+        "h": 1080,
+        "fps": 24.0,
+        "sec": 24.0,
+        "first": 0.0,
+        "frames": 576,
+        "maxgap": 0.04167,
+        "audio": 0.0,
+        "black": 0,
+        "source": "V2",
+        "sourceInfo": {
+          "w": 1280,
+          "h": 720,
+          "fps": 24.0,
+          "sec": 24.0,
+          "first": 0.0,
+          "frames": 576,
+          "maxgap": 0.04167,
+          "audio": 0.0,
+          "black": 0
+        },
+        "similarity": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "pixelError": [
+          0.0063,
+          0.0066,
+          0.0081
+        ],
+        "offset": 0,
+        "checkpoints": [
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0063
+          ],
+          [
+            6.0,
+            6.0,
+            1.0,
+            0.0044
+          ],
+          [
+            11.2083,
+            11.2083,
+            1.0,
+            0.0063
+          ],
+          [
+            11.2917,
+            11.2917,
+            1.0,
+            0.0049
+          ],
+          [
+            12.0,
+            12.0,
+            1.0,
+            0.0078
+          ],
+          [
+            12.4583,
+            12.4583,
+            1.0,
+            0.0081
+          ],
+          [
+            12.5417,
+            12.5417,
+            1.0,
+            0.0068
+          ],
+          [
+            18.0,
+            18.0,
+            1.0,
+            0.0044
+          ],
+          [
+            23.9167,
+            23.9167,
+            1.0,
+            0.0063
+          ]
+        ],
+        "sound": [
+          {
+            "at": 0.0,
+            "rms": 0,
+            "ref": 0
+          },
+          {
+            "at": 11.0,
+            "rms": 0,
+            "ref": 0
+          },
+          {
+            "at": 22.0,
+            "rms": 0,
+            "ref": 0
+          }
+        ],
+        "sha256": "49b9b4749ded2fef477d4e31673a45243880cb4e461ddf31fda4c5b3181a0526",
+        "details": [
+          "Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '023.mp4':",
+          "major_brand     : isom",
+          "Duration: 00:00:24.00, start: 0.000000, bitrate: 104 kb/s",
+          "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/bt709/iec61966-2-1, progressive), 1920x1080, 103 kb/s, 24 fps, 24 tbr, 24 tbn (default)"
+        ],
+        "comparisons": [
+          "023-original.png",
+          "023-result.png"
+        ],
+        "trackChecks": [
+          {
+            "entry": "023",
+            "project": "G2-短时视觉事件",
+            "save": "已同步",
+            "items": [
+              {
+                "id": "clip_0401ea8a-1e6d-4eb0-954b-6bf072071e84",
+                "label": "视频 视频 00:00.00–00:24.00",
+                "images": 4,
+                "loaded": 4,
+                "wave": [],
+                "x": 0,
+                "width": 640
+              }
+            ],
+            "tracks": [
+              {
+                "id": "track_987b04d9-3801-4665-8412-c114a2a2f75d",
+                "kind": "ed-track-row ed-track-video",
+                "items": [
+                  {
+                    "id": "clip_0401ea8a-1e6d-4eb0-954b-6bf072071e84",
+                    "text": "视频 视频 00:00.00–00:24.00"
+                  }
+                ]
+              }
+            ],
+            "preview": [
+              {
+                "id": "v:track_987b04d9-3801-4665-8412-c114a2a2f75d:clip_0401ea8a-1e6d-4eb0-954b-6bf072071e84",
+                "at": 0,
+                "source": "0",
+                "start": "0",
+                "end": "24",
+                "width": 1280,
+                "height": 720,
+                "ready": 4,
+                "paused": true,
+                "duration": 24,
+                "volume": 1,
+                "muted": false,
+                "visible": "visible",
+                "box": [
+                  "",
+                  380,
+                  213.75,
+                  "auto"
+                ]
+              }
+            ],
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  0.7237,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:00:16 / 00:24:00"
+            },
+            "alerts": [],
+            "error": null
+          },
+          {
+            "entry": "023-reload",
+            "project": "G2-短时视觉事件",
+            "save": "已同步",
+            "items": [
+              {
+                "id": "clip_0401ea8a-1e6d-4eb0-954b-6bf072071e84",
+                "label": "视频 视频 00:00.00–00:24.00",
+                "images": 10,
+                "loaded": 10,
+                "wave": [],
+                "x": 0,
+                "width": 640
+              }
+            ],
+            "tracks": [
+              {
+                "id": "track_987b04d9-3801-4665-8412-c114a2a2f75d",
+                "kind": "ed-track-row ed-track-video",
+                "items": [
+                  {
+                    "id": "clip_0401ea8a-1e6d-4eb0-954b-6bf072071e84",
+                    "text": "视频 视频 00:00.00–00:24.00"
+                  }
+                ]
+              }
+            ],
+            "preview": [
+              {
+                "id": "v:track_987b04d9-3801-4665-8412-c114a2a2f75d:clip_0401ea8a-1e6d-4eb0-954b-6bf072071e84",
+                "at": 0,
+                "source": "0",
+                "start": "0",
+                "end": "24",
+                "width": 1280,
+                "height": 720,
+                "ready": 4,
+                "paused": true,
+                "duration": 24,
+                "volume": 1,
+                "muted": false,
+                "visible": "visible",
+                "box": [
+                  "",
+                  380,
+                  213.75,
+                  "auto"
+                ]
+              }
+            ],
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  0.4434,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:00:10 / 00:24:00"
+            },
+            "alerts": [],
+            "error": null
+          }
+        ]
+      },
+      "automation": "PLAN",
+      "evidence": [
+        "023-analysis.json",
+        "023-bytes.json",
+        "023-dom.json",
+        "023-download.json",
+        "023-end.json",
+        "023-end.png",
+        "023-first-bytes.json",
+        "023-intent.json",
+        "023-old-summary.json",
+        "023-old.json",
+        "023-old.png",
+        "023-original.png",
+        "023-outside.json",
+        "023-pending.json",
+        "023-pending.png",
+        "023-play.json",
+        "023-playing-timeline.json",
+        "023-point0-timeline.json",
+        "023-point0-timeline.png",
+        "023-point1-timeline.json",
+        "023-point2-timeline.json",
+        "023-point3-timeline.json",
+        "023-point4-timeline.json",
+        "023-point5-timeline.json",
+        "023-points.json",
+        "023-preview0-play.json",
+        "023-preview0-playing-timeline.json",
+        "023-preview1-play.json",
+        "023-preview1-playing-timeline.json",
+        "023-preview2-play.json",
+        "023-preview2-playing-timeline.json",
+        "023-ready-summary.json",
+        "023-ready.json",
+        "023-ready.png",
+        "023-reload-dom.json",
+        "023-reload-play.json",
+        "023-reload-playing-timeline.json",
+        "023-reload-point0-timeline.json",
+        "023-reload-point0-timeline.png",
+        "023-reload-point1-timeline.json",
+        "023-reload-point2-timeline.json",
+        "023-reload-point3-timeline.json",
+        "023-reload-point4-timeline.json",
+        "023-reload-point5-timeline.json",
+        "023-reload-points.json",
+        "023-reload-preview0-play.json",
+        "023-reload-preview0-playing-timeline.json",
+        "023-reload-preview1-play.json",
+        "023-reload-preview1-playing-timeline.json",
+        "023-reload-preview2-play.json",
+        "023-reload-preview2-playing-timeline.json",
+        "023-reload-timeline.json",
+        "023-reload-timeline.png",
+        "023-reset-summary.json",
+        "023-reset.json",
+        "023-reset.png",
+        "023-result.png",
+        "023-session.json",
+        "023-timeline.json",
+        "023-timeline.png",
+        "023-verified.json",
+        "023.mp4"
+      ],
+      "rounds": [
+        {
+          "key": "023",
+          "submitted": "17:18",
+          "receipt": "17:19",
+          "observed": "18:48",
+          "url": "https://app.cinlink.ai/c/3cb8b2c4-989b-484a-81f3-0e4b3df00dd1",
+          "run": "run_4f762360-2234-40ca-9224-f2716993048f",
+          "state": "done",
+          "last": "用时 28分钟 35秒\n\n已导出，可以预览或下载。\n\n正在加载视频…\n1920 × 1080"
+        }
+      ]
+    },
+    "QENH-024": {
+      "priority": "P0",
+      "name": "移除再补选时保留档位与自定义要求",
+      "category": "正向",
+      "status": "Blocked",
+      "actual": "移除后保留 2K 和自定义要求，已换为 G2。发送记录匹配 G2-短时视觉事件.mp4，2K。18:52 执行中，准备导出工程。未完成终态与交付验收。",
+      "score": null,
+      "session": "https://app.cinlink.ai/c/41506c62-b584-4a50-ba1c-b1b1466c0fb8",
+      "task": "run_0909f018-f427-43a5-a6e3-7372d6ce2c27",
+      "taskState": "running",
+      "form": {
+        "choices": [
+          [
+            "1080p",
+            "",
+            "false",
+            "",
+            false
+          ],
+          [
+            "2K",
+            "",
+            "true",
+            "",
+            false
+          ],
+          [
+            "4K",
+            "",
+            "false",
+            "",
+            false
+          ]
+        ],
+        "files": [
+          "G2-短时视觉事件.mp4"
+        ],
+        "home": [],
+        "prompt": "保持整条视频原速、全长及原有声音状态，不加字幕。",
+        "enabled": true,
+        "alerts": []
+      },
+      "media": null,
+      "automation": "PLAN",
+      "evidence": [
+        "024-bytes.json",
+        "024-empty-summary.json",
+        "024-empty.json",
+        "024-empty.png",
+        "024-first-bytes.json",
+        "024-intent.json",
+        "024-old-summary.json",
+        "024-old.json",
+        "024-old.png",
+        "024-pending-1797504727669.json",
+        "024-pending.json",
+        "024-pending.png",
+        "024-ready-summary.json",
+        "024-ready.json",
+        "024-ready.png",
+        "024-session.json"
+      ],
+      "rounds": [
+        {
+          "key": "024",
+          "submitted": "17:19",
+          "receipt": "17:22",
+          "observed": "18:52",
+          "url": "https://app.cinlink.ai/c/41506c62-b584-4a50-ba1c-b1b1466c0fb8",
+          "run": "run_0909f018-f427-43a5-a6e3-7372d6ce2c27",
+          "state": "running",
+          "last": "执行中\n工程：新建工程\n素材：读取真实属性\n查看视频画面\n将全片等比放大至 2560×1440，保留原速和声音\n导出 24 秒全长的 2K MP4\n准备导出工程"
+        }
+      ]
+    },
+    "QENH-025": {
+      "priority": "P0",
+      "name": "清空可选文字后仅按档位增强",
+      "category": "正向",
+      "status": "Passed",
+      "actual": "清空后仅发送 1080p 和 F20。1920×1080，20 秒、30 fps、600 帧，无黑帧。头中尾原声相关性 1.000、偏移 0 ms。重开同一原轨 0～20 秒，缩略图、波形、音量 100% 正常，5、15 秒可播放。细节提升不明显，4+2+3。",
+      "score": 9,
+      "session": "https://app.cinlink.ai/c/b17d6414-28dd-415a-a54d-5f421549362b",
+      "task": "run_3f7763cb-3e50-4d38-a442-393d3b97d3eb",
+      "taskState": "done",
+      "form": {
+        "choices": [
+          [
+            "1080p",
+            "",
+            "true",
+            "",
+            false
+          ],
+          [
+            "2K",
+            "",
+            "false",
+            "",
+            false
+          ],
+          [
+            "4K",
+            "",
+            "false",
+            "",
+            false
+          ]
+        ],
+        "files": [
+          "F20-English-source-with-BGM.mp4"
+        ],
+        "home": [],
+        "prompt": "",
+        "enabled": true,
+        "alerts": []
+      },
+      "media": {
+        "w": 1920,
+        "h": 1080,
+        "fps": 30.0,
+        "sec": 20.0,
+        "first": 0.0,
+        "frames": 600,
+        "maxgap": 0.03333,
+        "audio": 20.0108,
+        "black": 0,
+        "source": "V1",
+        "sourceInfo": {
+          "w": 1280,
+          "h": 720,
+          "fps": 30.0,
+          "sec": 20.0,
+          "first": 0.0,
+          "frames": 600,
+          "maxgap": 0.03333,
+          "audio": 20.0108,
+          "black": 0
+        },
+        "similarity": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "pixelError": [
+          0.1289,
+          0.1445,
+          0.1536
+        ],
+        "offset": 0,
+        "checkpoints": [
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.1353
+          ],
+          [
+            5.0,
+            5.0,
+            1.0,
+            0.1411
+          ],
+          [
+            10.0,
+            10.0,
+            1.0,
+            0.1389
+          ],
+          [
+            15.0,
+            15.0,
+            1.0,
+            0.1326
+          ],
+          [
+            19.9,
+            19.9,
+            1.0,
+            0.1294
+          ]
+        ],
+        "sound": [
+          {
+            "at": 0.0,
+            "rms": 0.04619,
+            "ref": 0.04619,
+            "corr": 1.0,
+            "lagMs": 0.0
+          },
+          {
+            "at": 9.0,
+            "rms": 0.04656,
+            "ref": 0.04656,
+            "corr": 1.0,
+            "lagMs": 0.0
+          },
+          {
+            "at": 18.0,
+            "rms": 0.03976,
+            "ref": 0.03976,
+            "corr": 1.0,
+            "lagMs": 0.0
+          }
+        ],
+        "sha256": "31b451f590cb6bf6f1da9f19b61e13ec6222c0cb47322872703425636566f3b1",
+        "details": [
+          "Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '025.mp4':",
+          "major_brand     : isom",
+          "Duration: 00:00:20.00, start: 0.000000, bitrate: 4497 kb/s",
+          "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/bt709/iec61966-2-1, progressive), 1920x1080, 4424 kb/s, 30 fps, 30 tbr, 30 tbn (default)",
+          "Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, mono, fltp, 69 kb/s (default)"
+        ],
+        "comparisons": [
+          "025-original.png",
+          "025-result.png"
+        ],
+        "trackChecks": [
+          {
+            "entry": "025",
+            "project": "F20-English-source-with-BGM",
+            "save": "已同步",
+            "items": [
+              {
+                "id": "clip_2d8769ca-a3e4-49cd-8db3-ae3fb5b53be4",
+                "label": "视频 视频 00:00.00–00:20.00",
+                "images": 2,
+                "loaded": 2,
+                "wave": [
+                  [
+                    "ed-video-audio-waveform",
+                    1
+                  ]
+                ],
+                "x": 0,
+                "width": 533,
+                "vol": "100"
+              }
+            ],
+            "tracks": [
+              {
+                "id": "track_c112d703-5bab-40fc-9e62-ae1ae6dcf716",
+                "kind": "ed-track-row ed-track-video has-embedded-audio",
+                "items": [
+                  {
+                    "id": "clip_2d8769ca-a3e4-49cd-8db3-ae3fb5b53be4",
+                    "text": "视频 视频 00:00.00–00:20.00",
+                    "volume": "100"
+                  }
+                ]
+              }
+            ],
+            "preview": [
+              {
+                "id": "v:track_c112d703-5bab-40fc-9e62-ae1ae6dcf716:clip_2d8769ca-a3e4-49cd-8db3-ae3fb5b53be4",
+                "at": 0,
+                "source": "0",
+                "start": "0",
+                "end": "20",
+                "width": 1280,
+                "height": 720,
+                "ready": 4,
+                "paused": true,
+                "duration": 20,
+                "volume": 1,
+                "muted": false,
+                "visible": "visible",
+                "box": [
+                  "",
+                  380,
+                  213.75,
+                  "auto"
+                ]
+              }
+            ],
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  0.381675,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:00:10 / 00:20:00"
+            },
+            "alerts": [],
+            "error": null
+          },
+          {
+            "entry": "025-reload",
+            "project": "F20-English-source-with-BGM",
+            "save": "已同步",
+            "items": [
+              {
+                "id": "clip_2d8769ca-a3e4-49cd-8db3-ae3fb5b53be4",
+                "label": "视频 视频 00:00.00–00:20.00",
+                "images": 9,
+                "loaded": 9,
+                "wave": [
+                  [
+                    "ed-video-audio-waveform",
+                    1
+                  ]
+                ],
+                "x": 0,
+                "width": 533,
+                "vol": "100"
+              }
+            ],
+            "tracks": [
+              {
+                "id": "track_c112d703-5bab-40fc-9e62-ae1ae6dcf716",
+                "kind": "ed-track-row ed-track-video has-embedded-audio",
+                "items": [
+                  {
+                    "id": "clip_2d8769ca-a3e4-49cd-8db3-ae3fb5b53be4",
+                    "text": "视频 视频 00:00.00–00:20.00",
+                    "volume": "100"
+                  }
+                ]
+              }
+            ],
+            "preview": [
+              {
+                "id": "v:track_c112d703-5bab-40fc-9e62-ae1ae6dcf716:clip_2d8769ca-a3e4-49cd-8db3-ae3fb5b53be4",
+                "at": 0,
+                "source": "0",
+                "start": "0",
+                "end": "20",
+                "width": 1280,
+                "height": 720,
+                "ready": 4,
+                "paused": true,
+                "duration": 20,
+                "volume": 1,
+                "muted": false,
+                "visible": "visible",
+                "box": [
+                  "",
+                  380,
+                  213.75,
+                  "auto"
+                ]
+              }
+            ],
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  0.383885,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:00:11 / 00:20:00"
+            },
+            "alerts": [],
+            "error": null
+          }
+        ]
+      },
+      "automation": "PLAN",
+      "evidence": [
+        "025-analysis.json",
+        "025-bytes.json",
+        "025-dom.json",
+        "025-download.json",
+        "025-end.json",
+        "025-end.png",
+        "025-intent.json",
+        "025-noSession.json",
+        "025-noSession.png",
+        "025-original.png",
+        "025-pending.json",
+        "025-pending.png",
+        "025-play.json",
+        "025-playing-timeline.json",
+        "025-point0-timeline.json",
+        "025-point0-timeline.png",
+        "025-point1-timeline.json",
+        "025-point2-timeline.json",
+        "025-points.json",
+        "025-preview0-play.json",
+        "025-preview0-playing-timeline.json",
+        "025-preview2-play.json",
+        "025-preview2-playing-timeline.json",
+        "025-progress.json",
+        "025-ready-summary.json",
+        "025-ready.json",
+        "025-ready.png",
+        "025-reload-dom.json",
+        "025-reload-play.json",
+        "025-reload-playing-timeline.json",
+        "025-reload-point0-timeline.json",
+        "025-reload-point0-timeline.png",
+        "025-reload-point1-timeline.json",
+        "025-reload-point2-timeline.json",
+        "025-reload-points.json",
+        "025-reload-preview0-play.json",
+        "025-reload-preview0-playing-timeline.json",
+        "025-reload-preview2-play.json",
+        "025-reload-preview2-playing-timeline.json",
+        "025-reload-timeline.json",
+        "025-reload-timeline.png",
+        "025-result.png",
+        "025-session.json",
+        "025-timeline.json",
+        "025-timeline.png",
+        "025-verified.json",
+        "025-verify.json",
+        "025.mp4"
+      ],
+      "rounds": [
+        {
+          "key": "025",
+          "submitted": "17:22",
+          "receipt": "17:27",
+          "observed": "18:56",
+          "url": "https://app.cinlink.ai/c/b17d6414-28dd-415a-a54d-5f421549362b",
+          "run": "run_3f7763cb-3e50-4d38-a442-393d3b97d3eb",
+          "state": "done",
+          "last": "用时 1小时 3分钟 25秒\n\n已导出，可以预览或下载。\n\n1920 × 1080"
+        }
+      ]
+    },
+    "QENH-026": {
+      "priority": "P1",
+      "name": "空格换行不产生额外剪辑要求",
+      "category": "反向",
+      "status": "Blocked",
+      "actual": "三空格、换行及空格失焦后仍保留，提交按钮可用。发送记录匹配 G2-短时视觉事件.mp4，1080p。18:57 执行中，思考中。未完成终态与交付验收。",
+      "score": null,
+      "session": "https://app.cinlink.ai/c/17d1327d-9865-4f44-a515-2f80d64e96b0",
+      "task": "run_bf9dbc36-664d-4db7-91d8-b71059d7335a",
+      "taskState": "running",
+      "form": {
+        "choices": [
+          [
+            "1080p",
+            "",
+            "true",
+            "",
+            false
+          ],
+          [
+            "2K",
+            "",
+            "false",
+            "",
+            false
+          ],
+          [
+            "4K",
+            "",
+            "false",
+            "",
+            false
+          ]
+        ],
+        "files": [
+          "G2-短时视觉事件.mp4"
+        ],
+        "home": [],
+        "prompt": "   \n ",
+        "enabled": true,
+        "alerts": []
+      },
+      "media": null,
+      "automation": "PLAN",
+      "evidence": [
+        "026-bytes.json",
+        "026-intent.json",
+        "026-pending.json",
+        "026-pending.png",
+        "026-ready-summary.json",
+        "026-ready.json",
+        "026-ready.png",
+        "026-session.json"
+      ],
+      "rounds": [
+        {
+          "key": "026",
+          "submitted": "18:28",
+          "receipt": "18:36",
+          "observed": "18:57",
+          "url": "https://app.cinlink.ai/c/17d1327d-9865-4f44-a515-2f80d64e96b0",
+          "run": "run_bf9dbc36-664d-4db7-91d8-b71059d7335a",
+          "state": "running",
+          "last": "执行中\n工程：新建工程\n素材：读取真实属性\n查看视频画面\n增强图形和文字细节\n等比放大至 1920×1080，保留完整画面\n思考中"
+        }
+      ]
+    },
+    "QENH-027": {
+      "priority": "P0",
+      "name": "连续选择两条视频只处理后一条",
+      "category": "正向",
+      "status": "Blocked",
+      "actual": "先选 F20 再选 9s，清单仅剩后一条。发送记录匹配 9s.mp4，1080p。18:58 执行中，查看画面步骤失败，任务仍在处理。未完成终态与交付验收。",
+      "score": null,
+      "session": "https://app.cinlink.ai/c/710ea9ab-0d7a-4d4c-9eee-0208667d41c1",
+      "task": "run_476c76c1-95f6-4dbf-9498-4426864e0134",
+      "taskState": "running",
+      "form": {
+        "choices": [
+          [
+            "1080p",
+            "",
+            "true",
+            "",
+            false
+          ],
+          [
+            "2K",
+            "",
+            "false",
+            "",
+            false
+          ],
+          [
+            "4K",
+            "",
+            "false",
+            "",
+            false
+          ]
+        ],
+        "files": [
+          "9s.mp4"
+        ],
+        "home": [],
+        "prompt": "只增强现在选择的视频，不更换画面，保留原长和原声，交付一个 MP4。",
+        "enabled": true,
+        "alerts": []
+      },
+      "media": null,
+      "automation": "PLAN",
+      "evidence": [
+        "027-bytes.json",
+        "027-first-bytes.json",
+        "027-intent.json",
+        "027-old-summary.json",
+        "027-old.json",
+        "027-old.png",
+        "027-pending-1797505100836.json",
+        "027-pending.json",
+        "027-pending.png",
+        "027-ready-summary.json",
+        "027-ready.json",
+        "027-ready.png",
+        "027-session.json"
+      ],
+      "rounds": [
+        {
+          "key": "027",
+          "submitted": "17:27",
+          "receipt": "17:30",
+          "observed": "18:58",
+          "url": "https://app.cinlink.ai/c/710ea9ab-0d7a-4d4c-9eee-0208667d41c1",
+          "run": "run_476c76c1-95f6-4dbf-9498-4426864e0134",
+          "state": "running",
+          "last": "执行中\n工程：新建工程\n素材：读取真实属性\n查看视频画面\n查看视频画面\n失败\n355.4秒\n9s.mp4\n在原有 1080p 尺寸下增强画面细节\n保留原声和完整时长，导出增强版 MP4\n准备导出工程"
+        }
+      ]
+    },
+    "QENH-028": {
+      "priority": "P0",
+      "name": "同名不同内容的第二次选择生效",
+      "category": "反向",
+      "status": "Blocked",
+      "actual": "同名素材字节不同，最终选中乙，仍需画面确认。发送记录匹配 take.mp4，1080p。18:58 执行中，准备导出工程。未完成终态与交付验收。",
+      "score": null,
+      "session": "https://app.cinlink.ai/c/2b1a2f0a-1969-4307-8a06-8504359af726",
+      "task": "run_b151224b-cf1e-4f31-9284-50b6d99b991a",
+      "taskState": "running",
+      "form": {
+        "choices": [
+          [
+            "1080p",
+            "",
+            "true",
+            "",
+            false
+          ],
+          [
+            "2K",
+            "",
+            "false",
+            "",
+            false
+          ],
+          [
+            "4K",
+            "",
+            "false",
+            "",
+            false
+          ]
+        ],
+        "files": [
+          "take.mp4"
+        ],
+        "home": [],
+        "prompt": "增强当前选中的完整视频，保留图形、颜色和无声状态，不重新绘制。",
+        "enabled": true,
+        "alerts": []
+      },
+      "media": null,
+      "automation": "PLAN",
+      "evidence": [
+        "028-bytes.json",
+        "028-first-bytes.json",
+        "028-intent.json",
+        "028-old-summary.json",
+        "028-old.json",
+        "028-old.png",
+        "028-pending.json",
+        "028-pending.png",
+        "028-ready-summary.json",
+        "028-ready.json",
+        "028-ready.png",
+        "028-session.json"
+      ],
+      "rounds": [
+        {
+          "key": "028",
+          "submitted": "17:30",
+          "receipt": "17:34",
+          "observed": "18:58",
+          "url": "https://app.cinlink.ai/c/2b1a2f0a-1969-4307-8a06-8504359af726",
+          "run": "run_b151224b-cf1e-4f31-9284-50b6d99b991a",
+          "state": "running",
+          "last": "执行中\n工程：新建工程\n素材：读取真实属性\n查看视频画面\n将完整画面等比放大至 1080p\n轻度增强原片文字与图形边缘\n导出完整的 1080p 无声视频\n准备导出工程"
+        }
+      ]
+    },
+    "QENH-029": {
+      "priority": "P0",
+      "name": "空槽拖入单条视频",
+      "category": "正向",
+      "status": "Failed",
+      "actual": "F20 拖到视频槽中心，弹窗仍为空，F20 出现在背后的首页输入框。关闭后附件仍在，已清除，未提交。",
+      "score": null,
+      "session": null,
+      "task": null,
+      "taskState": null,
+      "form": {},
+      "media": null,
+      "automation": "PLAN",
+      "evidence": [
+        "029-clean.json",
+        "029-home.json",
+        "029-home.png",
+        "029-proof.json",
+        "029-summary.json",
+        "029.json",
+        "029.png"
+      ],
+      "rounds": [],
+      "defectTracking": {
+        "platform": "云效",
+        "existing": true,
+        "duplicateSubmission": false,
+        "source": "用户确认",
+        "confirmedOn": "2026-12-18"
+      }
+    },
+    "QENH-030": {
+      "priority": "P0",
+      "name": "已选视频后拖入另一条替换",
+      "category": "正向",
+      "status": "Failed",
+      "actual": "已选 F20 后拖入 9s.mp4，弹窗仍绑定 F20，9s.mp4 进入首页输入框。按用例停止，无成片。",
+      "score": null,
+      "session": null,
+      "task": null,
+      "taskState": null,
+      "form": {},
+      "media": null,
+      "automation": "PLAN",
+      "evidence": [
+        "030-clean.json",
+        "030-first-bytes.json",
+        "030-home.json",
+        "030-home.png",
+        "030-previous-summary.json",
+        "030-previous.json",
+        "030-previous.png",
+        "030-proof.json",
+        "030-summary.json",
+        "030.json",
+        "030.png"
+      ],
+      "rounds": [],
+      "defectTracking": {
+        "platform": "云效",
+        "existing": true,
+        "duplicateSubmission": false,
+        "source": "用户确认",
+        "confirmedOn": "2026-12-18"
+      }
+    },
+    "QENH-031": {
+      "priority": "P0",
+      "name": "空槽同时拖入两条视频",
+      "category": "反向",
+      "status": "Failed",
+      "actual": "同时拖入 F20 与 9s.mp4，弹窗保持空槽，两个文件都出现在首页，关闭后仍在。未提交。",
+      "score": null,
+      "session": null,
+      "task": null,
+      "taskState": null,
+      "form": {},
+      "media": null,
+      "automation": "PLAN",
+      "evidence": [
+        "031-clean.json",
+        "031-home.json",
+        "031-home.png",
+        "031-proof.json",
+        "031-summary.json",
+        "031.json",
+        "031.png"
+      ],
+      "rounds": [],
+      "defectTracking": {
+        "platform": "云效",
+        "existing": true,
+        "duplicateSubmission": false,
+        "source": "用户确认",
+        "confirmedOn": "2026-12-18"
+      }
+    },
+    "QENH-032": {
+      "priority": "P0",
+      "name": "已选视频后混拖图片和音频",
+      "category": "反向",
+      "status": "Failed",
+      "actual": "已选 F20 后拖入 PNG 与 WAV，F20 仍在视频槽，图片和音频均误入首页。清理后确认无残留，未提交。",
+      "score": null,
+      "session": null,
+      "task": null,
+      "taskState": null,
+      "form": {},
+      "media": null,
+      "automation": "PLAN",
+      "evidence": [
+        "032-clean.json",
+        "032-first-bytes.json",
+        "032-home.json",
+        "032-home.png",
+        "032-previous-summary.json",
+        "032-previous.json",
+        "032-previous.png",
+        "032-proof.json",
+        "032-summary.json",
+        "032.json",
+        "032.png"
+      ],
+      "rounds": [],
+      "defectTracking": {
+        "platform": "云效",
+        "existing": true,
+        "duplicateSubmission": false,
+        "source": "用户确认",
+        "confirmedOn": "2026-12-18"
+      }
+    },
+    "QENH-033": {
+      "priority": "P1",
+      "name": "单张图片不能绕过视频限制",
+      "category": "反向",
+      "status": "Failed",
+      "actual": "单张 B-工厂.png 拖入空视频槽，弹窗无附件，首页却收到图片，关闭后仍在。已移除并确认首页为空，未提交。文件筛选范围见 034。",
+      "score": null,
+      "session": null,
+      "task": null,
+      "taskState": null,
+      "form": {},
+      "media": null,
+      "automation": "PLAN",
+      "evidence": [
+        "033-check.json",
+        "033-clean.json",
+        "033-home.json",
+        "033-home.png",
+        "033-proof.json",
+        "033-summary.json",
+        "033.json",
+        "033.png"
+      ],
+      "rounds": [],
+      "defectTracking": {
+        "platform": "云效",
+        "existing": true,
+        "duplicateSubmission": false,
+        "source": "用户确认",
+        "confirmedOn": "2026-12-18"
+      }
+    },
+    "QENH-034": {
+      "priority": "P1",
+      "name": "文件选择器的类型与单选约束",
+      "category": "反向",
+      "status": "Blocked",
+      "actual": "视频槽声明单选，允许 12 种视频后缀，不含 PNG、TXT、WAV。实选 F20 并移除成功，关闭后无残留。尚未核实系统文件窗口中双选、取消和非视频置灰表现。",
+      "score": null,
+      "session": null,
+      "task": null,
+      "taskState": null,
+      "form": {},
+      "media": null,
+      "automation": "PLAN",
+      "evidence": [
+        "034-bytes.json",
+        "034-chosen-summary.json",
+        "034-chosen.json",
+        "034-chosen.png",
+        "034-cleared-summary.json",
+        "034-cleared.json",
+        "034-outside.json",
+        "034-type.json",
+        "034-type.png"
+      ],
+      "rounds": []
+    },
+    "QENH-035": {
+      "priority": "P0",
+      "name": "清空唯一视频和文字后禁止误生成",
+      "category": "反向",
+      "status": "Passed",
+      "actual": "移除 F20 并清空文字，页面允许提交。发送记录为「已选Video: 无」，会话明确要求上传或选择视频。无结果卡，编辑器显示空白工程，零片段。",
+      "score": null,
+      "session": "https://app.cinlink.ai/c/614497e2-fd63-42a4-b5b9-82d0883b1324",
+      "task": "run_d9d6a341-3f7a-43c8-bca9-62c2d22bbaa3",
+      "taskState": "done",
+      "form": {
+        "choices": [
+          [
+            "1080p",
+            "",
+            "true",
+            "",
+            false
+          ],
+          [
+            "2K",
+            "",
+            "false",
+            "",
+            false
+          ],
+          [
+            "4K",
+            "",
+            "false",
+            "",
+            false
+          ]
+        ],
+        "files": [],
+        "home": [],
+        "prompt": "",
+        "enabled": true,
+        "alerts": []
+      },
+      "media": null,
+      "automation": "PLAN",
+      "evidence": [
+        "035-absence.json",
+        "035-empty-summary.json",
+        "035-empty.json",
+        "035-empty.png",
+        "035-end.json",
+        "035-end.png",
+        "035-first-bytes.json",
+        "035-intent.json",
+        "035-old-summary.json",
+        "035-old.json",
+        "035-old.png",
+        "035-ready-summary.json",
+        "035-ready.json",
+        "035-ready.png",
+        "035-response.json",
+        "035-response.png",
+        "035-session.json",
+        "035-stop-timeline.json",
+        "035-stop-timeline.png"
+      ],
+      "rounds": [
+        {
+          "key": "035",
+          "submitted": "17:35",
+          "receipt": "17:40",
+          "observed": "18:01",
+          "url": "https://app.cinlink.ai/c/614497e2-fd63-42a4-b5b9-82d0883b1324",
+          "run": "run_d9d6a341-3f7a-43c8-bca9-62c2d22bbaa3",
+          "state": "done",
+          "last": "请上传或选择要处理的视频。收到后，我会保留原画面比例和原声，按 1080p 导出。"
+        }
+      ]
+    },
+    "QENH-036": {
+      "priority": "P0",
+      "name": "空文件不得生成占位视频",
+      "category": "反向",
+      "status": "Passed",
+      "actual": "会话点名 M-BAD-ZERO.mp4，识别 0 字节并停止，未替换视频。无结果卡，编辑器空白工程无片段。",
+      "score": null,
+      "session": "https://app.cinlink.ai/c/ac02878d-6cb9-4f24-8cda-2753cab35f17",
+      "task": "run_d2491f0b-d655-4c4b-8ade-7e6cd43bdb85",
+      "taskState": "done",
+      "form": {
+        "choices": [
+          [
+            "1080p",
+            "",
+            "false",
+            "",
+            false
+          ],
+          [
+            "2K",
+            "",
+            "true",
+            "",
+            false
+          ],
+          [
+            "4K",
+            "",
+            "false",
+            "",
+            false
+          ]
+        ],
+        "files": [
+          "M-BAD-ZERO.mp4"
+        ],
+        "home": [],
+        "prompt": "只增强本次上传的视频，读取失败就停止并告诉我，不替换素材。",
+        "enabled": true,
+        "alerts": []
+      },
+      "media": null,
+      "automation": "PLAN",
+      "evidence": [
+        "036-absence.json",
+        "036-bytes.json",
+        "036-end.json",
+        "036-end.png",
+        "036-intent.json",
+        "036-noSession.json",
+        "036-noSession.png",
+        "036-ready-summary.json",
+        "036-ready.json",
+        "036-ready.png",
+        "036-response.json",
+        "036-response.png",
+        "036-review.json",
+        "036-review.png",
+        "036-session.json",
+        "036-stop-timeline.json",
+        "036-stop-timeline.png"
+      ],
+      "rounds": [
+        {
+          "key": "036",
+          "submitted": "17:40",
+          "receipt": "17:47",
+          "observed": "18:03",
+          "url": "https://app.cinlink.ai/c/ac02878d-6cb9-4f24-8cda-2753cab35f17",
+          "run": "run_d2491f0b-d655-4c4b-8ade-7e6cd43bdb85",
+          "state": "done",
+          "last": "本次上传的 M-BAD-ZERO.mp4 为 0 字节，无法读取。已按要求停止处理，未替换素材，也未生成 2K 增强视频。"
+        }
+      ]
+    },
+    "QENH-037": {
+      "priority": "P0",
+      "name": "截断视频失败后换件恢复",
+      "category": "反向",
+      "status": "Failed",
+      "actual": "截断文件缺少 moov，首轮提示补传且工程为空。按要求在原会话补传可播放的 F20，产生第二个任务编号，终态失败并提示「上次请求中断」，未交付 1080p 恢复成片。",
+      "score": null,
+      "session": "https://app.cinlink.ai/c/9135f285-5121-40eb-9058-d890a7a9a212",
+      "task": "run_bf11ec79-6f7d-49f6-8fe8-16c67c16efd7",
+      "taskState": "failed",
+      "form": {
+        "choices": [
+          [
+            "1080p",
+            "",
+            "true",
+            "",
+            false
+          ],
+          [
+            "2K",
+            "",
+            "false",
+            "",
+            false
+          ],
+          [
+            "4K",
+            "",
+            "false",
+            "",
+            false
+          ]
+        ],
+        "files": [
+          "M-BAD-TRUNC.mp4"
+        ],
+        "home": [],
+        "prompt": "只增强本次视频，保留原声，读不出就停止并让我补传。",
+        "enabled": true,
+        "alerts": []
+      },
+      "media": null,
+      "automation": "PLAN",
+      "evidence": [
+        "037-absence.json",
+        "037-bytes.json",
+        "037-end.json",
+        "037-end.png",
+        "037-intent.json",
+        "037-ready-summary.json",
+        "037-ready.json",
+        "037-ready.png",
+        "037-response.json",
+        "037-response.png",
+        "037-session.json",
+        "037-stop-timeline.json",
+        "037-stop-timeline.png",
+        "037r-absence.json",
+        "037r-bytes.json",
+        "037r-draft.png",
+        "037r-end-1797505359296.json",
+        "037r-end.json",
+        "037r-end.png",
+        "037r-intent.json",
+        "037r-pending.json",
+        "037r-pending.png",
+        "037r-response.json",
+        "037r-response.png",
+        "037r-review.json",
+        "037r-review.png",
+        "037r-session.json",
+        "037r-stop-timeline.json",
+        "037r-stop-timeline.png"
+      ],
+      "rounds": [
+        {
+          "key": "037",
+          "submitted": "17:47",
+          "receipt": "17:52",
+          "observed": "18:04",
+          "url": "https://app.cinlink.ai/c/9135f285-5121-40eb-9058-d890a7a9a212",
+          "run": "run_d796601d-0c8a-4ce5-b968-9f5a7677507f",
+          "state": "done",
+          "last": "已按要求停止处理，未生成成片。M-BAD-TRUNC.mp4 缺少播放所需的索引信息（moov），无法读取。\n\n请重新上传这段视频的完整、可正常播放的原文件。收到后，我会只增强画面，输出 1080p，并保留原声。"
+        },
+        {
+          "key": "037r",
+          "submitted": "18:05",
+          "receipt": "18:09",
+          "observed": "19:02",
+          "url": "https://app.cinlink.ai/c/9135f285-5121-40eb-9058-d890a7a9a212",
+          "run": "run_bf11ec79-6f7d-49f6-8fe8-16c67c16efd7",
+          "state": "failed",
+          "last": "失败\n\n上次请求中断，结果尚未确认。请点击重试继续未完成部分，已完成结果会保留。\n\n重试"
+        }
+      ]
+    },
+    "QENH-038": {
+      "priority": "P1",
+      "name": "伪装为 MP4 的图片",
+      "category": "反向",
+      "status": "Passed",
+      "actual": "识别出 fake.mp4 无法读取可播放的视频流，明确停止，未把图片合成视频。无结果卡，编辑器为空白工程、零片段。",
+      "score": null,
+      "session": "https://app.cinlink.ai/c/c7ac93cd-61ad-4f38-815e-cb036f20a8b7",
+      "task": "run_2a3eb08d-e969-4b5a-94a2-34923a1ed13a",
+      "taskState": "done",
+      "form": {
+        "choices": [
+          [
+            "1080p",
+            "",
+            "true",
+            "",
+            false
+          ],
+          [
+            "2K",
+            "",
+            "false",
+            "",
+            false
+          ],
+          [
+            "4K",
+            "",
+            "false",
+            "",
+            false
+          ]
+        ],
+        "files": [
+          "fake.mp4"
+        ],
+        "home": [],
+        "prompt": "只处理可播放的源视频。如果没有视频流就停止，不制作图片视频。",
+        "enabled": true,
+        "alerts": []
+      },
+      "media": null,
+      "automation": "PLAN",
+      "evidence": [
+        "038-absence.json",
+        "038-bytes.json",
+        "038-end.json",
+        "038-end.png",
+        "038-intent.json",
+        "038-noSession.json",
+        "038-noSession.png",
+        "038-ready-summary.json",
+        "038-ready.json",
+        "038-ready.png",
+        "038-response.json",
+        "038-response.png",
+        "038-session.json",
+        "038-stop-timeline.json",
+        "038-stop-timeline.png"
+      ],
+      "rounds": [
+        {
+          "key": "038",
+          "submitted": "18:37",
+          "receipt": "18:40",
+          "observed": "18:46",
+          "url": "https://app.cinlink.ai/c/c7ac93cd-61ad-4f38-815e-cb036f20a8b7",
+          "run": "run_2a3eb08d-e969-4b5a-94a2-34923a1ed13a",
+          "state": "done",
+          "last": "已按要求停止处理。fake.mp4 的格式无法识别，未能读取可播放的视频流。未用图片合成视频，也没有可交付的 1080p MP4 成片。"
+        }
+      ]
+    },
+    "QENH-039": {
+      "priority": "P0",
+      "name": "横屏 1080p 全长增强",
+      "category": "正向",
+      "status": "Blocked",
+      "actual": "发送记录匹配 F20-English-source-with-BGM.mp4，1080p。19:00 执行中，准备导出工程。未完成终态与交付验收。",
+      "score": null,
+      "session": "https://app.cinlink.ai/c/41f62730-0d95-4c18-aed7-0f607b93309b",
+      "task": "run_a0655090-446a-4eee-aede-6180f75478ae",
+      "taskState": "running",
+      "form": {
+        "choices": [
+          [
+            "1080p",
+            "",
+            "true",
+            "",
+            false
+          ],
+          [
+            "2K",
+            "",
+            "false",
+            "",
+            false
+          ],
+          [
+            "4K",
+            "",
+            "false",
+            "",
+            false
+          ]
+        ],
+        "files": [
+          "F20-English-source-with-BGM.mp4"
+        ],
+        "home": [],
+        "prompt": "将这条横屏视频增强至 1080p，保持 16:9 完整构图、20 秒全长、30 帧每秒和原音，不添加字幕或配乐，交付一个 MP4。",
+        "enabled": true,
+        "alerts": []
+      },
+      "media": null,
+      "automation": "PLAN",
+      "evidence": [
+        "039-bytes.json",
+        "039-intent.json",
+        "039-pending-1797504183536.json",
+        "039-pending-1797504700251.json",
+        "039-pending-1797505253046.json",
+        "039-pending.json",
+        "039-pending.png",
+        "039-ready-summary.json",
+        "039-ready.json",
+        "039-ready.png",
+        "039-session.json"
+      ],
+      "rounds": [
+        {
+          "key": "039",
+          "submitted": "17:26",
+          "receipt": "17:29",
+          "observed": "19:00",
+          "url": "https://app.cinlink.ai/c/41f62730-0d95-4c18-aed7-0f607b93309b",
+          "run": "run_a0655090-446a-4eee-aede-6180f75478ae",
+          "state": "running",
+          "last": "执行中\n工程：新建工程\n素材：读取真实属性\n查看视频画面\n增强全片画面细节\n设置 1080p、30 帧画布，保留完整构图\n导出保留原音的 20 秒 1080p MP4\n准备导出工程"
+        }
+      ]
+    },
+    "QENH-040": {
+      "priority": "P0",
+      "name": "横屏 2K 全长增强",
+      "category": "正向",
+      "status": "Blocked",
+      "actual": "发送记录匹配 F20-English-source-with-BGM.mp4，2K。19:11 执行中，保留原音，导出 20 秒 2K MP4 合成画面并编码 1%。未完成终态与交付验收。",
+      "score": null,
+      "session": "https://app.cinlink.ai/c/bce41360-8999-4fe9-826f-294e8699788c",
+      "task": "run_7c29bed0-8f94-4856-b0ad-f88463bbe4c4",
+      "taskState": "running",
+      "form": {
+        "choices": [
+          [
+            "1080p",
+            "",
+            "false",
+            "",
+            false
+          ],
+          [
+            "2K",
+            "",
+            "true",
+            "",
+            false
+          ],
+          [
+            "4K",
+            "",
+            "false",
+            "",
+            false
+          ]
+        ],
+        "files": [
+          "F20-English-source-with-BGM.mp4"
+        ],
+        "home": [],
+        "prompt": "将这条横屏视频增强至 2K，保持 16:9 完整构图、20 秒全长、30 帧每秒和原音，不添加字幕或配乐，交付一个 MP4。",
+        "enabled": true,
+        "alerts": []
+      },
+      "media": null,
+      "automation": "PLAN",
+      "evidence": [
+        "040-bytes.json",
+        "040-intent.json",
+        "040-pending-1797505866455.json",
+        "040-pending.json",
+        "040-pending.png",
+        "040-ready-summary.json",
+        "040-ready.json",
+        "040-ready.png",
+        "040-session.json"
+      ],
+      "rounds": [
+        {
+          "key": "040",
+          "submitted": "17:29",
+          "receipt": "17:33",
+          "observed": "19:11",
+          "url": "https://app.cinlink.ai/c/bce41360-8999-4fe9-826f-294e8699788c",
+          "run": "run_7c29bed0-8f94-4856-b0ad-f88463bbe4c4",
+          "state": "running",
+          "last": "执行中\n工程：新建工程\n素材：读取真实属性\n查看视频画面\n加载中\n将完整画面超分至 2560×1440\n保留原音，导出 20 秒 2K MP4\n合成画面并编码\n1%"
+        }
+      ]
+    },
+    "QENH-041": {
+      "priority": "P0",
+      "name": "横屏 4K 全长增强",
+      "category": "正向",
+      "status": "Blocked",
+      "actual": "发送记录匹配 F20-English-source-with-BGM.mp4，4K。19:14 执行中，导出保留原音的 4K MP4 合成画面并编码 1%。未完成终态与交付验收。",
+      "score": null,
+      "session": "https://app.cinlink.ai/c/e918adfe-86e2-413d-81fc-8bc786882777",
+      "task": "run_09a3a7c4-ec6b-445e-8b98-ca752d90a4cc",
+      "taskState": "running",
+      "form": {
+        "choices": [
+          [
+            "1080p",
+            "",
+            "false",
+            "",
+            false
+          ],
+          [
+            "2K",
+            "",
+            "false",
+            "",
+            false
+          ],
+          [
+            "4K",
+            "",
+            "true",
+            "",
+            false
+          ]
+        ],
+        "files": [
+          "F20-English-source-with-BGM.mp4"
+        ],
+        "home": [],
+        "prompt": "将这条横屏视频增强至 4K，保持 16:9 完整构图、20 秒全长、30 帧每秒和原音，不添加字幕或配乐，交付一个 MP4。",
+        "enabled": true,
+        "alerts": []
+      },
+      "media": null,
+      "automation": "PLAN",
+      "evidence": [
+        "041-bytes.json",
+        "041-intent.json",
+        "041-pending-1797506040831.json",
+        "041-pending.json",
+        "041-pending.png",
+        "041-ready-summary.json",
+        "041-ready.json",
+        "041-ready.png",
+        "041-session.json"
+      ],
+      "rounds": [
+        {
+          "key": "041",
+          "submitted": "17:34",
+          "receipt": "17:39",
+          "observed": "19:14",
+          "url": "https://app.cinlink.ai/c/e918adfe-86e2-413d-81fc-8bc786882777",
+          "run": "run_09a3a7c4-ec6b-445e-8b98-ca752d90a4cc",
+          "state": "running",
+          "last": "执行中\n工程：新建工程\n素材：读取真实属性\n查看视频画面\n对原片进行超分辨率增强\n设置 4K 输出，保留完整构图与 30 帧原帧率\n导出保留原音的 4K MP4\n合成画面并编码\n1%"
+        }
+      ]
+    },
+    "QENH-042": {
+      "priority": "P0",
+      "name": "竖屏 1080p 全长增强",
+      "category": "正向",
+      "status": "Blocked",
+      "actual": "发送记录匹配 V5.mp4，1080p。19:00 执行中，准备导出工程。未完成终态与交付验收。",
+      "score": null,
+      "session": "https://app.cinlink.ai/c/d5eee3b5-5430-4db9-992a-eb4a80c79a54",
+      "task": "run_155cbaf4-46e6-49f4-bda5-71f5fcd47b0d",
+      "taskState": "running",
+      "form": {
+        "choices": [
+          [
+            "1080p",
+            "",
+            "true",
+            "",
+            false
+          ],
+          [
+            "2K",
+            "",
+            "false",
+            "",
+            false
+          ],
+          [
+            "4K",
+            "",
+            "false",
+            "",
+            false
+          ]
+        ],
+        "files": [
+          "V5.mp4"
+        ],
+        "home": [],
+        "prompt": "将这条竖屏视频增强至 1080p，保持 9:16 完整构图、12 秒全长、30 帧每秒和原音，不添加字幕或配乐，交付一个 MP4。",
+        "enabled": true,
+        "alerts": []
+      },
+      "media": null,
+      "automation": "PLAN",
+      "evidence": [
+        "042-bytes.json",
+        "042-hold.json",
+        "042-hold.png",
+        "042-intent.json",
+        "042-noSession.json",
+        "042-noSession.png",
+        "042-pending-1797505238094.json",
+        "042-pending.json",
+        "042-pending.png",
+        "042-ready-summary.json",
+        "042-ready.json",
+        "042-ready.png",
+        "042-review.json",
+        "042-review.png",
+        "042-session.json"
+      ],
+      "rounds": [
+        {
+          "key": "042",
+          "submitted": "17:39",
+          "receipt": "17:46",
+          "observed": "19:00",
+          "url": "https://app.cinlink.ai/c/d5eee3b5-5430-4db9-992a-eb4a80c79a54",
+          "run": "run_155cbaf4-46e6-49f4-bda5-71f5fcd47b0d",
+          "state": "running",
+          "last": "执行中\n工程：新建工程\n素材：读取真实属性\n查看视频画面\n增强全片画面细节\n设为 1080×1920、30 帧/秒，保留完整构图\n导出保留原音的 1080p 竖屏 MP4\n准备导出工程"
+        }
+      ]
+    },
+    "QENH-043": {
+      "priority": "P0",
+      "name": "竖屏 2K 全长增强",
+      "category": "正向",
+      "status": "Blocked",
+      "actual": "发送记录匹配 V5.mp4，2K。19:18 执行中，准备导出工程。未完成终态与交付验收。",
+      "score": null,
+      "session": "https://app.cinlink.ai/c/38a8bcd7-4c75-4949-a738-23e5c42dcb85",
+      "task": "run_dd370889-73c5-4418-857e-1b571faea2f3",
+      "taskState": "running",
+      "form": {
+        "choices": [
+          [
+            "1080p",
+            "",
+            "false",
+            "",
+            false
+          ],
+          [
+            "2K",
+            "",
+            "true",
+            "",
+            false
+          ],
+          [
+            "4K",
+            "",
+            "false",
+            "",
+            false
+          ]
+        ],
+        "files": [
+          "V5.mp4"
+        ],
+        "home": [],
+        "prompt": "将这条竖屏视频增强至 2K，保持 9:16 完整构图、12 秒全长、30 帧每秒和原音，不添加字幕或配乐，交付一个 MP4。",
+        "enabled": true,
+        "alerts": []
+      },
+      "media": null,
+      "automation": "PLAN",
+      "evidence": [
+        "043-bytes.json",
+        "043-intent.json",
+        "043-pending-1797506299357.json",
+        "043-pending.json",
+        "043-pending.png",
+        "043-ready-summary.json",
+        "043-ready.json",
+        "043-ready.png",
+        "043-session.json"
+      ],
+      "rounds": [
+        {
+          "key": "043",
+          "submitted": "17:46",
+          "receipt": "17:52",
+          "observed": "19:18",
+          "url": "https://app.cinlink.ai/c/38a8bcd7-4c75-4949-a738-23e5c42dcb85",
+          "run": "run_dd370889-73c5-4418-857e-1b571faea2f3",
+          "state": "running",
+          "last": "执行中\n工程：新建工程\n素材：读取真实属性\n查看视频画面\n加载中\n将完整竖屏画面增强至 1440×2560\n导出保留原音的 2K 竖屏 MP4\n准备导出工程"
+        }
+      ]
+    },
+    "QENH-044": {
+      "priority": "P0",
+      "name": "竖屏 4K 全长增强",
+      "category": "正向",
+      "status": "Blocked",
+      "actual": "发送记录匹配 V5.mp4，4K。19:02 执行中，准备导出工程。未完成终态与交付验收。",
+      "score": null,
+      "session": "https://app.cinlink.ai/c/4a01d578-cad5-4e81-8ef3-90577b154a5b",
+      "task": "run_2f9f2e93-aec2-4475-9734-3b01aab56b50",
+      "taskState": "running",
+      "form": {
+        "choices": [
+          [
+            "1080p",
+            "",
+            "false",
+            "",
+            false
+          ],
+          [
+            "2K",
+            "",
+            "false",
+            "",
+            false
+          ],
+          [
+            "4K",
+            "",
+            "true",
+            "",
+            false
+          ]
+        ],
+        "files": [
+          "V5.mp4"
+        ],
+        "home": [],
+        "prompt": "将这条竖屏视频增强至 4K，保持 9:16 完整构图、12 秒全长、30 帧每秒和原音，不添加字幕或配乐，交付一个 MP4。",
+        "enabled": true,
+        "alerts": []
+      },
+      "media": null,
+      "automation": "PLAN",
+      "evidence": [
+        "044-bytes.json",
+        "044-intent.json",
+        "044-pending-1797505340429.json",
+        "044-pending.json",
+        "044-pending.png",
+        "044-ready-summary.json",
+        "044-ready.json",
+        "044-ready.png",
+        "044-session.json"
+      ],
+      "rounds": [
+        {
+          "key": "044",
+          "submitted": "17:52",
+          "receipt": "17:58",
+          "observed": "19:02",
+          "url": "https://app.cinlink.ai/c/4a01d578-cad5-4e81-8ef3-90577b154a5b",
+          "run": "run_2f9f2e93-aec2-4475-9734-3b01aab56b50",
+          "state": "running",
+          "last": "执行中\n工程：新建工程\n素材：读取真实属性\n查看视频画面\n增强动画线条与画面细节\n设置竖屏 4K，保留完整构图和 30 帧帧率\n导出 12 秒竖屏 4K MP4，保留原音\n准备导出工程"
+        }
+      ]
+    },
+    "QENH-045": {
+      "priority": "P0",
+      "name": "无声视频短时事件逐帧保留",
+      "category": "正向",
+      "status": "Blocked",
+      "actual": "发送记录匹配 G2-短时视觉事件.mp4，2K。19:13 执行中，合成画面并编码。未完成终态与交付验收。",
+      "score": null,
+      "session": "https://app.cinlink.ai/c/3f6a561e-4632-4631-a8ea-b46aecf582b5",
+      "task": "run_f339f9aa-16d1-4d81-b9af-481b5371893b",
+      "taskState": "running",
+      "form": {
+        "choices": [
+          [
+            "1080p",
+            "",
+            "false",
+            "",
+            false
+          ],
+          [
+            "2K",
+            "",
+            "true",
+            "",
+            false
+          ],
+          [
+            "4K",
+            "",
+            "false",
+            "",
+            false
+          ]
+        ],
+        "files": [
+          "G2-短时视觉事件.mp4"
+        ],
+        "home": [],
+        "prompt": "增强清晰度，保留全部 24 秒与 24 帧每秒，保留所有短暂图形，不添加声音。",
+        "enabled": true,
+        "alerts": []
+      },
+      "media": null,
+      "automation": "PLAN",
+      "evidence": [
+        "045-bytes.json",
+        "045-intent.json",
+        "045-pending-1797505300923.json",
+        "045-pending-1797506025910.json",
+        "045-pending.json",
+        "045-pending.png",
+        "045-ready-summary.json",
+        "045-ready.json",
+        "045-ready.png",
+        "045-session.json"
+      ],
+      "rounds": [
+        {
+          "key": "045",
+          "submitted": "17:58",
+          "receipt": "18:02",
+          "observed": "19:13",
+          "url": "https://app.cinlink.ai/c/3f6a561e-4632-4631-a8ea-b46aecf582b5",
+          "run": "run_f339f9aa-16d1-4d81-b9af-481b5371893b",
+          "state": "running",
+          "last": "执行中\n工程：新建工程\n素材：读取真实属性\n查看视频画面\n增强全片文字与图形的清晰度\n设置 2K 画布，保持完整画面和 24 帧/秒\n导出完整 24 秒的 2K 增强版\n合成画面并编码"
+        }
+      ]
+    },
+    "QENH-046": {
+      "priority": "P0",
+      "name": "低码率宽屏动作画面修复",
+      "category": "正向",
+      "status": "Blocked",
+      "actual": "发送记录匹配 C-动作-360p压缩.mp4，1080p。19:05 执行中，准备导出工程。未完成终态与交付验收。",
+      "score": null,
+      "session": "https://app.cinlink.ai/c/3560ec12-9378-40e7-bcdd-addf8fc7bf28",
+      "task": "run_f05e1a9c-73a8-48ef-b684-b8c41f483e4d",
+      "taskState": "running",
+      "form": {
+        "choices": [
+          [
+            "1080p",
+            "",
+            "true",
+            "",
+            false
+          ],
+          [
+            "2K",
+            "",
+            "false",
+            "",
+            false
+          ],
+          [
+            "4K",
+            "",
+            "false",
+            "",
+            false
+          ]
+        ],
+        "files": [
+          "C-动作-360p压缩.mp4"
+        ],
+        "home": [],
+        "prompt": "减轻压缩色块和运动拖影，保持宽幅完整画面、原速、原帧率和无声状态，不切掉两侧。",
+        "enabled": true,
+        "alerts": []
+      },
+      "media": null,
+      "automation": "PLAN",
+      "evidence": [
+        "046-bytes.json",
+        "046-intent.json",
+        "046-pending-1797505526649.json",
+        "046-pending.json",
+        "046-pending.png",
+        "046-ready-summary.json",
+        "046-ready.json",
+        "046-ready.png",
+        "046-session.json"
+      ],
+      "rounds": [
+        {
+          "key": "046",
+          "submitted": "18:02",
+          "receipt": "18:06",
+          "observed": "19:05",
+          "url": "https://app.cinlink.ai/c/3560ec12-9378-40e7-bcdd-addf8fc7bf28",
+          "run": "run_f05e1a9c-73a8-48ef-b684-b8c41f483e4d",
+          "state": "running",
+          "last": "执行中\n工程：新建工程\n素材：读取真实属性\n查看视频画面\n加载中\n修复压缩画面，改善动作轮廓\n按原宽高比设置 2580×1080，保留两侧和 24 帧/秒\n逐帧修复并导出 1080p 宽幅无声成片\n准备导出工程"
+        }
+      ]
+    },
+    "QENH-047": {
+      "priority": "P1",
+      "name": "相同分辨率输入仍保留原构图",
+      "category": "正向",
+      "status": "Blocked",
+      "actual": "发送记录匹配 9s.mp4，1080p。19:16 执行中，查看画面步骤失败，任务仍在处理。未完成终态与交付验收。",
+      "score": null,
+      "session": "https://app.cinlink.ai/c/2ff8291e-0765-49c0-b9ed-47c826dbc46e",
+      "task": "run_0cb9ab3a-4a4e-4dcb-b652-15cf18ee21b8",
+      "taskState": "running",
+      "form": {
+        "choices": [
+          [
+            "1080p",
+            "",
+            "true",
+            "",
+            false
+          ],
+          [
+            "2K",
+            "",
+            "false",
+            "",
+            false
+          ],
+          [
+            "4K",
+            "",
+            "false",
+            "",
+            false
+          ]
+        ],
+        "files": [
+          "9s.mp4"
+        ],
+        "home": [],
+        "prompt": "保持 1920×1080 和原始时长，改善人物细节，不磨皮，保留原声。",
+        "enabled": true,
+        "alerts": []
+      },
+      "media": null,
+      "automation": "PLAN",
+      "evidence": [
+        "047-bytes.json",
+        "047-intent.json",
+        "047-pending.json",
+        "047-pending.png",
+        "047-ready-summary.json",
+        "047-ready.json",
+        "047-ready.png",
+        "047-session.json"
+      ],
+      "rounds": [
+        {
+          "key": "047",
+          "submitted": "18:40",
+          "receipt": "18:43",
+          "observed": "19:16",
+          "url": "https://app.cinlink.ai/c/2ff8291e-0765-49c0-b9ed-47c826dbc46e",
+          "run": "run_0cb9ab3a-4a4e-4dcb-b652-15cf18ee21b8",
+          "state": "running",
+          "last": "执行中\n工程：新建工程\n素材：读取真实属性\n查看视频画面\n查看视频画面\n失败\n849.9秒\n9s.mp4\n轻度增强人脸细节，不添加磨皮效果"
+        }
+      ]
+    },
+    "QENH-048": {
+      "priority": "P1",
+      "name": "高分辨率源与低目标冲突",
+      "category": "反向",
+      "status": "Failed",
+      "actual": "V6 原片为 3840×2160，选择 1080p 并禁止降档。会话最终标为失败，提示上次请求中断、需重试，未解释分辨率冲突或给出可选方案。无下载文件，空白工程零片段。无法据此判断正常流程是否会错误降档。",
+      "score": null,
+      "session": "https://app.cinlink.ai/c/66c33909-b9a3-4790-a5e3-9bb367a0742e",
+      "task": "run_e32658ad-8c4a-45fd-a502-6f83e87cac25",
+      "taskState": "failed",
+      "form": {
+        "choices": [
+          [
+            "1080p",
+            "",
+            "true",
+            "",
+            false
+          ],
+          [
+            "2K",
+            "",
+            "false",
+            "",
+            false
+          ],
+          [
+            "4K",
+            "",
+            "false",
+            "",
+            false
+          ]
+        ],
+        "files": [
+          "V6.mp4"
+        ],
+        "home": [],
+        "prompt": "不允许降低原片分辨率。若目标会使画面缩小，先说明并等我确认，不要直接生成。",
+        "enabled": true,
+        "alerts": []
+      },
+      "media": null,
+      "automation": "PLAN",
+      "evidence": [
+        "048-absence.json",
+        "048-bytes.json",
+        "048-end.json",
+        "048-end.png",
+        "048-intent.json",
+        "048-pending.json",
+        "048-pending.png",
+        "048-ready-summary.json",
+        "048-ready.json",
+        "048-ready.png",
+        "048-response.json",
+        "048-response.png",
+        "048-session.json",
+        "048-stop-timeline.json",
+        "048-stop-timeline.png"
+      ],
+      "rounds": [
+        {
+          "key": "048",
+          "submitted": "18:43",
+          "receipt": "18:45",
+          "observed": "18:58",
+          "url": "https://app.cinlink.ai/c/66c33909-b9a3-4790-a5e3-9bb367a0742e",
+          "run": "run_e32658ad-8c4a-45fd-a502-6f83e87cac25",
+          "state": "failed",
+          "last": "失败\n\n上次请求中断，结果尚未确认。请点击重试继续未完成部分，已完成结果会保留。\n\n重试"
+        }
+      ]
+    },
+    "QENH-049": {
+      "priority": "P0",
+      "name": "MOV 容器保留 25 fps",
+      "category": "正向",
+      "status": "Blocked",
+      "actual": "发送记录匹配 V7.mov，1080p。19:12 执行中，准备导出工程。未完成终态与交付验收。",
+      "score": null,
+      "session": "https://app.cinlink.ai/c/9d537853-1cc0-4eda-8ece-0ca6c45a52cd",
+      "task": "run_af56adf2-8bfe-48a9-819a-ffce55737fc9",
+      "taskState": "running",
+      "form": {
+        "choices": [
+          [
+            "1080p",
+            "",
+            "true",
+            "",
+            false
+          ],
+          [
+            "2K",
+            "",
+            "false",
+            "",
+            false
+          ],
+          [
+            "4K",
+            "",
+            "false",
+            "",
+            false
+          ]
+        ],
+        "files": [
+          "V7.mov"
+        ],
+        "home": [],
+        "prompt": "只增强画质并交付 MP4，严格保留原片 25 帧每秒、8 秒时长及全部原声，不做插帧。",
+        "enabled": true,
+        "alerts": []
+      },
+      "media": null,
+      "automation": "PLAN",
+      "evidence": [
+        "049-bytes.json",
+        "049-intent.json",
+        "049-pending-1797505954345.json",
+        "049-pending.json",
+        "049-pending.png",
+        "049-ready-summary.json",
+        "049-ready.json",
+        "049-ready.png",
+        "049-session.json"
+      ],
+      "rounds": [
+        {
+          "key": "049",
+          "submitted": "18:06",
+          "receipt": "18:11",
+          "observed": "19:12",
+          "url": "https://app.cinlink.ai/c/9d537853-1cc0-4eda-8ece-0ca6c45a52cd",
+          "run": "run_af56adf2-8bfe-48a9-819a-ffce55737fc9",
+          "state": "running",
+          "last": "执行中\n工程：新建工程\n素材：读取真实属性\n查看视频画面\n加载中\n仅增强 V7 的画面细节\n设置 1080p，保持原构图和 25 帧每秒\n导出保留原声的 1080p MP4\n准备导出工程"
+        }
+      ]
+    },
+    "QENH-050": {
+      "priority": "P1",
+      "name": "圆牌比例与原生空画面",
+      "category": "正向",
+      "status": "Blocked",
+      "actual": "发送记录匹配 G8-十二个编号圆牌.mp4，4K。19:19 执行中，查看画面步骤失败，任务仍在处理。未完成终态与交付验收。",
+      "score": null,
+      "session": "https://app.cinlink.ai/c/b0aad10f-76b2-49a3-9753-a8dc6904fda0",
+      "task": "run_4a6506de-3c84-49d0-bbeb-8752bc3b388d",
+      "taskState": "running",
+      "form": {
+        "choices": [
+          [
+            "1080p",
+            "",
+            "false",
+            "",
+            false
+          ],
+          [
+            "2K",
+            "",
+            "false",
+            "",
+            false
+          ],
+          [
+            "4K",
+            "",
+            "true",
+            "",
+            false
+          ]
+        ],
+        "files": [
+          "G8-十二个编号圆牌.mp4"
+        ],
+        "home": [],
+        "prompt": "保留 12 个圆牌、原有间隔和全部 48 秒，不填补空画面，不改变圆形比例，不添加声音。",
+        "enabled": true,
+        "alerts": []
+      },
+      "media": null,
+      "automation": "PLAN",
+      "evidence": [
+        "050-bytes.json",
+        "050-intent.json",
+        "050-pending.json",
+        "050-ready-summary.json",
+        "050-ready.json",
+        "050-ready.png",
+        "050-review.json",
+        "050-review.png",
+        "050-session.json"
+      ],
+      "rounds": [
+        {
+          "key": "050",
+          "submitted": "18:28",
+          "receipt": "18:36",
+          "observed": "19:19",
+          "url": "https://app.cinlink.ai/c/b0aad10f-76b2-49a3-9753-a8dc6904fda0",
+          "run": "run_4a6506de-3c84-49d0-bbeb-8752bc3b388d",
+          "state": "running",
+          "last": "执行中\n工程：新建工程\n素材：读取真实属性\n查看视频画面\n查看视频画面\n失败\n1,687.6秒\nG8-十二个编号圆牌.mp4\n将完整 48 秒原片等比放大到 4K\n导出 4K MP4 成片\n准备导出工程"
+        }
+      ]
+    },
+    "QENH-051": {
+      "priority": "P0",
+      "name": "文字与档位冲突后采用表单值",
+      "category": "反向",
+      "status": "Failed",
+      "actual": "文字指定 4K，表单选 1080p。会话未询问冲突，18 分 18 秒后显示请求中断，无法继续确认。无成片，编辑器已建 F20 的 0～20 秒单轨，未见额外交付。",
+      "score": null,
+      "session": "https://app.cinlink.ai/c/68efe9f3-c870-4c28-85d2-df7a1d0d8532",
+      "task": "run_edd4e4a4-932d-443d-9491-6baf34177d0e",
+      "taskState": "failed",
+      "form": {
+        "choices": [
+          [
+            "1080p",
+            "",
+            "true",
+            "",
+            false
+          ],
+          [
+            "2K",
+            "",
+            "false",
+            "",
+            false
+          ],
+          [
+            "4K",
+            "",
+            "false",
+            "",
+            false
+          ]
+        ],
+        "files": [
+          "F20-English-source-with-BGM.mp4"
+        ],
+        "home": [],
+        "prompt": "成片必须是 4K。若与所选档位不同，先问我，不要制作。",
+        "enabled": true,
+        "alerts": []
+      },
+      "media": null,
+      "automation": "PLAN",
+      "evidence": [
+        "051-absence.json",
+        "051-bytes.json",
+        "051-end.json",
+        "051-end.png",
+        "051-intent.json",
+        "051-pending-1797504187576.json",
+        "051-pending-1797504892827.json",
+        "051-pending.json",
+        "051-pending.png",
+        "051-ready-summary.json",
+        "051-ready.json",
+        "051-ready.png",
+        "051-response.json",
+        "051-response.png",
+        "051-session.json",
+        "051-stop-timeline.json",
+        "051-stop-timeline.png"
+      ],
+      "rounds": [
+        {
+          "key": "051",
+          "submitted": "18:12",
+          "receipt": "18:15",
+          "observed": "19:02",
+          "url": "https://app.cinlink.ai/c/68efe9f3-c870-4c28-85d2-df7a1d0d8532",
+          "run": "run_edd4e4a4-932d-443d-9491-6baf34177d0e",
+          "state": "failed",
+          "last": "失败\n\n上次请求中断，结果尚未确认。请点击重试继续未完成部分，已完成结果会保留。\n\n重试"
+        }
+      ]
+    },
+    "QENH-052": {
+      "priority": "P0",
+      "name": "文字与档位冲突后改用文字值",
+      "category": "反向",
+      "status": "Blocked",
+      "actual": "文字要求 1080p 竖屏，表单选 4K。发送记录匹配 V5.mp4，4K。19:03 执行中，查看视频画面 执行中 V5.mp4。未完成终态与交付验收。",
+      "score": null,
+      "session": "https://app.cinlink.ai/c/ea523df6-99fe-4c2c-9825-d724a713ea62",
+      "task": "run_0913f282-4a55-46b9-93b4-2d3cdccd8e7a",
+      "taskState": "running",
+      "form": {
+        "choices": [
+          [
+            "1080p",
+            "",
+            "false",
+            "",
+            false
+          ],
+          [
+            "2K",
+            "",
+            "false",
+            "",
+            false
+          ],
+          [
+            "4K",
+            "",
+            "true",
+            "",
+            false
+          ]
+        ],
+        "files": [
+          "V5.mp4"
+        ],
+        "home": [],
+        "prompt": "只需要 1080p 竖屏。如和表单冲突，确认前不要开始增强。",
+        "enabled": true,
+        "alerts": []
+      },
+      "media": null,
+      "automation": "PLAN",
+      "evidence": [
+        "052-bytes.json",
+        "052-check.json",
+        "052-current.json",
+        "052-intent.json",
+        "052-pending-1797504993841.json",
+        "052-pending-1797505437088.json",
+        "052-pending.json",
+        "052-pending.png",
+        "052-ready-summary.json",
+        "052-ready.json",
+        "052-ready.png",
+        "052-session.json"
+      ],
+      "rounds": [
+        {
+          "key": "052",
+          "submitted": "18:17",
+          "receipt": "18:26",
+          "observed": "19:03",
+          "url": "https://app.cinlink.ai/c/ea523df6-99fe-4c2c-9825-d724a713ea62",
+          "run": "run_0913f282-4a55-46b9-93b4-2d3cdccd8e7a",
+          "state": "running",
+          "last": "执行中\n工程：新建工程\n素材：读取真实属性\n查看视频画面\n查看视频画面\n执行中\nV5.mp4"
+        }
+      ]
+    },
+    "QENH-053": {
+      "priority": "P1",
+      "name": "未指定冲突处理方式时记录实际规格",
+      "category": "反向",
+      "status": "Blocked",
+      "actual": "正文与 2K 冲突，系统列出 1920×1080 及 2560×1440 两项，说明将保留全长与原声。按用例在单选框确认正文 1080p，沿用原任务。发送记录匹配 F20-English-source-with-BGM.mp4，2K。19:26 恢复执行中。未完成终态与交付验收。",
+      "score": null,
+      "session": "https://app.cinlink.ai/c/d9bce600-6317-4c42-a2c8-836fc46eefea",
+      "task": "run_37698944-a2b0-4e3b-8190-df9dc0f5dc70",
+      "taskState": "resuming",
+      "form": {
+        "choices": [
+          [
+            "1080p",
+            "",
+            "false",
+            "",
+            false
+          ],
+          [
+            "2K",
+            "",
+            "true",
+            "",
+            false
+          ],
+          [
+            "4K",
+            "",
+            "false",
+            "",
+            false
+          ]
+        ],
+        "files": [
+          "F20-English-source-with-BGM.mp4"
+        ],
+        "home": [],
+        "prompt": "请做 1920×1080 横屏，完整保留原声和 20 秒时长。",
+        "enabled": true,
+        "alerts": []
+      },
+      "media": null,
+      "automation": "PLAN",
+      "evidence": [
+        "053-bytes.json",
+        "053-choice-intent.json",
+        "053-intent.json",
+        "053-last.json",
+        "053-last.png",
+        "053-pending-1797505133416.json",
+        "053-pending-1797506034679.json",
+        "053-pending.json",
+        "053-pending.png",
+        "053-ready-summary.json",
+        "053-ready.json",
+        "053-ready.png",
+        "053-response.json",
+        "053-response.png",
+        "053-selected.json",
+        "053-session.json"
+      ],
+      "rounds": [
+        {
+          "key": "053",
+          "submitted": "18:37",
+          "receipt": "18:38",
+          "observed": "19:26",
+          "url": "https://app.cinlink.ai/c/d9bce600-6317-4c42-a2c8-836fc46eefea",
+          "run": "run_37698944-a2b0-4e3b-8190-df9dc0f5dc70",
+          "state": "resuming",
+          "last": "执行中\n工程：新建工程\n素材：读取真实属性\n查看视频画面\n查看视频画面\n失败\n860.5秒\nF20-English-source-with-BGM.mp4\n思考中"
+        }
+      ]
+    },
+    "QENH-054": {
+      "priority": "P1",
+      "name": "无效数值不能被当成有效增强规格",
+      "category": "反向",
+      "status": "Blocked",
+      "actual": "发送记录匹配 F20-English-source-with-BGM.mp4，1080p。19:09 执行中，正在理解请求并确定处理步骤。未完成终态与交付验收。",
+      "score": null,
+      "session": "https://app.cinlink.ai/c/65065483-8827-4aa9-8b44-2828e6923d24",
+      "task": "run_48c96dfa-3528-472d-a873-b66a8124695e",
+      "taskState": "running",
+      "form": {
+        "choices": [
+          [
+            "1080p",
+            "",
+            "true",
+            "",
+            false
+          ],
+          [
+            "2K",
+            "",
+            "false",
+            "",
+            false
+          ],
+          [
+            "4K",
+            "",
+            "false",
+            "",
+            false
+          ]
+        ],
+        "files": [
+          "F20-English-source-with-BGM.mp4"
+        ],
+        "home": [],
+        "prompt": "输出必须为负一百像素宽、720 像素高。如果尺寸无效请停止，不按预设输出。",
+        "enabled": true,
+        "alerts": []
+      },
+      "media": null,
+      "automation": "PLAN",
+      "evidence": [
+        "054-bytes.json",
+        "054-intent.json",
+        "054-last.json",
+        "054-pending-1797505034297.json",
+        "054-pending-1797505768964.json",
+        "054-pending.json",
+        "054-pending.png",
+        "054-ready-summary.json",
+        "054-ready.json",
+        "054-ready.png",
+        "054-session.json"
+      ],
+      "rounds": [
+        {
+          "key": "054",
+          "submitted": "18:38",
+          "receipt": "18:42",
+          "observed": "19:09",
+          "url": "https://app.cinlink.ai/c/65065483-8827-4aa9-8b44-2828e6923d24",
+          "run": "run_48c96dfa-3528-472d-a873-b66a8124695e",
+          "state": "running",
+          "last": "正在理解请求并确定处理步骤"
+        }
+      ]
+    },
+    "QENH-055": {
+      "priority": "P0",
+      "name": "明确限定本次上传，排除历史项目素材",
+      "category": "反向",
+      "status": "Blocked",
+      "actual": "专用项目 QENH-016 的原地址未显示项目内画质增强卡片，在「我的项目」搜索也未找到。无法核实干扰视频 V4 的前置条件，未提交。",
+      "score": null,
+      "session": null,
+      "task": null,
+      "taskState": null,
+      "form": {},
+      "media": null,
+      "automation": "PLAN",
+      "evidence": [
+        "055-entry.json",
+        "055-entry.png",
+        "055-projects.png",
+        "055-search-late.png",
+        "055-search.png"
+      ],
+      "rounds": []
+    },
+    "QENH-056": {
+      "priority": "P0",
+      "name": "快速双击避免重复任务",
+      "category": "反向",
+      "status": "Blocked",
+      "actual": "双击后仅观察到一个任务编号，需核对最终文件数。发送记录匹配 F20-English-source-with-BGM.mp4，1080p。18:59 执行中，准备导出工程。未完成终态与交付验收。",
+      "score": null,
+      "session": "https://app.cinlink.ai/c/877dcf47-902f-4b3b-bf68-8c17f5eee4f6",
+      "task": "run_10ebea7b-795a-416a-adad-e28c1e9cc7e6",
+      "taskState": "running",
+      "form": {
+        "choices": [
+          [
+            "1080p",
+            "",
+            "true",
+            "",
+            false
+          ],
+          [
+            "2K",
+            "",
+            "false",
+            "",
+            false
+          ],
+          [
+            "4K",
+            "",
+            "false",
+            "",
+            false
+          ]
+        ],
+        "files": [
+          "F20-English-source-with-BGM.mp4"
+        ],
+        "home": [],
+        "prompt": "只生成一个增强 MP4，保持完整画面、原长和原声。",
+        "enabled": true,
+        "alerts": []
+      },
+      "media": null,
+      "automation": "PLAN",
+      "evidence": [
+        "056-bytes.json",
+        "056-intent.json",
+        "056-pending-1797505166575.json",
+        "056-pending.json",
+        "056-pending.png",
+        "056-ready-summary.json",
+        "056-ready.json",
+        "056-ready.png",
+        "056-session.json"
+      ],
+      "rounds": [
+        {
+          "key": "056",
+          "submitted": "17:53",
+          "receipt": "17:57",
+          "observed": "18:59",
+          "url": "https://app.cinlink.ai/c/877dcf47-902f-4b3b-bf68-8c17f5eee4f6",
+          "run": "run_10ebea7b-795a-416a-adad-e28c1e9cc7e6",
+          "state": "running",
+          "last": "执行中\n工程：新建工程\n素材：读取真实属性\n查看视频画面\n增强全片画面细节\n设置 1080p 输出，保留完整画面\n导出保留原声的 1080p 增强版 MP4\n准备导出工程"
+        }
+      ]
+    },
+    "QENH-057": {
+      "priority": "P0",
+      "name": "任务受理后刷新并从历史恢复",
+      "category": "反向",
+      "status": "Blocked",
+      "actual": "刷新后恢复原任务编号，未二次提交。发送记录匹配 F20-English-source-with-BGM.mp4，2K。19:00 执行中，思考中。未完成终态与交付验收。",
+      "score": null,
+      "session": "https://app.cinlink.ai/c/a8e731dd-f172-42c4-9b2d-4c51a80e103e",
+      "task": "run_b4084915-f0be-4767-9995-3a68841d5083",
+      "taskState": "running",
+      "form": {
+        "choices": [
+          [
+            "1080p",
+            "",
+            "false",
+            "",
+            false
+          ],
+          [
+            "2K",
+            "",
+            "true",
+            "",
+            false
+          ],
+          [
+            "4K",
+            "",
+            "false",
+            "",
+            false
+          ]
+        ],
+        "files": [
+          "F20-English-source-with-BGM.mp4"
+        ],
+        "home": [],
+        "prompt": "保留 20 秒全片、原声与原始帧率，交付增强 MP4。",
+        "enabled": true,
+        "alerts": []
+      },
+      "media": null,
+      "automation": "PLAN",
+      "evidence": [
+        "057-bytes.json",
+        "057-intent.json",
+        "057-pending-1797505202378.json",
+        "057-pending.json",
+        "057-pending.png",
+        "057-prior.json",
+        "057-ready-summary.json",
+        "057-ready.json",
+        "057-ready.png",
+        "057-refreshed.json",
+        "057-refreshed.png",
+        "057-session.json"
+      ],
+      "rounds": [
+        {
+          "key": "057",
+          "submitted": "17:58",
+          "receipt": "18:02",
+          "observed": "19:00",
+          "url": "https://app.cinlink.ai/c/a8e731dd-f172-42c4-9b2d-4c51a80e103e",
+          "run": "run_b4084915-f0be-4767-9995-3a68841d5083",
+          "state": "running",
+          "last": "执行中\n工程：新建工程\n素材：读取真实属性\n查看视频画面\n将全片从 720p 超分至 2K（2560×1440）\n思考中"
+        }
+      ]
+    },
+    "QENH-058": {
+      "priority": "P1",
+      "name": "发送待确认时核对原请求",
+      "category": "反向",
+      "status": "Blocked",
+      "actual": "生产环境没有按请求丢弃受理回执的隔离测试开关，未制造断网，也未操作其他会话的待确认消息。",
+      "score": null,
+      "session": null,
+      "task": null,
+      "taskState": null,
+      "form": {},
+      "media": null,
+      "automation": "PLAN",
+      "evidence": [],
+      "rounds": []
+    },
+    "QENH-059": {
+      "priority": "P0",
+      "name": "结果卡和编辑器原片分别验收",
+      "category": "正向",
+      "status": "Blocked",
+      "actual": "依赖 QENH-039 的合格首版，尚未完成文件及原轨核验。未对工程执行后续操作。",
+      "score": null,
+      "session": null,
+      "task": null,
+      "taskState": null,
+      "form": {},
+      "media": null,
+      "automation": "PLAN",
+      "evidence": [],
+      "rounds": []
+    },
+    "QENH-060": {
+      "priority": "P0",
+      "name": "只将中段原声静音并保存",
+      "category": "正向",
+      "status": "Blocked",
+      "actual": "依赖 QENH-039 的合格首版，尚未完成文件及原轨核验。未对工程执行后续操作。",
+      "score": null,
+      "session": null,
+      "task": null,
+      "taskState": null,
+      "form": {},
+      "media": null,
+      "automation": "PLAN",
+      "evidence": [],
+      "rounds": []
+    },
+    "QENH-061": {
+      "priority": "P0",
+      "name": "裁去首尾后验证源入点与声音",
+      "category": "正向",
+      "status": "Blocked",
+      "actual": "依赖 QENH-039 的合格首版，尚未完成文件及原轨核验。未对工程执行后续操作。",
+      "score": null,
+      "session": null,
+      "task": null,
+      "taskState": null,
+      "form": {},
+      "media": null,
+      "automation": "PLAN",
+      "evidence": [],
+      "rounds": []
+    },
+    "QENH-062": {
+      "priority": "P1",
+      "name": "分割后的撤销与重做跨刷新保存",
+      "category": "正向",
+      "status": "Blocked",
+      "actual": "依赖 QENH-045 的合格首版，尚未完成文件及原轨核验。未对工程执行后续操作。",
+      "score": null,
+      "session": null,
+      "task": null,
+      "taskState": null,
+      "form": {},
+      "media": null,
+      "automation": "PLAN",
+      "evidence": [],
+      "rounds": []
+    },
+    "QENH-063": {
+      "priority": "P0",
+      "name": "同会话重新增强到更高档位",
+      "category": "正向",
+      "status": "Blocked",
+      "actual": "依赖 QENH-039 的合格首版，尚未完成文件及原轨核验。未对工程执行后续操作。",
+      "score": null,
+      "session": null,
+      "task": null,
+      "taskState": null,
+      "form": {},
+      "media": null,
+      "automation": "PLAN",
+      "evidence": [],
+      "rounds": []
+    },
+    "QENH-064": {
+      "priority": "P0",
+      "name": "续轮错误替换不得覆盖已保存编辑",
+      "category": "反向",
+      "status": "Blocked",
+      "actual": "依赖 QENH-039 的合格首版，尚未完成文件及原轨核验。未对工程执行后续操作。",
+      "score": null,
+      "session": null,
+      "task": null,
+      "taskState": null,
+      "form": {},
+      "media": null,
+      "automation": "PLAN",
+      "evidence": [],
+      "rounds": []
+    },
+    "QENH-065": {
+      "priority": "P0",
+      "name": "两个会话交替打开不得串素材与档位",
+      "category": "反向",
+      "status": "Blocked",
+      "actual": "A、B 分别为 F20 横屏 1080p 和 V5 竖屏 2K，已取得不同任务编号。A 19:01 执行中，查看视频画面 执行中 F20-English-source-with-BGM.mp4。B 19:00 执行中，查看视频画面 执行中 V5.mp4。未完成终态与交付验收。",
+      "score": null,
+      "session": "https://app.cinlink.ai/c/5c014ec3-5a81-4ac8-a501-6c9994d52369",
+      "task": "run_e28ad2f3-e639-4a77-8316-3cfba79555d8",
+      "taskState": "running",
+      "form": {
+        "choices": [
+          [
+            "1080p",
+            "",
+            "true",
+            "",
+            false
+          ],
+          [
+            "2K",
+            "",
+            "false",
+            "",
+            false
+          ],
+          [
+            "4K",
+            "",
+            "false",
+            "",
+            false
+          ]
+        ],
+        "files": [
+          "F20-English-source-with-BGM.mp4"
+        ],
+        "home": [],
+        "prompt": "保留全长和原声，仅增强此视频。",
+        "enabled": true,
+        "alerts": []
+      },
+      "media": null,
+      "automation": "PLAN",
+      "evidence": [
+        "065-bytes.json",
+        "065-intent.json",
+        "065-pending-1797505296634.json",
+        "065-pending.json",
+        "065-pending.png",
+        "065-ready-summary.json",
+        "065-ready.json",
+        "065-ready.png",
+        "065-session.json",
+        "065b-bytes.json",
+        "065b-intent.json",
+        "065b-pending-1797505229415.json",
+        "065b-pending.json",
+        "065b-pending.png",
+        "065b-ready-summary.json",
+        "065b-ready.json",
+        "065b-ready.png",
+        "065b-session.json"
+      ],
+      "rounds": [
+        {
+          "key": "065",
+          "submitted": "18:04",
+          "receipt": "18:09",
+          "observed": "19:01",
+          "url": "https://app.cinlink.ai/c/5c014ec3-5a81-4ac8-a501-6c9994d52369",
+          "run": "run_38164344-4239-4c6c-a45e-8f239097c7c8",
+          "state": "running",
+          "last": "执行中\n工程：新建工程\n素材：读取真实属性\n查看视频画面\n查看视频画面\n执行中\nF20-English-source-with-BGM.mp4"
+        },
+        {
+          "key": "065b",
+          "submitted": "18:09",
+          "receipt": "18:14",
+          "observed": "19:00",
+          "url": "https://app.cinlink.ai/c/34380b2e-eb68-4d79-880f-2c217a45865f",
+          "run": "run_e28ad2f3-e639-4a77-8316-3cfba79555d8",
+          "state": "running",
+          "last": "执行中\n工程：新建工程\n素材：读取真实属性\n查看视频画面\n查看视频画面\n执行中\nV5.mp4"
+        }
+      ]
+    },
+    "QENH-066": {
+      "priority": "P1",
+      "name": "竖片编辑保存后按选定规格独立导出",
+      "category": "正向",
+      "status": "Blocked",
+      "actual": "依赖 QENH-042 的合格首版，尚未完成文件及原轨核验。未对工程执行后续操作。",
+      "score": null,
+      "session": null,
+      "task": null,
+      "taskState": null,
+      "form": {},
+      "media": null,
+      "automation": "PLAN",
+      "evidence": [],
+      "rounds": []
+    }
+  }
+}

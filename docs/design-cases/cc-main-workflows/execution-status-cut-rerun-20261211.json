@@ -1,0 +1,44 @@
+{
+  "environment": "https://app.cinlink.cc/",
+  "date": "2026-12-11",
+  "caseKey": "CUT",
+  "status": "Failed",
+  "previousStatus": "Blocked",
+  "rerunScope": "复用原会话已确认剪切的工程并取回原生成结果",
+  "lastConversationCheck": "2026-12-11T06:34:45.455Z",
+  "conversationExportStatus": "index.mp4 · 等待渲染结果",
+  "studioExportStatus": "Downloaded",
+  "dialoguePreserved": true,
+  "candidateCount": 6,
+  "cutSeconds": 1.72,
+  "residualCount": 6,
+  "residualMilliseconds": [
+    48,
+    63,
+    33,
+    65,
+    34,
+    70
+  ],
+  "artifact": "reports/cc-cut-rerun-20261211/original-cut-output.mp4",
+  "sha256": "b4b20c41f5a6b86f5b7cdcd66a9893810955aa585ce89cecb0390bf72fbe212b",
+  "comparison": "reports/cc-cut-rerun-20261211/cut-audio-comparison.json",
+  "cloudDefects": [
+    {
+      "number": "OLEF-194",
+      "url": "https://devops.aliyun.com/projex/project/0854f83ced171ed2af0155eeb4/bug#openWorkitemIdentifier=6bc450bef1287d405967e8d464",
+      "status": "🤔AI提缺陷",
+      "visibleInRequestedView": true,
+      "verifiedAttachments": 7,
+      "formalTestCaseRelation": "Blocked by current PAT (HTTP 403)"
+    },
+    {
+      "number": "OLEF-195",
+      "url": "https://devops.aliyun.com/projex/project/0854f83ced171ed2af0155eeb4/bug#openWorkitemIdentifier=dffaa76da197a25f9963c41c02",
+      "status": "🤔AI提缺陷",
+      "visibleInRequestedView": true,
+      "verifiedAttachments": 8,
+      "formalTestCaseRelation": "Blocked by current PAT (HTTP 403)"
+    }
+  ]
+}

@@ -1,0 +1,505 @@
+{
+  "date": "2026-12-15",
+  "environment": "production",
+  "space": 48,
+  "counts": {
+    "Passed": 2
+  },
+  "cases": {
+    "RCUT-053": {
+      "priority": "P1",
+      "name": "连续修改三次后指定恢复第一版",
+      "conversation": "https://app.cinlink.ai/c/f6b2d48b-fc96-485c-b736-bda71c0c6744",
+      "status": "Passed",
+      "detail": "首版和三次修改依次为 8、7、9、10 秒。仅通过对话要求恢复第一版，未重复指定素材或时码。恢复后系统未自动导出，刷新会话后从顶部重开当前工程，手动导出 MP4。时间轴恢复为火车 4 秒接热气球 4 秒，两个片段音量均为 100%。新文件与首版各 192 帧，第 4 秒硬切，逐帧比对画面一致，原声音频对齐，无卫星或机器人残留。",
+      "stages": {
+        "053": {
+          "run": "run_504cce79-7134-4c6d-a423-79ce69d19738",
+          "sourceSegments": [
+            {
+              "timeline": "视频 视频 00:00.00–00:04.00",
+              "sourceIn": 33,
+              "sourceOut": 37,
+              "volume": "100",
+              "video": 0.9992,
+              "audio": 0.9999
+            },
+            {
+              "timeline": "视频 视频 00:04.00–00:08.00",
+              "sourceIn": 64,
+              "sourceOut": 68,
+              "volume": "100",
+              "video": 0.9989,
+              "audio": 0.9848
+            }
+          ],
+          "export": {
+            "videoDuration": 8.0,
+            "fps": 24.0,
+            "videoFrames": 192,
+            "resolution": "1280x720",
+            "audio": "Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 95 kb/s (default)"
+          },
+          "card": "火车接热气球_8秒原声硬切.mp4",
+          "project": "火车接热气球_8秒原声硬切",
+          "download": "火车接热气球_8秒原声硬切.mp4",
+          "comparison": {
+            "frames": 192,
+            "sha256": "eb06cc7a4b23cfe3d5163f6c90f86e603567ab45f7a2e2e323f272bcea097635",
+            "cuts": [
+              {
+                "seconds": 4,
+                "frame": 96,
+                "prevFrameVsOutgoing": 0.99927,
+                "currentFrameVsIncoming": 0.99888,
+                "acrossCut": 0.14677
+              }
+            ]
+          }
+        },
+        "053B": {
+          "run": "run_1d8f62b3-8d8d-4dec-a235-babe5876c0a3",
+          "sourceSegments": [
+            {
+              "timeline": "视频 视频 00:00.00–00:04.00",
+              "sourceIn": 33.0,
+              "sourceOut": 37.0,
+              "volume": "100",
+              "video": 0.9992,
+              "audio": 0.9999
+            },
+            {
+              "timeline": "视频 视频 00:04.00–00:07.00",
+              "sourceIn": 94.0,
+              "sourceOut": 97.0,
+              "volume": "100",
+              "video": 0.9997,
+              "audio": 0.9895
+            }
+          ],
+          "export": {
+            "videoDuration": 7.0,
+            "fps": 24.0,
+            "videoFrames": 168,
+            "resolution": "1280x720",
+            "audio": "Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 94 kb/s (default)"
+          },
+          "card": "火车接热气球_8秒原声硬切.mp4",
+          "project": "火车接热气球_8秒原声硬切",
+          "download": "火车接热气球_8秒原声硬切.mp4",
+          "comparison": {
+            "frames": 168,
+            "sha256": "768e4c09d25137058ddf1e36438316f9403c352bb103264c157e8637e46bd558",
+            "cuts": [
+              {
+                "seconds": 4,
+                "frame": 96,
+                "prevFrameVsOutgoing": 0.99927,
+                "currentFrameVsIncoming": 0.99965,
+                "acrossCut": -0.18444
+              }
+            ]
+          }
+        },
+        "053C": {
+          "run": "run_a2e1fdfe-baeb-4ae3-8e75-ba9f1afae2c0",
+          "sourceSegments": [
+            {
+              "timeline": "视频 视频 00:00.00–00:06.00",
+              "sourceIn": 288.0,
+              "sourceOut": 294.0,
+              "volume": "100",
+              "video": 0.9999,
+              "audio": 0.9998
+            },
+            {
+              "timeline": "视频 视频 00:06.00–00:09.00",
+              "sourceIn": 94.0,
+              "sourceOut": 97.0,
+              "volume": "100",
+              "video": 0.9997,
+              "audio": 0.9999
+            }
+          ],
+          "export": {
+            "videoDuration": 9.0,
+            "fps": 24.0,
+            "videoFrames": 216,
+            "resolution": "1280x720",
+            "audio": "Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 97 kb/s (default)"
+          },
+          "card": "火车接热气球_8秒原声硬切.mp4",
+          "project": "火车接热气球_8秒原声硬切",
+          "download": "火车接热气球_8秒原声硬切.mp4",
+          "comparison": {
+            "frames": 216,
+            "sha256": "0acd86464693b03d66e125c4d408d16a5deb914a03d6e8eaea590b3b7162ad64",
+            "cuts": [
+              {
+                "seconds": 6,
+                "frame": 144,
+                "prevFrameVsOutgoing": 0.99992,
+                "currentFrameVsIncoming": 0.99965,
+                "acrossCut": 0.19246
+              }
+            ]
+          }
+        },
+        "053D": {
+          "run": "run_86bd7467-0eed-4d1a-a9dd-f838a44d6737",
+          "sourceSegments": [
+            {
+              "timeline": "视频 视频 00:00.00–00:06.00",
+              "sourceIn": 288.0,
+              "sourceOut": 294.0,
+              "volume": "100",
+              "video": 0.9999,
+              "audio": 0.9998
+            },
+            {
+              "timeline": "视频 视频 00:06.00–00:10.00",
+              "sourceIn": 94.0,
+              "sourceOut": 98.0,
+              "volume": "100",
+              "video": 0.9997,
+              "audio": 0.9999
+            }
+          ],
+          "export": {
+            "videoDuration": 10.0,
+            "fps": 24.0,
+            "videoFrames": 240,
+            "resolution": "1280x720",
+            "audio": "Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 98 kb/s (default)"
+          },
+          "card": "火车接热气球_8秒原声硬切.mp4",
+          "project": "火车接热气球_8秒原声硬切",
+          "download": "火车接热气球_8秒原声硬切.mp4",
+          "comparison": {
+            "frames": 240,
+            "sha256": "23c8ce7dc4d6d3b99fc3b15944749451037b0a9e2364dfd1a53e1a6b41bb7ae3",
+            "cuts": [
+              {
+                "seconds": 6,
+                "frame": 144,
+                "prevFrameVsOutgoing": 0.99992,
+                "currentFrameVsIncoming": 0.99965,
+                "acrossCut": 0.19246
+              }
+            ]
+          }
+        },
+        "053E": {
+          "run": "run_37e88f02-2896-4d9a-92ee-928bde07cb50",
+          "sourceSegments": [
+            {
+              "timeline": "视频 视频 00:00.00–00:04.00",
+              "sourceIn": 33.0,
+              "sourceOut": 37.0,
+              "volume": "100",
+              "video": 0.9979,
+              "audio": 0.9999
+            },
+            {
+              "timeline": "视频 视频 00:04.00–00:08.00",
+              "sourceIn": 64.0,
+              "sourceOut": 68.0,
+              "volume": "100",
+              "video": 0.9985,
+              "audio": 0.9848
+            }
+          ],
+          "export": {
+            "videoDuration": 8.0,
+            "fps": 24.0,
+            "videoFrames": 192,
+            "resolution": "854x480",
+            "audio": "Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 95 kb/s (default)"
+          },
+          "card": null,
+          "project": "火车接热气球_8秒原声硬切",
+          "download": "火车接热气球_8秒原声硬切-480p.mp4",
+          "comparison": {
+            "frames": 192,
+            "sha256": "a7fd23c403f3b5433bcb67436ee7884a3b3e00d02d9e926bc0ffadb42fad7f2b",
+            "cuts": [
+              {
+                "seconds": 4,
+                "frame": 96,
+                "prevFrameVsOutgoing": 0.99821,
+                "currentFrameVsIncoming": 0.99849,
+                "acrossCut": 0.14491
+              }
+            ],
+            "comparisonFile": "053-result.mp4",
+            "sameBytes": false,
+            "comparisonFrames": 192,
+            "pictureMin": 0.99833,
+            "pictureMedian": 0.99913,
+            "audioMatch": {
+              "correlation": 1.0,
+              "exportAudioDelayMs": 0.0
+            }
+          }
+        }
+      },
+      "evidence": [
+        "053-cuts.json",
+        "053-edit.json",
+        "053-editor.png",
+        "053-form.json",
+        "053-form.png",
+        "053-layout-check.json",
+        "053-measure.json",
+        "053-preflight.json",
+        "053-result.mp4",
+        "053-stable.json",
+        "053-stable.png",
+        "053-submitted.png",
+        "053-terminal.json",
+        "053-terminal.png",
+        "053-verdict.json",
+        "053-verified.json",
+        "053B-cuts.json",
+        "053B-edit.json",
+        "053B-editor.png",
+        "053B-form.json",
+        "053B-form.png",
+        "053B-layout-check.json",
+        "053B-measure.json",
+        "053B-preview-2.png",
+        "053B-preview-5.5.png",
+        "053B-preview.json",
+        "053B-result.mp4",
+        "053B-stable.json",
+        "053B-stable.png",
+        "053B-submitted.png",
+        "053B-terminal.json",
+        "053B-terminal.png",
+        "053B-verified.json",
+        "053C-cuts.json",
+        "053C-edit.json",
+        "053C-editor.png",
+        "053C-form.json",
+        "053C-form.png",
+        "053C-layout-check.json",
+        "053C-measure.json",
+        "053C-preview-3.png",
+        "053C-preview-7.5.png",
+        "053C-preview.json",
+        "053C-result.mp4",
+        "053C-stable.json",
+        "053C-stable.png",
+        "053C-submitted.png",
+        "053C-terminal.json",
+        "053C-terminal.png",
+        "053C-verified.json",
+        "053D-cuts.json",
+        "053D-edit.json",
+        "053D-editor.png",
+        "053D-form.json",
+        "053D-form.png",
+        "053D-layout-check.json",
+        "053D-measure.json",
+        "053D-preview-3.png",
+        "053D-preview-8.png",
+        "053D-preview.json",
+        "053D-result.mp4",
+        "053D-stable.json",
+        "053D-stable.png",
+        "053D-submitted.png",
+        "053D-terminal.json",
+        "053D-terminal.png",
+        "053D-verified.json",
+        "053E-before-reload.json",
+        "053E-cuts.json",
+        "053E-edit.json",
+        "053E-editor-export.png",
+        "053E-editor.png",
+        "053E-export-panel.json",
+        "053E-export-panel.png",
+        "053E-form.json",
+        "053E-form.png",
+        "053E-layout-check.json",
+        "053E-measure.json",
+        "053E-preview-2.png",
+        "053E-preview-6.png",
+        "053E-preview.json",
+        "053E-result.mp4",
+        "053E-stable.json",
+        "053E-stable.png",
+        "053E-submitted.png",
+        "053E-terminal.json",
+        "053E-terminal.png",
+        "053E-verified.json"
+      ]
+    },
+    "RCUT-054": {
+      "priority": "P1",
+      "name": "换镜并缩短成片后核对工程名和导出文件名",
+      "conversation": "https://app.cinlink.ai/c/c02d4e11-3171-4176-9b73-fff256e6a4c8",
+      "status": "Passed",
+      "detail": "首版为火车和热气球各 5 秒。换镜并刷新后，时间轴、预览、结果卡和编辑器导出都是 5 秒火车接 3 秒黄色机器人，第 5 秒硬切。导出共 192 帧，两段原声与原片匹配。结果卡名称已更新，工程名和默认下载名保留首版的热气球与 10 秒，按设计单独记录命名风险。",
+      "stages": {
+        "054": {
+          "run": "run_2f03d16a-0f2e-472c-93f8-569a4a63378e",
+          "sourceSegments": [
+            {
+              "timeline": "视频 视频 00:00.00–00:05.00",
+              "sourceIn": 33.0,
+              "sourceOut": 38.0,
+              "volume": "100",
+              "video": 0.9979,
+              "audio": 0.9999
+            },
+            {
+              "timeline": "视频 视频 00:05.00–00:10.00",
+              "sourceIn": 64.0,
+              "sourceOut": 69.0,
+              "volume": "100",
+              "video": 0.9985,
+              "audio": 0.9999
+            }
+          ],
+          "export": {
+            "videoDuration": 10.0,
+            "fps": 24.0,
+            "videoFrames": 240,
+            "resolution": "854x480",
+            "audio": "Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 97 kb/s (default)"
+          },
+          "card": "火车接热气球_10秒原声硬切.mp4",
+          "project": "火车接热气球_10秒原声硬切",
+          "download": "火车接热气球_10秒原声硬切-480p.mp4",
+          "comparison": {
+            "frames": 240,
+            "sha256": "808f24fa00f2937b03f92b973dd1218f9e093f0e94cde3335db23535c2b15118",
+            "cuts": [
+              {
+                "seconds": 5,
+                "frame": 120,
+                "prevFrameVsOutgoing": 0.99807,
+                "currentFrameVsIncoming": 0.99851,
+                "acrossCut": 0.09167
+              }
+            ],
+            "comparisonFile": "054-card.mp4",
+            "sameBytes": false,
+            "comparisonFrames": 240,
+            "pictureMin": 0.99833,
+            "pictureMedian": 0.99917,
+            "audioMatch": {
+              "correlation": 1.0,
+              "exportAudioDelayMs": 0.0
+            }
+          }
+        },
+        "054B": {
+          "run": "run_d24d354c-a75d-49a6-aa4b-173d6dd1ada7",
+          "sourceSegments": [
+            {
+              "timeline": "视频 视频 00:00.00–00:05.00",
+              "sourceIn": 33.0,
+              "sourceOut": 38.0,
+              "volume": "100",
+              "video": 0.9979,
+              "audio": 0.9999
+            },
+            {
+              "timeline": "视频 视频 00:05.00–00:08.00",
+              "sourceIn": 94.0,
+              "sourceOut": 97.0,
+              "volume": "100",
+              "video": 0.9993,
+              "audio": 0.9999
+            }
+          ],
+          "export": {
+            "videoDuration": 8.0,
+            "fps": 24.0,
+            "videoFrames": 192,
+            "resolution": "854x480",
+            "audio": "Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 95 kb/s (default)"
+          },
+          "card": "火车接黄色机器人_8秒原声硬切.mp4",
+          "project": "火车接热气球_10秒原声硬切",
+          "download": "火车接热气球_10秒原声硬切-480p.mp4",
+          "comparison": {
+            "frames": 192,
+            "sha256": "26f58e8a167765c5d01c7d8155bb33affe7362087d9a48fb5c19edb3042d97e3",
+            "cuts": [
+              {
+                "seconds": 5,
+                "frame": 120,
+                "prevFrameVsOutgoing": 0.99807,
+                "currentFrameVsIncoming": 0.99919,
+                "acrossCut": -0.16648
+              }
+            ],
+            "comparisonFile": "054B-card.mp4",
+            "sameBytes": false,
+            "comparisonFrames": 192,
+            "pictureMin": 0.99833,
+            "pictureMedian": 0.99871,
+            "audioMatch": {
+              "correlation": 1.0,
+              "exportAudioDelayMs": 0.0
+            }
+          }
+        }
+      },
+      "evidence": [
+        "054-card.json",
+        "054-card.mp4",
+        "054-cuts.json",
+        "054-edit.json",
+        "054-editor-export.png",
+        "054-editor.png",
+        "054-export-panel.json",
+        "054-export-panel.png",
+        "054-form.json",
+        "054-form.png",
+        "054-interrupted-form.json",
+        "054-interrupted-form.png",
+        "054-interrupted-submitted.png",
+        "054-layout-check.json",
+        "054-measure.json",
+        "054-preflight.json",
+        "054-preview-2.5.png",
+        "054-preview-7.5.png",
+        "054-preview.json",
+        "054-result.mp4",
+        "054-search.png",
+        "054-stable.json",
+        "054-stable.png",
+        "054-submitted.png",
+        "054-terminal.json",
+        "054-terminal.png",
+        "054-verified.json",
+        "054B-before-reload.json",
+        "054B-card.json",
+        "054B-card.mp4",
+        "054B-cuts.json",
+        "054B-edit.json",
+        "054B-editor-export.png",
+        "054B-editor.png",
+        "054B-export-panel.json",
+        "054B-export-panel.png",
+        "054B-form.json",
+        "054B-form.png",
+        "054B-layout-check.json",
+        "054B-measure.json",
+        "054B-preview-2.5.png",
+        "054B-preview-6.5.png",
+        "054B-preview.json",
+        "054B-result.mp4",
+        "054B-stable.json",
+        "054B-stable.png",
+        "054B-submitted.png",
+        "054B-terminal.json",
+        "054B-terminal.png",
+        "054B-verified.json"
+      ]
+    }
+  }
+}

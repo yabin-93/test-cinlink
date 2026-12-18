@@ -1,0 +1,713 @@
+{
+  "id": "ERYE199-139",
+  "url": "https://app.cinlink.ai/c/b32f0a47-6c7c-43d8-838c-89b04aa98a48",
+  "project": "project_a5fdb45f-f494-4bc0-9d13-fd443c126fa4",
+  "checks": {
+    "correctDrop": true,
+    "kOnNewTrack": false,
+    "n1RemainsInPlace": false,
+    "rangeVolumeAndRole": true,
+    "otherTracksUntouched": false,
+    "savedDrop": true,
+    "undo": true,
+    "redo": true,
+    "reopened": true
+  },
+  "audition": [
+    {
+      "tag": "audition-N1",
+      "start": 2.07,
+      "end": 3.13,
+      "recorded": true
+    },
+    {
+      "tag": "audition-K",
+      "start": 4.03,
+      "end": 4.72,
+      "recorded": true
+    }
+  ],
+  "before": {
+    "project": "project_a5fdb45f-f494-4bc0-9d13-fd443c126fa4",
+    "revision": 112,
+    "trackIds": [
+      "source-audio:track_1737c026-8b70-4486-a0b4-efc446e25539",
+      "track_84d7ca67-4131-472d-bab5-d49848a3cadc",
+      "track_47eedf16-f7d1-4e56-9d35-42ce050fe270",
+      "1670f99c-4623-4b7b-a089-9ada47be90d7",
+      "468cb75b-642c-499b-adbf-60775f71abe1",
+      "bc863a58-18ef-4019-9885-7600c9a5cd6f"
+    ],
+    "N1": [
+      {
+        "track": "bc863a58-18ef-4019-9885-7600c9a5cd6f",
+        "type": "audio",
+        "role": "background",
+        "linkedVideo": null,
+        "muted": false,
+        "range": [
+          2,
+          6.000078582763671
+        ],
+        "file": "asset_a6076cdb-0e26-415a-abcf-d863e4f31e59",
+        "source": [
+          0,
+          4.000078582763671
+        ],
+        "volume": 1,
+        "rate": 1
+      }
+    ],
+    "K": [
+      {
+        "track": "468cb75b-642c-499b-adbf-60775f71abe1",
+        "type": "audio",
+        "role": "background",
+        "linkedVideo": null,
+        "muted": false,
+        "range": [
+          14,
+          18.000076293945312
+        ],
+        "file": "asset_a6076cdb-0e26-415a-abcf-d863e4f31e59",
+        "source": [
+          7.9999237060546875,
+          12
+        ],
+        "volume": 1,
+        "rate": 1
+      }
+    ],
+    "timeline": [
+      [
+        "source-audio:track_1737c026-8b70-4486-a0b4-efc446e25539",
+        [
+          [
+            "clip_f0e227b1-3feb-4311-9d57-35ede2d717ef",
+            [
+              0,
+              20
+            ]
+          ]
+        ]
+      ],
+      [
+        "track_84d7ca67-4131-472d-bab5-d49848a3cadc",
+        [
+          [
+            "clip_e0f8001b-5558-45a7-846c-25ecbb2808b5",
+            [
+              0,
+              20
+            ]
+          ]
+        ]
+      ],
+      [
+        "track_47eedf16-f7d1-4e56-9d35-42ce050fe270",
+        [
+          [
+            "clip_9dbec1dc-732f-42fd-9ff5-0c16893ee973",
+            [
+              0.16,
+              7.36
+            ]
+          ],
+          [
+            "clip_e6f43155-8aa3-4565-8bf1-fd9b0e3b95f6",
+            [
+              8.6,
+              11.51
+            ]
+          ],
+          [
+            "clip_28286d1f-16a7-4891-b700-4e259fb669a3",
+            [
+              12,
+              17.08
+            ]
+          ],
+          [
+            "clip_b9f0035d-cf21-4cb8-82f3-0041c2d713f8",
+            [
+              17.96,
+              18.99
+            ]
+          ],
+          [
+            "clip_c88ff759-7d69-4edd-b567-c4b8dcf4de9b",
+            [
+              19.38,
+              19.81
+            ]
+          ]
+        ]
+      ],
+      [
+        "1670f99c-4623-4b7b-a089-9ada47be90d7",
+        [
+          [
+            "cc96aff4-cb69-4c98-8bfe-eb8e975a6c03",
+            [
+              6,
+              18
+            ]
+          ]
+        ]
+      ],
+      [
+        "468cb75b-642c-499b-adbf-60775f71abe1",
+        [
+          [
+            "a3ac5f10-b815-4581-b07b-c528d4d4a251",
+            [
+              14,
+              18
+            ]
+          ]
+        ]
+      ],
+      [
+        "bc863a58-18ef-4019-9885-7600c9a5cd6f",
+        [
+          [
+            "79b89d4a-f296-4add-8672-5d8283dd2a12",
+            [
+              2,
+              6
+            ]
+          ],
+          [
+            "d3653c46-9356-4f9b-90cc-5fc54ab8002d",
+            [
+              8,
+              12
+            ]
+          ]
+        ]
+      ]
+    ]
+  },
+  "after": {
+    "project": "project_a5fdb45f-f494-4bc0-9d13-fd443c126fa4",
+    "revision": 113,
+    "trackIds": [
+      "source-audio:track_1737c026-8b70-4486-a0b4-efc446e25539",
+      "track_84d7ca67-4131-472d-bab5-d49848a3cadc",
+      "track_47eedf16-f7d1-4e56-9d35-42ce050fe270",
+      "1670f99c-4623-4b7b-a089-9ada47be90d7",
+      "bc863a58-18ef-4019-9885-7600c9a5cd6f",
+      "a4111d04-3ab2-4a95-ac8d-272a068f506f"
+    ],
+    "N1": [
+      {
+        "track": "a4111d04-3ab2-4a95-ac8d-272a068f506f",
+        "type": "audio",
+        "role": "background",
+        "linkedVideo": null,
+        "muted": false,
+        "range": [
+          2,
+          6.000078582763671
+        ],
+        "file": "asset_a6076cdb-0e26-415a-abcf-d863e4f31e59",
+        "source": [
+          0,
+          4.000078582763671
+        ],
+        "volume": 1,
+        "rate": 1
+      }
+    ],
+    "K": [
+      {
+        "track": "bc863a58-18ef-4019-9885-7600c9a5cd6f",
+        "type": "audio",
+        "role": "background",
+        "linkedVideo": null,
+        "muted": false,
+        "range": [
+          4,
+          8.000076293945312
+        ],
+        "file": "asset_a6076cdb-0e26-415a-abcf-d863e4f31e59",
+        "source": [
+          7.9999237060546875,
+          12
+        ],
+        "volume": 1,
+        "rate": 1
+      }
+    ],
+    "timeline": [
+      [
+        "source-audio:track_1737c026-8b70-4486-a0b4-efc446e25539",
+        [
+          [
+            "clip_f0e227b1-3feb-4311-9d57-35ede2d717ef",
+            [
+              0,
+              20
+            ]
+          ]
+        ]
+      ],
+      [
+        "track_84d7ca67-4131-472d-bab5-d49848a3cadc",
+        [
+          [
+            "clip_e0f8001b-5558-45a7-846c-25ecbb2808b5",
+            [
+              0,
+              20
+            ]
+          ]
+        ]
+      ],
+      [
+        "track_47eedf16-f7d1-4e56-9d35-42ce050fe270",
+        [
+          [
+            "clip_9dbec1dc-732f-42fd-9ff5-0c16893ee973",
+            [
+              0.16,
+              7.36
+            ]
+          ],
+          [
+            "clip_e6f43155-8aa3-4565-8bf1-fd9b0e3b95f6",
+            [
+              8.6,
+              11.51
+            ]
+          ],
+          [
+            "clip_28286d1f-16a7-4891-b700-4e259fb669a3",
+            [
+              12,
+              17.08
+            ]
+          ],
+          [
+            "clip_b9f0035d-cf21-4cb8-82f3-0041c2d713f8",
+            [
+              17.96,
+              18.99
+            ]
+          ],
+          [
+            "clip_c88ff759-7d69-4edd-b567-c4b8dcf4de9b",
+            [
+              19.38,
+              19.81
+            ]
+          ]
+        ]
+      ],
+      [
+        "1670f99c-4623-4b7b-a089-9ada47be90d7",
+        [
+          [
+            "cc96aff4-cb69-4c98-8bfe-eb8e975a6c03",
+            [
+              6,
+              18
+            ]
+          ]
+        ]
+      ],
+      [
+        "bc863a58-18ef-4019-9885-7600c9a5cd6f",
+        [
+          [
+            "a3ac5f10-b815-4581-b07b-c528d4d4a251",
+            [
+              4,
+              8
+            ]
+          ]
+        ]
+      ],
+      [
+        "a4111d04-3ab2-4a95-ac8d-272a068f506f",
+        [
+          [
+            "79b89d4a-f296-4add-8672-5d8283dd2a12",
+            [
+              2,
+              6
+            ]
+          ],
+          [
+            "d3653c46-9356-4f9b-90cc-5fc54ab8002d",
+            [
+              8,
+              12
+            ]
+          ]
+        ]
+      ]
+    ]
+  },
+  "trackChanges": {
+    "new": [
+      "a4111d04-3ab2-4a95-ac8d-272a068f506f"
+    ],
+    "removed": [
+      "468cb75b-642c-499b-adbf-60775f71abe1"
+    ]
+  },
+  "reopened": {
+    "project": "project_a5fdb45f-f494-4bc0-9d13-fd443c126fa4",
+    "revision": 115,
+    "trackIds": [
+      "source-audio:track_1737c026-8b70-4486-a0b4-efc446e25539",
+      "track_84d7ca67-4131-472d-bab5-d49848a3cadc",
+      "track_47eedf16-f7d1-4e56-9d35-42ce050fe270",
+      "1670f99c-4623-4b7b-a089-9ada47be90d7",
+      "bc863a58-18ef-4019-9885-7600c9a5cd6f",
+      "a4111d04-3ab2-4a95-ac8d-272a068f506f"
+    ],
+    "N1": [
+      {
+        "track": "a4111d04-3ab2-4a95-ac8d-272a068f506f",
+        "type": "audio",
+        "role": "background",
+        "linkedVideo": null,
+        "muted": false,
+        "range": [
+          2,
+          6.000078582763671
+        ],
+        "file": "asset_a6076cdb-0e26-415a-abcf-d863e4f31e59",
+        "source": [
+          0,
+          4.000078582763671
+        ],
+        "volume": 1,
+        "rate": 1
+      }
+    ],
+    "K": [
+      {
+        "track": "bc863a58-18ef-4019-9885-7600c9a5cd6f",
+        "type": "audio",
+        "role": "background",
+        "linkedVideo": null,
+        "muted": false,
+        "range": [
+          4,
+          8.000076293945312
+        ],
+        "file": "asset_a6076cdb-0e26-415a-abcf-d863e4f31e59",
+        "source": [
+          7.9999237060546875,
+          12
+        ],
+        "volume": 1,
+        "rate": 1
+      }
+    ],
+    "timeline": [
+      [
+        "source-audio:track_1737c026-8b70-4486-a0b4-efc446e25539",
+        [
+          [
+            "clip_f0e227b1-3feb-4311-9d57-35ede2d717ef",
+            [
+              0,
+              20
+            ]
+          ]
+        ]
+      ],
+      [
+        "track_84d7ca67-4131-472d-bab5-d49848a3cadc",
+        [
+          [
+            "clip_e0f8001b-5558-45a7-846c-25ecbb2808b5",
+            [
+              0,
+              20
+            ]
+          ]
+        ]
+      ],
+      [
+        "track_47eedf16-f7d1-4e56-9d35-42ce050fe270",
+        [
+          [
+            "clip_9dbec1dc-732f-42fd-9ff5-0c16893ee973",
+            [
+              0.16,
+              7.36
+            ]
+          ],
+          [
+            "clip_e6f43155-8aa3-4565-8bf1-fd9b0e3b95f6",
+            [
+              8.6,
+              11.51
+            ]
+          ],
+          [
+            "clip_28286d1f-16a7-4891-b700-4e259fb669a3",
+            [
+              12,
+              17.08
+            ]
+          ],
+          [
+            "clip_b9f0035d-cf21-4cb8-82f3-0041c2d713f8",
+            [
+              17.96,
+              18.99
+            ]
+          ],
+          [
+            "clip_c88ff759-7d69-4edd-b567-c4b8dcf4de9b",
+            [
+              19.38,
+              19.81
+            ]
+          ]
+        ]
+      ],
+      [
+        "1670f99c-4623-4b7b-a089-9ada47be90d7",
+        [
+          [
+            "cc96aff4-cb69-4c98-8bfe-eb8e975a6c03",
+            [
+              6,
+              18
+            ]
+          ]
+        ]
+      ],
+      [
+        "bc863a58-18ef-4019-9885-7600c9a5cd6f",
+        [
+          [
+            "a3ac5f10-b815-4581-b07b-c528d4d4a251",
+            [
+              4,
+              8
+            ]
+          ]
+        ]
+      ],
+      [
+        "a4111d04-3ab2-4a95-ac8d-272a068f506f",
+        [
+          [
+            "79b89d4a-f296-4add-8672-5d8283dd2a12",
+            [
+              2,
+              6
+            ]
+          ],
+          [
+            "d3653c46-9356-4f9b-90cc-5fc54ab8002d",
+            [
+              8,
+              12
+            ]
+          ]
+        ]
+      ]
+    ]
+  },
+  "restored": true,
+  "final": {
+    "project": "project_a5fdb45f-f494-4bc0-9d13-fd443c126fa4",
+    "revision": 126,
+    "trackIds": [
+      "source-audio:track_1737c026-8b70-4486-a0b4-efc446e25539",
+      "track_84d7ca67-4131-472d-bab5-d49848a3cadc",
+      "track_47eedf16-f7d1-4e56-9d35-42ce050fe270",
+      "1670f99c-4623-4b7b-a089-9ada47be90d7",
+      "468cb75b-642c-499b-adbf-60775f71abe1",
+      "bc863a58-18ef-4019-9885-7600c9a5cd6f"
+    ],
+    "N1": [
+      {
+        "track": "bc863a58-18ef-4019-9885-7600c9a5cd6f",
+        "type": "audio",
+        "role": "background",
+        "linkedVideo": null,
+        "muted": false,
+        "range": [
+          2,
+          6.000078582763671
+        ],
+        "file": "asset_a6076cdb-0e26-415a-abcf-d863e4f31e59",
+        "source": [
+          0,
+          4.000078582763671
+        ],
+        "volume": 1,
+        "rate": 1
+      }
+    ],
+    "K": [
+      {
+        "track": "468cb75b-642c-499b-adbf-60775f71abe1",
+        "type": "audio",
+        "role": "background",
+        "linkedVideo": null,
+        "muted": false,
+        "range": [
+          14,
+          18.000076293945312
+        ],
+        "file": "asset_a6076cdb-0e26-415a-abcf-d863e4f31e59",
+        "source": [
+          7.9999237060546875,
+          12
+        ],
+        "volume": 1,
+        "rate": 1
+      }
+    ],
+    "timeline": [
+      [
+        "source-audio:track_1737c026-8b70-4486-a0b4-efc446e25539",
+        [
+          [
+            "clip_f0e227b1-3feb-4311-9d57-35ede2d717ef",
+            [
+              0,
+              20
+            ]
+          ]
+        ]
+      ],
+      [
+        "track_84d7ca67-4131-472d-bab5-d49848a3cadc",
+        [
+          [
+            "clip_e0f8001b-5558-45a7-846c-25ecbb2808b5",
+            [
+              0,
+              20
+            ]
+          ]
+        ]
+      ],
+      [
+        "track_47eedf16-f7d1-4e56-9d35-42ce050fe270",
+        [
+          [
+            "clip_9dbec1dc-732f-42fd-9ff5-0c16893ee973",
+            [
+              0.16,
+              7.36
+            ]
+          ],
+          [
+            "clip_e6f43155-8aa3-4565-8bf1-fd9b0e3b95f6",
+            [
+              8.6,
+              11.51
+            ]
+          ],
+          [
+            "clip_28286d1f-16a7-4891-b700-4e259fb669a3",
+            [
+              12,
+              17.08
+            ]
+          ],
+          [
+            "clip_b9f0035d-cf21-4cb8-82f3-0041c2d713f8",
+            [
+              17.96,
+              18.99
+            ]
+          ],
+          [
+            "clip_c88ff759-7d69-4edd-b567-c4b8dcf4de9b",
+            [
+              19.38,
+              19.81
+            ]
+          ]
+        ]
+      ],
+      [
+        "1670f99c-4623-4b7b-a089-9ada47be90d7",
+        [
+          [
+            "cc96aff4-cb69-4c98-8bfe-eb8e975a6c03",
+            [
+              6,
+              18
+            ]
+          ]
+        ]
+      ],
+      [
+        "468cb75b-642c-499b-adbf-60775f71abe1",
+        [
+          [
+            "a3ac5f10-b815-4581-b07b-c528d4d4a251",
+            [
+              14,
+              18
+            ]
+          ]
+        ]
+      ],
+      [
+        "bc863a58-18ef-4019-9885-7600c9a5cd6f",
+        [
+          [
+            "79b89d4a-f296-4add-8672-5d8283dd2a12",
+            [
+              2,
+              6
+            ]
+          ],
+          [
+            "d3653c46-9356-4f9b-90cc-5fc54ab8002d",
+            [
+              8,
+              12
+            ]
+          ]
+        ]
+      ]
+    ]
+  },
+  "status": "Failed",
+  "date": "2026-12-11",
+  "environment": "production",
+  "verifiedAt": "2026-12-11T18:26:06+08:00",
+  "caseNumber": "WLAX-1103",
+  "auditionReadback": [
+    {
+      "tag": "audition-N1",
+      "duration": 1.2,
+      "channels": 2,
+      "rms": 0.03314152698212607,
+      "peak": 0.20402292907238007,
+      "blocksAboveNoise": 22
+    },
+    {
+      "tag": "audition-K",
+      "duration": 0.9,
+      "channels": 2,
+      "rms": 0.021483324070589952,
+      "peak": 0.16793520748615265,
+      "blocksAboveNoise": 13
+    }
+  ],
+  "evidenceRoot": "reports/erye199-139-rerun-production-20261211",
+  "n2": {
+    "id": "d3653c46-9356-4f9b-90cc-5fc54ab8002d",
+    "beforeTrack": "bc863a58-18ef-4019-9885-7600c9a5cd6f",
+    "afterTrack": "a4111d04-3ab2-4a95-ac8d-272a068f506f",
+    "clipUnchanged": true
+  }
+}

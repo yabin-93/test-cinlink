@@ -1,0 +1,31 @@
+{
+  "serialNumber": "FWXC-1010",
+  "caseId": "QENH-004",
+  "environment": "production",
+  "browser": "Google Chrome",
+  "originalResult": "Passed",
+  "cloudStatus": "✅AI通过",
+  "cloudReadbackVerified": true,
+  "report": "docs/defects/fixed-monitor-20261211-095242.md",
+  "originalSession": "c9f8ad94-aaac-45f2-8621-443268e4c2e5",
+  "evidence": "reports/fixed-monitor-20261211-095242/execution/1010",
+  "expansions": {
+    "E1": {
+      "result": "Passed"
+    },
+    "E2": {
+      "result": "Passed",
+      "sessionId": "b86f067e-0567-41dc-a6d1-2243471871b9",
+      "atBeijing": "2026-12-11T13:59:35+08:00",
+      "conversationSecondsDisplayed": 3262,
+      "actual": "F20/G2 separate MP4 downloads with completed decode at 2560×1440. F20 20 s/30 fps/600 frames; normalized audio identical to source. G2 24 s/24 fps/576 frames/no audio; purple triangle frames at 11.75 and 13.00 s match verified reference output.",
+      "evidence": [
+        "reports/fixed-monitor-20261211-095242/execution/1010/e2-final.jpg",
+        "reports/fixed-monitor-20261211-095242/execution/1010/e2-f20-video-audit.json",
+        "reports/fixed-monitor-20261211-095242/execution/1010/e2-g2-video-audit.json",
+        "reports/fixed-monitor-20261211-095242/execution/1010/e2-g2-frames/frame-11.75.png",
+        "reports/fixed-monitor-20261211-095242/execution/1010/e2-g2-frames/frame-13.00.png"
+      ]
+    }
+  }
+}

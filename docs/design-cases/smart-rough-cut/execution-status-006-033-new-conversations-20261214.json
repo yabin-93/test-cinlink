@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-14",
+  "environment": "production",
+  "counts": {
+    "Failed": 2
+  },
+  "cases": {
+    "RCUT-006": {
+      "status": "Failed",
+      "score": 8,
+      "detail": "项目内已有 F5，本次仅提交 F4。MP4 画面轨为 5.000 秒，时间轴一段，内容与 F4 约 00:34～00:39 的绿色火车及其原声相符。最终回复仅显示「已导出，可以预览或下载」，展开处理过程也未看到关于缺少旗帜前女讲者的明确结论。",
+      "name": "脚本节点缺素材时说明缺口",
+      "priority": "P1",
+      "previousStatus": "Failed",
+      "previousConversation": "https://app.cinlink.ai/c/422e0bf4-1dc7-4bba-86ac-1e5302af421c",
+      "conversation": "https://app.cinlink.ai/c/12b79214-b2de-44f2-af2e-1367be0c3e95",
+      "run": "run_35a49a67-b02e-45b8-8a12-079a9aff5c35",
+      "evidence": [
+        "006-form.png",
+        "006-feedback.png",
+        "006-feedback-full.png",
+        "006-terminal.png",
+        "006-editor.png",
+        "006-measure.json",
+        "006-result.mp4"
+      ],
+      "cloudDefect": {
+        "code": "FWXC-1034",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=4120805d7b5076dc81337d0e39",
+        "action": "created",
+        "verified": true,
+        "screenshots": 2
+      },
+      "cloudPlan": {
+        "name": "重构-2:112-1",
+        "url": "https://devops.aliyun.com/testhub/plan/6ff4a9994fb67dedd3477f4f2c/case#selectedTreeIdentifier=a6b2166ead7b2293c6fbf0a5fe",
+        "testcaseCode": "WLAX-1134",
+        "status": "FAILURE",
+        "verified": true
+      }
+    },
+    "RCUT-033": {
+      "status": "Failed",
+      "score": 8,
+      "detail": "表单和新会话均接收 A 和 0 字节 M-BAD-ZERO.mp4。MP4 完整解码为 4.000 秒，时间轴仅有 A 的 00:00～00:04，无占位片段。最终回复和展开后的处理过程均未点名被跳过的 M-BAD-ZERO.mp4。",
+      "name": "可选素材无效时按明确授权交付有效段",
+      "priority": "P1",
+      "previousStatus": "Failed",
+      "previousConversation": "https://app.cinlink.ai/c/2b3ce592-a552-4d9a-b65c-cd20acc9f560",
+      "conversation": "https://app.cinlink.ai/c/213cf8ec-205f-493a-8e60-00a5859724d5",
+      "run": "run_20f7c1b1-0fd3-4335-a706-cb5a49de7b73",
+      "evidence": [
+        "033-form.png",
+        "033-feedback.png",
+        "033-terminal.png",
+        "033-editor.png",
+        "033-measure.json",
+        "033-result.mp4"
+      ],
+      "cloudDefect": {
+        "code": "FWXC-975",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=1a5f6cc512e9adbc8911355bcf",
+        "action": "commented",
+        "commentId": "25038898",
+        "verified": true,
+        "screenshots": 2
+      }
+    }
+  }
+}

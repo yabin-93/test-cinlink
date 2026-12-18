@@ -1,0 +1,578 @@
+{
+  "id": "ERYE199-138",
+  "project": "project_4060cf46-93de-4cf6-b824-9073e70eff3b",
+  "url": "https://app.cinlink.ai/c/448ecd79-af3e-4a92-850c-1135e98a398d",
+  "expected": {
+    "q": [
+      8,
+      12
+    ],
+    "q2": [
+      10,
+      14
+    ]
+  },
+  "checks": {
+    "dropAt10": true,
+    "qStaysOnTrackAndRange": false,
+    "newTrackContainsQ2": false,
+    "completeSourceRanges": true,
+    "otherVideoAudioSubtitleUnchanged": true,
+    "timelineMatchesSavedTracks": true,
+    "savedDrop": true,
+    "undoRestoresBaseline": true,
+    "redoReappliesDrop": true,
+    "reopenPreservesDrop": true
+  },
+  "preview": [
+    {
+      "time": 9.2,
+      "playing": false,
+      "videos": [
+        {
+          "time": 0,
+          "paused": true,
+          "readyState": 4,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "time": 9.22,
+          "paused": true,
+          "readyState": 1,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "time": 1.22,
+          "paused": true,
+          "readyState": 1,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "time": 0,
+          "paused": true,
+          "readyState": 4,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "time": 0,
+          "paused": true,
+          "readyState": 4,
+          "width": 1280,
+          "height": 720
+        }
+      ]
+    },
+    {
+      "time": 17.2,
+      "playing": false,
+      "videos": [
+        {
+          "time": 0,
+          "paused": true,
+          "readyState": 4,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "time": 17.18,
+          "paused": true,
+          "readyState": 4,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "time": 3.129999,
+          "paused": true,
+          "readyState": 1,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "time": 0,
+          "paused": true,
+          "readyState": 4,
+          "width": 1280,
+          "height": 720
+        }
+      ]
+    },
+    {
+      "time": 9.2,
+      "playing": false,
+      "videos": [
+        {
+          "time": 0,
+          "paused": true,
+          "readyState": 4,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "time": 9.2,
+          "paused": true,
+          "readyState": 4,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "time": 0,
+          "paused": true,
+          "readyState": 4,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "time": 1.199999,
+          "paused": true,
+          "readyState": 4,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "time": 0,
+          "paused": true,
+          "readyState": 4,
+          "width": 1280,
+          "height": 720
+        }
+      ]
+    },
+    {
+      "time": 10.8,
+      "playing": false,
+      "videos": [
+        {
+          "time": 0,
+          "paused": true,
+          "readyState": 4,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "time": 10.78,
+          "paused": true,
+          "readyState": 1,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "time": 0.779999,
+          "paused": true,
+          "readyState": 1,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "time": 2.779999,
+          "paused": true,
+          "readyState": 1,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "time": 0,
+          "paused": true,
+          "readyState": 4,
+          "width": 1280,
+          "height": 720
+        }
+      ]
+    },
+    {
+      "time": 13.2,
+      "playing": false,
+      "videos": [
+        {
+          "time": 0,
+          "paused": true,
+          "readyState": 4,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "time": 13.18,
+          "paused": true,
+          "readyState": 1,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "time": 3.14,
+          "paused": true,
+          "readyState": 1,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "time": 0,
+          "paused": true,
+          "readyState": 4,
+          "width": 1280,
+          "height": 720
+        }
+      ]
+    }
+  ],
+  "before": {
+    "revision": 58,
+    "videoIds": [
+      "track_1043813e-53d5-41ae-8894-00b5b6154438",
+      "33a29a45-5d27-469f-81f3-1dda5622a37e",
+      "713d6671-f52a-4433-a721-782216100833"
+    ],
+    "q": [
+      {
+        "track": "33a29a45-5d27-469f-81f3-1dda5622a37e",
+        "range": [
+          8,
+          12
+        ],
+        "file": "asset_ff5a39f6-9581-48d2-a367-e75c1e74ab37",
+        "source": [
+          0,
+          4
+        ],
+        "rate": 1
+      }
+    ],
+    "q2": [
+      {
+        "track": "713d6671-f52a-4433-a721-782216100833",
+        "range": [
+          14,
+          18
+        ],
+        "file": "asset_ff5a39f6-9581-48d2-a367-e75c1e74ab37",
+        "source": [
+          0,
+          4
+        ],
+        "rate": 1
+      }
+    ],
+    "visibleQ": [
+      {
+        "track": "33a29a45-5d27-469f-81f3-1dda5622a37e",
+        "label": "视频 视频 00:08.00–00:12.00"
+      }
+    ],
+    "visibleQ2": [
+      {
+        "track": "713d6671-f52a-4433-a721-782216100833",
+        "label": "视频 视频 00:14.00–00:18.00"
+      }
+    ]
+  },
+  "after": {
+    "revision": 59,
+    "videoIds": [
+      "track_1043813e-53d5-41ae-8894-00b5b6154438",
+      "33a29a45-5d27-469f-81f3-1dda5622a37e",
+      "collision-video-track:33a29a45-5d27-469f-81f3-1dda5622a37e:dff31943-2c24-4b73-b80e-1851559ff340"
+    ],
+    "q": [
+      {
+        "track": "collision-video-track:33a29a45-5d27-469f-81f3-1dda5622a37e:dff31943-2c24-4b73-b80e-1851559ff340",
+        "range": [
+          8,
+          12
+        ],
+        "file": "asset_ff5a39f6-9581-48d2-a367-e75c1e74ab37",
+        "source": [
+          0,
+          4
+        ],
+        "rate": 1
+      }
+    ],
+    "q2": [
+      {
+        "track": "33a29a45-5d27-469f-81f3-1dda5622a37e",
+        "range": [
+          10,
+          14
+        ],
+        "file": "asset_ff5a39f6-9581-48d2-a367-e75c1e74ab37",
+        "source": [
+          0,
+          4
+        ],
+        "rate": 1
+      }
+    ],
+    "visibleQ": [
+      {
+        "track": "collision-video-track:33a29a45-5d27-469f-81f3-1dda5622a37e:dff31943-2c24-4b73-b80e-1851559ff340",
+        "label": "视频 视频 00:08.00–00:12.00"
+      }
+    ],
+    "visibleQ2": [
+      {
+        "track": "33a29a45-5d27-469f-81f3-1dda5622a37e",
+        "label": "视频 视频 00:10.00–00:14.00"
+      }
+    ]
+  },
+  "undo": {
+    "revision": 60,
+    "videoIds": [
+      "track_1043813e-53d5-41ae-8894-00b5b6154438",
+      "33a29a45-5d27-469f-81f3-1dda5622a37e",
+      "713d6671-f52a-4433-a721-782216100833"
+    ],
+    "q": [
+      {
+        "track": "33a29a45-5d27-469f-81f3-1dda5622a37e",
+        "range": [
+          8,
+          12
+        ],
+        "file": "asset_ff5a39f6-9581-48d2-a367-e75c1e74ab37",
+        "source": [
+          0,
+          4
+        ],
+        "rate": 1
+      }
+    ],
+    "q2": [
+      {
+        "track": "713d6671-f52a-4433-a721-782216100833",
+        "range": [
+          14,
+          18
+        ],
+        "file": "asset_ff5a39f6-9581-48d2-a367-e75c1e74ab37",
+        "source": [
+          0,
+          4
+        ],
+        "rate": 1
+      }
+    ],
+    "visibleQ": [
+      {
+        "track": "33a29a45-5d27-469f-81f3-1dda5622a37e",
+        "label": "视频 视频 00:08.00–00:12.00"
+      }
+    ],
+    "visibleQ2": [
+      {
+        "track": "713d6671-f52a-4433-a721-782216100833",
+        "label": "视频 视频 00:14.00–00:18.00"
+      }
+    ]
+  },
+  "redo": {
+    "revision": 61,
+    "videoIds": [
+      "track_1043813e-53d5-41ae-8894-00b5b6154438",
+      "33a29a45-5d27-469f-81f3-1dda5622a37e",
+      "collision-video-track:33a29a45-5d27-469f-81f3-1dda5622a37e:dff31943-2c24-4b73-b80e-1851559ff340"
+    ],
+    "q": [
+      {
+        "track": "collision-video-track:33a29a45-5d27-469f-81f3-1dda5622a37e:dff31943-2c24-4b73-b80e-1851559ff340",
+        "range": [
+          8,
+          12
+        ],
+        "file": "asset_ff5a39f6-9581-48d2-a367-e75c1e74ab37",
+        "source": [
+          0,
+          4
+        ],
+        "rate": 1
+      }
+    ],
+    "q2": [
+      {
+        "track": "33a29a45-5d27-469f-81f3-1dda5622a37e",
+        "range": [
+          10,
+          14
+        ],
+        "file": "asset_ff5a39f6-9581-48d2-a367-e75c1e74ab37",
+        "source": [
+          0,
+          4
+        ],
+        "rate": 1
+      }
+    ],
+    "visibleQ": [
+      {
+        "track": "collision-video-track:33a29a45-5d27-469f-81f3-1dda5622a37e:dff31943-2c24-4b73-b80e-1851559ff340",
+        "label": "视频 视频 00:08.00–00:12.00"
+      }
+    ],
+    "visibleQ2": [
+      {
+        "track": "33a29a45-5d27-469f-81f3-1dda5622a37e",
+        "label": "视频 视频 00:10.00–00:14.00"
+      }
+    ]
+  },
+  "reopened": {
+    "revision": 61,
+    "videoIds": [
+      "track_1043813e-53d5-41ae-8894-00b5b6154438",
+      "33a29a45-5d27-469f-81f3-1dda5622a37e",
+      "collision-video-track:33a29a45-5d27-469f-81f3-1dda5622a37e:dff31943-2c24-4b73-b80e-1851559ff340"
+    ],
+    "q": [
+      {
+        "track": "collision-video-track:33a29a45-5d27-469f-81f3-1dda5622a37e:dff31943-2c24-4b73-b80e-1851559ff340",
+        "range": [
+          8,
+          12
+        ],
+        "file": "asset_ff5a39f6-9581-48d2-a367-e75c1e74ab37",
+        "source": [
+          0,
+          4
+        ],
+        "rate": 1
+      }
+    ],
+    "q2": [
+      {
+        "track": "33a29a45-5d27-469f-81f3-1dda5622a37e",
+        "range": [
+          10,
+          14
+        ],
+        "file": "asset_ff5a39f6-9581-48d2-a367-e75c1e74ab37",
+        "source": [
+          0,
+          4
+        ],
+        "rate": 1
+      }
+    ],
+    "visibleQ": [
+      {
+        "track": "collision-video-track:33a29a45-5d27-469f-81f3-1dda5622a37e:dff31943-2c24-4b73-b80e-1851559ff340",
+        "label": "视频 视频 00:08.00–00:12.00"
+      }
+    ],
+    "visibleQ2": [
+      {
+        "track": "33a29a45-5d27-469f-81f3-1dda5622a37e",
+        "label": "视频 视频 00:10.00–00:14.00"
+      }
+    ]
+  },
+  "restored": true,
+  "final": {
+    "revision": 62,
+    "videoIds": [
+      "track_1043813e-53d5-41ae-8894-00b5b6154438",
+      "33a29a45-5d27-469f-81f3-1dda5622a37e",
+      "713d6671-f52a-4433-a721-782216100833"
+    ],
+    "q": [
+      {
+        "track": "33a29a45-5d27-469f-81f3-1dda5622a37e",
+        "range": [
+          8,
+          12
+        ],
+        "file": "asset_ff5a39f6-9581-48d2-a367-e75c1e74ab37",
+        "source": [
+          0,
+          4
+        ],
+        "rate": 1
+      }
+    ],
+    "q2": [
+      {
+        "track": "713d6671-f52a-4433-a721-782216100833",
+        "range": [
+          14,
+          18
+        ],
+        "file": "asset_ff5a39f6-9581-48d2-a367-e75c1e74ab37",
+        "source": [
+          0,
+          4
+        ],
+        "rate": 1
+      }
+    ],
+    "visibleQ": [
+      {
+        "track": "33a29a45-5d27-469f-81f3-1dda5622a37e",
+        "label": "视频 视频 00:08.00–00:12.00"
+      }
+    ],
+    "visibleQ2": [
+      {
+        "track": "713d6671-f52a-4433-a721-782216100833",
+        "label": "视频 视频 00:14.00–00:18.00"
+      }
+    ]
+  },
+  "status": "Failed",
+  "date": "2026-12-11",
+  "checkedAt": "2026-12-11T17:56:58+08:00",
+  "environment": "production",
+  "cloudCase": {
+    "id": "WLAX-1102",
+    "url": "https://devops.aliyun.com/testhub/plan/6ff4a9994fb67dedd3477f4f2c/case#selectedTreeIdentifier=6a6948d8fb948d5e2815239c59&openWorkitemIdentifier=336515c1de034a273a7691a7d6",
+    "updatedInThisRun": false
+  },
+  "isolatedPreview": {
+    "cases": [
+      {
+        "tag": "isolated-Q",
+        "time": 9.2,
+        "layers": [
+          {
+            "time": 1.199999,
+            "ready": 4,
+            "z": 1,
+            "visible": true
+          }
+        ]
+      },
+      {
+        "tag": "isolated-overlap",
+        "time": 10.8,
+        "layers": [
+          {
+            "time": 0.8,
+            "ready": 4,
+            "z": 2,
+            "visible": true
+          },
+          {
+            "time": 2.8,
+            "ready": 4,
+            "z": 1,
+            "visible": true
+          }
+        ]
+      },
+      {
+        "tag": "isolated-Q2",
+        "time": 13.2,
+        "layers": [
+          {
+            "time": 3.199999,
+            "ready": 4,
+            "z": 2,
+            "visible": true
+          }
+        ]
+      }
+    ],
+    "restored": true
+  },
+  "evidenceRoot": "reports/erye199-138-rerun-production-20261211"
+}

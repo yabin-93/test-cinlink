@@ -1,0 +1,790 @@
+{
+  "caseId": "ERYE199-107",
+  "status": "Passed",
+  "environment": "production",
+  "phase": "completed",
+  "completedAt": "2026-12-10T18:30:37+08:00",
+  "automation": "PLAN",
+  "executionMethod": "Ego Browser 生产界面实测",
+  "variantCounts": {
+    "Passed": 8,
+    "Failed": 0,
+    "Blocked": 0,
+    "Not Run": 0
+  },
+  "variants": [
+    {
+      "profile": "X1",
+      "tag": "V-head",
+      "role": "V",
+      "edge": "start",
+      "url": "https://app.cinlink.ai/c/da666e29-78a4-4db1-91e6-c1692c9d776e",
+      "ranges": {
+        "V": {
+          "before": [
+            0,
+            20
+          ],
+          "after": [
+            0.5,
+            20
+          ],
+          "expected": [
+            0.5,
+            20
+          ]
+        },
+        "B": {
+          "before": [
+            0,
+            20
+          ],
+          "after": [
+            0.5,
+            20
+          ],
+          "expected": [
+            0.5,
+            20
+          ]
+        }
+      },
+      "source": {
+        "before": {
+          "V": {
+            "start": 0,
+            "in": 0,
+            "out": 20
+          },
+          "B": {
+            "start": 0,
+            "in": 0,
+            "out": 20
+          }
+        },
+        "after": {
+          "V": {
+            "start": 0.49999465942382815,
+            "in": 0.49999465942382815,
+            "out": 20
+          },
+          "B": {
+            "start": 0.49999465942382815,
+            "in": 0.49999465942382815,
+            "out": 20
+          }
+        }
+      },
+      "checks": {
+        "changed": true,
+        "alignment": true,
+        "target": true,
+        "linked": true,
+        "sameTargets": true,
+        "nonTargets": true,
+        "sourceTarget": true,
+        "sourceLinked": true,
+        "savedAfter": true,
+        "undo": true,
+        "redo": true,
+        "reopen": true,
+        "sameConversation": true
+      },
+      "backgroundRowRebuilt": true,
+      "reopened": {
+        "V": [
+          0.5,
+          20
+        ],
+        "B": [
+          0.5,
+          20
+        ]
+      },
+      "reset": {
+        "method": "undo",
+        "matches": true
+      },
+      "status": "Passed"
+    },
+    {
+      "profile": "X1",
+      "tag": "V-tail",
+      "role": "V",
+      "edge": "end",
+      "url": "https://app.cinlink.ai/c/da666e29-78a4-4db1-91e6-c1692c9d776e",
+      "ranges": {
+        "V": {
+          "before": [
+            0,
+            20
+          ],
+          "after": [
+            0,
+            19.5
+          ],
+          "expected": [
+            0,
+            19.5
+          ]
+        },
+        "B": {
+          "before": [
+            0,
+            20
+          ],
+          "after": [
+            0,
+            19.5
+          ],
+          "expected": [
+            0,
+            19.5
+          ]
+        }
+      },
+      "source": {
+        "before": {
+          "V": {
+            "start": 0,
+            "in": 0,
+            "out": 20
+          },
+          "B": {
+            "start": 0,
+            "in": 0,
+            "out": 20
+          }
+        },
+        "after": {
+          "V": {
+            "start": 0,
+            "in": 0,
+            "out": 19.500003051757812
+          },
+          "B": {
+            "start": 0,
+            "in": 0,
+            "out": 19.500003051757812
+          }
+        }
+      },
+      "checks": {
+        "changed": true,
+        "alignment": true,
+        "target": true,
+        "linked": true,
+        "sameTargets": true,
+        "nonTargets": true,
+        "sourceTarget": true,
+        "sourceLinked": true,
+        "savedAfter": true,
+        "undo": true,
+        "redo": true,
+        "reopen": true,
+        "sameConversation": true
+      },
+      "backgroundRowRebuilt": true,
+      "reopened": {
+        "V": [
+          0,
+          19.5
+        ],
+        "B": [
+          0,
+          19.5
+        ]
+      },
+      "reset": {
+        "method": "undo",
+        "matches": true
+      },
+      "status": "Passed"
+    },
+    {
+      "profile": "X1",
+      "tag": "B-head",
+      "role": "B",
+      "edge": "start",
+      "url": "https://app.cinlink.ai/c/da666e29-78a4-4db1-91e6-c1692c9d776e",
+      "ranges": {
+        "V": {
+          "before": [
+            0,
+            20
+          ],
+          "after": [
+            0.5,
+            20
+          ],
+          "expected": [
+            0.5,
+            20
+          ]
+        },
+        "B": {
+          "before": [
+            0,
+            20
+          ],
+          "after": [
+            0.5,
+            20
+          ],
+          "expected": [
+            0.5,
+            20
+          ]
+        }
+      },
+      "source": {
+        "before": {
+          "V": {
+            "start": 0,
+            "in": 0,
+            "out": 20
+          },
+          "B": {
+            "start": 0,
+            "in": 0,
+            "out": 20
+          }
+        },
+        "after": {
+          "V": {
+            "start": 0.49999465942382815,
+            "in": 0.49999465942382815,
+            "out": 20
+          },
+          "B": {
+            "start": 0.49999465942382815,
+            "in": 0.49999465942382815,
+            "out": 20
+          }
+        }
+      },
+      "checks": {
+        "changed": true,
+        "alignment": true,
+        "target": true,
+        "linked": true,
+        "sameTargets": true,
+        "nonTargets": true,
+        "sourceTarget": true,
+        "sourceLinked": true,
+        "savedAfter": true,
+        "undo": true,
+        "redo": true,
+        "reopen": true,
+        "sameConversation": true
+      },
+      "backgroundRowRebuilt": true,
+      "reopened": {
+        "V": [
+          0.5,
+          20
+        ],
+        "B": [
+          0.5,
+          20
+        ]
+      },
+      "reset": {
+        "method": "undo",
+        "matches": true
+      },
+      "status": "Passed"
+    },
+    {
+      "profile": "X1",
+      "tag": "B-tail",
+      "role": "B",
+      "edge": "end",
+      "url": "https://app.cinlink.ai/c/da666e29-78a4-4db1-91e6-c1692c9d776e",
+      "ranges": {
+        "V": {
+          "before": [
+            0,
+            20
+          ],
+          "after": [
+            0,
+            19.5
+          ],
+          "expected": [
+            0,
+            19.5
+          ]
+        },
+        "B": {
+          "before": [
+            0,
+            20
+          ],
+          "after": [
+            0,
+            19.5
+          ],
+          "expected": [
+            0,
+            19.5
+          ]
+        }
+      },
+      "source": {
+        "before": {
+          "V": {
+            "start": 0,
+            "in": 0,
+            "out": 20
+          },
+          "B": {
+            "start": 0,
+            "in": 0,
+            "out": 20
+          }
+        },
+        "after": {
+          "V": {
+            "start": 0,
+            "in": 0,
+            "out": 19.500003051757812
+          },
+          "B": {
+            "start": 0,
+            "in": 0,
+            "out": 19.500003051757812
+          }
+        }
+      },
+      "checks": {
+        "changed": true,
+        "alignment": true,
+        "target": true,
+        "linked": true,
+        "sameTargets": true,
+        "nonTargets": true,
+        "sourceTarget": true,
+        "sourceLinked": true,
+        "savedAfter": true,
+        "undo": true,
+        "redo": true,
+        "reopen": true,
+        "sameConversation": true
+      },
+      "backgroundRowRebuilt": true,
+      "reopened": {
+        "V": [
+          0,
+          19.5
+        ],
+        "B": [
+          0,
+          19.5
+        ]
+      },
+      "reset": {
+        "method": "undo",
+        "matches": true
+      },
+      "status": "Passed"
+    },
+    {
+      "profile": "X2",
+      "tag": "V-head",
+      "role": "V",
+      "edge": "start",
+      "url": "https://app.cinlink.ai/c/091a13b3-e405-47c0-96b4-44396b35f6c5",
+      "ranges": {
+        "V": {
+          "before": [
+            0,
+            20
+          ],
+          "after": [
+            0.5,
+            20
+          ],
+          "expected": [
+            0.5,
+            20
+          ]
+        },
+        "B": {
+          "before": [
+            0,
+            20
+          ],
+          "after": [
+            0.5,
+            20
+          ],
+          "expected": [
+            0.5,
+            20
+          ]
+        }
+      },
+      "source": {
+        "before": {
+          "V": {
+            "start": 0,
+            "in": 0,
+            "out": 20
+          },
+          "B": {
+            "start": 0,
+            "in": 0,
+            "out": 20
+          }
+        },
+        "after": {
+          "V": {
+            "start": 0.49999465942382815,
+            "in": 0.49999465942382815,
+            "out": 20
+          },
+          "B": {
+            "start": 0.49999465942382815,
+            "in": 0.49999465942382815,
+            "out": 20
+          }
+        }
+      },
+      "checks": {
+        "changed": true,
+        "alignment": true,
+        "target": true,
+        "linked": true,
+        "sameTargets": true,
+        "nonTargets": true,
+        "sourceTarget": true,
+        "sourceLinked": true,
+        "savedAfter": true,
+        "undo": true,
+        "redo": true,
+        "reopen": true,
+        "sameConversation": true
+      },
+      "backgroundRowRebuilt": true,
+      "reopened": {
+        "V": [
+          0.5,
+          20
+        ],
+        "B": [
+          0.5,
+          20
+        ]
+      },
+      "reset": {
+        "method": "undo",
+        "matches": true
+      },
+      "status": "Passed"
+    },
+    {
+      "profile": "X2",
+      "tag": "V-tail",
+      "role": "V",
+      "edge": "end",
+      "url": "https://app.cinlink.ai/c/091a13b3-e405-47c0-96b4-44396b35f6c5",
+      "ranges": {
+        "V": {
+          "before": [
+            0,
+            20
+          ],
+          "after": [
+            0,
+            19.5
+          ],
+          "expected": [
+            0,
+            19.5
+          ]
+        },
+        "B": {
+          "before": [
+            0,
+            20
+          ],
+          "after": [
+            0,
+            19.5
+          ],
+          "expected": [
+            0,
+            19.5
+          ]
+        }
+      },
+      "source": {
+        "before": {
+          "V": {
+            "start": 0,
+            "in": 0,
+            "out": 20
+          },
+          "B": {
+            "start": 0,
+            "in": 0,
+            "out": 20
+          }
+        },
+        "after": {
+          "V": {
+            "start": 0,
+            "in": 0,
+            "out": 19.500003051757812
+          },
+          "B": {
+            "start": 0,
+            "in": 0,
+            "out": 19.500003051757812
+          }
+        }
+      },
+      "checks": {
+        "changed": true,
+        "alignment": true,
+        "target": true,
+        "linked": true,
+        "sameTargets": true,
+        "nonTargets": true,
+        "sourceTarget": true,
+        "sourceLinked": true,
+        "savedAfter": true,
+        "undo": true,
+        "redo": true,
+        "reopen": true,
+        "sameConversation": true
+      },
+      "backgroundRowRebuilt": true,
+      "reopened": {
+        "V": [
+          0,
+          19.5
+        ],
+        "B": [
+          0,
+          19.5
+        ]
+      },
+      "reset": {
+        "method": "undo",
+        "matches": true
+      },
+      "status": "Passed"
+    },
+    {
+      "profile": "X2",
+      "tag": "B-head",
+      "role": "B",
+      "edge": "start",
+      "url": "https://app.cinlink.ai/c/091a13b3-e405-47c0-96b4-44396b35f6c5",
+      "ranges": {
+        "V": {
+          "before": [
+            0,
+            20
+          ],
+          "after": [
+            0.5,
+            20
+          ],
+          "expected": [
+            0.5,
+            20
+          ]
+        },
+        "B": {
+          "before": [
+            0,
+            20
+          ],
+          "after": [
+            0.5,
+            20
+          ],
+          "expected": [
+            0.5,
+            20
+          ]
+        }
+      },
+      "source": {
+        "before": {
+          "V": {
+            "start": 0,
+            "in": 0,
+            "out": 20
+          },
+          "B": {
+            "start": 0,
+            "in": 0,
+            "out": 20
+          }
+        },
+        "after": {
+          "V": {
+            "start": 0.49999465942382815,
+            "in": 0.49999465942382815,
+            "out": 20
+          },
+          "B": {
+            "start": 0.49999465942382815,
+            "in": 0.49999465942382815,
+            "out": 20
+          }
+        }
+      },
+      "checks": {
+        "changed": true,
+        "alignment": true,
+        "target": true,
+        "linked": true,
+        "sameTargets": true,
+        "nonTargets": true,
+        "sourceTarget": true,
+        "sourceLinked": true,
+        "savedAfter": true,
+        "undo": true,
+        "redo": true,
+        "reopen": true,
+        "sameConversation": true
+      },
+      "backgroundRowRebuilt": true,
+      "reopened": {
+        "V": [
+          0.5,
+          20
+        ],
+        "B": [
+          0.5,
+          20
+        ]
+      },
+      "reset": {
+        "method": "undo",
+        "matches": true
+      },
+      "status": "Passed"
+    },
+    {
+      "profile": "X2",
+      "tag": "B-tail",
+      "role": "B",
+      "edge": "end",
+      "url": "https://app.cinlink.ai/c/091a13b3-e405-47c0-96b4-44396b35f6c5",
+      "ranges": {
+        "V": {
+          "before": [
+            0,
+            20
+          ],
+          "after": [
+            0,
+            19.5
+          ],
+          "expected": [
+            0,
+            19.5
+          ]
+        },
+        "B": {
+          "before": [
+            0,
+            20
+          ],
+          "after": [
+            0,
+            19.5
+          ],
+          "expected": [
+            0,
+            19.5
+          ]
+        }
+      },
+      "source": {
+        "before": {
+          "V": {
+            "start": 0,
+            "in": 0,
+            "out": 20
+          },
+          "B": {
+            "start": 0,
+            "in": 0,
+            "out": 20
+          }
+        },
+        "after": {
+          "V": {
+            "start": 0,
+            "in": 0,
+            "out": 19.500003051757812
+          },
+          "B": {
+            "start": 0,
+            "in": 0,
+            "out": 19.500003051757812
+          }
+        }
+      },
+      "checks": {
+        "changed": true,
+        "alignment": true,
+        "target": true,
+        "linked": true,
+        "sameTargets": true,
+        "nonTargets": true,
+        "sourceTarget": true,
+        "sourceLinked": true,
+        "savedAfter": true,
+        "undo": true,
+        "redo": true,
+        "reopen": true,
+        "sameConversation": true
+      },
+      "backgroundRowRebuilt": true,
+      "reopened": {
+        "V": [
+          0,
+          19.5
+        ],
+        "B": [
+          0,
+          19.5
+        ]
+      },
+      "reset": {
+        "method": "undo",
+        "matches": true
+      },
+      "status": "Passed"
+    }
+  ],
+  "caseLedgerCounts": {
+    "Passed": 123,
+    "Failed": 18,
+    "Blocked": 0,
+    "Not Applicable": 0,
+    "Not Run": 0
+  },
+  "evidenceDirectory": "reports/erye199-107-production-20261210",
+  "conversations": {
+    "X1": "https://app.cinlink.ai/c/da666e29-78a4-4db1-91e6-c1692c9d776e",
+    "X2": "https://app.cinlink.ai/c/091a13b3-e405-47c0-96b4-44396b35f6c5"
+  },
+  "previousResult": {
+    "status": "Failed",
+    "report": "results-plan-failures-production-20261210-110133.md"
+  },
+  "audioPreview": {
+    "validated": 8,
+    "total": 8,
+    "evidence": "../../../../reports/erye199-107-production-20261210/audio-verification.json"
+  }
+}

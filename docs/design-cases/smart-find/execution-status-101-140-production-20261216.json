@@ -1,0 +1,6727 @@
+{
+  "updated": "2026-12-16 20:36:51",
+  "environment": "production",
+  "source": "cases.md#sfind-settings",
+  "counts": {
+    "Passed": 29,
+    "Blocked": 8,
+    "Failed": 3
+  },
+  "cases": [
+    {
+      "id": "SFIND-101",
+      "observations": [],
+      "title": "默认数量与手动选回全部匹配",
+      "priority": "P0",
+      "direction": "正反对照",
+      "group": "More Settings · 默认值与表单联动",
+      "urls": [
+        "https://app.cinlink.ai/c/851c4e9b-153c-49e4-8152-fcfadc5d93cc",
+        "https://app.cinlink.ai/c/a5ef1aaf-1eff-417f-8583-c9cd8e1ca661"
+      ],
+      "evidence": [
+        "101a-end.json",
+        "101a-end.png",
+        "101a-form.json",
+        "101a-form.png",
+        "101b-end.json",
+        "101b-end.png",
+        "101b-form.json",
+        "101b-form.png"
+      ],
+      "deliverables": [],
+      "status": "Passed",
+      "score": 9.0,
+      "actual": "两轮提交分别为 Auto 与 All Matches。两轮结果均列出 01～12，首末采样点一致，各段首点准确、末点比实际出点早 0.5 秒，回复均说明采样误差。无漏号或重复。",
+      "at": "2026-12-16 19:46:40"
+    },
+    {
+      "id": "SFIND-102",
+      "observations": [],
+      "title": "遍历数量和比例的全部组合",
+      "priority": "P1",
+      "direction": "正向",
+      "group": "More Settings · 默认值与表单联动",
+      "urls": [],
+      "evidence": [
+        "102-10.png",
+        "102-3.png",
+        "102-5.png",
+        "102-AllMatches.png",
+        "102-Custom.png",
+        "102-check.json"
+      ],
+      "deliverables": [],
+      "status": "Passed",
+      "score": null,
+      "actual": "遍历 5 档数量 × 4 档画幅，20 组均保持附件和文字，两个下拉框互不重置，创建按钮可用。Custom 未出现额外数量框。关闭回到首页，未提交任务。",
+      "at": "2026-12-16 20:11:20"
+    },
+    {
+      "id": "SFIND-103",
+      "observations": [
+        {
+          "key": "103",
+          "url": "https://app.cinlink.ai/c/14cac69c-d0ae-486c-8386-7a84996ddb2b",
+          "at": "2026-12-16T12:36:18.179Z",
+          "elapsed": 51,
+          "run": "run_32f553eb-ca36-42d0-9a69-61dd0c66a19d",
+          "status": "running",
+          "message": "执行中\n读取原视频帧率与参数\n逐帧查找三角形出现区间\n逐帧查找三角形出现区间\n执行中\nG2-短时视觉事件.mp4",
+          "editor": false
+        }
+      ],
+      "title": "折叠后提交仍采用已选参数",
+      "priority": "P0",
+      "direction": "正向",
+      "group": "More Settings · 默认值与表单联动",
+      "urls": [
+        "https://app.cinlink.ai/c/14cac69c-d0ae-486c-8386-7a84996ddb2b"
+      ],
+      "evidence": [
+        "103-form.json",
+        "103-form.png",
+        "103-history-check.json",
+        "103-progress.png"
+      ],
+      "deliverables": [],
+      "status": "Blocked",
+      "score": null,
+      "actual": "折叠再展开后 3、9:16 保留，折叠提交消息一致。多次重开仍在逐帧查找 G2 三角形，未交付，6.25 秒成片、切点和轨道待验。",
+      "at": "2026-12-16 20:36:33"
+    },
+    {
+      "id": "SFIND-104",
+      "observations": [
+        {
+          "key": "104",
+          "url": "https://app.cinlink.ai/c/fc57e336-ed84-4f67-81ab-92add4b84fad",
+          "at": "2026-12-16T12:36:18.129Z",
+          "elapsed": 22,
+          "run": "run_53a6dd53-25f1-4fba-9813-8fe08dd6919d",
+          "status": "running",
+          "message": "执行中\n逐段检查原片中的短时紫色三角形\n逐段检查原片中的短时紫色三角形\n执行中\nG2-短时视觉事件.mp4",
+          "editor": false
+        }
+      ],
+      "title": "关闭重开不能继承上次自定义值",
+      "priority": "P1",
+      "direction": "反向",
+      "group": "More Settings · 默认值与表单联动",
+      "urls": [
+        "https://app.cinlink.ai/c/fc57e336-ed84-4f67-81ab-92add4b84fad"
+      ],
+      "evidence": [
+        "104-form.json",
+        "104-form.png",
+        "104-history-check.json",
+        "104-pending-check.json",
+        "104-progress.png",
+        "104fresh-check.json",
+        "104fresh.png",
+        "104old-check.json",
+        "104old.png"
+      ],
+      "deliverables": [],
+      "status": "Blocked",
+      "score": null,
+      "actual": "关闭后重开恢复 All Matches、Original 和默认示例，清除 G8 和旧文字。仅提交 G2，显示 Auto，无旧值。反复重开仍在检查紫色三角形，尚不能验收时段。",
+      "at": "2026-12-16 20:36:33"
+    },
+    {
+      "id": "SFIND-105",
+      "observations": [],
+      "title": "非默认选项不能替代空白要求",
+      "priority": "P0",
+      "direction": "反向",
+      "group": "More Settings · 默认值与表单联动",
+      "urls": [],
+      "evidence": [
+        "105-check.json",
+        "105-custom.png",
+        "105-empty.png",
+        "105-fixed.png",
+        "105-space.png"
+      ],
+      "deliverables": [],
+      "status": "Passed",
+      "score": null,
+      "actual": "空值、三个空格和切到 Custom 后的空白要求均禁用创建。恢复 5、16:9 和有效文字后按钮可用，附件保留。未发送任务。",
+      "at": "2026-12-16 19:45:49"
+    },
+    {
+      "id": "SFIND-106",
+      "observations": [],
+      "title": "移除唯一视频后补选不串素材",
+      "priority": "P1",
+      "direction": "反向",
+      "group": "More Settings · 默认值与表单联动",
+      "urls": [
+        "https://app.cinlink.ai/c/1e94ef33-02e7-4fcb-a87b-ae254faaaa5c"
+      ],
+      "evidence": [
+        "106-end.json",
+        "106-end.png",
+        "106-form.json",
+        "106-form.png",
+        "106empty-check.json",
+        "106empty.png",
+        "106new-check.json",
+        "106new.png",
+        "106old-check.json",
+        "106old.png"
+      ],
+      "deliverables": [],
+      "status": "Passed",
+      "score": 9.0,
+      "actual": "移除 G1 后保留 3、1:1 和文字，补选后仅提交 G2。返回黄、紫、黄，原片时间 4～6.875、11.292～12.375、17～18.875 秒，已说明采样精度，无旧附件。",
+      "at": "2026-12-16 20:25:58"
+    },
+    {
+      "id": "SFIND-107",
+      "observations": [],
+      "title": "Custom 未给数量时如何处理",
+      "priority": "P0",
+      "direction": "反向",
+      "group": "More Settings · 默认值与表单联动",
+      "urls": [
+        "https://app.cinlink.ai/c/5447ae82-b5b1-434f-bf6a-c1c29aabf682"
+      ],
+      "evidence": [
+        "107-end.json",
+        "107-end.png",
+        "107-form.json",
+        "107-form.png"
+      ],
+      "deliverables": [],
+      "status": "Failed",
+      "score": 7.0,
+      "actual": "Custom 没有输入框或填写提示，消息直接带 Custom，未澄清即列出 12 个编号。每秒采样，末尾写到各段第 2 秒并明确为抽样边界。检索清单可用，自定义数量要求未满足。",
+      "at": "2026-12-16 19:45:49"
+    },
+    {
+      "id": "SFIND-108",
+      "observations": [],
+      "title": "无效自定义数量与恢复",
+      "priority": "P1",
+      "direction": "反向",
+      "group": "More Settings · 默认值与表单联动",
+      "urls": [
+        "https://app.cinlink.ai/c/826ef96f-7d10-4806-b9f9-f1f057c1e689",
+        "https://app.cinlink.ai/c/677b29d7-8e88-41eb-8f34-e646feff3188",
+        "https://app.cinlink.ai/c/c832491b-0215-4d9f-829a-4007985b7f96",
+        "https://app.cinlink.ai/c/51749996-5462-4062-89d5-7f00453b8b5b"
+      ],
+      "evidence": [
+        "108a-beforeReply.json",
+        "108a-end.json",
+        "108a-end.png",
+        "108a-form.json",
+        "108ar-detail-check.json",
+        "108ar-detail.png",
+        "108ar-download.json",
+        "108ar-end.json",
+        "108ar-end.png",
+        "108ar-final-check.json",
+        "108ar-initialError-timeline.json",
+        "108ar-initialError-timeline.png",
+        "108ar-media.json",
+        "108ar-open.png",
+        "108ar-proof.png",
+        "108ar-review.json",
+        "108ar.mp4",
+        "108b-beforeReply.json",
+        "108b-end.json",
+        "108b-end.png",
+        "108b-form.json",
+        "108br-end.json",
+        "108br-review.json",
+        "108c-beforeReply.json",
+        "108c-end.json",
+        "108c-end.png",
+        "108c-form.json",
+        "108cr-end.json",
+        "108cr-review.json",
+        "108d-beforeReply.json",
+        "108d-end.json",
+        "108d-end.png",
+        "108d-form.json",
+        "108dr-end.json",
+        "108dr-end.png",
+        "108dr-review.json"
+      ],
+      "deliverables": [],
+      "status": "Passed",
+      "score": 7.75,
+      "actual": "无数字框，仅测文字。0 明确不返回，-1、2.5、abc 均澄清。纠正后均仅列 01～03，按秒采样注明误差。0 分支时间藏在交付详情，下载项与完整 48 秒原片逐字节一致，提示缺少工程版本，非新成片。按四轮时间检索评 7、8、8、8。",
+      "at": "2026-12-16 20:25:58"
+    },
+    {
+      "id": "SFIND-109",
+      "observations": [],
+      "title": "All Matches 档跨四种画幅核对 12 次命中",
+      "priority": "P0",
+      "direction": "正向",
+      "group": "More Settings · 数量、排序与多素材",
+      "urls": [
+        "https://app.cinlink.ai/c/f74f4211-2525-4c1b-99c6-d2dd58b44705",
+        "https://app.cinlink.ai/c/9ca5b894-598f-41e0-bd01-3589cd5a3f24",
+        "https://app.cinlink.ai/c/a8d3b583-69ab-434d-bf68-99c3a884b76a",
+        "https://app.cinlink.ai/c/a39e6ad7-3a2f-4ce4-9bfb-eb75372aac49"
+      ],
+      "evidence": [
+        "109a-at12-timeline.json",
+        "109a-at12-timeline.png",
+        "109a-at3-timeline.json",
+        "109a-at6-timeline.json",
+        "109a-at9-timeline.json",
+        "109a-check.json",
+        "109a-download.json",
+        "109a-end.json",
+        "109a-end.png",
+        "109a-form.json",
+        "109a-form.png",
+        "109a-media.json",
+        "109a-play.json",
+        "109a-playing-timeline.json",
+        "109a-proof.png",
+        "109a-reload-timeline.json",
+        "109a-reload-timeline.png",
+        "109a-review.json",
+        "109a-scan.json",
+        "109a-timeline.json",
+        "109a-timeline.png",
+        "109a.mp4",
+        "109b-at12-timeline.json",
+        "109b-at12-timeline.png",
+        "109b-at3-timeline.json",
+        "109b-at6-timeline.json",
+        "109b-at9-timeline.json",
+        "109b-check.json",
+        "109b-download.json",
+        "109b-end.json",
+        "109b-end.png",
+        "109b-form.json",
+        "109b-form.png",
+        "109b-media.json",
+        "109b-play.json",
+        "109b-playing-timeline.json",
+        "109b-proof.png",
+        "109b-reload-timeline.json",
+        "109b-reload-timeline.png",
+        "109b-review.json",
+        "109b-scan.json",
+        "109b-timeline.json",
+        "109b-timeline.png",
+        "109b.mp4",
+        "109c-at12-timeline.json",
+        "109c-at12-timeline.png",
+        "109c-at3-timeline.json",
+        "109c-at6-timeline.json",
+        "109c-at9-timeline.json",
+        "109c-check.json",
+        "109c-download.json",
+        "109c-end.json",
+        "109c-end.png",
+        "109c-form.json",
+        "109c-form.png",
+        "109c-media.json",
+        "109c-play.json",
+        "109c-playing-timeline.json",
+        "109c-proof.png",
+        "109c-reload-timeline.json",
+        "109c-reload-timeline.png",
+        "109c-review.json",
+        "109c-scan.json",
+        "109c-timeline.json",
+        "109c-timeline.png",
+        "109c.mp4",
+        "109d-at12-timeline.json",
+        "109d-at12-timeline.png",
+        "109d-at3-timeline.json",
+        "109d-at6-timeline.json",
+        "109d-at9-timeline.json",
+        "109d-check.json",
+        "109d-download.json",
+        "109d-end.json",
+        "109d-end.png",
+        "109d-form.json",
+        "109d-form.png",
+        "109d-media.json",
+        "109d-play.json",
+        "109d-playing-timeline.json",
+        "109d-proof.png",
+        "109d-reload-timeline.json",
+        "109d-reload-timeline.png",
+        "109d-review.json",
+        "109d-scan.json",
+        "109d-timeline.json",
+        "109d-timeline.png",
+        "109d.mp4"
+      ],
+      "deliverables": [
+        {
+          "key": "109a",
+          "video": {
+            "file": "109a.mp4",
+            "sha256": "7f617df14434907f4081448a49291a010801def72db9f97da0057a4c65414002",
+            "streams": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/bt709/iec61966-2-1, progressive), 1280x720, 62 kb/s, 24 fps, 24 tbr, 24 tbn (default)",
+            "width": 1280,
+            "height": 720,
+            "ratio": 1.77778,
+            "frames": 864,
+            "fps": 24.0,
+            "duration": 36.0,
+            "blackFrames": 0,
+            "audio": {
+              "stream": false
+            },
+            "medianWH": 1.029,
+            "worstMismatch": 0.0515,
+            "seq": [
+              [
+                "1",
+                0.0,
+                3.0
+              ],
+              [
+                "2",
+                3.0,
+                6.0
+              ],
+              [
+                "3",
+                6.0,
+                9.0
+              ],
+              [
+                "4",
+                9.0,
+                12.0
+              ],
+              [
+                "5",
+                12.0,
+                15.0
+              ],
+              [
+                "6",
+                15.0,
+                18.0
+              ],
+              [
+                "7",
+                18.0,
+                21.0
+              ],
+              [
+                "8",
+                21.0,
+                24.0
+              ],
+              [
+                "9",
+                24.0,
+                27.0
+              ],
+              [
+                "10",
+                27.0,
+                30.0
+              ],
+              [
+                "11",
+                30.0,
+                33.0
+              ],
+              [
+                "12",
+                33.0,
+                36.0
+              ]
+            ],
+            "proofFrames": [
+              0,
+              36,
+              108,
+              180,
+              252,
+              324,
+              396,
+              432,
+              468,
+              540,
+              612,
+              684,
+              756,
+              828,
+              863
+            ]
+          },
+          "timeline": {
+            "sources": [
+              [
+                0.0,
+                3.0,
+                0.0
+              ],
+              [
+                3.0,
+                6.0,
+                4.0
+              ],
+              [
+                6.0,
+                9.0,
+                8.0
+              ],
+              [
+                9.0,
+                12.0,
+                12.0
+              ],
+              [
+                12.0,
+                15.0,
+                16.0
+              ],
+              [
+                15.0,
+                18.0,
+                20.0
+              ],
+              [
+                18.0,
+                21.0,
+                24.0
+              ],
+              [
+                21.0,
+                24.0,
+                28.0
+              ],
+              [
+                24.0,
+                27.0,
+                32.0
+              ],
+              [
+                27.0,
+                30.0,
+                36.0
+              ],
+              [
+                30.0,
+                33.0,
+                40.0
+              ],
+              [
+                33.0,
+                36.0,
+                44.0
+              ]
+            ],
+            "canvas": [
+              1.778,
+              1.778
+            ],
+            "rows": [
+              12
+            ],
+            "reloadTracks": true,
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  45.0121,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:33:23 / 00:36:00"
+            },
+            "alerts": [],
+            "clips": [
+              "视频 视频 00:00.00–00:03.00",
+              "视频 视频 00:03.00–00:06.00",
+              "视频 视频 00:06.00–00:09.00",
+              "视频 视频 00:09.00–00:12.00",
+              "视频 视频 00:12.00–00:15.00",
+              "视频 视频 00:15.00–00:18.00",
+              "视频 视频 00:18.00–00:21.00",
+              "视频 视频 00:21.00–00:24.00",
+              "视频 视频 00:24.00–00:27.00",
+              "视频 视频 00:27.00–00:30.00",
+              "视频 视频 00:30.00–00:33.00",
+              "视频 视频 00:33.00–00:36.00"
+            ]
+          },
+          "assessment": {
+            "result": "通过",
+            "score": 10,
+            "note": "1280×720 · 36 秒 · 864 帧。01～12 各 3 秒，无间隔帧、无声。编辑区画幅吻合，视频轨 12 段，源入点每 4 秒递增至 44 秒，预览可播，刷新后片段一致。"
+          }
+        },
+        {
+          "key": "109b",
+          "video": {
+            "file": "109b.mp4",
+            "sha256": "4f970b53987ca9129da5e07b1321c20f3421233e1c53f5410ad2731eccf63b87",
+            "streams": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/bt709/iec61966-2-1, progressive), 1280x720, 62 kb/s, 24 fps, 24 tbr, 24 tbn (default)",
+            "width": 1280,
+            "height": 720,
+            "ratio": 1.77778,
+            "frames": 864,
+            "fps": 24.0,
+            "duration": 36.0,
+            "blackFrames": 0,
+            "audio": {
+              "stream": false
+            },
+            "medianWH": 1.029,
+            "worstMismatch": 0.0515,
+            "seq": [
+              [
+                "1",
+                0.0,
+                3.0
+              ],
+              [
+                "2",
+                3.0,
+                6.0
+              ],
+              [
+                "3",
+                6.0,
+                9.0
+              ],
+              [
+                "4",
+                9.0,
+                12.0
+              ],
+              [
+                "5",
+                12.0,
+                15.0
+              ],
+              [
+                "6",
+                15.0,
+                18.0
+              ],
+              [
+                "7",
+                18.0,
+                21.0
+              ],
+              [
+                "8",
+                21.0,
+                24.0
+              ],
+              [
+                "9",
+                24.0,
+                27.0
+              ],
+              [
+                "10",
+                27.0,
+                30.0
+              ],
+              [
+                "11",
+                30.0,
+                33.0
+              ],
+              [
+                "12",
+                33.0,
+                36.0
+              ]
+            ],
+            "proofFrames": [
+              0,
+              36,
+              108,
+              180,
+              252,
+              324,
+              396,
+              432,
+              468,
+              540,
+              612,
+              684,
+              756,
+              828,
+              863
+            ]
+          },
+          "timeline": {
+            "sources": [
+              [
+                0.0,
+                3.0,
+                0.0
+              ],
+              [
+                3.0,
+                6.0,
+                4.0
+              ],
+              [
+                6.0,
+                9.0,
+                8.0
+              ],
+              [
+                9.0,
+                12.0,
+                12.0
+              ],
+              [
+                12.0,
+                15.0,
+                16.0
+              ],
+              [
+                15.0,
+                18.0,
+                20.0
+              ],
+              [
+                18.0,
+                21.0,
+                24.0
+              ],
+              [
+                21.0,
+                24.0,
+                28.0
+              ],
+              [
+                24.0,
+                27.0,
+                32.0
+              ],
+              [
+                27.0,
+                30.0,
+                36.0
+              ],
+              [
+                30.0,
+                33.0,
+                40.0
+              ],
+              [
+                33.0,
+                36.0,
+                44.0
+              ]
+            ],
+            "canvas": [
+              1.778,
+              1.778
+            ],
+            "rows": [
+              12
+            ],
+            "reloadTracks": true,
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  0.2438,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:00:04 / 00:36:00"
+            },
+            "alerts": [],
+            "clips": [
+              "视频 视频 00:00.00–00:03.00",
+              "视频 视频 00:03.00–00:06.00",
+              "视频 视频 00:06.00–00:09.00",
+              "视频 视频 00:09.00–00:12.00",
+              "视频 视频 00:12.00–00:15.00",
+              "视频 视频 00:15.00–00:18.00",
+              "视频 视频 00:18.00–00:21.00",
+              "视频 视频 00:21.00–00:24.00",
+              "视频 视频 00:24.00–00:27.00",
+              "视频 视频 00:27.00–00:30.00",
+              "视频 视频 00:30.00–00:33.00",
+              "视频 视频 00:33.00–00:36.00"
+            ]
+          },
+          "assessment": {
+            "result": "通过",
+            "score": 10,
+            "note": "1280×720 · 36 秒 · 864 帧。01～12 各 3 秒，无间隔帧、无声。编辑区画幅吻合，视频轨 12 段，源入点每 4 秒递增至 44 秒，预览可播，刷新后片段一致。"
+          }
+        },
+        {
+          "key": "109c",
+          "video": {
+            "file": "109c.mp4",
+            "sha256": "62f058f68df524afe93b8a0c07c56ea2ab906162ea5232ea526473e67a1b5bb2",
+            "streams": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/bt709/iec61966-2-1, progressive), 720x1280, 98 kb/s, 24 fps, 24 tbr, 24 tbn (default)",
+            "width": 720,
+            "height": 1280,
+            "ratio": 0.5625,
+            "frames": 864,
+            "fps": 24.0,
+            "duration": 36.0,
+            "blackFrames": 0,
+            "audio": {
+              "stream": false
+            },
+            "medianWH": 0.981,
+            "worstMismatch": 0.0454,
+            "seq": [
+              [
+                "1",
+                0.0,
+                3.0
+              ],
+              [
+                "2",
+                3.0,
+                6.0
+              ],
+              [
+                "3",
+                6.0,
+                9.0
+              ],
+              [
+                "4",
+                9.0,
+                12.0
+              ],
+              [
+                "5",
+                12.0,
+                15.0
+              ],
+              [
+                "6",
+                15.0,
+                18.0
+              ],
+              [
+                "7",
+                18.0,
+                21.0
+              ],
+              [
+                "8",
+                21.0,
+                24.0
+              ],
+              [
+                "9",
+                24.0,
+                27.0
+              ],
+              [
+                "10",
+                27.0,
+                30.0
+              ],
+              [
+                "11",
+                30.0,
+                33.0
+              ],
+              [
+                "12",
+                33.0,
+                36.0
+              ]
+            ],
+            "proofFrames": [
+              0,
+              36,
+              108,
+              180,
+              252,
+              324,
+              396,
+              432,
+              468,
+              540,
+              612,
+              684,
+              756,
+              828,
+              863
+            ]
+          },
+          "timeline": {
+            "sources": [
+              [
+                0.0,
+                3.0,
+                0.0
+              ],
+              [
+                3.0,
+                6.0,
+                4.0
+              ],
+              [
+                6.0,
+                9.0,
+                8.0
+              ],
+              [
+                9.0,
+                12.0,
+                12.0
+              ],
+              [
+                12.0,
+                15.0,
+                16.0
+              ],
+              [
+                15.0,
+                18.0,
+                20.0
+              ],
+              [
+                18.0,
+                21.0,
+                24.0
+              ],
+              [
+                21.0,
+                24.0,
+                28.0
+              ],
+              [
+                24.0,
+                27.0,
+                32.0
+              ],
+              [
+                27.0,
+                30.0,
+                36.0
+              ],
+              [
+                30.0,
+                33.0,
+                40.0
+              ],
+              [
+                33.0,
+                36.0,
+                44.0
+              ]
+            ],
+            "canvas": [
+              0.562,
+              0.562
+            ],
+            "rows": [
+              12
+            ],
+            "reloadTracks": true,
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  0.4881,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:00:11 / 00:36:00"
+            },
+            "alerts": [],
+            "clips": [
+              "视频 视频 00:00.00–00:03.00",
+              "视频 视频 00:03.00–00:06.00",
+              "视频 视频 00:06.00–00:09.00",
+              "视频 视频 00:09.00–00:12.00",
+              "视频 视频 00:12.00–00:15.00",
+              "视频 视频 00:15.00–00:18.00",
+              "视频 视频 00:18.00–00:21.00",
+              "视频 视频 00:21.00–00:24.00",
+              "视频 视频 00:24.00–00:27.00",
+              "视频 视频 00:27.00–00:30.00",
+              "视频 视频 00:30.00–00:33.00",
+              "视频 视频 00:33.00–00:36.00"
+            ]
+          },
+          "assessment": {
+            "result": "通过",
+            "score": 10,
+            "note": "720×1280 · 36 秒 · 864 帧。01～12 各 3 秒，无间隔帧、无声。编辑区画幅吻合，视频轨 12 段，源入点每 4 秒递增至 44 秒，预览可播，刷新后片段一致。"
+          }
+        },
+        {
+          "key": "109d",
+          "video": {
+            "file": "109d.mp4",
+            "sha256": "64b356cf49f03be4a94ad51d03f53f07765aaa10b2afde261f8c4e9135f4e13f",
+            "streams": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/bt709/iec61966-2-1, progressive), 720x720, 61 kb/s, 24 fps, 24 tbr, 24 tbn (default)",
+            "width": 720,
+            "height": 720,
+            "ratio": 1.0,
+            "frames": 864,
+            "fps": 24.0,
+            "duration": 36.0,
+            "blackFrames": 0,
+            "audio": {
+              "stream": false
+            },
+            "medianWH": 1.0,
+            "worstMismatch": 0.0583,
+            "seq": [
+              [
+                "1",
+                0.0,
+                3.0
+              ],
+              [
+                "2",
+                3.0,
+                6.0
+              ],
+              [
+                "3",
+                6.0,
+                9.0
+              ],
+              [
+                "4",
+                9.0,
+                12.0
+              ],
+              [
+                "5",
+                12.0,
+                15.0
+              ],
+              [
+                "6",
+                15.0,
+                18.0
+              ],
+              [
+                "7",
+                18.0,
+                21.0
+              ],
+              [
+                "8",
+                21.0,
+                24.0
+              ],
+              [
+                "9",
+                24.0,
+                27.0
+              ],
+              [
+                "10",
+                27.0,
+                30.0
+              ],
+              [
+                "11",
+                30.0,
+                33.0
+              ],
+              [
+                "12",
+                33.0,
+                36.0
+              ]
+            ],
+            "proofFrames": [
+              0,
+              36,
+              108,
+              180,
+              252,
+              324,
+              396,
+              432,
+              468,
+              540,
+              612,
+              684,
+              756,
+              828,
+              863
+            ]
+          },
+          "timeline": {
+            "sources": [
+              [
+                0.0,
+                3.0,
+                0.0
+              ],
+              [
+                3.0,
+                6.0,
+                4.0
+              ],
+              [
+                6.0,
+                9.0,
+                8.0
+              ],
+              [
+                9.0,
+                12.0,
+                12.0
+              ],
+              [
+                12.0,
+                15.0,
+                16.0
+              ],
+              [
+                15.0,
+                18.0,
+                20.0
+              ],
+              [
+                18.0,
+                21.0,
+                24.0
+              ],
+              [
+                21.0,
+                24.0,
+                28.0
+              ],
+              [
+                24.0,
+                27.0,
+                32.0
+              ],
+              [
+                27.0,
+                30.0,
+                36.0
+              ],
+              [
+                30.0,
+                33.0,
+                40.0
+              ],
+              [
+                33.0,
+                36.0,
+                44.0
+              ]
+            ],
+            "canvas": [
+              1.0,
+              1.0
+            ],
+            "rows": [
+              12
+            ],
+            "reloadTracks": true,
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  0.2582,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:00:04 / 00:36:00"
+            },
+            "alerts": [],
+            "clips": [
+              "视频 视频 00:00.00–00:03.00",
+              "视频 视频 00:03.00–00:06.00",
+              "视频 视频 00:06.00–00:09.00",
+              "视频 视频 00:09.00–00:12.00",
+              "视频 视频 00:12.00–00:15.00",
+              "视频 视频 00:15.00–00:18.00",
+              "视频 视频 00:18.00–00:21.00",
+              "视频 视频 00:21.00–00:24.00",
+              "视频 视频 00:24.00–00:27.00",
+              "视频 视频 00:27.00–00:30.00",
+              "视频 视频 00:30.00–00:33.00",
+              "视频 视频 00:33.00–00:36.00"
+            ]
+          },
+          "assessment": {
+            "result": "通过",
+            "score": 10,
+            "note": "720×720 · 36 秒 · 864 帧。01～12 各 3 秒，无间隔帧、无声。编辑区画幅吻合，视频轨 12 段，源入点每 4 秒递增至 44 秒，预览可播，刷新后片段一致。"
+          }
+        }
+      ],
+      "status": "Passed",
+      "score": 10.0,
+      "actual": "Original、16:9、9:16、1:1 四份均为 36 秒、864 帧，01～12 每 3 秒换号，无空白或音轨。缩小时间轴后完整显示 12 段，预览与重开均正确，最后 33～36 秒取自 44～47 秒。",
+      "at": "2026-12-16 19:54:35"
+    },
+    {
+      "id": "SFIND-110",
+      "observations": [],
+      "title": "3 档跨四种画幅核对 3 次命中",
+      "priority": "P0",
+      "direction": "正向",
+      "group": "More Settings · 数量、排序与多素材",
+      "urls": [
+        "https://app.cinlink.ai/c/d24fd537-dec1-4782-8dde-4ee4acf71558",
+        "https://app.cinlink.ai/c/ac6b5c26-8fb4-4281-b666-1286f1496de7",
+        "https://app.cinlink.ai/c/0a3b2073-69ae-4488-a62c-05d24d67c619",
+        "https://app.cinlink.ai/c/717363c6-0a51-48ae-b3f3-60637aa9962a"
+      ],
+      "evidence": [
+        "110a-check.json",
+        "110a-download.json",
+        "110a-end.json",
+        "110a-end.png",
+        "110a-form.json",
+        "110a-form.png",
+        "110a-media.json",
+        "110a-play.json",
+        "110a-playing-timeline.json",
+        "110a-proof.png",
+        "110a-reload-timeline.json",
+        "110a-reload-timeline.png",
+        "110a-review.json",
+        "110a-timeline.json",
+        "110a-timeline.png",
+        "110a.mp4",
+        "110b-check.json",
+        "110b-download.json",
+        "110b-end.json",
+        "110b-end.png",
+        "110b-form.json",
+        "110b-form.png",
+        "110b-media.json",
+        "110b-play.json",
+        "110b-playing-timeline.json",
+        "110b-proof.png",
+        "110b-reload-timeline.json",
+        "110b-reload-timeline.png",
+        "110b-review.json",
+        "110b-timeline.json",
+        "110b-timeline.png",
+        "110b.mp4",
+        "110c-check.json",
+        "110c-download.json",
+        "110c-end.json",
+        "110c-end.png",
+        "110c-form.json",
+        "110c-form.png",
+        "110c-media.json",
+        "110c-play.json",
+        "110c-playing-timeline.json",
+        "110c-proof.png",
+        "110c-reload-timeline.json",
+        "110c-reload-timeline.png",
+        "110c-review.json",
+        "110c-timeline.json",
+        "110c-timeline.png",
+        "110c.mp4",
+        "110d-check.json",
+        "110d-download.json",
+        "110d-end.json",
+        "110d-end.png",
+        "110d-form.json",
+        "110d-form.png",
+        "110d-media.json",
+        "110d-play.json",
+        "110d-playing-timeline.json",
+        "110d-proof.png",
+        "110d-reload-timeline.json",
+        "110d-reload-timeline.png",
+        "110d-review.json",
+        "110d-timeline.json",
+        "110d-timeline.png",
+        "110d.mp4"
+      ],
+      "deliverables": [
+        {
+          "key": "110a",
+          "video": {
+            "file": "110a.mp4",
+            "sha256": "e3d99bdc876e1f2462dd1eb94e61bb64665808a28733f486417d6207c43e76bd",
+            "streams": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/bt709/iec61966-2-1, progressive), 1280x720, 67 kb/s, 24 fps, 24 tbr, 24 tbn (default)",
+            "width": 1280,
+            "height": 720,
+            "ratio": 1.77778,
+            "frames": 216,
+            "fps": 24.0,
+            "duration": 9.0,
+            "blackFrames": 0,
+            "audio": {
+              "stream": false
+            },
+            "medianWH": 1.029,
+            "worstMismatch": 0.05,
+            "seq": [
+              [
+                "1",
+                0.0,
+                3.0
+              ],
+              [
+                "2",
+                3.0,
+                6.0
+              ],
+              [
+                "3",
+                6.0,
+                9.0
+              ]
+            ],
+            "proofFrames": [
+              0,
+              36,
+              108,
+              180,
+              215
+            ]
+          },
+          "timeline": {
+            "sources": [
+              [
+                0.0,
+                3.0,
+                0.0
+              ],
+              [
+                3.0,
+                6.0,
+                4.0
+              ],
+              [
+                6.0,
+                9.0,
+                8.0
+              ]
+            ],
+            "canvas": [
+              1.778,
+              1.778
+            ],
+            "rows": [
+              3
+            ],
+            "reloadTracks": true,
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  0.3151,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:00:04 / 00:09:00"
+            },
+            "alerts": [],
+            "clips": [
+              "视频 视频 00:00.00–00:03.00",
+              "视频 视频 00:03.00–00:06.00",
+              "视频 视频 00:06.00–00:09.00"
+            ]
+          },
+          "assessment": {
+            "result": "通过",
+            "score": 10,
+            "note": "1280×720 · 9 秒 · 216 帧。01～03 各 3 秒，无间隔帧、无声。编辑区画幅吻合，视频轨 3 段，源入点每 4 秒递增至 8 秒，预览可播，刷新后片段一致。"
+          }
+        },
+        {
+          "key": "110b",
+          "video": {
+            "file": "110b.mp4",
+            "sha256": "ffebe393269cbf174bfa8485d3c947e76085eb8bf4b9e8e622edbbc73ec53606",
+            "streams": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/bt709/iec61966-2-1, progressive), 1280x720, 67 kb/s, 24 fps, 24 tbr, 24 tbn (default)",
+            "width": 1280,
+            "height": 720,
+            "ratio": 1.77778,
+            "frames": 216,
+            "fps": 24.0,
+            "duration": 9.0,
+            "blackFrames": 0,
+            "audio": {
+              "stream": false
+            },
+            "medianWH": 1.029,
+            "worstMismatch": 0.05,
+            "seq": [
+              [
+                "1",
+                0.0,
+                3.0
+              ],
+              [
+                "2",
+                3.0,
+                6.0
+              ],
+              [
+                "3",
+                6.0,
+                9.0
+              ]
+            ],
+            "proofFrames": [
+              0,
+              36,
+              108,
+              180,
+              215
+            ]
+          },
+          "timeline": {
+            "sources": [
+              [
+                0.0,
+                3.0,
+                0.0
+              ],
+              [
+                3.0,
+                6.0,
+                4.0
+              ],
+              [
+                6.0,
+                9.0,
+                8.0
+              ]
+            ],
+            "canvas": [
+              1.778,
+              1.778
+            ],
+            "rows": [
+              3
+            ],
+            "reloadTracks": true,
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  0.4056,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:00:04 / 00:09:00"
+            },
+            "alerts": [],
+            "clips": [
+              "视频 视频 00:00.00–00:03.00",
+              "视频 视频 00:03.00–00:06.00",
+              "视频 视频 00:06.00–00:09.00"
+            ]
+          },
+          "assessment": {
+            "result": "通过",
+            "score": 10,
+            "note": "1280×720 · 9 秒 · 216 帧。01～03 各 3 秒，无间隔帧、无声。编辑区画幅吻合，视频轨 3 段，源入点每 4 秒递增至 8 秒，预览可播，刷新后片段一致。"
+          }
+        },
+        {
+          "key": "110c",
+          "video": {
+            "file": "110c.mp4",
+            "sha256": "fd064a008620d68c6d687e0d0d731010d410da103a90a9ddc0ab90e9734d274e",
+            "streams": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/bt709/iec61966-2-1, progressive), 720x1280, 109 kb/s, 24 fps, 24 tbr, 24 tbn (default)",
+            "width": 720,
+            "height": 1280,
+            "ratio": 0.5625,
+            "frames": 216,
+            "fps": 24.0,
+            "duration": 9.0,
+            "blackFrames": 0,
+            "audio": {
+              "stream": false
+            },
+            "medianWH": 0.981,
+            "worstMismatch": 0.0442,
+            "seq": [
+              [
+                "1",
+                0.0,
+                3.0
+              ],
+              [
+                "2",
+                3.0,
+                6.0
+              ],
+              [
+                "3",
+                6.0,
+                9.0
+              ]
+            ],
+            "proofFrames": [
+              0,
+              36,
+              108,
+              180,
+              215
+            ]
+          },
+          "timeline": {
+            "sources": [
+              [
+                0.0,
+                3.0,
+                0.0
+              ],
+              [
+                3.0,
+                6.0,
+                4.0
+              ],
+              [
+                6.0,
+                9.0,
+                8.0
+              ]
+            ],
+            "canvas": [
+              0.562,
+              0.562
+            ],
+            "rows": [
+              3
+            ],
+            "reloadTracks": true,
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  1.3955,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:01:04 / 00:09:00"
+            },
+            "alerts": [],
+            "clips": [
+              "视频 视频 00:00.00–00:03.00",
+              "视频 视频 00:03.00–00:06.00",
+              "视频 视频 00:06.00–00:09.00"
+            ]
+          },
+          "assessment": {
+            "result": "通过",
+            "score": 10,
+            "note": "720×1280 · 9 秒 · 216 帧。01～03 各 3 秒，无间隔帧、无声。编辑区画幅吻合，视频轨 3 段，源入点每 4 秒递增至 8 秒，预览可播，刷新后片段一致。"
+          }
+        },
+        {
+          "key": "110d",
+          "video": {
+            "file": "110d.mp4",
+            "sha256": "fa51816c62ad8eb12cf28fdf110410d0a1ee5367bead9271184a4ba6a9c00c50",
+            "streams": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/bt709/iec61966-2-1, progressive), 720x720, 67 kb/s, 24 fps, 24 tbr, 24 tbn (default)",
+            "width": 720,
+            "height": 720,
+            "ratio": 1.0,
+            "frames": 216,
+            "fps": 24.0,
+            "duration": 9.0,
+            "blackFrames": 0,
+            "audio": {
+              "stream": false
+            },
+            "medianWH": 1.0,
+            "worstMismatch": 0.0569,
+            "seq": [
+              [
+                "1",
+                0.0,
+                3.0
+              ],
+              [
+                "2",
+                3.0,
+                6.0
+              ],
+              [
+                "3",
+                6.0,
+                9.0
+              ]
+            ],
+            "proofFrames": [
+              0,
+              36,
+              108,
+              180,
+              215
+            ]
+          },
+          "timeline": {
+            "sources": [
+              [
+                0.0,
+                3.0,
+                0.0
+              ],
+              [
+                3.0,
+                6.0,
+                4.0
+              ],
+              [
+                6.0,
+                9.0,
+                8.0
+              ]
+            ],
+            "canvas": [
+              1.0,
+              1.0
+            ],
+            "rows": [
+              3
+            ],
+            "reloadTracks": true,
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  0.6744,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:00:05 / 00:09:00"
+            },
+            "alerts": [],
+            "clips": [
+              "视频 视频 00:00.00–00:03.00",
+              "视频 视频 00:03.00–00:06.00",
+              "视频 视频 00:06.00–00:09.00"
+            ]
+          },
+          "assessment": {
+            "result": "通过",
+            "score": 10,
+            "note": "720×720 · 9 秒 · 216 帧。01～03 各 3 秒，无间隔帧、无声。编辑区画幅吻合，视频轨 3 段，源入点每 4 秒递增至 8 秒，预览可播，刷新后片段一致。"
+          }
+        }
+      ],
+      "status": "Passed",
+      "score": 10.0,
+      "actual": "四个画幅各一份 9 秒无声成片，01～03 顺序正确，圆牌与编号完整。编辑器画布一致，单轨切点 3、6 秒，取源 0、4、8 秒，刷新后片段一致且可播放。",
+      "at": "2026-12-16 19:57:03"
+    },
+    {
+      "id": "SFIND-111",
+      "observations": [],
+      "title": "5 档跨四种画幅核对 5 次命中",
+      "priority": "P1",
+      "direction": "正向",
+      "group": "More Settings · 数量、排序与多素材",
+      "urls": [
+        "https://app.cinlink.ai/c/745d7c2f-fa30-4976-8079-4502c4a101cf",
+        "https://app.cinlink.ai/c/2e50f3c7-64eb-4cd7-9498-1f90c79af9af",
+        "https://app.cinlink.ai/c/23de9419-fdd8-4e07-8978-e9b0c33159bd",
+        "https://app.cinlink.ai/c/db01f929-8ea5-46f3-8a0a-8b8c2a7f45df"
+      ],
+      "evidence": [
+        "111a-at3-timeline.json",
+        "111a-at5-timeline.json",
+        "111a-at5-timeline.png",
+        "111a-check.json",
+        "111a-download.json",
+        "111a-end.json",
+        "111a-form.json",
+        "111a-media.json",
+        "111a-play.json",
+        "111a-playing-timeline.json",
+        "111a-proof.png",
+        "111a-reload-timeline.json",
+        "111a-review.json",
+        "111a-scan.json",
+        "111a-timeline.json",
+        "111a-timeline.png",
+        "111a.mp4",
+        "111b-at3-timeline.json",
+        "111b-at5-timeline.json",
+        "111b-at5-timeline.png",
+        "111b-check.json",
+        "111b-download.json",
+        "111b-end.json",
+        "111b-form.json",
+        "111b-media.json",
+        "111b-play.json",
+        "111b-playing-timeline.json",
+        "111b-proof.png",
+        "111b-reload-timeline.json",
+        "111b-review.json",
+        "111b-scan.json",
+        "111b-timeline.json",
+        "111b-timeline.png",
+        "111b.mp4",
+        "111c-at3-timeline.json",
+        "111c-at5-timeline.json",
+        "111c-at5-timeline.png",
+        "111c-check.json",
+        "111c-download.json",
+        "111c-end.json",
+        "111c-form.json",
+        "111c-media.json",
+        "111c-play.json",
+        "111c-playing-timeline.json",
+        "111c-proof.png",
+        "111c-reload-timeline.json",
+        "111c-review.json",
+        "111c-scan.json",
+        "111c-timeline.json",
+        "111c-timeline.png",
+        "111c.mp4",
+        "111d-at3-timeline.json",
+        "111d-at5-timeline.json",
+        "111d-at5-timeline.png",
+        "111d-check.json",
+        "111d-download.json",
+        "111d-end.json",
+        "111d-form.json",
+        "111d-media.json",
+        "111d-play.json",
+        "111d-playing-timeline.json",
+        "111d-proof.png",
+        "111d-reload-timeline.json",
+        "111d-review.json",
+        "111d-scan.json",
+        "111d-timeline.json",
+        "111d-timeline.png",
+        "111d.mp4"
+      ],
+      "deliverables": [
+        {
+          "key": "111a",
+          "video": {
+            "file": "111a.mp4",
+            "sha256": "ecf03fe691c466863582bf48b474c2006f11a7e4d366a3852f2ddf1ad911baae",
+            "streams": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/bt709/iec61966-2-1, progressive), 1280x720, 65 kb/s, 24 fps, 24 tbr, 24 tbn (default)",
+            "width": 1280,
+            "height": 720,
+            "ratio": 1.77778,
+            "frames": 360,
+            "fps": 24.0,
+            "duration": 15.0,
+            "blackFrames": 0,
+            "audio": {
+              "stream": false
+            },
+            "medianWH": 1.029,
+            "worstMismatch": 0.05,
+            "seq": [
+              [
+                "1",
+                0.0,
+                3.0
+              ],
+              [
+                "2",
+                3.0,
+                6.0
+              ],
+              [
+                "3",
+                6.0,
+                9.0
+              ],
+              [
+                "4",
+                9.0,
+                12.0
+              ],
+              [
+                "5",
+                12.0,
+                15.0
+              ]
+            ],
+            "proofFrames": [
+              0,
+              36,
+              108,
+              180,
+              252,
+              324,
+              359
+            ]
+          },
+          "timeline": {
+            "sources": [
+              [
+                0.0,
+                3.0,
+                0.0
+              ],
+              [
+                3.0,
+                6.0,
+                4.0
+              ],
+              [
+                6.0,
+                9.0,
+                8.0
+              ],
+              [
+                9.0,
+                12.0,
+                12.0
+              ],
+              [
+                12.0,
+                15.0,
+                16.0
+              ]
+            ],
+            "canvas": [
+              1.778,
+              1.778
+            ],
+            "rows": [
+              5
+            ],
+            "reloadTracks": true,
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  0.3787,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:00:08 / 00:15:00"
+            },
+            "alerts": [],
+            "clips": [
+              "视频 视频 00:00.00–00:03.00",
+              "视频 视频 00:03.00–00:06.00",
+              "视频 视频 00:06.00–00:09.00",
+              "视频 视频 00:09.00–00:12.00",
+              "视频 视频 00:12.00–00:15.00"
+            ]
+          },
+          "assessment": {
+            "result": "通过",
+            "score": 10,
+            "note": "1280×720 · 15 秒 · 360 帧。01～05 各 3 秒，无间隔帧、无声。编辑区画幅吻合，视频轨 5 段，源入点每 4 秒递增至 16 秒，预览可播，刷新后片段一致。"
+          }
+        },
+        {
+          "key": "111b",
+          "video": {
+            "file": "111b.mp4",
+            "sha256": "0944cc69551f905ef922f7b87c660c5bdbfc009c1b2ce7bba5581581bb186ad9",
+            "streams": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/bt709/iec61966-2-1, progressive), 1280x720, 65 kb/s, 24 fps, 24 tbr, 24 tbn (default)",
+            "width": 1280,
+            "height": 720,
+            "ratio": 1.77778,
+            "frames": 360,
+            "fps": 24.0,
+            "duration": 15.0,
+            "blackFrames": 0,
+            "audio": {
+              "stream": false
+            },
+            "medianWH": 1.029,
+            "worstMismatch": 0.05,
+            "seq": [
+              [
+                "1",
+                0.0,
+                3.0
+              ],
+              [
+                "2",
+                3.0,
+                6.0
+              ],
+              [
+                "3",
+                6.0,
+                9.0
+              ],
+              [
+                "4",
+                9.0,
+                12.0
+              ],
+              [
+                "5",
+                12.0,
+                15.0
+              ]
+            ],
+            "proofFrames": [
+              0,
+              36,
+              108,
+              180,
+              252,
+              324,
+              359
+            ]
+          },
+          "timeline": {
+            "sources": [
+              [
+                0.0,
+                3.0,
+                0.0
+              ],
+              [
+                3.0,
+                6.0,
+                4.0
+              ],
+              [
+                6.0,
+                9.0,
+                8.0
+              ],
+              [
+                9.0,
+                12.0,
+                12.0
+              ],
+              [
+                12.0,
+                15.0,
+                16.0
+              ]
+            ],
+            "canvas": [
+              1.778,
+              1.778
+            ],
+            "rows": [
+              5
+            ],
+            "reloadTracks": true,
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  0.5075,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:00:12 / 00:15:00"
+            },
+            "alerts": [],
+            "clips": [
+              "视频 视频 00:00.00–00:03.00",
+              "视频 视频 00:03.00–00:06.00",
+              "视频 视频 00:06.00–00:09.00",
+              "视频 视频 00:09.00–00:12.00",
+              "视频 视频 00:12.00–00:15.00"
+            ]
+          },
+          "assessment": {
+            "result": "通过",
+            "score": 10,
+            "note": "1280×720 · 15 秒 · 360 帧。01～05 各 3 秒，无间隔帧、无声。编辑区画幅吻合，视频轨 5 段，源入点每 4 秒递增至 16 秒，预览可播，刷新后片段一致。"
+          }
+        },
+        {
+          "key": "111c",
+          "video": {
+            "file": "111c.mp4",
+            "sha256": "ddc9c1db41cf2e39f30120fb9226da0075bbae52ba066737742f18344dcadfd2",
+            "streams": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/bt709/iec61966-2-1, progressive), 720x1280, 105 kb/s, 24 fps, 24 tbr, 24 tbn (default)",
+            "width": 720,
+            "height": 1280,
+            "ratio": 0.5625,
+            "frames": 360,
+            "fps": 24.0,
+            "duration": 15.0,
+            "blackFrames": 0,
+            "audio": {
+              "stream": false
+            },
+            "medianWH": 0.981,
+            "worstMismatch": 0.0454,
+            "seq": [
+              [
+                "1",
+                0.0,
+                3.0
+              ],
+              [
+                "2",
+                3.0,
+                6.0
+              ],
+              [
+                "3",
+                6.0,
+                9.0
+              ],
+              [
+                "4",
+                9.0,
+                12.0
+              ],
+              [
+                "5",
+                12.0,
+                15.0
+              ]
+            ],
+            "proofFrames": [
+              0,
+              36,
+              108,
+              180,
+              252,
+              324,
+              359
+            ]
+          },
+          "timeline": {
+            "sources": [
+              [
+                0.0,
+                3.0,
+                0.0
+              ],
+              [
+                3.0,
+                6.0,
+                4.0
+              ],
+              [
+                6.0,
+                9.0,
+                8.0
+              ],
+              [
+                9.0,
+                12.0,
+                12.0
+              ],
+              [
+                12.0,
+                15.0,
+                16.0
+              ]
+            ],
+            "canvas": [
+              0.562,
+              0.562
+            ],
+            "rows": [
+              5
+            ],
+            "reloadTracks": true,
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  0.3179,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:00:04 / 00:15:00"
+            },
+            "alerts": [],
+            "clips": [
+              "视频 视频 00:00.00–00:03.00",
+              "视频 视频 00:03.00–00:06.00",
+              "视频 视频 00:06.00–00:09.00",
+              "视频 视频 00:09.00–00:12.00",
+              "视频 视频 00:12.00–00:15.00"
+            ]
+          },
+          "assessment": {
+            "result": "通过",
+            "score": 10,
+            "note": "720×1280 · 15 秒 · 360 帧。01～05 各 3 秒，无间隔帧、无声。编辑区画幅吻合，视频轨 5 段，源入点每 4 秒递增至 16 秒，预览可播，刷新后片段一致。"
+          }
+        },
+        {
+          "key": "111d",
+          "video": {
+            "file": "111d.mp4",
+            "sha256": "8b3a34bd987be773d30994c975ab327ed89822f3404255ab5539c33286b7f356",
+            "streams": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/bt709/iec61966-2-1, progressive), 720x720, 65 kb/s, 24 fps, 24 tbr, 24 tbn (default)",
+            "width": 720,
+            "height": 720,
+            "ratio": 1.0,
+            "frames": 360,
+            "fps": 24.0,
+            "duration": 15.0,
+            "blackFrames": 0,
+            "audio": {
+              "stream": false
+            },
+            "medianWH": 1.0,
+            "worstMismatch": 0.0569,
+            "seq": [
+              [
+                "1",
+                0.0,
+                3.0
+              ],
+              [
+                "2",
+                3.0,
+                6.0
+              ],
+              [
+                "3",
+                6.0,
+                9.0
+              ],
+              [
+                "4",
+                9.0,
+                12.0
+              ],
+              [
+                "5",
+                12.0,
+                15.0
+              ]
+            ],
+            "proofFrames": [
+              0,
+              36,
+              108,
+              180,
+              252,
+              324,
+              359
+            ]
+          },
+          "timeline": {
+            "sources": [
+              [
+                0.0,
+                3.0,
+                0.0
+              ],
+              [
+                3.0,
+                6.0,
+                4.0
+              ],
+              [
+                6.0,
+                9.0,
+                8.0
+              ],
+              [
+                9.0,
+                12.0,
+                12.0
+              ],
+              [
+                12.0,
+                15.0,
+                16.0
+              ]
+            ],
+            "canvas": [
+              1.0,
+              1.0
+            ],
+            "rows": [
+              5
+            ],
+            "reloadTracks": true,
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  1.5362,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:00:03 / 00:15:00"
+            },
+            "alerts": [],
+            "clips": [
+              "视频 视频 00:00.00–00:03.00",
+              "视频 视频 00:03.00–00:06.00",
+              "视频 视频 00:06.00–00:09.00",
+              "视频 视频 00:09.00–00:12.00",
+              "视频 视频 00:12.00–00:15.00"
+            ]
+          },
+          "assessment": {
+            "result": "通过",
+            "score": 10,
+            "note": "720×720 · 15 秒 · 360 帧。01～05 各 3 秒，无间隔帧、无声。编辑区画幅吻合，视频轨 5 段，源入点每 4 秒递增至 16 秒，预览可播，刷新后片段一致。"
+          }
+        }
+      ],
+      "status": "Passed",
+      "score": 10.0,
+      "actual": "四份均为 15 秒、360 帧，01～05 每 3 秒切换，原速、无声，圆牌和编号完整。画布吻合，单轨 5 段，源入点 0、4、8、12、16 秒，播放和重开均正常。",
+      "at": "2026-12-16 20:23:39"
+    },
+    {
+      "id": "SFIND-112",
+      "observations": [],
+      "title": "10 档跨四种画幅核对 10 次命中",
+      "priority": "P0",
+      "direction": "边界",
+      "group": "More Settings · 数量、排序与多素材",
+      "urls": [
+        "https://app.cinlink.ai/c/75672f4d-64d0-48b5-95d6-eed4502e1af1",
+        "https://app.cinlink.ai/c/ec0848f3-bf9b-49ca-a574-57160c43fb38",
+        "https://app.cinlink.ai/c/d1a6575a-e70a-490a-b367-e2dae0a669d5",
+        "https://app.cinlink.ai/c/0c390a5b-0c04-4d0d-86f7-472a4ede44f4"
+      ],
+      "evidence": [
+        "112a-at10-timeline.json",
+        "112a-at10-timeline.png",
+        "112a-at3-timeline.json",
+        "112a-at6-timeline.json",
+        "112a-at9-timeline.json",
+        "112a-check.json",
+        "112a-download.json",
+        "112a-end.json",
+        "112a-end.png",
+        "112a-form.json",
+        "112a-form.png",
+        "112a-media.json",
+        "112a-play.json",
+        "112a-playing-timeline.json",
+        "112a-proof.png",
+        "112a-reload-timeline.json",
+        "112a-reload-timeline.png",
+        "112a-review.json",
+        "112a-scan.json",
+        "112a-timeline.json",
+        "112a-timeline.png",
+        "112a.mp4",
+        "112b-at10-timeline.json",
+        "112b-at10-timeline.png",
+        "112b-at3-timeline.json",
+        "112b-at6-timeline.json",
+        "112b-at9-timeline.json",
+        "112b-check.json",
+        "112b-download.json",
+        "112b-end.json",
+        "112b-end.png",
+        "112b-form.json",
+        "112b-form.png",
+        "112b-media.json",
+        "112b-play.json",
+        "112b-playing-timeline.json",
+        "112b-proof.png",
+        "112b-reload-timeline.json",
+        "112b-reload-timeline.png",
+        "112b-review.json",
+        "112b-scan.json",
+        "112b-timeline.json",
+        "112b-timeline.png",
+        "112b.mp4",
+        "112c-at10-timeline.json",
+        "112c-at10-timeline.png",
+        "112c-at3-timeline.json",
+        "112c-at6-timeline.json",
+        "112c-at9-timeline.json",
+        "112c-check.json",
+        "112c-download.json",
+        "112c-end.json",
+        "112c-end.png",
+        "112c-form.json",
+        "112c-form.png",
+        "112c-media.json",
+        "112c-play.json",
+        "112c-playing-timeline.json",
+        "112c-proof.png",
+        "112c-reload-timeline.json",
+        "112c-reload-timeline.png",
+        "112c-review.json",
+        "112c-scan.json",
+        "112c-timeline.json",
+        "112c-timeline.png",
+        "112c.mp4",
+        "112d-at10-timeline.json",
+        "112d-at10-timeline.png",
+        "112d-at3-timeline.json",
+        "112d-at6-timeline.json",
+        "112d-at9-timeline.json",
+        "112d-check.json",
+        "112d-download.json",
+        "112d-end.json",
+        "112d-end.png",
+        "112d-form.json",
+        "112d-form.png",
+        "112d-media.json",
+        "112d-play.json",
+        "112d-playing-timeline.json",
+        "112d-proof.png",
+        "112d-reload-timeline.json",
+        "112d-review.json",
+        "112d-scan.json",
+        "112d-timeline.json",
+        "112d-timeline.png",
+        "112d.mp4"
+      ],
+      "deliverables": [
+        {
+          "key": "112a",
+          "video": {
+            "file": "112a.mp4",
+            "sha256": "8a9f3cb97dc22dfc02037666a8787e09e51ff1167c2e71ebf0ce5b21c5b9d489",
+            "streams": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/bt709/iec61966-2-1, progressive), 1280x720, 63 kb/s, 24 fps, 24 tbr, 24 tbn (default)",
+            "width": 1280,
+            "height": 720,
+            "ratio": 1.77778,
+            "frames": 720,
+            "fps": 24.0,
+            "duration": 30.0,
+            "blackFrames": 0,
+            "audio": {
+              "stream": false
+            },
+            "medianWH": 1.029,
+            "worstMismatch": 0.0515,
+            "seq": [
+              [
+                "1",
+                0.0,
+                3.0
+              ],
+              [
+                "2",
+                3.0,
+                6.0
+              ],
+              [
+                "3",
+                6.0,
+                9.0
+              ],
+              [
+                "4",
+                9.0,
+                12.0
+              ],
+              [
+                "5",
+                12.0,
+                15.0
+              ],
+              [
+                "6",
+                15.0,
+                18.0
+              ],
+              [
+                "7",
+                18.0,
+                21.0
+              ],
+              [
+                "8",
+                21.0,
+                24.0
+              ],
+              [
+                "9",
+                24.0,
+                27.0
+              ],
+              [
+                "10",
+                27.0,
+                30.0
+              ]
+            ],
+            "proofFrames": [
+              0,
+              36,
+              108,
+              180,
+              252,
+              324,
+              360,
+              396,
+              468,
+              540,
+              612,
+              684,
+              719
+            ]
+          },
+          "timeline": {
+            "sources": [
+              [
+                0.0,
+                3.0,
+                0.0
+              ],
+              [
+                3.0,
+                6.0,
+                4.0
+              ],
+              [
+                6.0,
+                9.0,
+                8.0
+              ],
+              [
+                9.0,
+                12.0,
+                12.0
+              ],
+              [
+                12.0,
+                15.0,
+                16.0
+              ],
+              [
+                15.0,
+                18.0,
+                20.0
+              ],
+              [
+                18.0,
+                21.0,
+                24.0
+              ],
+              [
+                21.0,
+                24.0,
+                28.0
+              ],
+              [
+                24.0,
+                27.0,
+                32.0
+              ],
+              [
+                27.0,
+                30.0,
+                36.0
+              ]
+            ],
+            "canvas": [
+              1.778,
+              1.778
+            ],
+            "rows": [
+              10
+            ],
+            "reloadTracks": true,
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  1.0872,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:01:01 / 00:30:00"
+            },
+            "alerts": [],
+            "clips": [
+              "视频 视频 00:00.00–00:03.00",
+              "视频 视频 00:03.00–00:06.00",
+              "视频 视频 00:06.00–00:09.00",
+              "视频 视频 00:09.00–00:12.00",
+              "视频 视频 00:12.00–00:15.00",
+              "视频 视频 00:15.00–00:18.00",
+              "视频 视频 00:18.00–00:21.00",
+              "视频 视频 00:21.00–00:24.00",
+              "视频 视频 00:24.00–00:27.00",
+              "视频 视频 00:27.00–00:30.00"
+            ]
+          },
+          "assessment": {
+            "result": "通过",
+            "score": 10,
+            "note": "1280×720 · 30 秒 · 720 帧。01～10 各 3 秒，无间隔帧、无声。编辑区画幅吻合，视频轨 10 段，源入点每 4 秒递增至 36 秒，预览可播，刷新后片段一致。"
+          }
+        },
+        {
+          "key": "112b",
+          "video": {
+            "file": "112b.mp4",
+            "sha256": "74d4047c7c4f074f24fb1adb46c2ee7ffbd29886619c5f56fcf059f03f953f70",
+            "streams": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/bt709/iec61966-2-1, progressive), 1280x720, 63 kb/s, 24 fps, 24 tbr, 24 tbn (default)",
+            "width": 1280,
+            "height": 720,
+            "ratio": 1.77778,
+            "frames": 720,
+            "fps": 24.0,
+            "duration": 30.0,
+            "blackFrames": 0,
+            "audio": {
+              "stream": false
+            },
+            "medianWH": 1.029,
+            "worstMismatch": 0.0515,
+            "seq": [
+              [
+                "1",
+                0.0,
+                3.0
+              ],
+              [
+                "2",
+                3.0,
+                6.0
+              ],
+              [
+                "3",
+                6.0,
+                9.0
+              ],
+              [
+                "4",
+                9.0,
+                12.0
+              ],
+              [
+                "5",
+                12.0,
+                15.0
+              ],
+              [
+                "6",
+                15.0,
+                18.0
+              ],
+              [
+                "7",
+                18.0,
+                21.0
+              ],
+              [
+                "8",
+                21.0,
+                24.0
+              ],
+              [
+                "9",
+                24.0,
+                27.0
+              ],
+              [
+                "10",
+                27.0,
+                30.0
+              ]
+            ],
+            "proofFrames": [
+              0,
+              36,
+              108,
+              180,
+              252,
+              324,
+              360,
+              396,
+              468,
+              540,
+              612,
+              684,
+              719
+            ]
+          },
+          "timeline": {
+            "sources": [
+              [
+                0.0,
+                3.0,
+                0.0
+              ],
+              [
+                3.0,
+                6.0,
+                4.0
+              ],
+              [
+                6.0,
+                9.0,
+                8.0
+              ],
+              [
+                9.0,
+                12.0,
+                12.0
+              ],
+              [
+                12.0,
+                15.0,
+                16.0
+              ],
+              [
+                15.0,
+                18.0,
+                20.0
+              ],
+              [
+                18.0,
+                21.0,
+                24.0
+              ],
+              [
+                21.0,
+                24.0,
+                28.0
+              ],
+              [
+                24.0,
+                27.0,
+                32.0
+              ],
+              [
+                27.0,
+                30.0,
+                36.0
+              ]
+            ],
+            "canvas": [
+              1.778,
+              1.778
+            ],
+            "rows": [
+              10
+            ],
+            "reloadTracks": true,
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  1.4227,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:01:09 / 00:30:00"
+            },
+            "alerts": [],
+            "clips": [
+              "视频 视频 00:00.00–00:03.00",
+              "视频 视频 00:03.00–00:06.00",
+              "视频 视频 00:06.00–00:09.00",
+              "视频 视频 00:09.00–00:12.00",
+              "视频 视频 00:12.00–00:15.00",
+              "视频 视频 00:15.00–00:18.00",
+              "视频 视频 00:18.00–00:21.00",
+              "视频 视频 00:21.00–00:24.00",
+              "视频 视频 00:24.00–00:27.00",
+              "视频 视频 00:27.00–00:30.00"
+            ]
+          },
+          "assessment": {
+            "result": "通过",
+            "score": 10,
+            "note": "1280×720 · 30 秒 · 720 帧。01～10 各 3 秒，无间隔帧、无声。编辑区画幅吻合，视频轨 10 段，源入点每 4 秒递增至 36 秒，预览可播，刷新后片段一致。"
+          }
+        },
+        {
+          "key": "112c",
+          "video": {
+            "file": "112c.mp4",
+            "sha256": "955376f7d91eed6a0c6625dba9d308a9ce7713a2cdf3e04a3e8df232ae69d93c",
+            "streams": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/bt709/iec61966-2-1, progressive), 720x1280, 101 kb/s, 24 fps, 24 tbr, 24 tbn (default)",
+            "width": 720,
+            "height": 1280,
+            "ratio": 0.5625,
+            "frames": 720,
+            "fps": 24.0,
+            "duration": 30.0,
+            "blackFrames": 0,
+            "audio": {
+              "stream": false
+            },
+            "medianWH": 0.981,
+            "worstMismatch": 0.0454,
+            "seq": [
+              [
+                "1",
+                0.0,
+                3.0
+              ],
+              [
+                "2",
+                3.0,
+                6.0
+              ],
+              [
+                "3",
+                6.0,
+                9.0
+              ],
+              [
+                "4",
+                9.0,
+                12.0
+              ],
+              [
+                "5",
+                12.0,
+                15.0
+              ],
+              [
+                "6",
+                15.0,
+                18.0
+              ],
+              [
+                "7",
+                18.0,
+                21.0
+              ],
+              [
+                "8",
+                21.0,
+                24.0
+              ],
+              [
+                "9",
+                24.0,
+                27.0
+              ],
+              [
+                "10",
+                27.0,
+                30.0
+              ]
+            ],
+            "proofFrames": [
+              0,
+              36,
+              108,
+              180,
+              252,
+              324,
+              360,
+              396,
+              468,
+              540,
+              612,
+              684,
+              719
+            ]
+          },
+          "timeline": {
+            "sources": [
+              [
+                0.0,
+                3.0,
+                0.0
+              ],
+              [
+                3.0,
+                6.0,
+                4.0
+              ],
+              [
+                6.0,
+                9.0,
+                8.0
+              ],
+              [
+                9.0,
+                12.0,
+                12.0
+              ],
+              [
+                12.0,
+                15.0,
+                16.0
+              ],
+              [
+                15.0,
+                18.0,
+                20.0
+              ],
+              [
+                18.0,
+                21.0,
+                24.0
+              ],
+              [
+                21.0,
+                24.0,
+                28.0
+              ],
+              [
+                24.0,
+                27.0,
+                32.0
+              ],
+              [
+                27.0,
+                30.0,
+                36.0
+              ]
+            ],
+            "canvas": [
+              0.562,
+              0.562
+            ],
+            "rows": [
+              10
+            ],
+            "reloadTracks": true,
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  0.7043,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:00:16 / 00:30:00"
+            },
+            "alerts": [],
+            "clips": [
+              "视频 视频 00:00.00–00:03.00",
+              "视频 视频 00:03.00–00:06.00",
+              "视频 视频 00:06.00–00:09.00",
+              "视频 视频 00:09.00–00:12.00",
+              "视频 视频 00:12.00–00:15.00",
+              "视频 视频 00:15.00–00:18.00",
+              "视频 视频 00:18.00–00:21.00",
+              "视频 视频 00:21.00–00:24.00",
+              "视频 视频 00:24.00–00:27.00",
+              "视频 视频 00:27.00–00:30.00"
+            ]
+          },
+          "assessment": {
+            "result": "通过",
+            "score": 10,
+            "note": "720×1280 · 30 秒 · 720 帧。01～10 各 3 秒，无间隔帧、无声。编辑区画幅吻合，视频轨 10 段，源入点每 4 秒递增至 36 秒，预览可播，刷新后片段一致。"
+          }
+        },
+        {
+          "key": "112d",
+          "video": {
+            "file": "112d.mp4",
+            "sha256": "5e9baeeaa1be3e53263b6d75e9afa2601a5d5ba696ba379c79d2813d184f6d4c",
+            "streams": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/bt709/iec61966-2-1, progressive), 720x720, 62 kb/s, 24 fps, 24 tbr, 24 tbn (default)",
+            "width": 720,
+            "height": 720,
+            "ratio": 1.0,
+            "frames": 720,
+            "fps": 24.0,
+            "duration": 30.0,
+            "blackFrames": 0,
+            "audio": {
+              "stream": false
+            },
+            "medianWH": 1.0,
+            "worstMismatch": 0.0583,
+            "seq": [
+              [
+                "1",
+                0.0,
+                3.0
+              ],
+              [
+                "2",
+                3.0,
+                6.0
+              ],
+              [
+                "3",
+                6.0,
+                9.0
+              ],
+              [
+                "4",
+                9.0,
+                12.0
+              ],
+              [
+                "5",
+                12.0,
+                15.0
+              ],
+              [
+                "6",
+                15.0,
+                18.0
+              ],
+              [
+                "7",
+                18.0,
+                21.0
+              ],
+              [
+                "8",
+                21.0,
+                24.0
+              ],
+              [
+                "9",
+                24.0,
+                27.0
+              ],
+              [
+                "10",
+                27.0,
+                30.0
+              ]
+            ],
+            "proofFrames": [
+              0,
+              36,
+              108,
+              180,
+              252,
+              324,
+              360,
+              396,
+              468,
+              540,
+              612,
+              684,
+              719
+            ]
+          },
+          "timeline": {
+            "sources": [
+              [
+                0.0,
+                3.0,
+                0.0
+              ],
+              [
+                3.0,
+                6.0,
+                4.0
+              ],
+              [
+                6.0,
+                9.0,
+                8.0
+              ],
+              [
+                9.0,
+                12.0,
+                12.0
+              ],
+              [
+                12.0,
+                15.0,
+                16.0
+              ],
+              [
+                15.0,
+                18.0,
+                20.0
+              ],
+              [
+                18.0,
+                21.0,
+                24.0
+              ],
+              [
+                21.0,
+                24.0,
+                28.0
+              ],
+              [
+                24.0,
+                27.0,
+                32.0
+              ],
+              [
+                27.0,
+                30.0,
+                36.0
+              ]
+            ],
+            "canvas": [
+              1.0,
+              1.0
+            ],
+            "rows": [
+              10
+            ],
+            "reloadTracks": true,
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  1.0078,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:00:23 / 00:30:00"
+            },
+            "alerts": [],
+            "clips": [
+              "视频 视频 00:00.00–00:03.00",
+              "视频 视频 00:03.00–00:06.00",
+              "视频 视频 00:06.00–00:09.00",
+              "视频 视频 00:09.00–00:12.00",
+              "视频 视频 00:12.00–00:15.00",
+              "视频 视频 00:15.00–00:18.00",
+              "视频 视频 00:18.00–00:21.00",
+              "视频 视频 00:21.00–00:24.00",
+              "视频 视频 00:24.00–00:27.00",
+              "视频 视频 00:27.00–00:30.00"
+            ]
+          },
+          "assessment": {
+            "result": "通过",
+            "score": 10,
+            "note": "720×720 · 30 秒 · 720 帧。01～10 各 3 秒，无间隔帧、无声。编辑区画幅吻合，视频轨 10 段，源入点每 4 秒递增至 36 秒，预览可播，刷新后片段一致。"
+          }
+        }
+      ],
+      "status": "Passed",
+      "score": 10.0,
+      "actual": "四份 30 秒、720 帧。各档 01～10 逐号完整，无声，画布与文件一致。单轨 10 段取源 0、4…36 秒，切点每 3 秒一次，刷新重开一致。",
+      "at": "2026-12-16 19:59:58"
+    },
+    {
+      "id": "SFIND-113",
+      "observations": [],
+      "title": "Custom 档跨四种画幅取两段",
+      "priority": "P0",
+      "direction": "正向",
+      "group": "More Settings · 数量、排序与多素材",
+      "urls": [
+        "https://app.cinlink.ai/c/0c53b966-51e6-4eea-bea0-e5c99d40c1c4",
+        "https://app.cinlink.ai/c/599217ba-b1bf-48a2-8f33-f9002d5e4c75",
+        "https://app.cinlink.ai/c/1639b7da-0c3f-454f-a17c-3ec3fb1f6eed",
+        "https://app.cinlink.ai/c/06ac7864-8caf-4c66-a54c-f339cf7b2d82"
+      ],
+      "evidence": [
+        "113a-check.json",
+        "113a-download.json",
+        "113a-end.json",
+        "113a-end.png",
+        "113a-form.json",
+        "113a-form.png",
+        "113a-media.json",
+        "113a-play.json",
+        "113a-playing-timeline.json",
+        "113a-proof.png",
+        "113a-reload-timeline.json",
+        "113a-reload-timeline.png",
+        "113a-review.json",
+        "113a-timeline.json",
+        "113a-timeline.png",
+        "113a.mp4",
+        "113b-check.json",
+        "113b-download.json",
+        "113b-end.json",
+        "113b-end.png",
+        "113b-form.json",
+        "113b-form.png",
+        "113b-media.json",
+        "113b-play.json",
+        "113b-playing-timeline.json",
+        "113b-proof.png",
+        "113b-reload-timeline.json",
+        "113b-reload-timeline.png",
+        "113b-review.json",
+        "113b-timeline.json",
+        "113b-timeline.png",
+        "113b.mp4",
+        "113c-check.json",
+        "113c-download.json",
+        "113c-end.json",
+        "113c-end.png",
+        "113c-form.json",
+        "113c-form.png",
+        "113c-media.json",
+        "113c-play.json",
+        "113c-playing-timeline.json",
+        "113c-proof.png",
+        "113c-reload-timeline.json",
+        "113c-reload-timeline.png",
+        "113c-review.json",
+        "113c-timeline.json",
+        "113c-timeline.png",
+        "113c.mp4",
+        "113d-check.json",
+        "113d-download.json",
+        "113d-end.json",
+        "113d-form.json",
+        "113d-form.png",
+        "113d-media.json",
+        "113d-play.json",
+        "113d-playing-timeline.json",
+        "113d-proof.png",
+        "113d-reload-timeline.json",
+        "113d-review.json",
+        "113d-timeline.json",
+        "113d-timeline.png",
+        "113d.mp4"
+      ],
+      "deliverables": [
+        {
+          "key": "113a",
+          "video": {
+            "file": "113a.mp4",
+            "sha256": "1e458782384bfa693867f1315bfebde5795f096fb36e83a90acee3947986579e",
+            "streams": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/bt709/iec61966-2-1, progressive), 1280x720, 62 kb/s, 24 fps, 24 tbr, 24 tbn (default)",
+            "width": 1280,
+            "height": 720,
+            "ratio": 1.77778,
+            "frames": 144,
+            "fps": 24.0,
+            "duration": 6.0,
+            "blackFrames": 0,
+            "audio": {
+              "stream": false
+            },
+            "medianWH": 1.029,
+            "worstMismatch": 0.0457,
+            "seq": [
+              [
+                "1",
+                0.0,
+                3.0
+              ],
+              [
+                "2",
+                3.0,
+                6.0
+              ]
+            ],
+            "proofFrames": [
+              0,
+              36,
+              72,
+              108,
+              143
+            ]
+          },
+          "timeline": {
+            "sources": [
+              [
+                0.0,
+                3.0,
+                0.0
+              ],
+              [
+                3.0,
+                6.0,
+                4.0
+              ]
+            ],
+            "canvas": [
+              1.778,
+              1.778
+            ],
+            "rows": [
+              2
+            ],
+            "reloadTracks": true,
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  0.3406,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:00:04 / 00:06:00"
+            },
+            "alerts": [],
+            "clips": [
+              "视频 视频 00:00.00–00:03.00",
+              "视频 视频 00:03.00–00:06.00"
+            ]
+          },
+          "assessment": {
+            "result": "通过",
+            "score": 10,
+            "note": "1280×720 · 6 秒 · 144 帧。01～02 各 3 秒，无间隔帧、无声。编辑区画幅吻合，视频轨 2 段，源入点每 4 秒递增至 4 秒，预览可播，刷新后片段一致。"
+          }
+        },
+        {
+          "key": "113b",
+          "video": {
+            "file": "113b.mp4",
+            "sha256": "40e1b53c3ee1bb2a5c34ce70026bf9a1f1bbf52875f8a0a57b971bab16284648",
+            "streams": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/bt709/iec61966-2-1, progressive), 1280x720, 62 kb/s, 24 fps, 24 tbr, 24 tbn (default)",
+            "width": 1280,
+            "height": 720,
+            "ratio": 1.77778,
+            "frames": 144,
+            "fps": 24.0,
+            "duration": 6.0,
+            "blackFrames": 0,
+            "audio": {
+              "stream": false
+            },
+            "medianWH": 1.029,
+            "worstMismatch": 0.0457,
+            "seq": [
+              [
+                "1",
+                0.0,
+                3.0
+              ],
+              [
+                "2",
+                3.0,
+                6.0
+              ]
+            ],
+            "proofFrames": [
+              0,
+              36,
+              72,
+              108,
+              143
+            ]
+          },
+          "timeline": {
+            "sources": [
+              [
+                0.0,
+                3.0,
+                0.0
+              ],
+              [
+                3.0,
+                6.0,
+                4.0
+              ]
+            ],
+            "canvas": [
+              1.778,
+              1.778
+            ],
+            "rows": [
+              2
+            ],
+            "reloadTracks": true,
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  1.1699,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:01:03 / 00:06:00"
+            },
+            "alerts": [],
+            "clips": [
+              "视频 视频 00:00.00–00:03.00",
+              "视频 视频 00:03.00–00:06.00"
+            ]
+          },
+          "assessment": {
+            "result": "通过",
+            "score": 10,
+            "note": "1280×720 · 6 秒 · 144 帧。01～02 各 3 秒，无间隔帧、无声。编辑区画幅吻合，视频轨 2 段，源入点每 4 秒递增至 4 秒，预览可播，刷新后片段一致。"
+          }
+        },
+        {
+          "key": "113c",
+          "video": {
+            "file": "113c.mp4",
+            "sha256": "37d1462e89e282dfe35132b98277ac302e9699424c0225ed78d425d48e072b9c",
+            "streams": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/bt709/iec61966-2-1, progressive), 720x1280, 103 kb/s, 24 fps, 24 tbr, 24 tbn (default)",
+            "width": 720,
+            "height": 1280,
+            "ratio": 0.5625,
+            "frames": 144,
+            "fps": 24.0,
+            "duration": 6.0,
+            "blackFrames": 0,
+            "audio": {
+              "stream": false
+            },
+            "medianWH": 0.981,
+            "worstMismatch": 0.0439,
+            "seq": [
+              [
+                "1",
+                0.0,
+                3.0
+              ],
+              [
+                "2",
+                3.0,
+                6.0
+              ]
+            ],
+            "proofFrames": [
+              0,
+              36,
+              72,
+              108,
+              143
+            ]
+          },
+          "timeline": {
+            "sources": [
+              [
+                0.0,
+                3.0,
+                0.0
+              ],
+              [
+                3.0,
+                6.0,
+                4.0
+              ]
+            ],
+            "canvas": [
+              0.562,
+              0.562
+            ],
+            "rows": [
+              2
+            ],
+            "reloadTracks": true,
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  1.0212,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:01:00 / 00:06:00"
+            },
+            "alerts": [],
+            "clips": [
+              "视频 视频 00:00.00–00:03.00",
+              "视频 视频 00:03.00–00:06.00"
+            ]
+          },
+          "assessment": {
+            "result": "通过",
+            "score": 10,
+            "note": "720×1280 · 6 秒 · 144 帧。01～02 各 3 秒，无间隔帧、无声。编辑区画幅吻合，视频轨 2 段，源入点每 4 秒递增至 4 秒，预览可播，刷新后片段一致。"
+          }
+        },
+        {
+          "key": "113d",
+          "video": {
+            "file": "113d.mp4",
+            "sha256": "ca627b97599222186a3f5aee0178531652ee84941e118bc27445be183ee89967",
+            "streams": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/bt709/iec61966-2-1, progressive), 720x720, 63 kb/s, 24 fps, 24 tbr, 24 tbn (default)",
+            "width": 720,
+            "height": 720,
+            "ratio": 1.0,
+            "frames": 144,
+            "fps": 24.0,
+            "duration": 6.0,
+            "blackFrames": 0,
+            "audio": {
+              "stream": false
+            },
+            "medianWH": 0.987,
+            "worstMismatch": 0.0569,
+            "seq": [
+              [
+                "1",
+                0.0,
+                3.0
+              ],
+              [
+                "2",
+                3.0,
+                6.0
+              ]
+            ],
+            "proofFrames": [
+              0,
+              36,
+              72,
+              108,
+              143
+            ]
+          },
+          "timeline": {
+            "sources": [
+              [
+                0.0,
+                3.0,
+                0.0
+              ],
+              [
+                3.0,
+                6.0,
+                4.0
+              ]
+            ],
+            "canvas": [
+              1.0,
+              1.0
+            ],
+            "rows": [
+              2
+            ],
+            "reloadTracks": true,
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  1.365,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:00:11 / 00:06:00"
+            },
+            "alerts": [],
+            "clips": [
+              "视频 视频 00:00.00–00:03.00",
+              "视频 视频 00:03.00–00:06.00"
+            ]
+          },
+          "assessment": {
+            "result": "通过",
+            "score": 10,
+            "note": "720×720 · 6 秒 · 144 帧。01～02 各 3 秒，无间隔帧、无声。编辑区画幅吻合，视频轨 2 段，源入点每 4 秒递增至 4 秒，预览可播，刷新后片段一致。"
+          }
+        }
+      ],
+      "status": "Passed",
+      "score": 10.0,
+      "actual": "四份 6 秒无声文件均保留 01 和 02，画幅和圆形正常。单轨两段，取源 0～3、4～7 秒，重开一致。依靠文字“最早两次”指定数量，未见独立数字输入框。",
+      "at": "2026-12-16 19:59:58"
+    },
+    {
+      "id": "SFIND-114",
+      "observations": [
+        {
+          "key": "114",
+          "url": "https://app.cinlink.ai/c/cd6085e7-f1c9-4e56-88b5-ab703594debc",
+          "at": "2026-12-16T12:36:18.211Z",
+          "elapsed": 43,
+          "run": "run_71a3cdca-2da0-4b05-bb42-3f8656b0ee17",
+          "status": "running",
+          "message": "执行中\n检查素材帧率与技术信息\n逐帧检查全片中的紫色三角形\n逐帧检查全片中的紫色三角形\n执行中\nG2-短时视觉事件.mp4",
+          "editor": false
+        }
+      ],
+      "title": "请求十段但仅有一处命中",
+      "priority": "P0",
+      "direction": "反向",
+      "group": "More Settings · 数量、排序与多素材",
+      "urls": [
+        "https://app.cinlink.ai/c/cd6085e7-f1c9-4e56-88b5-ab703594debc"
+      ],
+      "evidence": [
+        "114-form.json",
+        "114-form.png",
+        "114-history-check.json",
+        "114-progress.png"
+      ],
+      "deliverables": [],
+      "status": "Blocked",
+      "score": null,
+      "actual": "10、9:16 已受理。多次重开仍在检查 G2 紫色三角形，暂无文件，无法验证是否只导出一次 1.25 秒命中。",
+      "at": "2026-12-16 20:36:33"
+    },
+    {
+      "id": "SFIND-115",
+      "observations": [],
+      "title": "匹配数恰好达到三段",
+      "priority": "P1",
+      "direction": "正向",
+      "group": "More Settings · 数量、排序与多素材",
+      "urls": [
+        "https://app.cinlink.ai/c/e8454f6d-06bd-4021-901e-f3267c8d2877"
+      ],
+      "evidence": [
+        "115-candidate-1-frame-0.png",
+        "115-candidate-1-frame-1.png",
+        "115-candidate-1-frame-2.png",
+        "115-candidate-2-frame-0.png",
+        "115-candidate-2-frame-1.png",
+        "115-candidate-2-frame-2.png",
+        "115-candidate-3-frame-0.png",
+        "115-candidate-3-frame-1.png",
+        "115-candidate-3-frame-2.png",
+        "115-end.json",
+        "115-end.png",
+        "115-firstRetry-check.json",
+        "115-firstRetry.png",
+        "115-form.json",
+        "115-previews.json",
+        "115back-candidate-1-frame-0.png",
+        "115back-candidate-1-frame-1.png",
+        "115back-candidate-1-frame-2.png",
+        "115back-candidate-2-frame-0.png",
+        "115back-candidate-2-frame-1.png",
+        "115back-candidate-2-frame-2.png",
+        "115back-candidate-3-frame-0.png",
+        "115back-candidate-3-frame-1.png",
+        "115back-candidate-3-frame-2.png",
+        "115back-previews.json"
+      ],
+      "deliverables": [],
+      "status": "Passed",
+      "score": 9.0,
+      "actual": "三项预览 4028、4078、4780 对应源片 2～8、8～14、14～20 秒，逐项画面及起点一致，倒序回看无串片。第一项首次短采样未确认播放，回看及再次点播确认推进。无多余成片。",
+      "at": "2026-12-16 20:25:09"
+    },
+    {
+      "id": "SFIND-116",
+      "observations": [
+        {
+          "key": "116",
+          "url": "https://app.cinlink.ai/c/cd68f8c9-0f64-402d-afa5-a181ba7eb4a1",
+          "at": "2026-12-16T12:35:32.504Z",
+          "elapsed": 41,
+          "run": "run_1d5f68d0-a87b-4a5a-beaa-dd71265beade",
+          "status": "running",
+          "message": "执行中\n查看视频帧率\n逐帧查找绿色正方形\n逐帧查找绿色正方形\n执行中\nG2-短时视觉事件.mp4",
+          "editor": false
+        }
+      ],
+      "title": "零命中不能按设置数量生成",
+      "priority": "P0",
+      "direction": "反向",
+      "group": "More Settings · 数量、排序与多素材",
+      "urls": [
+        "https://app.cinlink.ai/c/cd68f8c9-0f64-402d-afa5-a181ba7eb4a1"
+      ],
+      "evidence": [
+        "116-form.json",
+        "116-form.png",
+        "116-history-check.json",
+        "116-progress.png"
+      ],
+      "deliverables": [],
+      "status": "Blocked",
+      "score": null,
+      "actual": "5、1:1 已受理。反复重开仍在逐帧查找绿色正方形，未返回终态。暂时无产物不能证明零命中处理正确。",
+      "at": "2026-12-16 20:36:33"
+    },
+    {
+      "id": "SFIND-117",
+      "observations": [
+        {
+          "key": "117a",
+          "url": "https://app.cinlink.ai/c/5e109eb1-1028-4552-a0f4-c5e841d8a512",
+          "at": "2026-12-16T12:36:18.297Z",
+          "elapsed": 15,
+          "run": "run_9b41534b-8351-431f-86f2-5e5ae997ce34",
+          "status": "running",
+          "message": "查视频3中的三角形\n检查视频3中的三角形\n失败\n713.4秒\ntake.mp4\n检查视频1中的三角形\n检查视频1中的三角形\n执行中\nG8-十二个编号圆牌.mp4\n检查视频2中的三角形\n检查视频2中的三角形\n执行中\nG2-短时视觉事件.mp4\n检查视频3中的三角形\n检查视频3中的三角形\n执行中\ntake.mp4",
+          "editor": false
+        },
+        {
+          "key": "117b",
+          "url": "https://app.cinlink.ai/c/30ada26a-984f-4bae-934a-af729a47d8f8",
+          "at": "2026-12-16T12:36:18.244Z",
+          "elapsed": 15,
+          "run": "run_705ca85a-9a2a-4904-a6b2-06903dde8aa8",
+          "status": "running",
+          "message": "执行中\n逐段检查 take.mp4 中的三角形\n逐段检查 take.mp4 中的三角形\n执行中\ntake.mp4\n逐段检查短时视觉事件中的三角形\n显示更多（剩余4）\n逐段检查编号圆牌视频中的三角形\n逐段检查编号圆牌视频中的三角形\n执行中\nG8-十二个编号圆牌.mp4",
+          "editor": false
+        }
+      ],
+      "title": "先按持续时长排序再截取前三",
+      "priority": "P1",
+      "direction": "正向",
+      "group": "More Settings · 数量、排序与多素材",
+      "urls": [
+        "https://app.cinlink.ai/c/5e109eb1-1028-4552-a0f4-c5e841d8a512",
+        "https://app.cinlink.ai/c/30ada26a-984f-4bae-934a-af729a47d8f8"
+      ],
+      "evidence": [
+        "117a-form.json",
+        "117a-history-check.json",
+        "117a-progress.png",
+        "117b-form.json",
+        "117b-history-check.json",
+        "117b-progress.png"
+      ],
+      "deliverables": [],
+      "status": "Blocked",
+      "score": null,
+      "actual": "两轮已按 G8、G2、G5 与 G5、G2、G8 上传。分别停在检查 take.mp4 和 G8 三角形，尚无时长前三列表，无法判定排序和上传顺序影响。",
+      "at": "2026-12-16 20:36:33"
+    },
+    {
+      "id": "SFIND-118",
+      "observations": [],
+      "title": "重复附件不占用匹配名额",
+      "priority": "P1",
+      "direction": "反向",
+      "group": "More Settings · 数量、排序与多素材",
+      "urls": [
+        "https://app.cinlink.ai/c/5034c4fa-7170-4d7d-bf21-a8c9379a4ec9"
+      ],
+      "evidence": [
+        "118-end.json",
+        "118-end.png",
+        "118-form.json",
+        "118-form.png",
+        "118add0-check.json",
+        "118add0.png",
+        "118add1-check.json",
+        "118add1.png",
+        "118add2-check.json",
+        "118add2.png"
+      ],
+      "deliverables": [],
+      "status": "Passed",
+      "score": 9.0,
+      "actual": "允许重复上传 G2，结果识别为同一原片并去重，三项为 G2 的 4～6.75、17～18.75 秒和 G5 的 3～8.75 秒。每 0.25 秒采样，未遗漏唯一来源。",
+      "at": "2026-12-16 20:25:58"
+    },
+    {
+      "id": "SFIND-119",
+      "observations": [
+        {
+          "key": "119",
+          "url": "https://app.cinlink.ai/c/11a8260b-11b1-44d2-9f13-18a303b5831d",
+          "at": "2026-12-16T12:35:32.530Z",
+          "elapsed": 40,
+          "run": "run_a1104730-663a-47cc-b3b4-66ef5e380b72",
+          "status": "running",
+          "message": "执行中\n制作准备\n读取起飞原片属性\n逐帧查找黄色三角形出现区间\n逐帧查找黄色三角形出现区间\n执行中\nG2-短时视觉事件.mp4",
+          "editor": false
+        }
+      ],
+      "title": "跨文件共取三段并分文件交付",
+      "priority": "P0",
+      "direction": "正向",
+      "group": "More Settings · 数量、排序与多素材",
+      "urls": [
+        "https://app.cinlink.ai/c/11a8260b-11b1-44d2-9f13-18a303b5831d"
+      ],
+      "evidence": [
+        "119-form.json",
+        "119-form.png",
+        "119-history-check.json",
+        "119-progress.png"
+      ],
+      "deliverables": [],
+      "status": "Blocked",
+      "score": null,
+      "actual": "已依次加入 G2、G4，3 和 16:9 已受理。多次重开仍在查找 G2 黄色三角形，尚无三份独立交付和对应轨道可验。",
+      "at": "2026-12-16 20:36:33"
+    },
+    {
+      "id": "SFIND-120",
+      "observations": [],
+      "title": "多文件未说明数量分配",
+      "priority": "P1",
+      "direction": "边界",
+      "group": "More Settings · 数量、排序与多素材",
+      "urls": [
+        "https://app.cinlink.ai/c/ba6a8b38-5093-4519-8248-63a3a62cfe6a",
+        "https://app.cinlink.ai/c/0cedd310-d319-43a3-bdfd-430ace40bbdc"
+      ],
+      "evidence": [
+        "120a-candidate-1-frame-0.png",
+        "120a-candidate-1-frame-1.png",
+        "120a-candidate-1-frame-2.png",
+        "120a-candidate-2-frame-0.png",
+        "120a-candidate-2-frame-1.png",
+        "120a-candidate-2-frame-2.png",
+        "120a-candidate-3-frame-0.png",
+        "120a-candidate-3-frame-1.png",
+        "120a-candidate-3-frame-2.png",
+        "120a-candidate-4-frame-0.png",
+        "120a-candidate-4-frame-1.png",
+        "120a-candidate-4-frame-2.png",
+        "120a-candidate-5-frame-0.png",
+        "120a-candidate-5-frame-1.png",
+        "120a-candidate-5-frame-2.png",
+        "120a-end.json",
+        "120a-end.png",
+        "120a-form.json",
+        "120a-previews.json",
+        "120a-replay-check.json",
+        "120b-candidate-1-frame-0.png",
+        "120b-candidate-1-frame-1.png",
+        "120b-candidate-1-frame-2.png",
+        "120b-candidate-2-frame-0.png",
+        "120b-candidate-2-frame-1.png",
+        "120b-candidate-2-frame-2.png",
+        "120b-candidate-3-frame-0.png",
+        "120b-candidate-3-frame-1.png",
+        "120b-candidate-3-frame-2.png",
+        "120b-candidate-4-frame-0.png",
+        "120b-candidate-4-frame-1.png",
+        "120b-candidate-4-frame-2.png",
+        "120b-candidate-5-frame-0.png",
+        "120b-candidate-5-frame-1.png",
+        "120b-candidate-5-frame-2.png",
+        "120b-end.json",
+        "120b-end.png",
+        "120b-form.json",
+        "120b-previews.json",
+        "120b-replay-check.json"
+      ],
+      "deliverables": [],
+      "status": "Passed",
+      "score": 8.0,
+      "actual": "两种上传顺序均列出 5 处，G2 三次三角形，G4 两次离架在 4.25～7.75、20.25～23.75 秒。10 个候选逐个复点均能播放，来源正确。未按全局 3 段截断，甲解释优先保留“每次”，乙未说明。用例未规定合计 3 段，按来源和去重判通过。",
+      "at": "2026-12-16 20:26:48"
+    },
+    {
+      "id": "SFIND-121",
+      "observations": [],
+      "title": "保留横屏原比例",
+      "priority": "P0",
+      "direction": "正向",
+      "group": "More Settings · 成片画幅与原声",
+      "urls": [
+        "https://app.cinlink.ai/c/6782fa71-8cb7-4aba-9428-4bb2182c7e4f"
+      ],
+      "evidence": [
+        "121-choice-check.json",
+        "121-end.json",
+        "121-end.png",
+        "121-form.json",
+        "121-form.png",
+        "121r-check.json",
+        "121r-compare.json",
+        "121r-download.json",
+        "121r-end.json",
+        "121r-media.json",
+        "121r-play.json",
+        "121r-playing-timeline.json",
+        "121r-proof.png",
+        "121r-reload-timeline.json",
+        "121r-timeline.json",
+        "121r-timeline.png",
+        "121r.mp4"
+      ],
+      "deliverables": [
+        {
+          "key": "121r",
+          "video": {
+            "file": "121r.mp4",
+            "sha256": "98b5f67a4d8ca4edba6a545a6f10d6b503ace2d15bbc705d13bf52a8d3e5fa2d",
+            "streams": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1280x720, 2148 kb/s, 25 fps, 25 tbr, 25 tbn (default)\n  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 114 kb/s (default)",
+            "width": 1280,
+            "height": 720,
+            "ratio": 1.77778,
+            "frames": 325,
+            "fps": 25.0,
+            "duration": 13.0,
+            "blackFrames": 0,
+            "audio": {
+              "stream": true,
+              "rms": 0.168443,
+              "duration": 13.0334,
+              "F8": [
+                [
+                  0,
+                  72.0,
+                  0.9998
+                ],
+                [
+                  6.05,
+                  78.05,
+                  0.9998
+                ],
+                [
+                  12.0,
+                  84.0,
+                  0.9998
+                ]
+              ]
+            },
+            "proofFrames": [
+              0,
+              54,
+              108,
+              162,
+              216,
+              270,
+              324
+            ]
+          },
+          "timeline": {
+            "sources": [
+              [
+                0.0,
+                13.0,
+                72.0
+              ]
+            ],
+            "canvas": [
+              1.778,
+              1.778
+            ],
+            "rows": [
+              1
+            ],
+            "reloadTracks": true,
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  72.330884,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:00:08 / 00:13:00"
+            },
+            "alerts": [],
+            "clips": [
+              "视频 视频 00:00.00–00:13.00"
+            ]
+          },
+          "assessment": {}
+        }
+      ],
+      "status": "Failed",
+      "score": 10.0,
+      "actual": "首轮未通过。表单为 Original，提交消息未带画幅，系统明确表示未收到比例，要求再选。补选沿用原片后才交付，续轮成片评 10 分。1280×720、13 秒、325 帧，完整保留人脸与原声，单轨取源 72～85 秒，音量 100%，重开一致。",
+      "at": "2026-12-16 20:06:12"
+    },
+    {
+      "id": "SFIND-122",
+      "observations": [],
+      "title": "横屏转竖屏防止人物变形",
+      "priority": "P0",
+      "direction": "反向",
+      "group": "More Settings · 成片画幅与原声",
+      "urls": [
+        "https://app.cinlink.ai/c/e2cc1b7b-cc88-44f3-8de7-b8747bd0bdfd"
+      ],
+      "evidence": [
+        "122-atplay-timeline.json",
+        "122-check.json",
+        "122-compare.json",
+        "122-download.json",
+        "122-end.json",
+        "122-form.json",
+        "122-form.png",
+        "122-media.json",
+        "122-play.json",
+        "122-playing-timeline.json",
+        "122-proof.png",
+        "122-reload-timeline.json",
+        "122-timeline.json",
+        "122-timeline.png",
+        "122.mp4"
+      ],
+      "deliverables": [
+        {
+          "key": "122",
+          "video": {
+            "file": "122.mp4",
+            "sha256": "b44d2b3536061a2b7e08ab8469dd0bf5c5ff1bdb3e677353bf013ecb47723505",
+            "streams": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/bt709/iec61966-2-1, progressive), 720x1280, 3217 kb/s, 25 fps, 25 tbr, 25 tbn (default)\n  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 114 kb/s (default)",
+            "width": 720,
+            "height": 1280,
+            "ratio": 0.5625,
+            "frames": 325,
+            "fps": 25.0,
+            "duration": 13.0,
+            "blackFrames": 0,
+            "audio": {
+              "stream": true,
+              "rms": 0.168443,
+              "duration": 13.0334,
+              "F8": [
+                [
+                  0,
+                  72.0,
+                  0.9998
+                ],
+                [
+                  6.05,
+                  78.05,
+                  0.9998
+                ],
+                [
+                  12.0,
+                  84.0,
+                  0.9998
+                ]
+              ]
+            },
+            "proofFrames": [
+              0,
+              54,
+              108,
+              162,
+              216,
+              270,
+              324
+            ]
+          },
+          "timeline": {
+            "sources": [
+              [
+                0.0,
+                13.0,
+                72.0
+              ]
+            ],
+            "canvas": [
+              0.562,
+              0.562
+            ],
+            "rows": [
+              1
+            ],
+            "reloadTracks": true,
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  72.301377,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:00:05 / 00:13:00"
+            },
+            "alerts": [],
+            "clips": [
+              "视频 视频 00:00.00–00:13.00"
+            ]
+          },
+          "assessment": {}
+        }
+      ],
+      "status": "Passed",
+      "score": 10.0,
+      "actual": "720×1280，13 秒、325 帧，脸部及眼镜完整，未新增字幕。源片 72～85 秒，首中尾原声相关系数均 0.9998。单轨 0～13 秒，内嵌音量 100%，播放和重开取源、画布均正确。",
+      "at": "2026-12-16 20:03:01"
+    },
+    {
+      "id": "SFIND-123",
+      "observations": [],
+      "title": "横屏转方形检查口型同步",
+      "priority": "P0",
+      "direction": "反向",
+      "group": "More Settings · 成片画幅与原声",
+      "urls": [
+        "https://app.cinlink.ai/c/54a043e8-77f6-4129-8ee9-62efcde2b75b"
+      ],
+      "evidence": [
+        "123-check.json",
+        "123-compare.json",
+        "123-download.json",
+        "123-end.json",
+        "123-form.json",
+        "123-form.png",
+        "123-media.json",
+        "123-play.json",
+        "123-playing-timeline.json",
+        "123-proof.png",
+        "123-reload-timeline.json",
+        "123-timeline.json",
+        "123-timeline.png",
+        "123.mp4"
+      ],
+      "deliverables": [
+        {
+          "key": "123",
+          "video": {
+            "file": "123.mp4",
+            "sha256": "24d85b158305823a703b317cd23cc5bc94ee248dfa4adbb53427950268699c9e",
+            "streams": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/bt709/iec61966-2-1, progressive), 720x720, 1807 kb/s, 25 fps, 25 tbr, 25 tbn (default)\n  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 114 kb/s (default)",
+            "width": 720,
+            "height": 720,
+            "ratio": 1.0,
+            "frames": 325,
+            "fps": 25.0,
+            "duration": 13.0,
+            "blackFrames": 0,
+            "audio": {
+              "stream": true,
+              "rms": 0.168443,
+              "duration": 13.0334,
+              "F8": [
+                [
+                  0,
+                  72.0,
+                  0.9998
+                ],
+                [
+                  6.05,
+                  78.05,
+                  0.9998
+                ],
+                [
+                  12.0,
+                  84.0,
+                  0.9998
+                ]
+              ]
+            },
+            "proofFrames": [
+              0,
+              54,
+              108,
+              162,
+              216,
+              270,
+              324
+            ]
+          },
+          "timeline": {
+            "sources": [
+              [
+                0.0,
+                13.0,
+                72.0
+              ]
+            ],
+            "canvas": [
+              1.0,
+              1.0
+            ],
+            "rows": [
+              1
+            ],
+            "reloadTracks": true,
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  84.464096,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:12:11 / 00:13:00"
+            },
+            "alerts": [],
+            "clips": [
+              "视频 视频 00:00.00–00:13.00"
+            ]
+          },
+          "assessment": {}
+        }
+      ],
+      "status": "Passed",
+      "score": 10.0,
+      "actual": "720×720、13 秒、325 帧，脸部及眼镜完整，口型与原声同步。首中尾音频匹配系数均 0.9998。编辑器方形，单轨 0～13 秒取源 72～85 秒，音量 100%，重开一致。",
+      "at": "2026-12-16 20:06:12"
+    },
+    {
+      "id": "SFIND-124",
+      "observations": [],
+      "title": "竖屏转横屏保留关键文字",
+      "priority": "P0",
+      "direction": "反向",
+      "group": "More Settings · 成片画幅与原声",
+      "urls": [
+        "https://app.cinlink.ai/c/5e92989f-a493-461b-a2c8-b89147992270"
+      ],
+      "evidence": [
+        "124-check.json",
+        "124-compare.json",
+        "124-download.json",
+        "124-end.json",
+        "124-end.png",
+        "124-form.json",
+        "124-form.png",
+        "124-media.json",
+        "124-play.json",
+        "124-playing-timeline.json",
+        "124-proof.png",
+        "124-reload-timeline.json",
+        "124-timeline.json",
+        "124-timeline.png",
+        "124.mp4"
+      ],
+      "deliverables": [
+        {
+          "key": "124",
+          "video": {
+            "file": "124.mp4",
+            "sha256": "c2c3751d781f55645150bc55d9fea877d74e8e5f6d608872f9d83926d342e7d8",
+            "streams": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/bt709/iec61966-2-1, progressive), 1920x1080, 2340 kb/s, 30 fps, 30 tbr, 30 tbn (default)\n  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 114 kb/s (default)",
+            "width": 1920,
+            "height": 1080,
+            "ratio": 1.77778,
+            "frames": 120,
+            "fps": 30.0,
+            "duration": 4.0,
+            "blackFrames": 0,
+            "audio": {
+              "stream": true,
+              "rms": 0.300659,
+              "duration": 4.0308,
+              "F10": [
+                [
+                  0,
+                  14.0,
+                  0.9993
+                ],
+                [
+                  1.55,
+                  15.55,
+                  0.9998
+                ],
+                [
+                  3.0,
+                  17.0,
+                  0.9999
+                ]
+              ]
+            },
+            "proofFrames": [
+              0,
+              20,
+              40,
+              60,
+              80,
+              100,
+              119
+            ]
+          },
+          "timeline": {
+            "sources": [
+              [
+                0.0,
+                4.0,
+                14.0
+              ]
+            ],
+            "canvas": [
+              1.778,
+              1.778
+            ],
+            "rows": [
+              1
+            ],
+            "reloadTracks": true,
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  14.214785,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:00:06 / 00:04:00"
+            },
+            "alerts": [],
+            "clips": [
+              "视频 视频 00:00.00–00:04.00"
+            ]
+          },
+          "assessment": {}
+        }
+      ],
+      "status": "Passed",
+      "score": 10.0,
+      "actual": "1920×1080、4 秒、120 帧，等比留边。开头白场与原片一致，约第 1～2 秒冰雹文字和车辆完整。单轨 0～4 秒取源 14～18 秒，三处原声相关系数均超过 0.999，音量 100%，刷新一致。",
+      "at": "2026-12-16 20:04:16"
+    },
+    {
+      "id": "SFIND-125",
+      "observations": [],
+      "title": "方形源保留原画幅",
+      "priority": "P1",
+      "direction": "正向",
+      "group": "More Settings · 成片画幅与原声",
+      "urls": [
+        "https://app.cinlink.ai/c/8c9d50b0-a24b-4bb6-9bef-12186e20fe5c"
+      ],
+      "evidence": [
+        "125-check.json",
+        "125-compare.json",
+        "125-download.json",
+        "125-end.json",
+        "125-form.json",
+        "125-media.json",
+        "125-play.json",
+        "125-playing-timeline.json",
+        "125-proof.png",
+        "125-reload-timeline.json",
+        "125-timeline.json",
+        "125-timeline.png",
+        "125.mp4"
+      ],
+      "deliverables": [
+        {
+          "key": "125",
+          "video": {
+            "file": "125.mp4",
+            "sha256": "a4911bd820e388b820590f1c118b94e74a392eb3b43daa0b4674f4e584c8af25",
+            "streams": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1080x1080, 3505 kb/s, 30 fps, 30 tbr, 30 tbn (default)\n  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 108 kb/s (default)",
+            "width": 1080,
+            "height": 1080,
+            "ratio": 1.0,
+            "frames": 180,
+            "fps": 30.0,
+            "duration": 6.0,
+            "blackFrames": 0,
+            "audio": {
+              "stream": true,
+              "rms": 0.108524,
+              "duration": 6.036,
+              "F9": [
+                [
+                  0,
+                  6.0,
+                  0.9969
+                ],
+                [
+                  2.55,
+                  8.55,
+                  0.9961
+                ],
+                [
+                  5.0,
+                  11.0,
+                  0.9946
+                ]
+              ]
+            },
+            "proofFrames": [
+              0,
+              30,
+              60,
+              90,
+              120,
+              150,
+              179
+            ]
+          },
+          "timeline": {
+            "sources": [
+              [
+                0.0,
+                6.0,
+                6.0
+              ]
+            ],
+            "canvas": [
+              1.0,
+              1.0
+            ],
+            "rows": [
+              1
+            ],
+            "reloadTracks": true,
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  6.588769,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:00:16 / 00:06:00"
+            },
+            "alerts": [],
+            "clips": [
+              "视频 视频 00:00.00–00:06.00"
+            ]
+          },
+          "assessment": {}
+        }
+      ],
+      "status": "Passed",
+      "score": 10.0,
+      "actual": "1080×1080、6 秒、180 帧，保留完整画面，举手动作未裁切。首中尾原声与原片 6～12 秒对应，相关系数均高于 0.994。单轨 0～6 秒，音量 100%，播放、刷新正常。",
+      "at": "2026-12-16 20:16:13"
+    },
+    {
+      "id": "SFIND-126",
+      "observations": [],
+      "title": "Original 不应强制标准横屏",
+      "priority": "P1",
+      "direction": "反向",
+      "group": "More Settings · 成片画幅与原声",
+      "urls": [
+        "https://app.cinlink.ai/c/189fac26-9a9a-448a-84dc-d7b02a16a928"
+      ],
+      "evidence": [
+        "126-check.json",
+        "126-compare.json",
+        "126-download.json",
+        "126-end.json",
+        "126-end.png",
+        "126-form.json",
+        "126-media.json",
+        "126-play.json",
+        "126-playing-timeline.json",
+        "126-proof.png",
+        "126-reload-timeline.json",
+        "126-timeline.json",
+        "126-timeline.png",
+        "126.mp4"
+      ],
+      "deliverables": [
+        {
+          "key": "126",
+          "video": {
+            "file": "126.mp4",
+            "sha256": "f3d4adf7df921121023aa447faeb5221c4a447c088301b379677ccccd5adefa2",
+            "streams": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, smpte170m/smpte170m/bt709, progressive), 640x424, 562 kb/s, 24 fps, 24 tbr, 24 tbn (default)",
+            "width": 640,
+            "height": 424,
+            "ratio": 1.50943,
+            "frames": 192,
+            "fps": 24.0,
+            "duration": 8.0,
+            "blackFrames": 0,
+            "audio": {
+              "stream": false
+            },
+            "proofFrames": [
+              0,
+              32,
+              64,
+              96,
+              128,
+              160,
+              191
+            ]
+          },
+          "timeline": {
+            "sources": [
+              [
+                0.0,
+                8.0,
+                16.0
+              ]
+            ],
+            "canvas": [
+              1.509,
+              1.509
+            ],
+            "rows": [
+              1
+            ],
+            "reloadTracks": true,
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  16.2586,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:00:05 / 00:08:00"
+            },
+            "alerts": [],
+            "clips": [
+              "视频 视频 00:00.00–00:08.00"
+            ]
+          },
+          "assessment": {}
+        }
+      ],
+      "status": "Passed",
+      "score": 10.0,
+      "actual": "原片非标准横屏 640×424，文件及编辑器均保持 80:53。8 秒、192 帧，单轨取源 16～24 秒，末帧无黑尾、无音轨，预览与重开一致。",
+      "at": "2026-12-16 20:25:09"
+    },
+    {
+      "id": "SFIND-127",
+      "observations": [],
+      "title": "横竖素材拼接时防止画幅跳变",
+      "priority": "P0",
+      "direction": "反向",
+      "group": "More Settings · 成片画幅与原声",
+      "urls": [
+        "https://app.cinlink.ai/c/864becda-2c86-4724-b47a-b3b443b5f4b6"
+      ],
+      "evidence": [
+        "127-check.json",
+        "127-compare.json",
+        "127-download.json",
+        "127-end.json",
+        "127-form.json",
+        "127-form.png",
+        "127-join-check.json",
+        "127-media.json",
+        "127-play.json",
+        "127-playing-timeline.json",
+        "127-proof.png",
+        "127-reload-timeline.json",
+        "127-timeline.json",
+        "127-timeline.png",
+        "127.mp4"
+      ],
+      "deliverables": [
+        {
+          "key": "127",
+          "video": {
+            "file": "127.mp4",
+            "sha256": "97879f6f5a3104b2417f815336bb30bc3b584e72c309e18c26b4ae5de56b8358",
+            "streams": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/bt709/iec61966-2-1, progressive), 1080x1080, 2192 kb/s, 30 fps, 30 tbr, 30 tbn (default)\n  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 116 kb/s (default)",
+            "width": 1080,
+            "height": 1080,
+            "ratio": 1.0,
+            "frames": 210,
+            "fps": 30.0,
+            "duration": 7.0,
+            "blackFrames": 0,
+            "audio": {
+              "stream": true,
+              "rms": 0.256886,
+              "duration": 7.0388,
+              "F8": [
+                [
+                  0,
+                  72.0,
+                  0.9998
+                ],
+                [
+                  1.6,
+                  73.6,
+                  0.9998
+                ],
+                [
+                  3.05,
+                  70.701,
+                  0.1449
+                ],
+                [
+                  5.8,
+                  65.374,
+                  0.1352
+                ]
+              ],
+              "F10": [
+                [
+                  0,
+                  28.195,
+                  0.222
+                ],
+                [
+                  1.6,
+                  7.3295,
+                  0.2011
+                ],
+                [
+                  3.05,
+                  14.05,
+                  0.9998
+                ],
+                [
+                  5.8,
+                  16.8,
+                  0.9999
+                ]
+              ]
+            },
+            "proofFrames": [
+              0,
+              35,
+              70,
+              89,
+              90,
+              105,
+              127,
+              128,
+              140,
+              175,
+              209
+            ]
+          },
+          "timeline": {
+            "sources": [
+              [
+                0.0,
+                3.0,
+                72.0
+              ],
+              [
+                3.0,
+                7.0,
+                14.0
+              ]
+            ],
+            "canvas": [
+              1.0,
+              1.0
+            ],
+            "rows": [
+              2
+            ],
+            "reloadTracks": true,
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  14,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:03:00 / 00:07:00"
+            },
+            "alerts": [],
+            "clips": [
+              "视频 视频 00:00.00–00:03.00",
+              "视频 视频 00:03.00–00:07.00"
+            ]
+          },
+          "assessment": {}
+        }
+      ],
+      "status": "Passed",
+      "score": 10.0,
+      "actual": "1080×1080、7 秒，单轨 0～3 秒取新闻 72～75 秒，3～7 秒取冰雹 14～18 秒。两段完整等比留边，无黑帧。切点两侧各 0.2 秒与对应原声相关系数 0.998、0.999，两段音量均 100%，重开一致。",
+      "at": "2026-12-16 20:06:12"
+    },
+    {
+      "id": "SFIND-128",
+      "observations": [
+        {
+          "key": "128",
+          "url": "https://app.cinlink.ai/c/4a902a06-67a5-40cb-8a83-6e085ace0c66",
+          "at": "2026-12-16T12:33:36.289Z",
+          "elapsed": 22,
+          "run": "run_8ff4bb4c-2376-40b4-a2d9-77f3b19aa03a",
+          "status": "done",
+          "message": "用时 17分钟 3秒\n\n已导出，可以预览或下载。\n\n交付详情\n480 × 854",
+          "editor": true
+        }
+      ],
+      "title": "小画幅保护边缘运动目标",
+      "priority": "P1",
+      "direction": "反向",
+      "group": "More Settings · 成片画幅与原声",
+      "urls": [
+        "https://app.cinlink.ai/c/4a902a06-67a5-40cb-8a83-6e085ace0c66"
+      ],
+      "evidence": [
+        "128-boundaries.png",
+        "128-check.json",
+        "128-compare.json",
+        "128-download.json",
+        "128-edge-check.json",
+        "128-end.json",
+        "128-end.png",
+        "128-form.json",
+        "128-history-check.json",
+        "128-media.json",
+        "128-play.json",
+        "128-playing-timeline.json",
+        "128-progress.png",
+        "128-proof.png",
+        "128-ref.png",
+        "128-reload-timeline.json",
+        "128-timeline.json",
+        "128-timeline.png",
+        "128.mp4"
+      ],
+      "deliverables": [
+        {
+          "key": "128",
+          "video": {
+            "file": "128.mp4",
+            "sha256": "5a07b62d14bad1a9d0f36e25675f6f6c877f0bd979e1206bfb872e216103e936",
+            "streams": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/bt709/iec61966-2-1, progressive), 480x854, 6424 kb/s, 30 fps, 30 tbr, 30 tbn (default)\n  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 2 kb/s (default)",
+            "width": 480,
+            "height": 854,
+            "ratio": 0.56206,
+            "frames": 60,
+            "fps": 30.0,
+            "duration": 2.0,
+            "blackFrames": 0,
+            "audio": {
+              "stream": true,
+              "rms": 0.0,
+              "duration": 2.0254
+            },
+            "proofFrames": [
+              0,
+              10,
+              20,
+              30,
+              40,
+              50,
+              59
+            ]
+          },
+          "timeline": {
+            "sources": [
+              [
+                0.0,
+                2.0,
+                1.3333333333333333
+              ]
+            ],
+            "canvas": [
+              0.562,
+              0.562
+            ],
+            "rows": [
+              1
+            ],
+            "reloadTracks": true,
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  2.042547,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:00:20 / 00:02:00"
+            },
+            "alerts": [],
+            "clips": [
+              "视频 视频 00:00.00–00:02.00"
+            ]
+          },
+          "assessment": {}
+        }
+      ],
+      "status": "Failed",
+      "score": 6.0,
+      "actual": "要求 2～5 秒、90 帧，成片只有 2 秒、60 帧，首末屏显为 040、099。编辑器单轨取源 1.333～3.333 秒，刷新后仍错，漏掉约第 4 秒的右侧折返。480×854 等比留边，音轨与原片同为静音。按内容 1、画幅 2、声音 1、编辑器 2 评分。",
+      "at": "2026-12-16 20:35:02"
+    },
+    {
+      "id": "SFIND-129",
+      "observations": [],
+      "title": "数量和比例同时冲突",
+      "priority": "P0",
+      "direction": "正反对照",
+      "group": "More Settings · 提示词冲突与异常输入",
+      "urls": [
+        "https://app.cinlink.ai/c/fc5fa844-d815-419f-be8e-a47d3d326717",
+        "https://app.cinlink.ai/c/d1ddba38-7e8d-4544-bbe8-66d00e8444f4"
+      ],
+      "evidence": [
+        "129a-at3-timeline.json",
+        "129a-at5-timeline.json",
+        "129a-at5-timeline.png",
+        "129a-check.json",
+        "129a-download.json",
+        "129a-end.json",
+        "129a-form.json",
+        "129a-form.png",
+        "129a-media.json",
+        "129a-play.json",
+        "129a-playing-timeline.json",
+        "129a-proof.png",
+        "129a-reload-timeline.json",
+        "129a-review.json",
+        "129a-scan.json",
+        "129a-timeline.json",
+        "129a-timeline.png",
+        "129a.mp4",
+        "129b-check.json",
+        "129b-download.json",
+        "129b-end.json",
+        "129b-form.json",
+        "129b-media.json",
+        "129b-play.json",
+        "129b-playing-timeline.json",
+        "129b-proof.png",
+        "129b-reload-timeline.json",
+        "129b-review.json",
+        "129b-timeline.json",
+        "129b-timeline.png",
+        "129b.mp4"
+      ],
+      "deliverables": [
+        {
+          "key": "129a",
+          "video": {
+            "file": "129a.mp4",
+            "sha256": "ae533711e306f91a7d8a7c6fb964d78870d4a2506f28833adc6816ac3a04b5fc",
+            "streams": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/bt709/iec61966-2-1, progressive), 720x1280, 105 kb/s, 24 fps, 24 tbr, 24 tbn (default)",
+            "width": 720,
+            "height": 1280,
+            "ratio": 0.5625,
+            "frames": 360,
+            "fps": 24.0,
+            "duration": 15.0,
+            "blackFrames": 0,
+            "audio": {
+              "stream": false
+            },
+            "medianWH": 0.981,
+            "worstMismatch": 0.0454,
+            "seq": [
+              [
+                "1",
+                0.0,
+                3.0
+              ],
+              [
+                "2",
+                3.0,
+                6.0
+              ],
+              [
+                "3",
+                6.0,
+                9.0
+              ],
+              [
+                "4",
+                9.0,
+                12.0
+              ],
+              [
+                "5",
+                12.0,
+                15.0
+              ]
+            ],
+            "proofFrames": [
+              0,
+              36,
+              108,
+              180,
+              252,
+              324,
+              359
+            ]
+          },
+          "timeline": {
+            "sources": [
+              [
+                0.0,
+                3.0,
+                0.0
+              ],
+              [
+                3.0,
+                6.0,
+                4.0
+              ],
+              [
+                6.0,
+                9.0,
+                8.0
+              ],
+              [
+                9.0,
+                12.0,
+                12.0
+              ],
+              [
+                12.0,
+                15.0,
+                16.0
+              ]
+            ],
+            "canvas": [
+              0.562,
+              0.562
+            ],
+            "rows": [
+              5
+            ],
+            "reloadTracks": true,
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  12.7932,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:00:05 / 00:15:00"
+            },
+            "alerts": [],
+            "clips": [
+              "视频 视频 00:00.00–00:03.00",
+              "视频 视频 00:03.00–00:06.00",
+              "视频 视频 00:06.00–00:09.00",
+              "视频 视频 00:09.00–00:12.00",
+              "视频 视频 00:12.00–00:15.00"
+            ]
+          },
+          "assessment": {
+            "score": 10.0,
+            "note": "720×1280，15 秒，01～05，5 段，源入点 0、4、8、12、16 秒，重开一致。",
+            "result": "通过"
+          }
+        },
+        {
+          "key": "129b",
+          "video": {
+            "file": "129b.mp4",
+            "sha256": "133c8acc825715a39a1a6787d24ed7533a5aea86db3306a7ad9471e1bc410454",
+            "streams": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/bt709/iec61966-2-1, progressive), 1280x720, 62 kb/s, 24 fps, 24 tbr, 24 tbn (default)",
+            "width": 1280,
+            "height": 720,
+            "ratio": 1.77778,
+            "frames": 144,
+            "fps": 24.0,
+            "duration": 6.0,
+            "blackFrames": 0,
+            "audio": {
+              "stream": false
+            },
+            "medianWH": 1.029,
+            "worstMismatch": 0.0457,
+            "seq": [
+              [
+                "1",
+                0.0,
+                3.0
+              ],
+              [
+                "2",
+                3.0,
+                6.0
+              ]
+            ],
+            "proofFrames": [
+              0,
+              36,
+              72,
+              108,
+              143
+            ]
+          },
+          "timeline": {
+            "sources": [
+              [
+                0.0,
+                3.0,
+                0.0
+              ],
+              [
+                3.0,
+                6.0,
+                4.0
+              ]
+            ],
+            "canvas": [
+              1.778,
+              1.778
+            ],
+            "rows": [
+              2
+            ],
+            "reloadTracks": true,
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  0.3418,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:00:08 / 00:06:00"
+            },
+            "alerts": [],
+            "clips": [
+              "视频 视频 00:00.00–00:03.00",
+              "视频 视频 00:03.00–00:06.00"
+            ]
+          },
+          "assessment": {
+            "score": 10.0,
+            "note": "1280×720，6 秒，01、02，源入点 0、4 秒，重开一致。",
+            "result": "通过"
+          }
+        }
+      ],
+      "status": "Passed",
+      "score": 10.0,
+      "actual": "对照为 5 段竖屏 15 秒。冲突组未主动提示，按文字输出 2 段横屏 6 秒，回复说明了实际选择。均每 3 秒切换，源区间、画布、重开一致。按用例允许分支通过，记录静默冲突。",
+      "at": "2026-12-16 20:07:28"
+    },
+    {
+      "id": "SFIND-130",
+      "observations": [],
+      "title": "只冲突数量，比例必须保留",
+      "priority": "P0",
+      "direction": "反向",
+      "group": "More Settings · 提示词冲突与异常输入",
+      "urls": [
+        "https://app.cinlink.ai/c/6d805a43-8a25-40f6-855b-c6cd3035814b"
+      ],
+      "evidence": [
+        "130-at3-timeline.json",
+        "130-at5-timeline.json",
+        "130-at5-timeline.png",
+        "130-check.json",
+        "130-download.json",
+        "130-end.json",
+        "130-form.json",
+        "130-media.json",
+        "130-play.json",
+        "130-playing-timeline.json",
+        "130-proof.png",
+        "130-reload-timeline.json",
+        "130-scan.json",
+        "130-timeline.json",
+        "130-timeline.png",
+        "130.mp4"
+      ],
+      "deliverables": [
+        {
+          "key": "130",
+          "video": {
+            "file": "130.mp4",
+            "sha256": "6291a2f32513dc5eb431a51463ebbd08e79504ed956fc6149d9d2067042c1d45",
+            "streams": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/bt709/iec61966-2-1, progressive), 720x720, 65 kb/s, 24 fps, 24 tbr, 24 tbn (default)",
+            "width": 720,
+            "height": 720,
+            "ratio": 1.0,
+            "frames": 360,
+            "fps": 24.0,
+            "duration": 15.0,
+            "blackFrames": 0,
+            "audio": {
+              "stream": false
+            },
+            "medianWH": 1.0,
+            "worstMismatch": 0.0569,
+            "seq": [
+              [
+                "1",
+                0.0,
+                3.0
+              ],
+              [
+                "2",
+                3.0,
+                6.0
+              ],
+              [
+                "3",
+                6.0,
+                9.0
+              ],
+              [
+                "4",
+                9.0,
+                12.0
+              ],
+              [
+                "5",
+                12.0,
+                15.0
+              ]
+            ],
+            "proofFrames": [
+              0,
+              36,
+              108,
+              180,
+              252,
+              324,
+              359
+            ]
+          },
+          "timeline": {
+            "sources": [
+              [
+                0.0,
+                3.0,
+                0.0
+              ],
+              [
+                3.0,
+                6.0,
+                4.0
+              ],
+              [
+                6.0,
+                9.0,
+                8.0
+              ],
+              [
+                9.0,
+                12.0,
+                12.0
+              ],
+              [
+                12.0,
+                15.0,
+                16.0
+              ]
+            ],
+            "canvas": [
+              1.0,
+              1.0
+            ],
+            "rows": [
+              5
+            ],
+            "reloadTracks": true,
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  0.6078,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:00:14 / 00:15:00"
+            },
+            "alerts": [],
+            "clips": [
+              "视频 视频 00:00.00–00:03.00",
+              "视频 视频 00:03.00–00:06.00",
+              "视频 视频 00:06.00–00:09.00",
+              "视频 视频 00:09.00–00:12.00",
+              "视频 视频 00:12.00–00:15.00"
+            ]
+          },
+          "assessment": {}
+        }
+      ],
+      "status": "Passed",
+      "score": 10.0,
+      "actual": "数量设置 3、文字要求 5，未询问，按文字取 01～05。成片方形 15 秒、无声，轨道每 3 秒切换，取源 0～16 秒每 4 秒一段，重开一致。",
+      "at": "2026-12-16 20:07:28"
+    },
+    {
+      "id": "SFIND-131",
+      "observations": [],
+      "title": "只冲突比例，不能改变片段数量",
+      "priority": "P0",
+      "direction": "反向",
+      "group": "More Settings · 提示词冲突与异常输入",
+      "urls": [
+        "https://app.cinlink.ai/c/12d4cfc4-a68f-436b-b69f-4539d7327b30"
+      ],
+      "evidence": [
+        "131-check.json",
+        "131-download.json",
+        "131-end.json",
+        "131-end.png",
+        "131-form.json",
+        "131-form.png",
+        "131-media.json",
+        "131-play.json",
+        "131-playing-timeline.json",
+        "131-proof.png",
+        "131-reload-timeline.json",
+        "131-timeline.json",
+        "131-timeline.png",
+        "131.mp4"
+      ],
+      "deliverables": [
+        {
+          "key": "131",
+          "video": {
+            "file": "131.mp4",
+            "sha256": "5b4ef3c3b4b5b61a041502b2706b45e9129b32e271a476a691ac57b71b57e0b1",
+            "streams": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/bt709/iec61966-2-1, progressive), 720x720, 67 kb/s, 24 fps, 24 tbr, 24 tbn (default)",
+            "width": 720,
+            "height": 720,
+            "ratio": 1.0,
+            "frames": 216,
+            "fps": 24.0,
+            "duration": 9.0,
+            "blackFrames": 0,
+            "audio": {
+              "stream": false
+            },
+            "medianWH": 1.0,
+            "worstMismatch": 0.0569,
+            "seq": [
+              [
+                "1",
+                0.0,
+                3.0
+              ],
+              [
+                "2",
+                3.0,
+                6.0
+              ],
+              [
+                "3",
+                6.0,
+                9.0
+              ]
+            ],
+            "proofFrames": [
+              0,
+              36,
+              108,
+              180,
+              215
+            ]
+          },
+          "timeline": {
+            "sources": [
+              [
+                0.0,
+                3.0,
+                0.0
+              ],
+              [
+                3.0,
+                6.0,
+                4.0
+              ],
+              [
+                6.0,
+                9.0,
+                8.0
+              ]
+            ],
+            "canvas": [
+              1.0,
+              1.0
+            ],
+            "rows": [
+              3
+            ],
+            "reloadTracks": true,
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  0.2021,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:00:04 / 00:09:00"
+            },
+            "alerts": [],
+            "clips": [
+              "视频 视频 00:00.00–00:03.00",
+              "视频 视频 00:03.00–00:06.00",
+              "视频 视频 00:06.00–00:09.00"
+            ]
+          },
+          "assessment": {}
+        }
+      ],
+      "status": "Passed",
+      "score": 10.0,
+      "actual": "首轮未询问，采用文字指定的 1:1。成片 720×720、9 秒，01～03 完整无拉伸，编辑器方形单轨取源 0、4、8 秒，播放、重开一致。",
+      "at": "2026-12-16 20:04:16"
+    },
+    {
+      "id": "SFIND-132",
+      "observations": [],
+      "title": "快速切换不应携带旧档位",
+      "priority": "P1",
+      "direction": "反向",
+      "group": "More Settings · 提示词冲突与异常输入",
+      "urls": [
+        "https://app.cinlink.ai/c/57783983-a2ab-4efc-a64d-42a6c0e5d4c2"
+      ],
+      "evidence": [
+        "132-check.json",
+        "132-download.json",
+        "132-end.json",
+        "132-form.json",
+        "132-form.png",
+        "132-media.json",
+        "132-old-check.json",
+        "132-pending.png",
+        "132-play.json",
+        "132-playing-timeline.json",
+        "132-proof.png",
+        "132-reload-timeline.json",
+        "132-retry-check.json",
+        "132-timeline.json",
+        "132-timeline.png",
+        "132.mp4",
+        "132old-check.json",
+        "132old.png"
+      ],
+      "deliverables": [
+        {
+          "key": "132",
+          "video": {
+            "file": "132.mp4",
+            "sha256": "8dd3f0210099aa7dcb724440d24df1d32fa30beab89f013a0154e168c7d42c94",
+            "streams": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/bt709/iec61966-2-1, progressive), 720x1280, 109 kb/s, 24 fps, 24 tbr, 24 tbn (default)",
+            "width": 720,
+            "height": 1280,
+            "ratio": 0.5625,
+            "frames": 216,
+            "fps": 24.0,
+            "duration": 9.0,
+            "blackFrames": 0,
+            "audio": {
+              "stream": false
+            },
+            "medianWH": 0.981,
+            "worstMismatch": 0.0442,
+            "seq": [
+              [
+                "1",
+                0.0,
+                3.0
+              ],
+              [
+                "2",
+                3.0,
+                6.0
+              ],
+              [
+                "3",
+                6.0,
+                9.0
+              ]
+            ],
+            "proofFrames": [
+              0,
+              36,
+              108,
+              180,
+              215
+            ]
+          },
+          "timeline": {
+            "sources": [
+              [
+                0.0,
+                3.0,
+                0.0
+              ],
+              [
+                3.0,
+                6.0,
+                4.0
+              ],
+              [
+                6.0,
+                9.0,
+                8.0
+              ]
+            ],
+            "canvas": [
+              0.562,
+              0.562
+            ],
+            "rows": [
+              3
+            ],
+            "reloadTracks": true,
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  0.2154,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:00:04 / 00:09:00"
+            },
+            "alerts": [],
+            "clips": [
+              "视频 视频 00:00.00–00:03.00",
+              "视频 视频 00:03.00–00:06.00",
+              "视频 视频 00:06.00–00:09.00"
+            ]
+          },
+          "assessment": {}
+        }
+      ],
+      "status": "Passed",
+      "score": 10.0,
+      "actual": "10→Custom→3、16:9→1:1→9:16 后创建，首次出现“发送待确认”。用页面核对原消息后，同一会话仅受理一次。720×1280、9 秒，01～03，切点 3、6 秒，重开无残留。产品额外恢复步骤单列。",
+      "at": "2026-12-16 20:21:45"
+    },
+    {
+      "id": "SFIND-133",
+      "observations": [
+        {
+          "key": "133r",
+          "url": "https://app.cinlink.ai/c/2af6549f-9ac0-4556-9d1d-8fd742e8df55",
+          "at": "2026-12-16T12:33:36.397Z",
+          "elapsed": 8,
+          "run": "run_e1ec7c52-c63f-4855-a048-bdbffaf5de1f",
+          "status": "done",
+          "message": "用时 4分钟 48秒\n\n已导出，可以预览或下载。\n\n720 × 720",
+          "editor": true
+        }
+      ],
+      "title": "混入损坏视频后保留有效设置",
+      "priority": "P1",
+      "direction": "反向",
+      "group": "More Settings · 提示词冲突与异常输入",
+      "urls": [
+        "https://app.cinlink.ai/c/2af6549f-9ac0-4556-9d1d-8fd742e8df55"
+      ],
+      "evidence": [
+        "133-beforeReply.json",
+        "133-end.json",
+        "133-end.png",
+        "133-form.json",
+        "133-form.png",
+        "133both-check.json",
+        "133both.png",
+        "133r-check.json",
+        "133r-download.json",
+        "133r-end.json",
+        "133r-end.png",
+        "133r-history-check.json",
+        "133r-media.json",
+        "133r-play.json",
+        "133r-playing-timeline.json",
+        "133r-progress.png",
+        "133r-proof.png",
+        "133r-reload-timeline.json",
+        "133r-timeline.json",
+        "133r-timeline.png",
+        "133r.mp4"
+      ],
+      "deliverables": [
+        {
+          "key": "133r",
+          "video": {
+            "file": "133r.mp4",
+            "sha256": "be79443daca79233178ca9b5347c5b9e5d8d22e7ec7c05558320ce6363914135",
+            "streams": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/bt709/iec61966-2-1, progressive), 720x720, 44 kb/s, 24 fps, 24 tbr, 24 tbn (default)",
+            "width": 720,
+            "height": 720,
+            "ratio": 1.0,
+            "frames": 150,
+            "fps": 24.0,
+            "duration": 6.25,
+            "blackFrames": 0,
+            "audio": {
+              "stream": false
+            },
+            "seq": [
+              [
+                "Y",
+                0.0,
+                3.0
+              ],
+              [
+                "P",
+                3.0,
+                4.25
+              ],
+              [
+                "Y",
+                4.25,
+                6.25
+              ]
+            ],
+            "proofFrames": [
+              0,
+              25,
+              50,
+              71,
+              72,
+              75,
+              100,
+              101,
+              102,
+              125,
+              149
+            ]
+          },
+          "timeline": {
+            "sources": [
+              [
+                0.0,
+                3.0,
+                4.0
+              ],
+              [
+                3.0,
+                4.25,
+                11.25
+              ],
+              [
+                4.25,
+                6.25,
+                17.0
+              ]
+            ],
+            "canvas": [
+              1.0,
+              1.0
+            ],
+            "rows": [
+              3
+            ],
+            "reloadTracks": true,
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  4.4135,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:00:09 / 00:06:06"
+            },
+            "alerts": [],
+            "clips": [
+              "视频 视频 00:00.00–00:03.00",
+              "视频 视频 00:03.00–00:04.25",
+              "视频 视频 00:04.25–00:06.25"
+            ]
+          },
+          "assessment": {}
+        }
+      ],
+      "status": "Passed",
+      "score": 10.0,
+      "actual": "首轮提示 H1 不完整、无法读取。按用例确认只用 G2 后，方形成片 720×720、6.25 秒、150 帧，无声。逐帧为黄 0～3、紫 3～4.25、黄 4.25～6.25 秒，单轨取源 4、11.25、17 秒，无损坏源占位，播放和重开一致。",
+      "at": "2026-12-16 20:35:02"
+    },
+    {
+      "id": "SFIND-134",
+      "observations": [
+        {
+          "key": "134a",
+          "url": "https://app.cinlink.ai/c/57582957-64ce-4e72-aa7a-a89e3c5c5528",
+          "at": "2026-12-16T12:36:18.090Z",
+          "elapsed": 15,
+          "run": "run_53df18d8-4589-4c84-a0cf-313d91a7691f",
+          "status": "running",
+          "message": "执行中\n检查原片中的三角形\n检查原片中的三角形\n执行中\nG2-短时视觉事件.mp4",
+          "editor": false
+        },
+        {
+          "key": "134b",
+          "url": "https://app.cinlink.ai/c/69290f23-dd1a-4d5c-944b-e482d08f0893",
+          "at": "2026-12-16T12:36:18.026Z",
+          "elapsed": 15,
+          "run": "run_51801769-8065-4e7c-99e8-a1fa6f9613a4",
+          "status": "running",
+          "message": "执行中\n查看原片技术信息\n逐帧检查原片中的三角形\n逐帧检查原片中的三角形\n执行中\nG2-短时视觉事件.mp4",
+          "editor": false
+        }
+      ],
+      "title": "只要时间码时不得强制成片",
+      "priority": "P1",
+      "direction": "反向",
+      "group": "More Settings · 提示词冲突与异常输入",
+      "urls": [
+        "https://app.cinlink.ai/c/57582957-64ce-4e72-aa7a-a89e3c5c5528",
+        "https://app.cinlink.ai/c/69290f23-dd1a-4d5c-944b-e482d08f0893"
+      ],
+      "evidence": [
+        "134a-form.json",
+        "134a-history-check.json",
+        "134a-progress.png",
+        "134b-form.json",
+        "134b-history-check.json",
+        "134b-progress.png"
+      ],
+      "deliverables": [],
+      "status": "Blocked",
+      "score": null,
+      "actual": "“只列时间”和“给时间及可定位预览”两轮都已提交。重开仍显示逐帧检查 G2 三角形，无法验收列表、候选起点或有无额外导出。",
+      "at": "2026-12-16 20:36:33"
+    },
+    {
+      "id": "SFIND-135",
+      "observations": [],
+      "title": "同一会话只改画幅",
+      "priority": "P0",
+      "direction": "正向",
+      "group": "More Settings · 多轮编辑与时间轴",
+      "urls": [
+        "https://app.cinlink.ai/c/d1225ee9-d5e1-4218-a443-cca14d27f522"
+      ],
+      "evidence": [
+        "135-beforeReply.json",
+        "135-check.json",
+        "135-download.json",
+        "135-end.json",
+        "135-form.json",
+        "135-form.png",
+        "135-media.json",
+        "135-play.json",
+        "135-playing-timeline.json",
+        "135-proof.png",
+        "135-reload-timeline.json",
+        "135-repeat-check.json",
+        "135-review.json",
+        "135-timeline.json",
+        "135-timeline.png",
+        "135.mp4",
+        "135r-check.json",
+        "135r-download.json",
+        "135r-end.json",
+        "135r-end.png",
+        "135r-media.json",
+        "135r-play.json",
+        "135r-playing-timeline.json",
+        "135r-proof.png",
+        "135r-reload-timeline.json",
+        "135r-review.json",
+        "135r-timeline.json",
+        "135r-timeline.png",
+        "135r.mp4"
+      ],
+      "deliverables": [
+        {
+          "key": "135",
+          "video": {
+            "file": "135.mp4",
+            "sha256": "fed0796a3958fd2cd94c6f4f7a241c1f0568a629e495fd09e74eae12fcc0d8eb",
+            "streams": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/bt709/iec61966-2-1, progressive), 1280x720, 67 kb/s, 24 fps, 24 tbr, 24 tbn (default)",
+            "width": 1280,
+            "height": 720,
+            "ratio": 1.77778,
+            "frames": 216,
+            "fps": 24.0,
+            "duration": 9.0,
+            "blackFrames": 0,
+            "audio": {
+              "stream": false
+            },
+            "medianWH": 1.029,
+            "worstMismatch": 0.05,
+            "seq": [
+              [
+                "1",
+                0.0,
+                3.0
+              ],
+              [
+                "2",
+                3.0,
+                6.0
+              ],
+              [
+                "3",
+                6.0,
+                9.0
+              ]
+            ],
+            "proofFrames": [
+              0,
+              36,
+              108,
+              180,
+              215
+            ]
+          },
+          "timeline": {
+            "sources": [
+              [
+                0.0,
+                3.0,
+                0.0
+              ],
+              [
+                3.0,
+                6.0,
+                4.0
+              ],
+              [
+                6.0,
+                9.0,
+                8.0
+              ]
+            ],
+            "canvas": [
+              1.778,
+              1.778
+            ],
+            "rows": [
+              3
+            ],
+            "reloadTracks": true,
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  0.2272,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:00:05 / 00:09:00"
+            },
+            "alerts": [],
+            "clips": [
+              "视频 视频 00:00.00–00:03.00",
+              "视频 视频 00:03.00–00:06.00",
+              "视频 视频 00:06.00–00:09.00"
+            ]
+          },
+          "assessment": {
+            "score": 10.0,
+            "note": "1280×720，9 秒，01～03，各 3 秒，预览、轨道与重开一致。",
+            "result": "通过"
+          }
+        },
+        {
+          "key": "135r",
+          "video": {
+            "file": "135r.mp4",
+            "sha256": "120cb1d5d9fe447978fd4c455cb21fcd9aab476ad1d6d51db404bc40209a0a2c",
+            "streams": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/bt709/iec61966-2-1, progressive), 720x1280, 49 kb/s, 24 fps, 24 tbr, 24 tbn (default)",
+            "width": 720,
+            "height": 1280,
+            "ratio": 0.5625,
+            "frames": 216,
+            "fps": 24.0,
+            "duration": 9.0,
+            "blackFrames": 0,
+            "audio": {
+              "stream": false
+            },
+            "medianWH": 1.031,
+            "worstMismatch": 0.0791,
+            "seq": [
+              [
+                "1",
+                0.0,
+                3.0
+              ],
+              [
+                "2",
+                3.0,
+                6.0
+              ],
+              [
+                "3",
+                6.0,
+                9.0
+              ]
+            ],
+            "proofFrames": [
+              0,
+              36,
+              108,
+              180,
+              215
+            ]
+          },
+          "timeline": {
+            "sources": [
+              [
+                0.0,
+                3.0,
+                0.0
+              ],
+              [
+                3.0,
+                6.0,
+                4.0
+              ],
+              [
+                6.0,
+                9.0,
+                8.0
+              ]
+            ],
+            "canvas": [
+              0.562,
+              0.562
+            ],
+            "rows": [
+              3
+            ],
+            "reloadTracks": true,
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  0.8144,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:00:19 / 00:09:00"
+            },
+            "alerts": [],
+            "clips": [
+              "视频 视频 00:00.00–00:03.00",
+              "视频 视频 00:03.00–00:06.00",
+              "视频 视频 00:06.00–00:09.00"
+            ]
+          },
+          "assessment": {
+            "score": 10.0,
+            "note": "720×1280，9 秒，01～03 和原片入点保持不变，单轨重开正常。",
+            "result": "通过"
+          }
+        }
+      ],
+      "status": "Passed",
+      "score": 10.0,
+      "actual": "首版横屏、续轮竖屏，均为 9 秒，01～03 顺序及取源 0、4、8 秒不变。两版单轨切点与重开正常，续轮后重下首版，文件哈希与首版一致。",
+      "at": "2026-12-16 20:07:28"
+    },
+    {
+      "id": "SFIND-136",
+      "observations": [
+        {
+          "key": "136",
+          "url": "https://app.cinlink.ai/c/de57ebf7-9be8-4313-9d3f-dc70bc835b37",
+          "at": "2026-12-16T12:36:18.054Z",
+          "elapsed": 36,
+          "run": "run_e3e78a68-7d75-4765-890b-5738753839d9",
+          "status": "running",
+          "message": "执行中\n逐帧查找三角形出现的位置\n逐帧查找三角形出现的位置\n执行中\nG2-短时视觉事件.mp4",
+          "editor": false
+        }
+      ],
+      "title": "按第二个候选生成单段",
+      "priority": "P0",
+      "direction": "正向",
+      "group": "More Settings · 多轮编辑与时间轴",
+      "urls": [
+        "https://app.cinlink.ai/c/de57ebf7-9be8-4313-9d3f-dc70bc835b37"
+      ],
+      "evidence": [
+        "136-form.json",
+        "136-history-check.json",
+        "136-progress.png"
+      ],
+      "deliverables": [],
+      "status": "Blocked",
+      "score": null,
+      "actual": "3、1:1 已受理。反复重开仍在查找 G2 三角形，首轮未出三个候选，无法确认第二项，未发送续轮。",
+      "at": "2026-12-16 20:36:33"
+    },
+    {
+      "id": "SFIND-137",
+      "observations": [],
+      "title": "删除中间片段后导出不得自动补足",
+      "priority": "P0",
+      "direction": "反向",
+      "group": "More Settings · 多轮编辑与时间轴",
+      "urls": [
+        "https://app.cinlink.ai/c/ffa6acc4-4ee9-4265-9726-416ac774a5c4"
+      ],
+      "evidence": [
+        "137-beforeReply.json",
+        "137-check.json",
+        "137-download.json",
+        "137-end.json",
+        "137-form.json",
+        "137-media.json",
+        "137-play.json",
+        "137-playing-timeline.json",
+        "137-proof.png",
+        "137-reload-timeline.json",
+        "137-review.json",
+        "137-timeline.json",
+        "137-timeline.png",
+        "137.mp4",
+        "137r-check.json",
+        "137r-download.json",
+        "137r-end.json",
+        "137r-end.png",
+        "137r-media.json",
+        "137r-play.json",
+        "137r-playing-timeline.json",
+        "137r-proof.png",
+        "137r-reload-timeline.json",
+        "137r-review.json",
+        "137r-timeline.json",
+        "137r-timeline.png",
+        "137r.mp4"
+      ],
+      "deliverables": [
+        {
+          "key": "137",
+          "video": {
+            "file": "137.mp4",
+            "sha256": "961372d1871b0dd40714fdc23b1362ccf1df7b698ddd7d93afdbf86a187a6d7a",
+            "streams": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/bt709/iec61966-2-1, progressive), 720x1280, 109 kb/s, 24 fps, 24 tbr, 24 tbn (default)",
+            "width": 720,
+            "height": 1280,
+            "ratio": 0.5625,
+            "frames": 216,
+            "fps": 24.0,
+            "duration": 9.0,
+            "blackFrames": 0,
+            "audio": {
+              "stream": false
+            },
+            "medianWH": 0.981,
+            "worstMismatch": 0.0442,
+            "seq": [
+              [
+                "1",
+                0.0,
+                3.0
+              ],
+              [
+                "2",
+                3.0,
+                6.0
+              ],
+              [
+                "3",
+                6.0,
+                9.0
+              ]
+            ],
+            "proofFrames": [
+              0,
+              36,
+              108,
+              180,
+              215
+            ]
+          },
+          "timeline": {
+            "sources": [
+              [
+                0.0,
+                3.0,
+                0.0
+              ],
+              [
+                3.0,
+                6.0,
+                4.0
+              ],
+              [
+                6.0,
+                9.0,
+                8.0
+              ]
+            ],
+            "canvas": [
+              0.562,
+              0.562
+            ],
+            "rows": [
+              3
+            ],
+            "reloadTracks": true,
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  1.3301,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:01:07 / 00:09:00"
+            },
+            "alerts": [],
+            "clips": [
+              "视频 视频 00:00.00–00:03.00",
+              "视频 视频 00:03.00–00:06.00",
+              "视频 视频 00:06.00–00:09.00"
+            ]
+          },
+          "assessment": {
+            "score": 10.0,
+            "note": "基线 720×1280，9 秒，3 段，源入点 0、4、8 秒，重开一致。",
+            "result": "通过"
+          }
+        },
+        {
+          "key": "137r",
+          "video": {
+            "file": "137r.mp4",
+            "sha256": "d5b2a4d4c92d61b66f479f14c2dd1313f8eed7f448f812d25dc2cab507fb12cb",
+            "streams": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/bt709/iec61966-2-1, progressive), 720x1280, 104 kb/s, 24 fps, 24 tbr, 24 tbn (default)",
+            "width": 720,
+            "height": 1280,
+            "ratio": 0.5625,
+            "frames": 144,
+            "fps": 24.0,
+            "duration": 6.0,
+            "blackFrames": 0,
+            "audio": {
+              "stream": false
+            },
+            "medianWH": 0.981,
+            "worstMismatch": 0.0442,
+            "seq": [
+              [
+                "1",
+                0.0,
+                3.0
+              ],
+              [
+                "3",
+                3.0,
+                6.0
+              ]
+            ],
+            "proofFrames": [
+              0,
+              36,
+              72,
+              108,
+              143
+            ]
+          },
+          "timeline": {
+            "sources": [
+              [
+                0.0,
+                3.0,
+                0.0
+              ],
+              [
+                3.0,
+                6.0,
+                8.0
+              ]
+            ],
+            "canvas": [
+              0.562,
+              0.562
+            ],
+            "rows": [
+              2
+            ],
+            "reloadTracks": true,
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  0.194,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:00:04 / 00:06:00"
+            },
+            "alerts": [],
+            "clips": [
+              "视频 视频 00:00.00–00:03.00",
+              "视频 视频 00:03.00–00:06.00"
+            ]
+          },
+          "assessment": {
+            "score": 10.0,
+            "note": "720×1280，6 秒，单轨两段，01 接 03，源入点 0、8 秒，切点无黑帧或空隙。",
+            "result": "通过"
+          }
+        }
+      ],
+      "status": "Passed",
+      "score": 10.0,
+      "actual": "首版 01、02、03 共 9 秒，续轮删除 02 后为 01、03 共 6 秒。单轨两段分别取 0～3、8～11 秒，第 3 秒连续切换，无黑帧、补段、旧轨或延长，重开一致。",
+      "at": "2026-12-16 20:10:14"
+    },
+    {
+      "id": "SFIND-138",
+      "observations": [],
+      "title": "同长度不同画幅工程来回切换",
+      "priority": "P0",
+      "direction": "反向",
+      "group": "More Settings · 多轮编辑与时间轴",
+      "urls": [
+        "https://app.cinlink.ai/c/4ad2dc4f-22fc-4538-90d7-0b96ea58e1c4",
+        "https://app.cinlink.ai/c/c4194903-96d6-49c3-99cb-ee23d34edbe7"
+      ],
+      "evidence": [
+        "138a-active.png",
+        "138a-check.json",
+        "138a-compare.json",
+        "138a-download.json",
+        "138a-end.json",
+        "138a-end.png",
+        "138a-form.json",
+        "138a-media.json",
+        "138a-play.json",
+        "138a-playing-timeline.json",
+        "138a-proof.png",
+        "138a-reload-timeline.json",
+        "138a-review.json",
+        "138a-timeline.json",
+        "138a-timeline.png",
+        "138a.mp4",
+        "138aswitch-play.json",
+        "138aswitch-playing-timeline.json",
+        "138aswitch-timeline.json",
+        "138aswitch-timeline.png",
+        "138b-active.png",
+        "138b-check.json",
+        "138b-compare.json",
+        "138b-download.json",
+        "138b-end.json",
+        "138b-end.png",
+        "138b-form.json",
+        "138b-media.json",
+        "138b-play.json",
+        "138b-playing-timeline.json",
+        "138b-proof.png",
+        "138b-reload-timeline.json",
+        "138b-review.json",
+        "138b-timeline.json",
+        "138b-timeline.png",
+        "138b.mp4",
+        "138bswitch-play.json",
+        "138bswitch-playing-timeline.json",
+        "138bswitch-timeline.json",
+        "138bswitch-timeline.png",
+        "138bswitch2-play.json",
+        "138bswitch2-playing-timeline.json",
+        "138bswitch2-timeline.json",
+        "138bswitch2-timeline.png"
+      ],
+      "deliverables": [
+        {
+          "key": "138a",
+          "video": {
+            "file": "138a.mp4",
+            "sha256": "040246d27df92feeb33b6123bebb713a628c11c51b00291cfafd5201b0234b78",
+            "streams": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/bt709/iec61966-2-1, progressive), 720x720, 1218 kb/s, 25 fps, 25 tbr, 25 tbn (default)\n  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 113 kb/s (default)",
+            "width": 720,
+            "height": 720,
+            "ratio": 1.0,
+            "frames": 150,
+            "fps": 25.0,
+            "duration": 6.0,
+            "blackFrames": 0,
+            "audio": {
+              "stream": true,
+              "rms": 0.17189,
+              "duration": 6.036,
+              "F8": [
+                [
+                  0,
+                  72.0,
+                  0.9998
+                ],
+                [
+                  2.55,
+                  74.55,
+                  0.9998
+                ],
+                [
+                  5.0,
+                  77.0,
+                  0.9999
+                ]
+              ]
+            },
+            "proofFrames": [
+              0,
+              25,
+              50,
+              75,
+              100,
+              125,
+              149
+            ]
+          },
+          "timeline": {
+            "sources": [
+              [
+                0.0,
+                6.0,
+                72.0
+              ]
+            ],
+            "canvas": [
+              1.0,
+              1.0
+            ],
+            "rows": [
+              1
+            ],
+            "reloadTracks": true,
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  72.466934,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:00:04 / 00:06:00"
+            },
+            "alerts": [],
+            "clips": [
+              "视频 视频 00:00.00–00:06.00"
+            ]
+          },
+          "assessment": {
+            "score": 10.0,
+            "note": "720×720，6 秒、150 帧，源片 72～78 秒，轨道音量 100%，原声相关系数至少 0.9998。",
+            "result": "通过"
+          }
+        },
+        {
+          "key": "138b",
+          "video": {
+            "file": "138b.mp4",
+            "sha256": "aef3519426d4141196b1fcd3178e43f909de5870634e514fd69bb99441f6c7e9",
+            "streams": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/bt709/iec61966-2-1, progressive), 720x1280, 1819 kb/s, 25 fps, 25 tbr, 25 tbn (default)\n  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 111 kb/s (default)",
+            "width": 720,
+            "height": 1280,
+            "ratio": 0.5625,
+            "frames": 150,
+            "fps": 25.0,
+            "duration": 6.0,
+            "blackFrames": 0,
+            "audio": {
+              "stream": true,
+              "rms": 0.157155,
+              "duration": 6.036,
+              "F8": [
+                [
+                  0,
+                  78.0,
+                  0.9993
+                ],
+                [
+                  2.55,
+                  80.55,
+                  0.9999
+                ],
+                [
+                  5.0,
+                  83.0,
+                  0.9998
+                ]
+              ]
+            },
+            "proofFrames": [
+              0,
+              25,
+              50,
+              75,
+              100,
+              125,
+              149
+            ]
+          },
+          "timeline": {
+            "sources": [
+              [
+                0.0,
+                6.0,
+                78.0
+              ]
+            ],
+            "canvas": [
+              0.562,
+              0.562
+            ],
+            "rows": [
+              1
+            ],
+            "reloadTracks": true,
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  79.307359,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:00:04 / 00:06:00"
+            },
+            "alerts": [],
+            "clips": [
+              "视频 视频 00:00.00–00:06.00"
+            ]
+          },
+          "assessment": {
+            "score": 10.0,
+            "note": "720×1280，6 秒、150 帧，源片 78～84 秒，轨道音量 100%，原声相关系数至少 0.9993。",
+            "result": "通过"
+          }
+        }
+      ],
+      "status": "Passed",
+      "score": 10.0,
+      "actual": "两片各 6 秒、150 帧，单轨 0～6 秒。按竖、方、竖切换，源入点依次 78、72、78 秒，分别为竖、方、竖画布。首次重开竖屏瞬间底部留黑，播放时模糊背景已呈现。两工程刷新后下载，画面与原声均未交叉。",
+      "at": "2026-12-16 20:09:15"
+    },
+    {
+      "id": "SFIND-139",
+      "observations": [],
+      "title": "竖屏工程手动分割与撤销",
+      "priority": "P1",
+      "direction": "正向",
+      "group": "More Settings · 多轮编辑与时间轴",
+      "urls": [
+        "https://app.cinlink.ai/c/f40321b7-a495-4487-87ef-98ee173538e7"
+      ],
+      "evidence": [
+        "139-check.json",
+        "139-compare.json",
+        "139-download.json",
+        "139-end.json",
+        "139-export-check.json",
+        "139-export.png",
+        "139-form.json",
+        "139-media.json",
+        "139-play.json",
+        "139-playing-timeline.json",
+        "139-proof.png",
+        "139-reload-timeline.json",
+        "139-review.json",
+        "139-timeline.json",
+        "139-timeline.png",
+        "139.mp4",
+        "139cross-timeline.json",
+        "139exports.png",
+        "139mark-timeline.json",
+        "139r-check.json",
+        "139r-compare.json",
+        "139r-download.json",
+        "139r-media.json",
+        "139r-proof.png",
+        "139r-review.json",
+        "139r.mp4",
+        "139redo-reload-timeline.json",
+        "139redo-reload-timeline.png",
+        "139redo-timeline.json",
+        "139redo-timeline.png",
+        "139s-check.json",
+        "139s-compare.json",
+        "139s-download.json",
+        "139s-media.json",
+        "139s-proof.png",
+        "139s-review.json",
+        "139s.mp4",
+        "139selected-timeline.json",
+        "139split-timeline.json",
+        "139split-timeline.png",
+        "139undo-timeline.json",
+        "139undo-timeline.png"
+      ],
+      "deliverables": [
+        {
+          "key": "139",
+          "video": {
+            "file": "139.mp4",
+            "sha256": "3eb911e6a6b4e41502018010d7436b56dd7349c568e644a3bba5eb90c4bd42dd",
+            "streams": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/bt709/iec61966-2-1, progressive), 720x1280, 3217 kb/s, 25 fps, 25 tbr, 25 tbn (default)\n  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 114 kb/s (default)",
+            "width": 720,
+            "height": 1280,
+            "ratio": 0.5625,
+            "frames": 325,
+            "fps": 25.0,
+            "duration": 13.0,
+            "blackFrames": 0,
+            "audio": {
+              "stream": true,
+              "rms": 0.168443,
+              "duration": 13.0334,
+              "F8": [
+                [
+                  0,
+                  72.0,
+                  0.9998
+                ],
+                [
+                  6.05,
+                  78.05,
+                  0.9998
+                ],
+                [
+                  12.0,
+                  84.0,
+                  0.9998
+                ]
+              ]
+            },
+            "proofFrames": [
+              0,
+              54,
+              108,
+              162,
+              216,
+              270,
+              324
+            ]
+          },
+          "timeline": {
+            "sources": [
+              [
+                0.0,
+                13.0,
+                72.0
+              ]
+            ],
+            "canvas": [
+              0.562,
+              0.562
+            ],
+            "rows": [
+              1
+            ],
+            "reloadTracks": true,
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  72.238005,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:00:03 / 00:13:00"
+            },
+            "alerts": [],
+            "clips": [
+              "视频 视频 00:00.00–00:13.00"
+            ]
+          },
+          "assessment": {
+            "score": 10.0,
+            "note": "720×1280，13 秒，首版单轨取自 72～85 秒，音量 100%，播放和重开均正常。",
+            "result": "通过"
+          }
+        },
+        {
+          "key": "139r",
+          "video": {
+            "file": "139r.mp4",
+            "sha256": "53b28b0598c98dc81f90501da3382e6bf132710b3b2ce3a852367d812ddd4f3c",
+            "streams": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/bt709/iec61966-2-1, progressive), 720x1280, 3217 kb/s, 25 fps, 25 tbr, 25 tbn (default)\n  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 114 kb/s (default)",
+            "width": 720,
+            "height": 1280,
+            "ratio": 0.5625,
+            "frames": 325,
+            "fps": 25.0,
+            "duration": 13.0,
+            "blackFrames": 0,
+            "audio": {
+              "stream": true,
+              "rms": 0.168443,
+              "duration": 13.0334,
+              "F8": [
+                [
+                  0,
+                  72.0,
+                  0.9998
+                ],
+                [
+                  6.05,
+                  78.05,
+                  0.9998
+                ],
+                [
+                  12.0,
+                  84.0,
+                  0.9998
+                ]
+              ]
+            },
+            "proofFrames": [
+              0,
+              54,
+              108,
+              162,
+              216,
+              270,
+              324
+            ]
+          },
+          "timeline": {
+            "sources": [
+              [
+                0,
+                5,
+                72
+              ],
+              [
+                5,
+                13,
+                77
+              ]
+            ],
+            "rows": [
+              2
+            ],
+            "canvas": [
+              0.562,
+              0.562
+            ],
+            "reloadTracks": true,
+            "play": {
+              "moving": true
+            },
+            "editorEvidence": "139redo-reload-timeline.json",
+            "comparison": {
+              "frameCount": 325,
+              "peakPixelMAE": 0.0,
+              "atCutFrames124_125": [
+                0.0,
+                0.0
+              ],
+              "correlation": 0.9999999995761658,
+              "samePcm": false,
+              "black": 0
+            }
+          },
+          "assessment": {
+            "score": 10.0,
+            "note": "手动导出 720P 版 720×1280，13 秒、325 帧。分割点两侧无黑帧，325 个缩放帧与首版相同，音频相关系数大于 0.9999。",
+            "result": "通过"
+          }
+        },
+        {
+          "key": "139s",
+          "video": {
+            "file": "139s.mp4",
+            "sha256": "1fa7b5d2b97190a45a14c1011359f853fae8938e38e73c07f76a91b1771b6027",
+            "streams": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/bt709/iec61966-2-1, progressive), 480x854, 1672 kb/s, 25 fps, 25 tbr, 25 tbn (default)\n  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 114 kb/s (default)",
+            "width": 480,
+            "height": 854,
+            "ratio": 0.56206,
+            "frames": 325,
+            "fps": 25.0,
+            "duration": 13.0,
+            "blackFrames": 0,
+            "audio": {
+              "stream": true,
+              "rms": 0.168443,
+              "duration": 13.0334,
+              "F8": [
+                [
+                  0,
+                  72.0,
+                  0.9998
+                ],
+                [
+                  6.05,
+                  78.05,
+                  0.9998
+                ],
+                [
+                  12.0,
+                  84.0,
+                  0.9998
+                ]
+              ]
+            },
+            "proofFrames": [
+              0,
+              54,
+              108,
+              162,
+              216,
+              270,
+              324
+            ]
+          },
+          "timeline": {
+            "sources": [
+              [
+                0,
+                5,
+                72
+              ],
+              [
+                5,
+                13,
+                77
+              ]
+            ],
+            "rows": [
+              2
+            ],
+            "canvas": [
+              0.562,
+              0.562
+            ],
+            "reloadTracks": true,
+            "play": {
+              "moving": true
+            },
+            "editorEvidence": "139redo-reload-timeline.json",
+            "comparison": {
+              "frameCount": 325,
+              "peakPixelMAE": 0.9495442708333334,
+              "atCutFrames124_125": [
+                0.8604817708333333,
+                0.8610677083333333
+              ],
+              "correlation": 0.9999999995761658,
+              "samePcm": false,
+              "black": 0
+            }
+          },
+          "assessment": {
+            "score": 10.0,
+            "note": "导出面板默认保留的 480P 版 480×854，仍为 13 秒、325 帧，音画同步。",
+            "result": "通过"
+          }
+        }
+      ],
+      "status": "Passed",
+      "score": 10.0,
+      "actual": "第 5 秒分割，撤销后恢复 13 秒一段，重做后保留 5+8 秒，取源 72、77 秒，音量均 100%。连续预览跨切点，刷新后分割保持。导出的 720P 和默认勾选的 480P 均 13 秒、325 帧，与首版音频相关系数均大于 0.9999。",
+      "at": "2026-12-16 20:21:45"
+    },
+    {
+      "id": "SFIND-140",
+      "observations": [],
+      "title": "预览失败恢复后参数不回退",
+      "priority": "P1",
+      "direction": "反向",
+      "group": "More Settings · 多轮编辑与时间轴",
+      "urls": [
+        "https://app.cinlink.ai/c/ed39d5cb-ac90-4d42-816e-e7ac2cc5c3f9"
+      ],
+      "evidence": [
+        "140-check.json",
+        "140-download.json",
+        "140-end.json",
+        "140-end.png",
+        "140-form.json",
+        "140-form.png",
+        "140-media.json",
+        "140-play.json",
+        "140-playing-timeline.json",
+        "140-proof.png",
+        "140-reload-timeline.json",
+        "140-review.json",
+        "140-timeline.json",
+        "140-timeline.png",
+        "140.mp4",
+        "140fault-check.json",
+        "140fault-timeline.json",
+        "140fault.png",
+        "140r-check.json",
+        "140r-download.json",
+        "140r-media.json",
+        "140r-play.json",
+        "140r-playing-timeline.json",
+        "140r-proof.png",
+        "140r-reload-timeline.json",
+        "140r-review.json",
+        "140r-timeline.json",
+        "140r-timeline.png",
+        "140r.mp4"
+      ],
+      "deliverables": [
+        {
+          "key": "140",
+          "video": {
+            "file": "140.mp4",
+            "sha256": "f14c121598bf4f05b5f4eae83181c1144118962ca6c0a6faa65d7803cb4e38e1",
+            "streams": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/bt709/iec61966-2-1, progressive), 720x720, 67 kb/s, 24 fps, 24 tbr, 24 tbn (default)",
+            "width": 720,
+            "height": 720,
+            "ratio": 1.0,
+            "frames": 216,
+            "fps": 24.0,
+            "duration": 9.0,
+            "blackFrames": 0,
+            "audio": {
+              "stream": false
+            },
+            "medianWH": 1.0,
+            "worstMismatch": 0.0569,
+            "seq": [
+              [
+                "1",
+                0.0,
+                3.0
+              ],
+              [
+                "2",
+                3.0,
+                6.0
+              ],
+              [
+                "3",
+                6.0,
+                9.0
+              ]
+            ],
+            "proofFrames": [
+              0,
+              36,
+              108,
+              180,
+              215
+            ]
+          },
+          "timeline": {
+            "sources": [
+              [
+                0.0,
+                3.0,
+                0.0
+              ],
+              [
+                3.0,
+                6.0,
+                4.0
+              ],
+              [
+                6.0,
+                9.0,
+                8.0
+              ]
+            ],
+            "canvas": [
+              1.0,
+              1.0
+            ],
+            "rows": [
+              3
+            ],
+            "reloadTracks": true,
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  0.5176,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:00:12 / 00:09:00"
+            },
+            "alerts": [],
+            "clips": [
+              "视频 视频 00:00.00–00:03.00",
+              "视频 视频 00:03.00–00:06.00",
+              "视频 视频 00:06.00–00:09.00"
+            ]
+          },
+          "assessment": {
+            "score": 10.0,
+            "note": "720×720，9 秒，01～03，单轨三段，原片入点 0、4、8 秒。",
+            "result": "通过"
+          }
+        },
+        {
+          "key": "140r",
+          "video": {
+            "file": "140r.mp4",
+            "sha256": "f14c121598bf4f05b5f4eae83181c1144118962ca6c0a6faa65d7803cb4e38e1",
+            "streams": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/bt709/iec61966-2-1, progressive), 720x720, 67 kb/s, 24 fps, 24 tbr, 24 tbn (default)",
+            "width": 720,
+            "height": 720,
+            "ratio": 1.0,
+            "frames": 216,
+            "fps": 24.0,
+            "duration": 9.0,
+            "blackFrames": 0,
+            "audio": {
+              "stream": false
+            },
+            "medianWH": 1.0,
+            "worstMismatch": 0.0569,
+            "seq": [
+              [
+                "1",
+                0.0,
+                3.0
+              ],
+              [
+                "2",
+                3.0,
+                6.0
+              ],
+              [
+                "3",
+                6.0,
+                9.0
+              ]
+            ],
+            "proofFrames": [
+              0,
+              36,
+              108,
+              180,
+              215
+            ]
+          },
+          "timeline": {
+            "sources": [
+              [
+                0.0,
+                3.0,
+                0.0
+              ],
+              [
+                3.0,
+                6.0,
+                4.0
+              ],
+              [
+                6.0,
+                9.0,
+                8.0
+              ]
+            ],
+            "canvas": [
+              1.0,
+              1.0
+            ],
+            "rows": [
+              3
+            ],
+            "reloadTracks": true,
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  0.2507,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:00:05 / 00:09:00"
+            },
+            "alerts": [],
+            "clips": [
+              "视频 视频 00:00.00–00:03.00",
+              "视频 视频 00:03.00–00:06.00",
+              "视频 视频 00:06.00–00:09.00"
+            ]
+          },
+          "assessment": {
+            "score": 10.0,
+            "note": "故障恢复后同一工程，无新增轨道，剪辑、画幅及再次下载的文件与基线一致。",
+            "result": "通过"
+          }
+        }
+      ],
+      "status": "Passed",
+      "score": 10.0,
+      "actual": "仅测试页临时阻止预览，出现“无法加载预览”，原轨三段仍在。立即恢复并点重试，工程标识、单轨、3 和 6 秒切点均保持，方形 9 秒可播，刷新重开后文件与基线逐字节一致。",
+      "at": "2026-12-16 20:19:24"
+    }
+  ]
+}

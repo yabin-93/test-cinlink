@@ -1,0 +1,21 @@
+{
+  "case": "QENH-013",
+  "defect": "FWXC-1014",
+  "original": "Passed",
+  "cloudStatus": "✅AI通过",
+  "environment": "production",
+  "browser": "Google Chrome",
+  "accountDisplayName": "陈亚宾 Creator",
+  "report": "docs/defects/fixed-monitor-20261210-175908.md",
+  "automation": "PLAN",
+  "coverage": "native picker rejects the original TXT; post-intake card response not reached",
+  "expansions": [
+    "Passed",
+    "Passed"
+  ],
+  "completedAtBeijing": "2026-12-10T18:36:02+08:00",
+  "uncovered": [
+    "original card after TXT reaches form; corroborated by shortcut expansion only"
+  ],
+  "cloudFinalReadback": "reports/fixed-monitor-20261210-175908/cloud/FWXC-1014/final-readback.json"
+}

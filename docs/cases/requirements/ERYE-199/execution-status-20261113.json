@@ -314424,38 +314424,12 @@
     },
     {
       "id": "ERYE199-094",
-      "status": "Failed",
+      "status": "Passed",
       "automation": "AUTO",
       "script": "tools/editor/erye199/native-audio-operations.mjs#094",
-      "actual": "换轨后再平移未保持对应联动或隔离。",
+      "actual": "4 个变体均通过。关联后 BGM 换轨保持 0～20 秒，右移 1 秒同步带动视频。非目标轨和 D 保持，撤销、重做及重开一致。",
       "evidence": [
-        "evidence-090-095-production-20261119/094-T1-cross-bgm/baseline-verified.png",
-        "evidence-090-095-production-20261119/094-T1-cross-bgm/before-submit.png",
-        "evidence-090-095-production-20261119/094-T1-cross-bgm/cross-drag-preview.png",
-        "evidence-090-095-production-20261119/094-T1-cross-bgm/cross-failure.png",
-        "evidence-090-095-production-20261119/094-T1-cross-bgm/cross-no-change.png",
-        "evidence-090-095-production-20261119/094-T1-cross-bgm/failure-after-reopen.png",
-        "evidence-090-095-production-20261119/094-T1-cross-bgm/operation-baseline.png",
-        "evidence-090-095-production-20261119/094-T1-cross-bgm/verification.json",
-        "evidence-090-095-production-20261119/094-T2-cross-bgm/baseline-failure.png",
-        "evidence-090-095-production-20261119/094-T2-cross-bgm/before-submit.png",
-        "evidence-090-095-production-20261119/094-T2-cross-bgm/verification.json",
-        "evidence-090-095-production-20261119/094-X1-cross-bgm/baseline-verified.png",
-        "evidence-090-095-production-20261119/094-X1-cross-bgm/before-submit.png",
-        "evidence-090-095-production-20261119/094-X1-cross-bgm/cross-drag-preview.png",
-        "evidence-090-095-production-20261119/094-X1-cross-bgm/cross-failure.png",
-        "evidence-090-095-production-20261119/094-X1-cross-bgm/D-placed.png",
-        "evidence-090-095-production-20261119/094-X1-cross-bgm/failure-after-reopen.png",
-        "evidence-090-095-production-20261119/094-X1-cross-bgm/operation-baseline.png",
-        "evidence-090-095-production-20261119/094-X1-cross-bgm/verification.json",
-        "evidence-090-095-production-20261119/094-X2-cross-bgm/baseline-verified.png",
-        "evidence-090-095-production-20261119/094-X2-cross-bgm/before-submit.png",
-        "evidence-090-095-production-20261119/094-X2-cross-bgm/cross-drag-preview.png",
-        "evidence-090-095-production-20261119/094-X2-cross-bgm/cross-failure.png",
-        "evidence-090-095-production-20261119/094-X2-cross-bgm/D-placed.png",
-        "evidence-090-095-production-20261119/094-X2-cross-bgm/failure-after-reopen.png",
-        "evidence-090-095-production-20261119/094-X2-cross-bgm/operation-baseline.png",
-        "evidence-090-095-production-20261119/094-X2-cross-bgm/verification.json"
+        "../../../../reports/erye199-094-production-20261210/verified-timeline-matrix.json"
       ],
       "legacyId": "ECMT-026",
       "definition": "cases.md#erye199-card-multitrack",
@@ -324465,14 +324439,126 @@
           "execution_method": "Ego Lite 有头浏览器",
           "archived_on": "2026-12-10",
           "reason": "复测开始前的执行结果"
+        },
+        {
+          "status": "Failed",
+          "actual": "换轨后再平移未保持对应联动或隔离。",
+          "latest_execution_report": "results-plan-failures-production-20261210-110133.md",
+          "latest_retest_attempt": {
+            "id": "ERYE199-094",
+            "status": "Failed",
+            "actual": "换轨后再平移未保持对应联动或隔离。",
+            "conversationId": "f1ba7e9c-5b8f-42e3-9a38-4366dd7cb238",
+            "results": {
+              "Passed": 0,
+              "Failed": 4,
+              "Blocked": 0,
+              "Observed": 0
+            },
+            "evidence": [
+              "reports/erye199-plan-failures-production-20261210-110133/094/T1-B-cross-followup-failure.png",
+              "reports/erye199-plan-failures-production-20261210-110133/094/T1-B-cross-after.png",
+              "reports/erye199-plan-failures-production-20261210-110133/094/T1-B-cross-reopened.png"
+            ],
+            "details": [
+              "reports/erye199-plan-failures-production-20261210-110133/094/T1-B-cross-retest.json",
+              "reports/erye199-plan-failures-production-20261210-110133/094/T2-B-cross-retest.json",
+              "reports/erye199-plan-failures-production-20261210-110133/094/X1-B-cross-retest.json",
+              "reports/erye199-plan-failures-production-20261210-110133/094/X2-B-cross-retest.json"
+            ],
+            "batch": "erye199-plan-failures-production-20261210-110133",
+            "report": "results-plan-failures-production-20261210-110133.md",
+            "completed": "2026-12-10T12:02:45+08:00"
+          },
+          "failures": [
+            "实际拖到空白轨区后，指定片段未换到新的同类型轨。"
+          ],
+          "screenshots": [
+            "reports/erye199-plan-failures-production-20261210-110133/094/T1-B-cross-followup-failure.png",
+            "reports/erye199-plan-failures-production-20261210-110133/094/T1-B-cross-after.png",
+            "reports/erye199-plan-failures-production-20261210-110133/094/T1-B-cross-reopened.png"
+          ],
+          "variant_counts": {
+            "Failed": 4
+          }
         }
       ],
       "automation_status": "AUTO",
       "automation_command": "node tools/editor/erye199/run-native-audio-operations.mjs --case 094 --space 10 --report reports/erye199-090-095-production-20261119",
       "variant_counts": {
-        "Failed": 4
+        "Passed": 4
       },
       "variants": [
+        {
+          "variant": "T1",
+          "status": "Passed",
+          "conversation": "https://app.cinlink.ai/c/2cd5d49b-cdd8-4510-97aa-f7ff3a517b3f",
+          "folder": "094-T1-cross-bgm/attempt-4",
+          "tag": "t1-linked",
+          "reopenSuffix": "-reopen-settled",
+          "videoAndBgmAfterCross": "00:00.00–00:20.00",
+          "videoAndBgmAfterMove": "00:01.00–00:21.00",
+          "bgmChangedTrack": true,
+          "videoStayedInVisibleVideoRow": true,
+          "videoTrackIdRebuilt": true,
+          "otherTracksUnchanged": true,
+          "independentAudioRange": false,
+          "reverseAfterReopenChecked": false,
+          "undoRedoAndReopen": true
+        },
+        {
+          "variant": "T2",
+          "status": "Passed",
+          "conversation": "https://app.cinlink.ai/c/e97d3e4d-4bc1-4caf-a743-e364e0c0614a",
+          "folder": "094-T2-cross-bgm",
+          "tag": "t2-linked",
+          "reopenSuffix": "-reopen",
+          "videoAndBgmAfterCross": "00:00.00–00:20.00",
+          "videoAndBgmAfterMove": "00:01.00–00:21.00",
+          "bgmChangedTrack": true,
+          "videoStayedInVisibleVideoRow": true,
+          "videoTrackIdRebuilt": true,
+          "otherTracksUnchanged": true,
+          "independentAudioRange": false,
+          "reverseAfterReopenChecked": false,
+          "undoRedoAndReopen": true
+        },
+        {
+          "variant": "X1",
+          "status": "Passed",
+          "conversation": "https://app.cinlink.ai/c/2cd5d49b-cdd8-4510-97aa-f7ff3a517b3f",
+          "folder": "094-X1-cross-bgm",
+          "tag": "x1-linked",
+          "reopenSuffix": "-reopen",
+          "videoAndBgmAfterCross": "00:00.00–00:20.00",
+          "videoAndBgmAfterMove": "00:01.00–00:21.00",
+          "bgmChangedTrack": true,
+          "videoStayedInVisibleVideoRow": true,
+          "videoTrackIdRebuilt": true,
+          "otherTracksUnchanged": true,
+          "independentAudioRange": "00:06.00–00:18.00",
+          "reverseAfterReopenChecked": true,
+          "undoRedoAndReopen": true
+        },
+        {
+          "variant": "X2",
+          "status": "Passed",
+          "conversation": "https://app.cinlink.ai/c/e97d3e4d-4bc1-4caf-a743-e364e0c0614a",
+          "folder": "094-X2-cross-bgm",
+          "tag": "x2-linked",
+          "reopenSuffix": "-reopen",
+          "videoAndBgmAfterCross": "00:00.00–00:20.00",
+          "videoAndBgmAfterMove": "00:01.00–00:21.00",
+          "bgmChangedTrack": true,
+          "videoStayedInVisibleVideoRow": true,
+          "videoTrackIdRebuilt": true,
+          "otherTracksUnchanged": true,
+          "independentAudioRange": "00:06.00–00:18.00",
+          "reverseAfterReopenChecked": true,
+          "undoRedoAndReopen": true
+        }
+      ],
+      "historical_native_audio_variants": [
         {
           "key": "094-T1-cross-bgm",
           "id": "ERYE199-094",
@@ -328672,15 +328758,45 @@
           "cloud_sync": "Submitted and verified"
         }
       ],
-      "screenshots": [
-        "reports/erye199-plan-failures-production-20261210-110133/094/T1-B-cross-followup-failure.png",
-        "reports/erye199-plan-failures-production-20261210-110133/094/T1-B-cross-after.png",
-        "reports/erye199-plan-failures-production-20261210-110133/094/T1-B-cross-reopened.png"
+      "historical_native_audio_evidence": [
+        "evidence-090-095-production-20261119/094-T1-cross-bgm/baseline-verified.png",
+        "evidence-090-095-production-20261119/094-T1-cross-bgm/before-submit.png",
+        "evidence-090-095-production-20261119/094-T1-cross-bgm/cross-drag-preview.png",
+        "evidence-090-095-production-20261119/094-T1-cross-bgm/cross-failure.png",
+        "evidence-090-095-production-20261119/094-T1-cross-bgm/cross-no-change.png",
+        "evidence-090-095-production-20261119/094-T1-cross-bgm/failure-after-reopen.png",
+        "evidence-090-095-production-20261119/094-T1-cross-bgm/operation-baseline.png",
+        "evidence-090-095-production-20261119/094-T1-cross-bgm/verification.json",
+        "evidence-090-095-production-20261119/094-T2-cross-bgm/baseline-failure.png",
+        "evidence-090-095-production-20261119/094-T2-cross-bgm/before-submit.png",
+        "evidence-090-095-production-20261119/094-T2-cross-bgm/verification.json",
+        "evidence-090-095-production-20261119/094-X1-cross-bgm/baseline-verified.png",
+        "evidence-090-095-production-20261119/094-X1-cross-bgm/before-submit.png",
+        "evidence-090-095-production-20261119/094-X1-cross-bgm/cross-drag-preview.png",
+        "evidence-090-095-production-20261119/094-X1-cross-bgm/cross-failure.png",
+        "evidence-090-095-production-20261119/094-X1-cross-bgm/D-placed.png",
+        "evidence-090-095-production-20261119/094-X1-cross-bgm/failure-after-reopen.png",
+        "evidence-090-095-production-20261119/094-X1-cross-bgm/operation-baseline.png",
+        "evidence-090-095-production-20261119/094-X1-cross-bgm/verification.json",
+        "evidence-090-095-production-20261119/094-X2-cross-bgm/baseline-verified.png",
+        "evidence-090-095-production-20261119/094-X2-cross-bgm/before-submit.png",
+        "evidence-090-095-production-20261119/094-X2-cross-bgm/cross-drag-preview.png",
+        "evidence-090-095-production-20261119/094-X2-cross-bgm/cross-failure.png",
+        "evidence-090-095-production-20261119/094-X2-cross-bgm/D-placed.png",
+        "evidence-090-095-production-20261119/094-X2-cross-bgm/failure-after-reopen.png",
+        "evidence-090-095-production-20261119/094-X2-cross-bgm/operation-baseline.png",
+        "evidence-090-095-production-20261119/094-X2-cross-bgm/verification.json"
       ],
-      "latest_execution_report": "results-plan-failures-production-20261210-110133.md",
-      "latest_execution_batch": "erye199-plan-failures-production-20261210-110133",
+      "screenshots": [
+        "reports/erye199-094-production-20261210/094-T1-cross-bgm/attempt-4/t1-linked-reopen-settled.png",
+        "reports/erye199-094-production-20261210/094-T2-cross-bgm/t2-linked-reopen.png",
+        "reports/erye199-094-production-20261210/094-X1-cross-bgm/x1-linked-reopen.png",
+        "reports/erye199-094-production-20261210/094-X2-cross-bgm/x2-linked-reopen.png"
+      ],
+      "latest_execution_report": "results-094-production-20261210.md",
+      "latest_execution_batch": "erye199-094-production-20261210",
       "environment": "production",
-      "current_failure_cloud_status": "Submitted and verified",
+      "current_failure_cloud_status": "本地复测已通过，云效历史状态留存",
       "execution_in_progress": false,
       "execution_complete": true,
       "defect": {
@@ -329033,44 +329149,100 @@
       ],
       "cloud_sync": "Submitted and verified",
       "latest_defect_sync_report": "defects-091-095-production-20261119.md",
-      "conversation_id": "f1ba7e9c-5b8f-42e3-9a38-4366dd7cb238",
-      "workspace": "ERYE199-生产-20261125-1815",
-      "checks": [],
-      "failures": [
-        "实际拖到空白轨区后，指定片段未换到新的同类型轨。"
+      "conversation_id": "2cd5d49b-cdd8-4510-97aa-f7ff3a517b3f",
+      "workspace": "非项目中的独立测试会话",
+      "checks": [
+        "换轨、右移 1 秒、非目标隔离、撤销重做与重开均通过"
       ],
-      "local_directory": "reports/erye199-full-production-20261130-11-27-10/094",
-      "completed": "2026-12-10T12:02:45+08:00",
-      "retest_screenshot": "../../../../reports/erye199-29-rerun-production-20261201-214354/094/T1-B-cross-failure.png",
-      "retest_verification": "../../../../reports/erye199-29-rerun-production-20261201-214354/094/T1-B-cross-retest.json",
+      "failures": [],
+      "local_directory": "reports/erye199-094-production-20261210",
+      "completed": "2026-12-10T17:28:30+08:00",
+      "retest_screenshot": "../../../../reports/erye199-094-production-20261210/094-T1-cross-bgm/attempt-4/t1-linked-reopen-settled.png",
+      "retest_verification": "../../../../reports/erye199-094-production-20261210/verified-timeline-matrix.json",
       "latest_retest_attempt": {
         "id": "ERYE199-094",
-        "status": "Failed",
-        "actual": "换轨后再平移未保持对应联动或隔离。",
-        "conversationId": "f1ba7e9c-5b8f-42e3-9a38-4366dd7cb238",
-        "results": {
-          "Passed": 0,
-          "Failed": 4,
-          "Blocked": 0,
-          "Observed": 0
-        },
-        "evidence": [
-          "reports/erye199-plan-failures-production-20261210-110133/094/T1-B-cross-followup-failure.png",
-          "reports/erye199-plan-failures-production-20261210-110133/094/T1-B-cross-after.png",
-          "reports/erye199-plan-failures-production-20261210-110133/094/T1-B-cross-reopened.png"
+        "status": "Passed",
+        "completed": "2026-12-10T17:28:30+08:00",
+        "report": "results-094-production-20261210.md",
+        "batch": "erye199-094-production-20261210",
+        "actual": "4 个变体均通过。关联后 BGM 换轨保持 0～20 秒，右移 1 秒同步带动视频。非目标轨和 D 保持，撤销、重做及重开一致。",
+        "conversationIds": [
+          "2cd5d49b-cdd8-4510-97aa-f7ff3a517b3f",
+          "e97d3e4d-4bc1-4caf-a743-e364e0c0614a"
         ],
-        "details": [
-          "reports/erye199-plan-failures-production-20261210-110133/094/T1-B-cross-retest.json",
-          "reports/erye199-plan-failures-production-20261210-110133/094/T2-B-cross-retest.json",
-          "reports/erye199-plan-failures-production-20261210-110133/094/X1-B-cross-retest.json",
-          "reports/erye199-plan-failures-production-20261210-110133/094/X2-B-cross-retest.json"
-        ],
-        "batch": "erye199-plan-failures-production-20261210-110133",
-        "report": "results-plan-failures-production-20261210-110133.md",
-        "completed": "2026-12-10T12:02:45+08:00"
+        "results": [
+          {
+            "variant": "T1",
+            "status": "Passed",
+            "conversation": "https://app.cinlink.ai/c/2cd5d49b-cdd8-4510-97aa-f7ff3a517b3f",
+            "folder": "094-T1-cross-bgm/attempt-4",
+            "tag": "t1-linked",
+            "reopenSuffix": "-reopen-settled",
+            "videoAndBgmAfterCross": "00:00.00–00:20.00",
+            "videoAndBgmAfterMove": "00:01.00–00:21.00",
+            "bgmChangedTrack": true,
+            "videoStayedInVisibleVideoRow": true,
+            "videoTrackIdRebuilt": true,
+            "otherTracksUnchanged": true,
+            "independentAudioRange": false,
+            "reverseAfterReopenChecked": false,
+            "undoRedoAndReopen": true
+          },
+          {
+            "variant": "T2",
+            "status": "Passed",
+            "conversation": "https://app.cinlink.ai/c/e97d3e4d-4bc1-4caf-a743-e364e0c0614a",
+            "folder": "094-T2-cross-bgm",
+            "tag": "t2-linked",
+            "reopenSuffix": "-reopen",
+            "videoAndBgmAfterCross": "00:00.00–00:20.00",
+            "videoAndBgmAfterMove": "00:01.00–00:21.00",
+            "bgmChangedTrack": true,
+            "videoStayedInVisibleVideoRow": true,
+            "videoTrackIdRebuilt": true,
+            "otherTracksUnchanged": true,
+            "independentAudioRange": false,
+            "reverseAfterReopenChecked": false,
+            "undoRedoAndReopen": true
+          },
+          {
+            "variant": "X1",
+            "status": "Passed",
+            "conversation": "https://app.cinlink.ai/c/2cd5d49b-cdd8-4510-97aa-f7ff3a517b3f",
+            "folder": "094-X1-cross-bgm",
+            "tag": "x1-linked",
+            "reopenSuffix": "-reopen",
+            "videoAndBgmAfterCross": "00:00.00–00:20.00",
+            "videoAndBgmAfterMove": "00:01.00–00:21.00",
+            "bgmChangedTrack": true,
+            "videoStayedInVisibleVideoRow": true,
+            "videoTrackIdRebuilt": true,
+            "otherTracksUnchanged": true,
+            "independentAudioRange": "00:06.00–00:18.00",
+            "reverseAfterReopenChecked": true,
+            "undoRedoAndReopen": true
+          },
+          {
+            "variant": "X2",
+            "status": "Passed",
+            "conversation": "https://app.cinlink.ai/c/e97d3e4d-4bc1-4caf-a743-e364e0c0614a",
+            "folder": "094-X2-cross-bgm",
+            "tag": "x2-linked",
+            "reopenSuffix": "-reopen",
+            "videoAndBgmAfterCross": "00:00.00–00:20.00",
+            "videoAndBgmAfterMove": "00:01.00–00:21.00",
+            "bgmChangedTrack": true,
+            "videoStayedInVisibleVideoRow": true,
+            "videoTrackIdRebuilt": true,
+            "otherTracksUnchanged": true,
+            "independentAudioRange": "00:06.00–00:18.00",
+            "reverseAfterReopenChecked": true,
+            "undoRedoAndReopen": true
+          }
+        ]
       },
-      "workspace_id": "4b405ae3-2a91-4805-a916-f7cf3a7e2df5",
-      "execution_method": "Ego Lite 有头浏览器"
+      "workspace_id": null,
+      "execution_method": "Ego Browser 生产界面实测"
     },
     {
       "id": "ERYE199-095",
@@ -374579,11 +374751,16 @@
     },
     {
       "id": "ERYE199-096",
-      "status": "Failed",
+      "status": "Passed",
       "automation": "PLAN",
       "script": null,
-      "actual": "原声从 19.380 秒移到 20.333 秒，预期 20.380 秒。其余轨保持。",
-      "evidence": [],
+      "actual": "四组原声均单独从 0～20 秒移至 1～21 秒，音量、静音及非目标轨保持。片尾从 19.380 秒移至 20.370 秒，偏差 0.010 秒，满足一帧容差。",
+      "evidence": [
+        "../../../../reports/erye199-096-production-20261210/T1/source-move-reopened.png",
+        "../../../../reports/erye199-096-production-20261210/T2/source-move-reopened.png",
+        "../../../../reports/erye199-096-production-20261210/X1/source-move-reopened.png",
+        "../../../../reports/erye199-096-production-20261210/X2/source-move-reopened.png"
+      ],
       "legacyId": "ECMT-028",
       "definition": "cases.md#erye199-card-multitrack",
       "caseVersion": "v1-merged-erye199-20261118",
@@ -374906,16 +375083,58 @@
           ],
           "archived_on": "2026-12-10",
           "reason": "复测开始前的执行结果"
+        },
+        {
+          "status": "Failed",
+          "actual": "原声从 19.380 秒移到 20.333 秒，预期 20.380 秒。其余轨保持。",
+          "latest_execution_report": "results-plan-failures-production-20261210-110133.md",
+          "latest_retest_attempt": {
+            "id": "ERYE199-096",
+            "status": "Failed",
+            "actual": "原声从 19.380 秒移到 20.333 秒，预期 20.380 秒。其余轨保持。",
+            "conversationId": null,
+            "results": {
+              "Passed": 2,
+              "Failed": 1,
+              "Blocked": 1,
+              "Observed": 0
+            },
+            "evidence": [
+              "reports/erye199-plan-failures-production-20261210-110133/096/X1-qualified-zoom3-O-move-failure.png"
+            ],
+            "details": [
+              "reports/erye199-plan-failures-production-20261210-110133/096/X1-qualified-zoom3-O-move-retest.json",
+              "reports/erye199-plan-failures-production-20261210-110133/096/T1-O-move-retest.json",
+              "reports/erye199-plan-failures-production-20261210-110133/096/T2-O-move-retest.json",
+              "reports/erye199-plan-failures-production-20261210-110133/096/X2-qualified-zoom3-O-move-retest.json"
+            ],
+            "batch": "erye199-plan-failures-production-20261210-110133",
+            "report": "results-plan-failures-production-20261210-110133.md",
+            "completed": "2026-12-10T12:02:45+08:00"
+          },
+          "evidence": [],
+          "screenshots": [
+            "reports/erye199-plan-failures-production-20261210-110133/096/X1-qualified-zoom3-O-move-failure.png"
+          ],
+          "failures": [
+            "原声片段由 19.38 秒实际到 19.38 秒，预期 20.38 秒。其他轨保持原样。 页面提示「片段超出原素材时长」。"
+          ],
+          "retest_verification": "../../../../reports/erye199-29-rerun-production-20261201-214354/096/T1-O-move-retest.json",
+          "retest_screenshot": "../../../../reports/erye199-29-rerun-production-20261201-214354/096/X1-qualified-zoom3-O-move-failure.png",
+          "completed": "2026-12-10T12:02:45+08:00"
         }
       ],
-      "latest_execution_report": "results-plan-failures-production-20261210-110133.md",
-      "latest_execution_batch": "erye199-plan-failures-production-20261210-110133",
-      "workspace": "ERYE199-生产-20261125-1815",
-      "checks": [],
-      "failures": [
-        "原声片段由 19.38 秒实际到 19.38 秒，预期 20.38 秒。其他轨保持原样。 页面提示「片段超出原素材时长」。"
+      "latest_execution_report": "results-096-production-20261210.md",
+      "latest_execution_batch": "erye199-096-production-20261210",
+      "workspace": "非项目中的独立测试会话",
+      "checks": [
+        "仅原声平移＋1秒",
+        "音量和静音状态保持",
+        "撤销、重做及重开",
+        "片尾位置误差不超过一帧"
       ],
-      "local_directory": "reports/erye199-full-production-20261130-11-27-10/096",
+      "failures": [],
+      "local_directory": "reports/erye199-096-production-20261210",
       "defect": {
         "id": "FWXC-778",
         "workitem_id": "7a7ce8bc964253de2c9a615f29",
@@ -374956,41 +375175,158 @@
           "synced_at": "2026-11-26T10:02:36.2839856+08:00"
         }
       ],
-      "current_failure_cloud_status": "Submitted and verified",
+      "current_failure_cloud_status": "本地复测已通过，云效历史状态留存",
       "cloud_sync": "Submitted and verified",
       "latest_defect_sync_report": "defects-native-production-20261126.md",
-      "retest_verification": "../../../../reports/erye199-29-rerun-production-20261201-214354/096/T1-O-move-retest.json",
-      "retest_screenshot": "../../../../reports/erye199-29-rerun-production-20261201-214354/096/X1-qualified-zoom3-O-move-failure.png",
-      "completed": "2026-12-10T12:02:45+08:00",
-      "conversation_id": "b5410d29-3962-452a-8d9a-99316d1007a0",
+      "retest_verification": "../../../../reports/erye199-096-production-20261210/X1/late-original-verdict.json",
+      "retest_screenshot": "../../../../reports/erye199-096-production-20261210/X1/late-original-move-after.png",
+      "completed": "2026-12-10T17:44:03+08:00",
+      "conversation_id": "5be46961-ad35-44a7-8bf8-3785031d8ea2",
       "latest_retest_attempt": {
         "id": "ERYE199-096",
-        "status": "Failed",
-        "actual": "原声从 19.380 秒移到 20.333 秒，预期 20.380 秒。其余轨保持。",
-        "conversationId": null,
-        "results": {
-          "Passed": 2,
-          "Failed": 1,
-          "Blocked": 1,
-          "Observed": 0
+        "status": "Passed",
+        "report": "results-096-production-20261210.md",
+        "batch": "erye199-096-production-20261210",
+        "completed": "2026-12-10T17:44:03+08:00",
+        "actual": "四组原声均单独从 0～20 秒移至 1～21 秒，音量、静音及非目标轨保持。片尾从 19.380 秒移至 20.370 秒，偏差 0.010 秒，满足一帧容差。",
+        "variants": {
+          "T1": {
+            "sourceBefore": [
+              0,
+              20
+            ],
+            "sourceAfter": [
+              1,
+              21
+            ],
+            "sourceClipIdSame": true,
+            "sourceLabelSame": true,
+            "sourceDurationSame": true,
+            "movedByOne": true,
+            "offTargetsSame": true,
+            "volumeSame": true,
+            "mutedSame": true,
+            "independentD": false,
+            "history": {
+              "undo": true,
+              "redo": true,
+              "reopen": true
+            },
+            "conversation": "https://app.cinlink.ai/c/5be46961-ad35-44a7-8bf8-3785031d8ea2",
+            "status": "Passed"
+          },
+          "T2": {
+            "sourceBefore": [
+              0,
+              20
+            ],
+            "sourceAfter": [
+              1,
+              21
+            ],
+            "sourceClipIdSame": true,
+            "sourceLabelSame": true,
+            "sourceDurationSame": true,
+            "movedByOne": true,
+            "offTargetsSame": true,
+            "volumeSame": true,
+            "mutedSame": true,
+            "independentD": false,
+            "history": {
+              "undo": true,
+              "redo": true,
+              "reopen": true
+            },
+            "conversation": "https://app.cinlink.ai/c/374cbb70-9889-484a-aa70-2d07147e58c1",
+            "status": "Passed"
+          },
+          "X1": {
+            "sourceBefore": [
+              0,
+              20
+            ],
+            "sourceAfter": [
+              1,
+              21
+            ],
+            "sourceClipIdSame": true,
+            "sourceLabelSame": true,
+            "sourceDurationSame": true,
+            "movedByOne": true,
+            "offTargetsSame": true,
+            "volumeSame": true,
+            "mutedSame": true,
+            "independentD": true,
+            "history": {
+              "undo": true,
+              "redo": true,
+              "reopen": true
+            },
+            "conversation": "https://app.cinlink.ai/c/5be46961-ad35-44a7-8bf8-3785031d8ea2",
+            "status": "Passed"
+          },
+          "X2": {
+            "sourceBefore": [
+              0,
+              20
+            ],
+            "sourceAfter": [
+              1,
+              21
+            ],
+            "sourceClipIdSame": true,
+            "sourceLabelSame": true,
+            "sourceDurationSame": true,
+            "movedByOne": true,
+            "offTargetsSame": true,
+            "volumeSame": true,
+            "mutedSame": true,
+            "independentD": true,
+            "history": {
+              "undo": true,
+              "redo": true,
+              "reopen": true
+            },
+            "conversation": "https://app.cinlink.ai/c/374cbb70-9889-484a-aa70-2d07147e58c1",
+            "status": "Passed"
+          }
         },
-        "evidence": [
-          "reports/erye199-plan-failures-production-20261210-110133/096/X1-qualified-zoom3-O-move-failure.png"
-        ],
-        "details": [
-          "reports/erye199-plan-failures-production-20261210-110133/096/X1-qualified-zoom3-O-move-retest.json",
-          "reports/erye199-plan-failures-production-20261210-110133/096/T1-O-move-retest.json",
-          "reports/erye199-plan-failures-production-20261210-110133/096/T2-O-move-retest.json",
-          "reports/erye199-plan-failures-production-20261210-110133/096/X2-qualified-zoom3-O-move-retest.json"
-        ],
-        "batch": "erye199-plan-failures-production-20261210-110133",
-        "report": "results-plan-failures-production-20261210-110133.md",
-        "completed": "2026-12-10T12:02:45+08:00"
+        "latePosition": {
+          "conversation": "https://app.cinlink.ai/c/5be46961-ad35-44a7-8bf8-3785031d8ea2",
+          "requestedSplit": 19.38,
+          "playhead": 19.38,
+          "startBefore": 19.38,
+          "startAfter": 20.37,
+          "delta": 0.990000000000002,
+          "peersOK": true,
+          "status": "Passed"
+        },
+        "audioPreview": {
+          "X1": {
+            "relativeEvidence": "X1/original-voice-preview-7-to-9s.webm",
+            "rmsDbFS": -32.3,
+            "maxCorrelationToSourceSixToEightSeconds": 0.98,
+            "matchingOriginalExcerptStartsAt": 7.4,
+            "recordingOffset": 2.2005,
+            "volumeRestoredPercent": 0
+          },
+          "X2": {
+            "relativeEvidence": "X2/original-voice-preview-7-to-9s.webm",
+            "rmsDbFS": -37.5,
+            "maxCorrelationToSourceSixToEightSeconds": 0.873,
+            "matchingOriginalExcerptStartsAt": 7.0,
+            "recordingOffset": 1.8405,
+            "volumeRestoredPercent": 0
+          }
+        }
       },
-      "workspace_id": "4b405ae3-2a91-4805-a916-f7cf3a7e2df5",
-      "execution_method": "Ego Lite 有头浏览器",
+      "workspace_id": null,
+      "execution_method": "Ego Browser 生产界面实测",
       "screenshots": [
-        "reports/erye199-plan-failures-production-20261210-110133/096/X1-qualified-zoom3-O-move-failure.png"
+        "reports/erye199-096-production-20261210/T1/source-move-reopened.png",
+        "reports/erye199-096-production-20261210/T2/source-move-reopened.png",
+        "reports/erye199-096-production-20261210/X1/source-move-reopened.png",
+        "reports/erye199-096-production-20261210/X2/source-move-reopened.png"
       ],
       "latest_defect_regression": {
         "date": "2026-11-30",
@@ -375004,6 +375340,111 @@
         "commentId": "24663918",
         "cloudStatus": "🤔AI提缺陷",
         "cloudStatusNote": ""
+      },
+      "variant_counts": {
+        "Passed": 4
+      },
+      "variants": {
+        "T1": {
+          "sourceBefore": [
+            0,
+            20
+          ],
+          "sourceAfter": [
+            1,
+            21
+          ],
+          "sourceClipIdSame": true,
+          "sourceLabelSame": true,
+          "sourceDurationSame": true,
+          "movedByOne": true,
+          "offTargetsSame": true,
+          "volumeSame": true,
+          "mutedSame": true,
+          "independentD": false,
+          "history": {
+            "undo": true,
+            "redo": true,
+            "reopen": true
+          },
+          "conversation": "https://app.cinlink.ai/c/5be46961-ad35-44a7-8bf8-3785031d8ea2",
+          "status": "Passed"
+        },
+        "T2": {
+          "sourceBefore": [
+            0,
+            20
+          ],
+          "sourceAfter": [
+            1,
+            21
+          ],
+          "sourceClipIdSame": true,
+          "sourceLabelSame": true,
+          "sourceDurationSame": true,
+          "movedByOne": true,
+          "offTargetsSame": true,
+          "volumeSame": true,
+          "mutedSame": true,
+          "independentD": false,
+          "history": {
+            "undo": true,
+            "redo": true,
+            "reopen": true
+          },
+          "conversation": "https://app.cinlink.ai/c/374cbb70-9889-484a-aa70-2d07147e58c1",
+          "status": "Passed"
+        },
+        "X1": {
+          "sourceBefore": [
+            0,
+            20
+          ],
+          "sourceAfter": [
+            1,
+            21
+          ],
+          "sourceClipIdSame": true,
+          "sourceLabelSame": true,
+          "sourceDurationSame": true,
+          "movedByOne": true,
+          "offTargetsSame": true,
+          "volumeSame": true,
+          "mutedSame": true,
+          "independentD": true,
+          "history": {
+            "undo": true,
+            "redo": true,
+            "reopen": true
+          },
+          "conversation": "https://app.cinlink.ai/c/5be46961-ad35-44a7-8bf8-3785031d8ea2",
+          "status": "Passed"
+        },
+        "X2": {
+          "sourceBefore": [
+            0,
+            20
+          ],
+          "sourceAfter": [
+            1,
+            21
+          ],
+          "sourceClipIdSame": true,
+          "sourceLabelSame": true,
+          "sourceDurationSame": true,
+          "movedByOne": true,
+          "offTargetsSame": true,
+          "volumeSame": true,
+          "mutedSame": true,
+          "independentD": true,
+          "history": {
+            "undo": true,
+            "redo": true,
+            "reopen": true
+          },
+          "conversation": "https://app.cinlink.ai/c/374cbb70-9889-484a-aa70-2d07147e58c1",
+          "status": "Passed"
+        }
       }
     },
     {
@@ -375451,11 +375892,13 @@
     },
     {
       "id": "ERYE199-099",
-      "status": "Failed",
+      "status": "Passed",
       "automation": "PLAN",
       "script": null,
-      "actual": "T1 基线中，译声分割后实际时间位置或源范围与预期不符。",
-      "evidence": [],
+      "actual": "四组译声分割均通过。译文切点 9.87 秒，双语切点 9.70 秒。两段连续，相邻句及其他轨保持。试听、撤销、重做和重开均核对。",
+      "evidence": [
+        "../../../../reports/erye199-099-production-20261210/verified-matrix.json"
+      ],
       "legacyId": "ECMT-031",
       "definition": "cases.md#erye199-card-multitrack",
       "caseVersion": "v1-merged-erye199-20261118",
@@ -375664,49 +376107,296 @@
           ],
           "archived_on": "2026-12-10",
           "reason": "复测开始前的执行结果"
+        },
+        {
+          "status": "Failed",
+          "actual": "T1 基线中，译声分割后实际时间位置或源范围与预期不符。",
+          "latest_execution_report": "results-plan-failures-production-20261210-110133.md",
+          "latest_retest_attempt": {
+            "id": "ERYE199-099",
+            "status": "Failed",
+            "actual": "T1 基线中，译声分割后实际时间位置或源范围与预期不符。",
+            "conversationId": "f1ba7e9c-5b8f-42e3-9a38-4366dd7cb238",
+            "results": {
+              "Passed": 2,
+              "Failed": 2,
+              "Blocked": 0,
+              "Observed": 0
+            },
+            "evidence": [
+              "reports/erye199-plan-failures-production-20261210-110133/099/T1-T-split-failure.png"
+            ],
+            "details": [
+              "reports/erye199-plan-failures-production-20261210-110133/099/T1-T-split-retest.json",
+              "reports/erye199-plan-failures-production-20261210-110133/099/T2-T-split-retest.json",
+              "reports/erye199-plan-failures-production-20261210-110133/099/X1-T-split-retest.json",
+              "reports/erye199-plan-failures-production-20261210-110133/099/X2-T-split-retest.json"
+            ],
+            "batch": "erye199-plan-failures-production-20261210-110133",
+            "report": "results-plan-failures-production-20261210-110133.md",
+            "completed": "2026-12-10T12:02:45+08:00"
+          },
+          "evidence": [],
+          "screenshots": [
+            "reports/erye199-plan-failures-production-20261210-110133/099/T1-T-split-failure.png"
+          ],
+          "failures": [
+            "选中译声句后分割未生成两段，页面出现「请选择可分割的音频片段」。已触发编辑，目标片段的数量、起点或源范围不符合预期。"
+          ],
+          "retest_verification": "../../../../reports/erye199-29-rerun-production-20261201-214354/099/T1-T-split-retest.json",
+          "retest_screenshot": "../../../../reports/erye199-29-rerun-production-20261201-214354/099/T1-T-split-failure.png",
+          "completed": "2026-12-10T12:02:45+08:00"
         }
       ],
-      "latest_execution_report": "results-plan-failures-production-20261210-110133.md",
-      "latest_execution_batch": "erye199-plan-failures-production-20261210-110133",
-      "workspace": "ERYE199-生产-20261125-1815",
-      "checks": [],
-      "failures": [
-        "选中译声句后分割未生成两段，页面出现「请选择可分割的音频片段」。已触发编辑，目标片段的数量、起点或源范围不符合预期。"
+      "latest_execution_report": "results-099-production-20261210.md",
+      "latest_execution_batch": "erye199-099-production-20261210",
+      "workspace": "非项目中的独立测试会话",
+      "checks": [
+        "仅目标译声分割为连续两段",
+        "相邻译声及其他轨道不变",
+        "试听及历史恢复通过"
       ],
-      "local_directory": "reports/erye199-full-production-20261130-11-27-10/099",
-      "completed": "2026-12-10T12:02:45+08:00",
-      "conversation_id": "f1ba7e9c-5b8f-42e3-9a38-4366dd7cb238",
-      "retest_screenshot": "../../../../reports/erye199-29-rerun-production-20261201-214354/099/T1-T-split-failure.png",
-      "retest_verification": "../../../../reports/erye199-29-rerun-production-20261201-214354/099/T1-T-split-retest.json",
+      "failures": [],
+      "local_directory": "reports/erye199-099-production-20261210",
+      "completed": "2026-12-10T18:01:37+08:00",
+      "conversation_id": "0b87d212-14c3-43ba-a28d-8edf5464d9ce",
+      "retest_screenshot": "../../../../reports/erye199-099-production-20261210/T1/split-after.png",
+      "retest_verification": "../../../../reports/erye199-099-production-20261210/verified-matrix.json",
       "latest_retest_attempt": {
         "id": "ERYE199-099",
-        "status": "Failed",
-        "actual": "T1 基线中，译声分割后实际时间位置或源范围与预期不符。",
-        "conversationId": "f1ba7e9c-5b8f-42e3-9a38-4366dd7cb238",
-        "results": {
-          "Passed": 2,
-          "Failed": 2,
-          "Blocked": 0,
-          "Observed": 0
-        },
-        "evidence": [
-          "reports/erye199-plan-failures-production-20261210-110133/099/T1-T-split-failure.png"
-        ],
-        "details": [
-          "reports/erye199-plan-failures-production-20261210-110133/099/T1-T-split-retest.json",
-          "reports/erye199-plan-failures-production-20261210-110133/099/T2-T-split-retest.json",
-          "reports/erye199-plan-failures-production-20261210-110133/099/X1-T-split-retest.json",
-          "reports/erye199-plan-failures-production-20261210-110133/099/X2-T-split-retest.json"
-        ],
-        "batch": "erye199-plan-failures-production-20261210-110133",
-        "report": "results-plan-failures-production-20261210-110133.md",
-        "completed": "2026-12-10T12:02:45+08:00"
+        "status": "Passed",
+        "actual": "四组译声分割均通过。译文切点 9.87 秒，双语切点 9.70 秒。两段连续，相邻句及其他轨保持。试听、撤销、重做和重开均核对。",
+        "completed": "2026-12-10T18:01:37+08:00",
+        "report": "results-099-production-20261210.md",
+        "batch": "erye199-099-production-20261210",
+        "variants": {
+          "T1": {
+            "status": "Passed",
+            "conversation": "https://app.cinlink.ai/c/0b87d212-14c3-43ba-a28d-8edf5464d9ce",
+            "clipRangeBefore": [
+              8.6,
+              11.19
+            ],
+            "position": 9.87,
+            "clipRangesAfter": [
+              [
+                8.6,
+                9.87
+              ],
+              [
+                9.87,
+                11.19
+              ]
+            ],
+            "previousAndNextUnchanged": true,
+            "otherTracksUnchanged": true,
+            "undoRedoReopen": true,
+            "independentAudioRange": null,
+            "visionEvidence": "reports/erye199-099-production-20261210/T1/reopened.png",
+            "previewAudioCompared": true
+          },
+          "T2": {
+            "status": "Passed",
+            "conversation": "https://app.cinlink.ai/c/e1895abd-ed97-4779-89a5-cbf41e225afc",
+            "clipRangeBefore": [
+              8.6,
+              10.81
+            ],
+            "position": 9.7,
+            "clipRangesAfter": [
+              [
+                8.6,
+                9.7
+              ],
+              [
+                9.7,
+                10.81
+              ]
+            ],
+            "previousAndNextUnchanged": true,
+            "otherTracksUnchanged": true,
+            "undoRedoReopen": true,
+            "independentAudioRange": null,
+            "visionEvidence": "reports/erye199-099-production-20261210/T2/reopened.png",
+            "previewAudioCompared": true
+          },
+          "X1": {
+            "status": "Passed",
+            "conversation": "https://app.cinlink.ai/c/0b87d212-14c3-43ba-a28d-8edf5464d9ce",
+            "clipRangeBefore": [
+              8.6,
+              11.19
+            ],
+            "position": 9.87,
+            "clipRangesAfter": [
+              [
+                8.6,
+                9.87
+              ],
+              [
+                9.87,
+                11.19
+              ]
+            ],
+            "previousAndNextUnchanged": true,
+            "otherTracksUnchanged": true,
+            "undoRedoReopen": true,
+            "independentAudioRange": [
+              6,
+              18
+            ],
+            "visionEvidence": "reports/erye199-099-production-20261210/X1/reopened.png",
+            "previewAudioCompared": true
+          },
+          "X2": {
+            "status": "Passed",
+            "conversation": "https://app.cinlink.ai/c/e1895abd-ed97-4779-89a5-cbf41e225afc",
+            "clipRangeBefore": [
+              8.6,
+              10.81
+            ],
+            "position": 9.7,
+            "clipRangesAfter": [
+              [
+                8.6,
+                9.7
+              ],
+              [
+                9.7,
+                10.81
+              ]
+            ],
+            "previousAndNextUnchanged": true,
+            "otherTracksUnchanged": true,
+            "undoRedoReopen": true,
+            "independentAudioRange": [
+              6,
+              18
+            ],
+            "visionEvidence": "reports/erye199-099-production-20261210/X2/reopened.png",
+            "previewAudioCompared": true
+          }
+        }
       },
-      "workspace_id": "4b405ae3-2a91-4805-a916-f7cf3a7e2df5",
-      "execution_method": "Ego Lite 有头浏览器",
+      "workspace_id": null,
+      "execution_method": "Ego Browser 生产界面实测",
       "screenshots": [
-        "reports/erye199-plan-failures-production-20261210-110133/099/T1-T-split-failure.png"
-      ]
+        "reports/erye199-099-production-20261210/T1/reopened.png",
+        "reports/erye199-099-production-20261210/T2/reopened.png",
+        "reports/erye199-099-production-20261210/X1/reopened.png",
+        "reports/erye199-099-production-20261210/X2/reopened.png"
+      ],
+      "variant_counts": {
+        "Passed": 4
+      },
+      "variants": {
+        "T1": {
+          "status": "Passed",
+          "conversation": "https://app.cinlink.ai/c/0b87d212-14c3-43ba-a28d-8edf5464d9ce",
+          "clipRangeBefore": [
+            8.6,
+            11.19
+          ],
+          "position": 9.87,
+          "clipRangesAfter": [
+            [
+              8.6,
+              9.87
+            ],
+            [
+              9.87,
+              11.19
+            ]
+          ],
+          "previousAndNextUnchanged": true,
+          "otherTracksUnchanged": true,
+          "undoRedoReopen": true,
+          "independentAudioRange": null,
+          "visionEvidence": "reports/erye199-099-production-20261210/T1/reopened.png",
+          "previewAudioCompared": true
+        },
+        "T2": {
+          "status": "Passed",
+          "conversation": "https://app.cinlink.ai/c/e1895abd-ed97-4779-89a5-cbf41e225afc",
+          "clipRangeBefore": [
+            8.6,
+            10.81
+          ],
+          "position": 9.7,
+          "clipRangesAfter": [
+            [
+              8.6,
+              9.7
+            ],
+            [
+              9.7,
+              10.81
+            ]
+          ],
+          "previousAndNextUnchanged": true,
+          "otherTracksUnchanged": true,
+          "undoRedoReopen": true,
+          "independentAudioRange": null,
+          "visionEvidence": "reports/erye199-099-production-20261210/T2/reopened.png",
+          "previewAudioCompared": true
+        },
+        "X1": {
+          "status": "Passed",
+          "conversation": "https://app.cinlink.ai/c/0b87d212-14c3-43ba-a28d-8edf5464d9ce",
+          "clipRangeBefore": [
+            8.6,
+            11.19
+          ],
+          "position": 9.87,
+          "clipRangesAfter": [
+            [
+              8.6,
+              9.87
+            ],
+            [
+              9.87,
+              11.19
+            ]
+          ],
+          "previousAndNextUnchanged": true,
+          "otherTracksUnchanged": true,
+          "undoRedoReopen": true,
+          "independentAudioRange": [
+            6,
+            18
+          ],
+          "visionEvidence": "reports/erye199-099-production-20261210/X1/reopened.png",
+          "previewAudioCompared": true
+        },
+        "X2": {
+          "status": "Passed",
+          "conversation": "https://app.cinlink.ai/c/e1895abd-ed97-4779-89a5-cbf41e225afc",
+          "clipRangeBefore": [
+            8.6,
+            10.81
+          ],
+          "position": 9.7,
+          "clipRangesAfter": [
+            [
+              8.6,
+              9.7
+            ],
+            [
+              9.7,
+              10.81
+            ]
+          ],
+          "previousAndNextUnchanged": true,
+          "otherTracksUnchanged": true,
+          "undoRedoReopen": true,
+          "independentAudioRange": [
+            6,
+            18
+          ],
+          "visionEvidence": "reports/erye199-099-production-20261210/X2/reopened.png",
+          "previewAudioCompared": true
+        }
+      }
     },
     {
       "id": "ERYE199-100",
@@ -376499,11 +377189,13 @@
     },
     {
       "id": "ERYE199-107",
-      "status": "Failed",
+      "status": "Passed",
       "automation": "PLAN",
       "script": null,
-      "actual": "X1 基线中，目标片段变更正确，撤销或重做不一致。",
-      "evidence": [],
+      "actual": "两种配音工程各完成视频及 BGM 的裁头、裁尾。八组均同步裁减 0.5 秒，字幕、独立原声、译声及 D 保持，撤销、重做和重开一致。",
+      "evidence": [
+        "../../../../reports/erye199-107-production-20261210/verified-matrix.json"
+      ],
       "legacyId": "ECMT-039",
       "definition": "cases.md#erye199-card-multitrack",
       "caseVersion": "v1-merged-erye199-20261118",
@@ -376728,65 +377420,883 @@
           ],
           "archived_on": "2026-12-10",
           "reason": "复测开始前的执行结果"
+        },
+        {
+          "status": "Failed",
+          "actual": "X1 基线中，目标片段变更正确，撤销或重做不一致。",
+          "latest_execution_report": "results-plan-failures-production-20261210-110133.md",
+          "latest_retest_attempt": {
+            "id": "ERYE199-107",
+            "status": "Failed",
+            "actual": "X1 基线中，目标片段变更正确，撤销或重做不一致。",
+            "conversationId": "f1ba7e9c-5b8f-42e3-9a38-4366dd7cb238",
+            "results": {
+              "Passed": 7,
+              "Failed": 1,
+              "Blocked": 0,
+              "Observed": 0
+            },
+            "evidence": [
+              "reports/erye199-plan-failures-production-20261210-110133/107/X1-V-trim-head-reset-failure.png",
+              "reports/erye199-plan-failures-production-20261210-110133/107/X1-V-trim-head-after.png",
+              "reports/erye199-plan-failures-production-20261210-110133/107/X1-V-trim-head-reopened.png"
+            ],
+            "details": [
+              "reports/erye199-plan-failures-production-20261210-110133/107/X1-V-trim-head-retest.json",
+              "reports/erye199-plan-failures-production-20261210-110133/107/X1-B-trim-head-retest.json",
+              "reports/erye199-plan-failures-production-20261210-110133/107/X1-B-trim-tail-retest.json",
+              "reports/erye199-plan-failures-production-20261210-110133/107/X1-V-trim-tail-retest.json",
+              "reports/erye199-plan-failures-production-20261210-110133/107/X2-B-trim-head-retest.json",
+              "reports/erye199-plan-failures-production-20261210-110133/107/X2-B-trim-tail-retest.json",
+              "reports/erye199-plan-failures-production-20261210-110133/107/X2-V-trim-head-retest.json",
+              "reports/erye199-plan-failures-production-20261210-110133/107/X2-V-trim-tail-retest.json"
+            ],
+            "batch": "erye199-plan-failures-production-20261210-110133",
+            "report": "results-plan-failures-production-20261210-110133.md",
+            "completed": "2026-12-10T12:02:45+08:00"
+          },
+          "evidence": [],
+          "screenshots": [
+            "reports/erye199-plan-failures-production-20261210-110133/107/X1-V-trim-head-reset-failure.png",
+            "reports/erye199-plan-failures-production-20261210-110133/107/X1-V-trim-head-after.png",
+            "reports/erye199-plan-failures-production-20261210-110133/107/X1-V-trim-head-reopened.png"
+          ],
+          "failures": [
+            "已触发编辑，目标片段及关联片段均未达到用例预期。"
+          ],
+          "retest_verification": "../../../../reports/erye199-29-rerun-production-20261201-214354/107/X1-B-trim-head-retest.json",
+          "retest_screenshot": "../../../../reports/erye199-29-rerun-production-20261201-214354/107/X1-B-trim-head-failure.png",
+          "completed": "2026-12-10T12:02:45+08:00"
         }
       ],
-      "latest_execution_report": "results-plan-failures-production-20261210-110133.md",
-      "latest_execution_batch": "erye199-plan-failures-production-20261210-110133",
-      "workspace": "ERYE199-生产-20261125-1815",
-      "checks": [],
-      "failures": [
-        "已触发编辑，目标片段及关联片段均未达到用例预期。"
+      "latest_execution_report": "results-107-production-20261210.md",
+      "latest_execution_batch": "erye199-107-production-20261210",
+      "workspace": "非项目中的独立测试会话",
+      "checks": [
+        "视频和原生 BGM 同边同量及对应源范围",
+        "字幕、原声、译声和独立音频 D",
+        "撤销、重做及刷新重开"
       ],
-      "local_directory": "reports/erye199-full-production-20261130-11-27-10/107",
-      "completed": "2026-12-10T12:02:45+08:00",
-      "conversation_id": "f1ba7e9c-5b8f-42e3-9a38-4366dd7cb238",
-      "retest_screenshot": "../../../../reports/erye199-29-rerun-production-20261201-214354/107/X1-B-trim-head-failure.png",
-      "retest_verification": "../../../../reports/erye199-29-rerun-production-20261201-214354/107/X1-B-trim-head-retest.json",
+      "failures": [],
+      "local_directory": "reports/erye199-107-production-20261210",
+      "completed": "2026-12-10T18:30:37+08:00",
+      "conversation_id": "da666e29-78a4-4db1-91e6-c1692c9d776e",
+      "retest_screenshot": "../../../../reports/erye199-107-production-20261210/X1/V-head-after.png",
+      "retest_verification": "../../../../reports/erye199-107-production-20261210/verified-matrix.json",
       "latest_retest_attempt": {
         "id": "ERYE199-107",
-        "status": "Failed",
-        "actual": "X1 基线中，目标片段变更正确，撤销或重做不一致。",
-        "conversationId": "f1ba7e9c-5b8f-42e3-9a38-4366dd7cb238",
-        "results": {
-          "Passed": 7,
-          "Failed": 1,
-          "Blocked": 0,
-          "Observed": 0
-        },
-        "evidence": [
-          "reports/erye199-plan-failures-production-20261210-110133/107/X1-V-trim-head-reset-failure.png",
-          "reports/erye199-plan-failures-production-20261210-110133/107/X1-V-trim-head-after.png",
-          "reports/erye199-plan-failures-production-20261210-110133/107/X1-V-trim-head-reopened.png"
-        ],
-        "details": [
-          "reports/erye199-plan-failures-production-20261210-110133/107/X1-V-trim-head-retest.json",
-          "reports/erye199-plan-failures-production-20261210-110133/107/X1-B-trim-head-retest.json",
-          "reports/erye199-plan-failures-production-20261210-110133/107/X1-B-trim-tail-retest.json",
-          "reports/erye199-plan-failures-production-20261210-110133/107/X1-V-trim-tail-retest.json",
-          "reports/erye199-plan-failures-production-20261210-110133/107/X2-B-trim-head-retest.json",
-          "reports/erye199-plan-failures-production-20261210-110133/107/X2-B-trim-tail-retest.json",
-          "reports/erye199-plan-failures-production-20261210-110133/107/X2-V-trim-head-retest.json",
-          "reports/erye199-plan-failures-production-20261210-110133/107/X2-V-trim-tail-retest.json"
-        ],
-        "batch": "erye199-plan-failures-production-20261210-110133",
-        "report": "results-plan-failures-production-20261210-110133.md",
-        "completed": "2026-12-10T12:02:45+08:00"
+        "status": "Passed",
+        "actual": "两种配音工程各完成视频及 BGM 的裁头、裁尾。八组均同步裁减 0.5 秒，字幕、独立原声、译声及 D 保持，撤销、重做和重开一致。",
+        "report": "results-107-production-20261210.md",
+        "completed": "2026-12-10T18:30:37+08:00",
+        "batch": "erye199-107-production-20261210",
+        "variant_counts": {
+          "Passed": 8
+        }
       },
-      "workspace_id": "4b405ae3-2a91-4805-a916-f7cf3a7e2df5",
-      "execution_method": "Ego Lite 有头浏览器",
+      "workspace_id": null,
+      "execution_method": "Ego Browser 生产界面实测",
       "screenshots": [
-        "reports/erye199-plan-failures-production-20261210-110133/107/X1-V-trim-head-reset-failure.png",
-        "reports/erye199-plan-failures-production-20261210-110133/107/X1-V-trim-head-after.png",
-        "reports/erye199-plan-failures-production-20261210-110133/107/X1-V-trim-head-reopened.png"
+        "reports/erye199-107-production-20261210/X1/V-head-after.png",
+        "reports/erye199-107-production-20261210/X1/V-head-undo.png",
+        "reports/erye199-107-production-20261210/X1/V-head-redo.png",
+        "reports/erye199-107-production-20261210/X1/V-head-reopen.png",
+        "reports/erye199-107-production-20261210/X1/V-tail-after.png",
+        "reports/erye199-107-production-20261210/X1/V-tail-undo.png",
+        "reports/erye199-107-production-20261210/X1/V-tail-redo.png",
+        "reports/erye199-107-production-20261210/X1/V-tail-reopen.png",
+        "reports/erye199-107-production-20261210/X1/B-head-after.png",
+        "reports/erye199-107-production-20261210/X1/B-head-undo.png",
+        "reports/erye199-107-production-20261210/X1/B-head-redo.png",
+        "reports/erye199-107-production-20261210/X1/B-head-reopen.png",
+        "reports/erye199-107-production-20261210/X1/B-tail-after.png",
+        "reports/erye199-107-production-20261210/X1/B-tail-undo.png",
+        "reports/erye199-107-production-20261210/X1/B-tail-redo.png",
+        "reports/erye199-107-production-20261210/X1/B-tail-reopen.png",
+        "reports/erye199-107-production-20261210/X2/V-head-after.png",
+        "reports/erye199-107-production-20261210/X2/V-head-undo.png",
+        "reports/erye199-107-production-20261210/X2/V-head-redo.png",
+        "reports/erye199-107-production-20261210/X2/V-head-reopen.png",
+        "reports/erye199-107-production-20261210/X2/V-tail-after.png",
+        "reports/erye199-107-production-20261210/X2/V-tail-undo.png",
+        "reports/erye199-107-production-20261210/X2/V-tail-redo.png",
+        "reports/erye199-107-production-20261210/X2/V-tail-reopen.png",
+        "reports/erye199-107-production-20261210/X2/B-head-after.png",
+        "reports/erye199-107-production-20261210/X2/B-head-undo.png",
+        "reports/erye199-107-production-20261210/X2/B-head-redo.png",
+        "reports/erye199-107-production-20261210/X2/B-head-reopen.png",
+        "reports/erye199-107-production-20261210/X2/B-tail-after.png",
+        "reports/erye199-107-production-20261210/X2/B-tail-undo.png",
+        "reports/erye199-107-production-20261210/X2/B-tail-redo.png",
+        "reports/erye199-107-production-20261210/X2/B-tail-reopen.png"
+      ],
+      "variant_counts": {
+        "Passed": 8
+      },
+      "variants": [
+        {
+          "profile": "X1",
+          "tag": "V-head",
+          "role": "V",
+          "edge": "start",
+          "url": "https://app.cinlink.ai/c/da666e29-78a4-4db1-91e6-c1692c9d776e",
+          "ranges": {
+            "V": {
+              "before": [
+                0,
+                20
+              ],
+              "after": [
+                0.5,
+                20
+              ],
+              "expected": [
+                0.5,
+                20
+              ]
+            },
+            "B": {
+              "before": [
+                0,
+                20
+              ],
+              "after": [
+                0.5,
+                20
+              ],
+              "expected": [
+                0.5,
+                20
+              ]
+            }
+          },
+          "source": {
+            "before": {
+              "V": {
+                "start": 0,
+                "in": 0,
+                "out": 20
+              },
+              "B": {
+                "start": 0,
+                "in": 0,
+                "out": 20
+              }
+            },
+            "after": {
+              "V": {
+                "start": 0.49999465942382815,
+                "in": 0.49999465942382815,
+                "out": 20
+              },
+              "B": {
+                "start": 0.49999465942382815,
+                "in": 0.49999465942382815,
+                "out": 20
+              }
+            }
+          },
+          "checks": {
+            "changed": true,
+            "alignment": true,
+            "target": true,
+            "linked": true,
+            "sameTargets": true,
+            "nonTargets": true,
+            "sourceTarget": true,
+            "sourceLinked": true,
+            "savedAfter": true,
+            "undo": true,
+            "redo": true,
+            "reopen": true,
+            "sameConversation": true
+          },
+          "backgroundRowRebuilt": true,
+          "reopened": {
+            "V": [
+              0.5,
+              20
+            ],
+            "B": [
+              0.5,
+              20
+            ]
+          },
+          "reset": {
+            "method": "undo",
+            "matches": true
+          },
+          "status": "Passed"
+        },
+        {
+          "profile": "X1",
+          "tag": "V-tail",
+          "role": "V",
+          "edge": "end",
+          "url": "https://app.cinlink.ai/c/da666e29-78a4-4db1-91e6-c1692c9d776e",
+          "ranges": {
+            "V": {
+              "before": [
+                0,
+                20
+              ],
+              "after": [
+                0,
+                19.5
+              ],
+              "expected": [
+                0,
+                19.5
+              ]
+            },
+            "B": {
+              "before": [
+                0,
+                20
+              ],
+              "after": [
+                0,
+                19.5
+              ],
+              "expected": [
+                0,
+                19.5
+              ]
+            }
+          },
+          "source": {
+            "before": {
+              "V": {
+                "start": 0,
+                "in": 0,
+                "out": 20
+              },
+              "B": {
+                "start": 0,
+                "in": 0,
+                "out": 20
+              }
+            },
+            "after": {
+              "V": {
+                "start": 0,
+                "in": 0,
+                "out": 19.500003051757812
+              },
+              "B": {
+                "start": 0,
+                "in": 0,
+                "out": 19.500003051757812
+              }
+            }
+          },
+          "checks": {
+            "changed": true,
+            "alignment": true,
+            "target": true,
+            "linked": true,
+            "sameTargets": true,
+            "nonTargets": true,
+            "sourceTarget": true,
+            "sourceLinked": true,
+            "savedAfter": true,
+            "undo": true,
+            "redo": true,
+            "reopen": true,
+            "sameConversation": true
+          },
+          "backgroundRowRebuilt": true,
+          "reopened": {
+            "V": [
+              0,
+              19.5
+            ],
+            "B": [
+              0,
+              19.5
+            ]
+          },
+          "reset": {
+            "method": "undo",
+            "matches": true
+          },
+          "status": "Passed"
+        },
+        {
+          "profile": "X1",
+          "tag": "B-head",
+          "role": "B",
+          "edge": "start",
+          "url": "https://app.cinlink.ai/c/da666e29-78a4-4db1-91e6-c1692c9d776e",
+          "ranges": {
+            "V": {
+              "before": [
+                0,
+                20
+              ],
+              "after": [
+                0.5,
+                20
+              ],
+              "expected": [
+                0.5,
+                20
+              ]
+            },
+            "B": {
+              "before": [
+                0,
+                20
+              ],
+              "after": [
+                0.5,
+                20
+              ],
+              "expected": [
+                0.5,
+                20
+              ]
+            }
+          },
+          "source": {
+            "before": {
+              "V": {
+                "start": 0,
+                "in": 0,
+                "out": 20
+              },
+              "B": {
+                "start": 0,
+                "in": 0,
+                "out": 20
+              }
+            },
+            "after": {
+              "V": {
+                "start": 0.49999465942382815,
+                "in": 0.49999465942382815,
+                "out": 20
+              },
+              "B": {
+                "start": 0.49999465942382815,
+                "in": 0.49999465942382815,
+                "out": 20
+              }
+            }
+          },
+          "checks": {
+            "changed": true,
+            "alignment": true,
+            "target": true,
+            "linked": true,
+            "sameTargets": true,
+            "nonTargets": true,
+            "sourceTarget": true,
+            "sourceLinked": true,
+            "savedAfter": true,
+            "undo": true,
+            "redo": true,
+            "reopen": true,
+            "sameConversation": true
+          },
+          "backgroundRowRebuilt": true,
+          "reopened": {
+            "V": [
+              0.5,
+              20
+            ],
+            "B": [
+              0.5,
+              20
+            ]
+          },
+          "reset": {
+            "method": "undo",
+            "matches": true
+          },
+          "status": "Passed"
+        },
+        {
+          "profile": "X1",
+          "tag": "B-tail",
+          "role": "B",
+          "edge": "end",
+          "url": "https://app.cinlink.ai/c/da666e29-78a4-4db1-91e6-c1692c9d776e",
+          "ranges": {
+            "V": {
+              "before": [
+                0,
+                20
+              ],
+              "after": [
+                0,
+                19.5
+              ],
+              "expected": [
+                0,
+                19.5
+              ]
+            },
+            "B": {
+              "before": [
+                0,
+                20
+              ],
+              "after": [
+                0,
+                19.5
+              ],
+              "expected": [
+                0,
+                19.5
+              ]
+            }
+          },
+          "source": {
+            "before": {
+              "V": {
+                "start": 0,
+                "in": 0,
+                "out": 20
+              },
+              "B": {
+                "start": 0,
+                "in": 0,
+                "out": 20
+              }
+            },
+            "after": {
+              "V": {
+                "start": 0,
+                "in": 0,
+                "out": 19.500003051757812
+              },
+              "B": {
+                "start": 0,
+                "in": 0,
+                "out": 19.500003051757812
+              }
+            }
+          },
+          "checks": {
+            "changed": true,
+            "alignment": true,
+            "target": true,
+            "linked": true,
+            "sameTargets": true,
+            "nonTargets": true,
+            "sourceTarget": true,
+            "sourceLinked": true,
+            "savedAfter": true,
+            "undo": true,
+            "redo": true,
+            "reopen": true,
+            "sameConversation": true
+          },
+          "backgroundRowRebuilt": true,
+          "reopened": {
+            "V": [
+              0,
+              19.5
+            ],
+            "B": [
+              0,
+              19.5
+            ]
+          },
+          "reset": {
+            "method": "undo",
+            "matches": true
+          },
+          "status": "Passed"
+        },
+        {
+          "profile": "X2",
+          "tag": "V-head",
+          "role": "V",
+          "edge": "start",
+          "url": "https://app.cinlink.ai/c/091a13b3-e405-47c0-96b4-44396b35f6c5",
+          "ranges": {
+            "V": {
+              "before": [
+                0,
+                20
+              ],
+              "after": [
+                0.5,
+                20
+              ],
+              "expected": [
+                0.5,
+                20
+              ]
+            },
+            "B": {
+              "before": [
+                0,
+                20
+              ],
+              "after": [
+                0.5,
+                20
+              ],
+              "expected": [
+                0.5,
+                20
+              ]
+            }
+          },
+          "source": {
+            "before": {
+              "V": {
+                "start": 0,
+                "in": 0,
+                "out": 20
+              },
+              "B": {
+                "start": 0,
+                "in": 0,
+                "out": 20
+              }
+            },
+            "after": {
+              "V": {
+                "start": 0.49999465942382815,
+                "in": 0.49999465942382815,
+                "out": 20
+              },
+              "B": {
+                "start": 0.49999465942382815,
+                "in": 0.49999465942382815,
+                "out": 20
+              }
+            }
+          },
+          "checks": {
+            "changed": true,
+            "alignment": true,
+            "target": true,
+            "linked": true,
+            "sameTargets": true,
+            "nonTargets": true,
+            "sourceTarget": true,
+            "sourceLinked": true,
+            "savedAfter": true,
+            "undo": true,
+            "redo": true,
+            "reopen": true,
+            "sameConversation": true
+          },
+          "backgroundRowRebuilt": true,
+          "reopened": {
+            "V": [
+              0.5,
+              20
+            ],
+            "B": [
+              0.5,
+              20
+            ]
+          },
+          "reset": {
+            "method": "undo",
+            "matches": true
+          },
+          "status": "Passed"
+        },
+        {
+          "profile": "X2",
+          "tag": "V-tail",
+          "role": "V",
+          "edge": "end",
+          "url": "https://app.cinlink.ai/c/091a13b3-e405-47c0-96b4-44396b35f6c5",
+          "ranges": {
+            "V": {
+              "before": [
+                0,
+                20
+              ],
+              "after": [
+                0,
+                19.5
+              ],
+              "expected": [
+                0,
+                19.5
+              ]
+            },
+            "B": {
+              "before": [
+                0,
+                20
+              ],
+              "after": [
+                0,
+                19.5
+              ],
+              "expected": [
+                0,
+                19.5
+              ]
+            }
+          },
+          "source": {
+            "before": {
+              "V": {
+                "start": 0,
+                "in": 0,
+                "out": 20
+              },
+              "B": {
+                "start": 0,
+                "in": 0,
+                "out": 20
+              }
+            },
+            "after": {
+              "V": {
+                "start": 0,
+                "in": 0,
+                "out": 19.500003051757812
+              },
+              "B": {
+                "start": 0,
+                "in": 0,
+                "out": 19.500003051757812
+              }
+            }
+          },
+          "checks": {
+            "changed": true,
+            "alignment": true,
+            "target": true,
+            "linked": true,
+            "sameTargets": true,
+            "nonTargets": true,
+            "sourceTarget": true,
+            "sourceLinked": true,
+            "savedAfter": true,
+            "undo": true,
+            "redo": true,
+            "reopen": true,
+            "sameConversation": true
+          },
+          "backgroundRowRebuilt": true,
+          "reopened": {
+            "V": [
+              0,
+              19.5
+            ],
+            "B": [
+              0,
+              19.5
+            ]
+          },
+          "reset": {
+            "method": "undo",
+            "matches": true
+          },
+          "status": "Passed"
+        },
+        {
+          "profile": "X2",
+          "tag": "B-head",
+          "role": "B",
+          "edge": "start",
+          "url": "https://app.cinlink.ai/c/091a13b3-e405-47c0-96b4-44396b35f6c5",
+          "ranges": {
+            "V": {
+              "before": [
+                0,
+                20
+              ],
+              "after": [
+                0.5,
+                20
+              ],
+              "expected": [
+                0.5,
+                20
+              ]
+            },
+            "B": {
+              "before": [
+                0,
+                20
+              ],
+              "after": [
+                0.5,
+                20
+              ],
+              "expected": [
+                0.5,
+                20
+              ]
+            }
+          },
+          "source": {
+            "before": {
+              "V": {
+                "start": 0,
+                "in": 0,
+                "out": 20
+              },
+              "B": {
+                "start": 0,
+                "in": 0,
+                "out": 20
+              }
+            },
+            "after": {
+              "V": {
+                "start": 0.49999465942382815,
+                "in": 0.49999465942382815,
+                "out": 20
+              },
+              "B": {
+                "start": 0.49999465942382815,
+                "in": 0.49999465942382815,
+                "out": 20
+              }
+            }
+          },
+          "checks": {
+            "changed": true,
+            "alignment": true,
+            "target": true,
+            "linked": true,
+            "sameTargets": true,
+            "nonTargets": true,
+            "sourceTarget": true,
+            "sourceLinked": true,
+            "savedAfter": true,
+            "undo": true,
+            "redo": true,
+            "reopen": true,
+            "sameConversation": true
+          },
+          "backgroundRowRebuilt": true,
+          "reopened": {
+            "V": [
+              0.5,
+              20
+            ],
+            "B": [
+              0.5,
+              20
+            ]
+          },
+          "reset": {
+            "method": "undo",
+            "matches": true
+          },
+          "status": "Passed"
+        },
+        {
+          "profile": "X2",
+          "tag": "B-tail",
+          "role": "B",
+          "edge": "end",
+          "url": "https://app.cinlink.ai/c/091a13b3-e405-47c0-96b4-44396b35f6c5",
+          "ranges": {
+            "V": {
+              "before": [
+                0,
+                20
+              ],
+              "after": [
+                0,
+                19.5
+              ],
+              "expected": [
+                0,
+                19.5
+              ]
+            },
+            "B": {
+              "before": [
+                0,
+                20
+              ],
+              "after": [
+                0,
+                19.5
+              ],
+              "expected": [
+                0,
+                19.5
+              ]
+            }
+          },
+          "source": {
+            "before": {
+              "V": {
+                "start": 0,
+                "in": 0,
+                "out": 20
+              },
+              "B": {
+                "start": 0,
+                "in": 0,
+                "out": 20
+              }
+            },
+            "after": {
+              "V": {
+                "start": 0,
+                "in": 0,
+                "out": 19.500003051757812
+              },
+              "B": {
+                "start": 0,
+                "in": 0,
+                "out": 19.500003051757812
+              }
+            }
+          },
+          "checks": {
+            "changed": true,
+            "alignment": true,
+            "target": true,
+            "linked": true,
+            "sameTargets": true,
+            "nonTargets": true,
+            "sourceTarget": true,
+            "sourceLinked": true,
+            "savedAfter": true,
+            "undo": true,
+            "redo": true,
+            "reopen": true,
+            "sameConversation": true
+          },
+          "backgroundRowRebuilt": true,
+          "reopened": {
+            "V": [
+              0,
+              19.5
+            ],
+            "B": [
+              0,
+              19.5
+            ]
+          },
+          "reset": {
+            "method": "undo",
+            "matches": true
+          },
+          "status": "Passed"
+        }
       ]
     },
     {
       "id": "ERYE199-108",
-      "status": "Failed",
+      "status": "Passed",
       "automation": "PLAN",
       "script": null,
-      "actual": "X1 基线中，译声平移后实际时间位置或源范围与预期不符。",
-      "evidence": [],
+      "actual": "两种配音工程中，原声、译声和独立音频 D 的平移、分割共 12 组均通过。视频、BGM、字幕及非目标音轨保持。视频/BGM 双向联动对照 4 组通过，最终均恢复原六轨基线。",
+      "evidence": [
+        "../../../../reports/erye199-108-production-20261210/verified-matrix.json"
+      ],
       "legacyId": "ECMT-040",
       "definition": "cases.md#erye199-card-multitrack",
       "caseVersion": "v1-merged-erye199-20261118",
@@ -377123,16 +378633,65 @@
           ],
           "archived_on": "2026-12-10",
           "reason": "复测开始前的执行结果"
+        },
+        {
+          "status": "Failed",
+          "actual": "X1 基线中，译声平移后实际时间位置或源范围与预期不符。",
+          "latest_execution_report": "results-plan-failures-production-20261210-110133.md",
+          "latest_retest_attempt": {
+            "id": "ERYE199-108",
+            "status": "Failed",
+            "actual": "X1 基线中，译声平移后实际时间位置或源范围与预期不符。",
+            "conversationId": "f1ba7e9c-5b8f-42e3-9a38-4366dd7cb238",
+            "results": {
+              "Passed": 9,
+              "Failed": 2,
+              "Blocked": 1,
+              "Observed": 0
+            },
+            "evidence": [
+              "reports/erye199-plan-failures-production-20261210-110133/108/X1-T-move-failure.png"
+            ],
+            "details": [
+              "reports/erye199-plan-failures-production-20261210-110133/108/X1-T-move-retest.json",
+              "reports/erye199-plan-failures-production-20261210-110133/108/X1-D-move-retest.json",
+              "reports/erye199-plan-failures-production-20261210-110133/108/X1-D-split-retest.json",
+              "reports/erye199-plan-failures-production-20261210-110133/108/X1-O-move-retest.json",
+              "reports/erye199-plan-failures-production-20261210-110133/108/X1-O-split-retest.json",
+              "reports/erye199-plan-failures-production-20261210-110133/108/X1-T-split-retest.json",
+              "reports/erye199-plan-failures-production-20261210-110133/108/X2-D-move-retest.json",
+              "reports/erye199-plan-failures-production-20261210-110133/108/X2-D-split-retest.json",
+              "reports/erye199-plan-failures-production-20261210-110133/108/X2-O-move-retest.json",
+              "reports/erye199-plan-failures-production-20261210-110133/108/X2-O-split-retest.json",
+              "reports/erye199-plan-failures-production-20261210-110133/108/X2-T-move-retest.json",
+              "reports/erye199-plan-failures-production-20261210-110133/108/X2-T-split-retest.json"
+            ],
+            "batch": "erye199-plan-failures-production-20261210-110133",
+            "report": "results-plan-failures-production-20261210-110133.md",
+            "completed": "2026-12-10T12:02:45+08:00"
+          },
+          "evidence": [],
+          "screenshots": [
+            "reports/erye199-plan-failures-production-20261210-110133/108/X1-T-move-failure.png"
+          ],
+          "failures": [
+            "已触发编辑，目标片段的数量、起点或源范围不符合预期。"
+          ],
+          "retest_screenshot": "../../../../reports/erye199-29-rerun-production-20261201-214354/108/X1-D-move-failure.png",
+          "retest_verification": "../../../../reports/erye199-29-rerun-production-20261201-214354/108/X1-D-move-retest.json",
+          "completed": "2026-12-10T12:02:45+08:00"
         }
       ],
-      "latest_execution_report": "results-plan-failures-production-20261210-110133.md",
-      "latest_execution_batch": "erye199-plan-failures-production-20261210-110133",
-      "workspace": "ERYE199-生产-20261125-1815",
-      "checks": [],
-      "failures": [
-        "已触发编辑，目标片段的数量、起点或源范围不符合预期。"
+      "latest_execution_report": "results-108-production-20261210.md",
+      "latest_execution_batch": "erye199-108-production-20261210",
+      "workspace": "非项目中的独立测试会话",
+      "checks": [
+        "独立原声、译声和 D 的移动与分割",
+        "非目标轨时间、源和显示",
+        "关联对照、历史和重开"
       ],
-      "local_directory": "reports/erye199-full-production-20261130-11-27-10/108",
+      "failures": [],
+      "local_directory": "reports/erye199-108-production-20261210",
       "defect": {
         "id": "FWXC-778",
         "workitem_id": "7a7ce8bc964253de2c9a615f29",
@@ -377176,46 +378735,75 @@
       "current_failure_cloud_status": "Submitted and verified",
       "cloud_sync": "Submitted and verified",
       "latest_defect_sync_report": "defects-native-production-20261126.md",
-      "retest_verification": "../../../../reports/erye199-29-rerun-production-20261201-214354/108/X1-D-move-retest.json",
-      "retest_screenshot": "../../../../reports/erye199-29-rerun-production-20261201-214354/108/X1-D-move-failure.png",
-      "completed": "2026-12-10T12:02:45+08:00",
-      "conversation_id": "f1ba7e9c-5b8f-42e3-9a38-4366dd7cb238",
+      "retest_verification": "../../../../reports/erye199-108-production-20261210/verified-matrix.json",
+      "retest_screenshot": "../../../../reports/erye199-108-production-20261210/X1/O-move-after.png",
+      "completed": "2026-12-10T18:49:40+08:00",
+      "conversation_id": "11db89dc-3a11-4730-a6e1-a8ab26d1f2ef",
       "latest_retest_attempt": {
         "id": "ERYE199-108",
-        "status": "Failed",
-        "actual": "X1 基线中，译声平移后实际时间位置或源范围与预期不符。",
-        "conversationId": "f1ba7e9c-5b8f-42e3-9a38-4366dd7cb238",
-        "results": {
-          "Passed": 9,
-          "Failed": 2,
-          "Blocked": 1,
-          "Observed": 0
+        "status": "Passed",
+        "actual": "两种配音工程中，原声、译声和独立音频 D 的平移、分割共 12 组均通过。视频、BGM、字幕及非目标音轨保持。视频/BGM 双向联动对照 4 组通过，最终均恢复原六轨基线。",
+        "report": "results-108-production-20261210.md",
+        "completed": "2026-12-10T18:49:40+08:00",
+        "batch": "erye199-108-production-20261210",
+        "variant_counts": {
+          "Passed": 12
         },
-        "evidence": [
-          "reports/erye199-plan-failures-production-20261210-110133/108/X1-T-move-failure.png"
-        ],
-        "details": [
-          "reports/erye199-plan-failures-production-20261210-110133/108/X1-T-move-retest.json",
-          "reports/erye199-plan-failures-production-20261210-110133/108/X1-D-move-retest.json",
-          "reports/erye199-plan-failures-production-20261210-110133/108/X1-D-split-retest.json",
-          "reports/erye199-plan-failures-production-20261210-110133/108/X1-O-move-retest.json",
-          "reports/erye199-plan-failures-production-20261210-110133/108/X1-O-split-retest.json",
-          "reports/erye199-plan-failures-production-20261210-110133/108/X1-T-split-retest.json",
-          "reports/erye199-plan-failures-production-20261210-110133/108/X2-D-move-retest.json",
-          "reports/erye199-plan-failures-production-20261210-110133/108/X2-D-split-retest.json",
-          "reports/erye199-plan-failures-production-20261210-110133/108/X2-O-move-retest.json",
-          "reports/erye199-plan-failures-production-20261210-110133/108/X2-O-split-retest.json",
-          "reports/erye199-plan-failures-production-20261210-110133/108/X2-T-move-retest.json",
-          "reports/erye199-plan-failures-production-20261210-110133/108/X2-T-split-retest.json"
-        ],
-        "batch": "erye199-plan-failures-production-20261210-110133",
-        "report": "results-plan-failures-production-20261210-110133.md",
-        "completed": "2026-12-10T12:02:45+08:00"
+        "control_counts": {
+          "Passed": 4
+        }
       },
-      "workspace_id": "4b405ae3-2a91-4805-a916-f7cf3a7e2df5",
-      "execution_method": "Ego Lite 有头浏览器",
+      "workspace_id": null,
+      "execution_method": "Ego Browser 生产界面实测",
       "screenshots": [
-        "reports/erye199-plan-failures-production-20261210-110133/108/X1-T-move-failure.png"
+        "reports/erye199-108-production-20261210/X1/O-move-after.png",
+        "reports/erye199-108-production-20261210/X1/O-move-undo.png",
+        "reports/erye199-108-production-20261210/X1/O-move-reopen.png",
+        "reports/erye199-108-production-20261210/X1/T-move-after.png",
+        "reports/erye199-108-production-20261210/X1/T-move-undo.png",
+        "reports/erye199-108-production-20261210/X1/T-move-reopen.png",
+        "reports/erye199-108-production-20261210/X1/A-move-after.png",
+        "reports/erye199-108-production-20261210/X1/A-move-undo.png",
+        "reports/erye199-108-production-20261210/X1/A-move-reopen.png",
+        "reports/erye199-108-production-20261210/X1/O-split-after.png",
+        "reports/erye199-108-production-20261210/X1/O-split-undo.png",
+        "reports/erye199-108-production-20261210/X1/O-split-reopen.png",
+        "reports/erye199-108-production-20261210/X1/T-split-after.png",
+        "reports/erye199-108-production-20261210/X1/T-split-undo.png",
+        "reports/erye199-108-production-20261210/X1/T-split-reopen.png",
+        "reports/erye199-108-production-20261210/X1/A-split-after.png",
+        "reports/erye199-108-production-20261210/X1/A-split-undo.png",
+        "reports/erye199-108-production-20261210/X1/A-split-reopen.png",
+        "reports/erye199-108-production-20261210/X1/V-paired-after.png",
+        "reports/erye199-108-production-20261210/X1/V-paired-undo.png",
+        "reports/erye199-108-production-20261210/X1/V-paired-reopen.png",
+        "reports/erye199-108-production-20261210/X1/B-paired-after.png",
+        "reports/erye199-108-production-20261210/X1/B-paired-undo.png",
+        "reports/erye199-108-production-20261210/X1/B-paired-reopen.png",
+        "reports/erye199-108-production-20261210/X2/O-move-after.png",
+        "reports/erye199-108-production-20261210/X2/O-move-undo.png",
+        "reports/erye199-108-production-20261210/X2/O-move-reopen.png",
+        "reports/erye199-108-production-20261210/X2/alt-control/T-move-after.png",
+        "reports/erye199-108-production-20261210/X2/alt-control/T-move-undo.png",
+        "reports/erye199-108-production-20261210/X2/alt-control/T-move-reopen.png",
+        "reports/erye199-108-production-20261210/X2/A-move-after.png",
+        "reports/erye199-108-production-20261210/X2/A-move-undo.png",
+        "reports/erye199-108-production-20261210/X2/A-move-reopen.png",
+        "reports/erye199-108-production-20261210/X2/O-split-after.png",
+        "reports/erye199-108-production-20261210/X2/O-split-undo.png",
+        "reports/erye199-108-production-20261210/X2/O-split-reopen.png",
+        "reports/erye199-108-production-20261210/X2/T-split-after.png",
+        "reports/erye199-108-production-20261210/X2/T-split-undo.png",
+        "reports/erye199-108-production-20261210/X2/T-split-reopen.png",
+        "reports/erye199-108-production-20261210/X2/A-split-after.png",
+        "reports/erye199-108-production-20261210/X2/A-split-undo.png",
+        "reports/erye199-108-production-20261210/X2/A-split-reopen.png",
+        "reports/erye199-108-production-20261210/X2/V-paired-after.png",
+        "reports/erye199-108-production-20261210/X2/V-paired-undo.png",
+        "reports/erye199-108-production-20261210/X2/V-paired-reopen.png",
+        "reports/erye199-108-production-20261210/X2/B-paired-after.png",
+        "reports/erye199-108-production-20261210/X2/B-paired-undo.png",
+        "reports/erye199-108-production-20261210/X2/B-paired-reopen.png"
       ],
       "latest_defect_regression": {
         "date": "2026-11-30",
@@ -377229,7 +378817,1417 @@
         "commentId": "24663918",
         "cloudStatus": "🤔AI提缺陷",
         "cloudStatusNote": ""
-      }
+      },
+      "variant_counts": {
+        "Passed": 12
+      },
+      "control_counts": {
+        "Passed": 4
+      },
+      "variants": [
+        {
+          "profile": "X1",
+          "tag": "O-move",
+          "role": "O",
+          "operation": "move",
+          "url": "https://app.cinlink.ai/c/11db89dc-3a11-4730-a6e1-a8ab26d1f2ef",
+          "original": {
+            "start": 0,
+            "end": 20,
+            "sourceIn": 0,
+            "sourceOut": 20,
+            "rate": 1
+          },
+          "projectId": "project_c63f0b14-a811-4ec9-9ca9-67c30e38559a",
+          "splitAt": null,
+          "dispatched": true,
+          "clipsAfter": {
+            "O": [
+              {
+                "start": 1,
+                "end": 21,
+                "sourceIn": 0,
+                "sourceOut": 20,
+                "rate": 1,
+                "file": "asset_3d0bbcd9-d8c4-46a1-b186-68f9e510149e",
+                "gain": 0
+              }
+            ]
+          },
+          "checks": {
+            "edited": true,
+            "target": true,
+            "otherTracks": true,
+            "visibleTargetRanges": true,
+            "uiUnchangedOthers": true,
+            "saved": true,
+            "linkedPair": true,
+            "independent": true,
+            "undo": true,
+            "redo": true,
+            "reopen": true
+          },
+          "preview": {
+            "status": "recorded",
+            "start": 1.83,
+            "end": 2.7800000000000002
+          },
+          "restored": true,
+          "status": "Passed",
+          "previewMeasurement": {
+            "duration": 1.68,
+            "meanDbFS": -31.8,
+            "audible": true,
+            "file": "reports/erye199-108-production-20261210/X1/O-move-preview.webm"
+          }
+        },
+        {
+          "profile": "X1",
+          "tag": "T-move",
+          "role": "T",
+          "operation": "move",
+          "url": "https://app.cinlink.ai/c/11db89dc-3a11-4730-a6e1-a8ab26d1f2ef",
+          "original": {
+            "start": 0.16,
+            "end": 5.384145833333333,
+            "sourceIn": 0.16,
+            "sourceOut": 5.384145833333333,
+            "rate": 1
+          },
+          "projectId": "project_c63f0b14-a811-4ec9-9ca9-67c30e38559a",
+          "splitAt": null,
+          "dispatched": true,
+          "clipsAfter": {
+            "T": [
+              {
+                "start": 1.1666666666666667,
+                "end": 6.3908125,
+                "sourceIn": 0.16,
+                "sourceOut": 5.384145833333333,
+                "rate": 1,
+                "file": "asset_49bd45fe-eb55-4026-b6f3-6425ca09ee9e",
+                "gain": 1
+              },
+              {
+                "start": 8.6,
+                "end": 10.814812499999999,
+                "sourceIn": 8.6,
+                "sourceOut": 10.814812499999999,
+                "rate": 1,
+                "file": "asset_49bd45fe-eb55-4026-b6f3-6425ca09ee9e",
+                "gain": 1
+              },
+              {
+                "start": 12,
+                "end": 16.481083333333334,
+                "sourceIn": 12,
+                "sourceOut": 16.481083333333334,
+                "rate": 1,
+                "file": "asset_49bd45fe-eb55-4026-b6f3-6425ca09ee9e",
+                "gain": 1
+              },
+              {
+                "start": 17.96,
+                "end": 18.94879166666667,
+                "sourceIn": 17.96,
+                "sourceOut": 18.94879166666667,
+                "rate": 1,
+                "file": "asset_49bd45fe-eb55-4026-b6f3-6425ca09ee9e",
+                "gain": 1
+              },
+              {
+                "start": 19.38,
+                "end": 19.997485119047617,
+                "sourceIn": 19.38,
+                "sourceOut": 20.071583333333333,
+                "rate": 1.12,
+                "file": "asset_49bd45fe-eb55-4026-b6f3-6425ca09ee9e",
+                "gain": 1
+              }
+            ]
+          },
+          "checks": {
+            "edited": true,
+            "target": true,
+            "otherTracks": true,
+            "visibleTargetRanges": true,
+            "uiUnchangedOthers": true,
+            "saved": true,
+            "linkedPair": true,
+            "independent": true,
+            "undo": true,
+            "redo": true,
+            "reopen": true
+          },
+          "preview": {
+            "status": "recorded",
+            "start": 1.996666666666667,
+            "end": 2.946666666666667
+          },
+          "restored": true,
+          "status": "Passed",
+          "previewMeasurement": {
+            "duration": 2.76,
+            "meanDbFS": -21.1,
+            "audible": true,
+            "file": "reports/erye199-108-production-20261210/X1/T-move-preview.webm"
+          }
+        },
+        {
+          "profile": "X1",
+          "tag": "A-move",
+          "role": "A",
+          "operation": "move",
+          "url": "https://app.cinlink.ai/c/11db89dc-3a11-4730-a6e1-a8ab26d1f2ef",
+          "original": {
+            "start": 6,
+            "end": 18,
+            "sourceIn": 0,
+            "sourceOut": 12,
+            "rate": 1
+          },
+          "projectId": "project_c63f0b14-a811-4ec9-9ca9-67c30e38559a",
+          "splitAt": null,
+          "dispatched": true,
+          "clipsAfter": {
+            "A": [
+              {
+                "start": 7,
+                "end": 19,
+                "sourceIn": 0,
+                "sourceOut": 12,
+                "rate": 1,
+                "file": "asset_a6076cdb-0e26-415a-abcf-d863e4f31e59",
+                "gain": 1
+              }
+            ]
+          },
+          "checks": {
+            "edited": true,
+            "target": true,
+            "otherTracks": true,
+            "visibleTargetRanges": true,
+            "uiUnchangedOthers": true,
+            "saved": true,
+            "linkedPair": true,
+            "independent": true,
+            "undo": true,
+            "redo": true,
+            "reopen": true
+          },
+          "preview": {
+            "status": "recorded",
+            "start": 7.83,
+            "end": 8.78
+          },
+          "restored": true,
+          "status": "Passed",
+          "previewMeasurement": {
+            "duration": 2.22,
+            "meanDbFS": -29.7,
+            "audible": true,
+            "file": "reports/erye199-108-production-20261210/X1/A-move-preview.webm"
+          }
+        },
+        {
+          "profile": "X1",
+          "tag": "O-split",
+          "role": "O",
+          "operation": "split",
+          "url": "https://app.cinlink.ai/c/11db89dc-3a11-4730-a6e1-a8ab26d1f2ef",
+          "original": {
+            "start": 0,
+            "end": 20,
+            "sourceIn": 0,
+            "sourceOut": 20,
+            "rate": 1
+          },
+          "projectId": "project_c63f0b14-a811-4ec9-9ca9-67c30e38559a",
+          "splitAt": 10,
+          "dispatched": true,
+          "clipsAfter": {
+            "O": [
+              {
+                "start": 0,
+                "end": 10,
+                "sourceIn": 0,
+                "sourceOut": 10,
+                "rate": 1,
+                "file": "asset_3d0bbcd9-d8c4-46a1-b186-68f9e510149e",
+                "gain": 0
+              },
+              {
+                "start": 10,
+                "end": 20,
+                "sourceIn": 10,
+                "sourceOut": 20,
+                "rate": 1,
+                "file": "asset_3d0bbcd9-d8c4-46a1-b186-68f9e510149e",
+                "gain": 0
+              }
+            ]
+          },
+          "checks": {
+            "edited": true,
+            "target": true,
+            "otherTracks": true,
+            "visibleTargetRanges": true,
+            "uiUnchangedOthers": true,
+            "saved": true,
+            "linkedPair": true,
+            "independent": true,
+            "undo": true,
+            "redo": true,
+            "reopen": true
+          },
+          "preview": {
+            "status": "recorded",
+            "start": 9,
+            "end": 11
+          },
+          "restored": true,
+          "status": "Passed",
+          "previewMeasurement": {
+            "duration": 3.18,
+            "meanDbFS": -28.2,
+            "audible": true,
+            "file": "reports/erye199-108-production-20261210/X1/O-split-preview.webm"
+          }
+        },
+        {
+          "profile": "X1",
+          "tag": "T-split",
+          "role": "T",
+          "operation": "split",
+          "url": "https://app.cinlink.ai/c/11db89dc-3a11-4730-a6e1-a8ab26d1f2ef",
+          "original": {
+            "start": 0.16,
+            "end": 5.384145833333333,
+            "sourceIn": 0.16,
+            "sourceOut": 5.384145833333333,
+            "rate": 1
+          },
+          "projectId": "project_c63f0b14-a811-4ec9-9ca9-67c30e38559a",
+          "splitAt": 2.7666666666666666,
+          "dispatched": true,
+          "clipsAfter": {
+            "T": [
+              {
+                "start": 0.16,
+                "end": 2.77,
+                "sourceIn": 0.16,
+                "sourceOut": 2.77,
+                "rate": 1,
+                "file": "asset_49bd45fe-eb55-4026-b6f3-6425ca09ee9e",
+                "gain": 1
+              },
+              {
+                "start": 2.77,
+                "end": 5.384145833333333,
+                "sourceIn": 2.77,
+                "sourceOut": 5.384145833333333,
+                "rate": 1,
+                "file": "asset_49bd45fe-eb55-4026-b6f3-6425ca09ee9e",
+                "gain": 1
+              },
+              {
+                "start": 8.6,
+                "end": 10.814812499999999,
+                "sourceIn": 8.6,
+                "sourceOut": 10.814812499999999,
+                "rate": 1,
+                "file": "asset_49bd45fe-eb55-4026-b6f3-6425ca09ee9e",
+                "gain": 1
+              },
+              {
+                "start": 12,
+                "end": 16.481083333333334,
+                "sourceIn": 12,
+                "sourceOut": 16.481083333333334,
+                "rate": 1,
+                "file": "asset_49bd45fe-eb55-4026-b6f3-6425ca09ee9e",
+                "gain": 1
+              },
+              {
+                "start": 17.96,
+                "end": 18.94879166666667,
+                "sourceIn": 17.96,
+                "sourceOut": 18.94879166666667,
+                "rate": 1,
+                "file": "asset_49bd45fe-eb55-4026-b6f3-6425ca09ee9e",
+                "gain": 1
+              },
+              {
+                "start": 19.38,
+                "end": 19.997485119047617,
+                "sourceIn": 19.38,
+                "sourceOut": 20.071583333333333,
+                "rate": 1.12,
+                "file": "asset_49bd45fe-eb55-4026-b6f3-6425ca09ee9e",
+                "gain": 1
+              }
+            ]
+          },
+          "checks": {
+            "edited": true,
+            "target": true,
+            "otherTracks": true,
+            "visibleTargetRanges": true,
+            "uiUnchangedOthers": true,
+            "saved": true,
+            "linkedPair": true,
+            "independent": true,
+            "undo": true,
+            "redo": true,
+            "reopen": true
+          },
+          "preview": {
+            "status": "recorded",
+            "start": 1.7666666666666666,
+            "end": 3.7666666666666666
+          },
+          "restored": true,
+          "status": "Passed",
+          "previewMeasurement": {
+            "duration": 3.18,
+            "meanDbFS": -25.8,
+            "audible": true,
+            "file": "reports/erye199-108-production-20261210/X1/T-split-preview.webm"
+          }
+        },
+        {
+          "profile": "X1",
+          "tag": "A-split",
+          "role": "A",
+          "operation": "split",
+          "url": "https://app.cinlink.ai/c/11db89dc-3a11-4730-a6e1-a8ab26d1f2ef",
+          "original": {
+            "start": 6,
+            "end": 18,
+            "sourceIn": 0,
+            "sourceOut": 12,
+            "rate": 1
+          },
+          "projectId": "project_c63f0b14-a811-4ec9-9ca9-67c30e38559a",
+          "splitAt": 12,
+          "dispatched": true,
+          "clipsAfter": {
+            "A": [
+              {
+                "start": 6,
+                "end": 12,
+                "sourceIn": 0,
+                "sourceOut": 6,
+                "rate": 1,
+                "file": "asset_a6076cdb-0e26-415a-abcf-d863e4f31e59",
+                "gain": 1
+              },
+              {
+                "start": 12,
+                "end": 18,
+                "sourceIn": 6,
+                "sourceOut": 12,
+                "rate": 1,
+                "file": "asset_a6076cdb-0e26-415a-abcf-d863e4f31e59",
+                "gain": 1
+              }
+            ]
+          },
+          "checks": {
+            "edited": true,
+            "target": true,
+            "otherTracks": true,
+            "visibleTargetRanges": true,
+            "uiUnchangedOthers": true,
+            "saved": true,
+            "linkedPair": true,
+            "independent": true,
+            "undo": true,
+            "redo": true,
+            "reopen": true
+          },
+          "preview": {
+            "status": "recorded",
+            "start": 11,
+            "end": 13
+          },
+          "restored": true,
+          "status": "Passed",
+          "previewMeasurement": {
+            "duration": 3.12,
+            "meanDbFS": -25.2,
+            "audible": true,
+            "file": "reports/erye199-108-production-20261210/X1/A-split-preview.webm"
+          }
+        },
+        {
+          "profile": "X1",
+          "tag": "V-paired",
+          "role": "V",
+          "operation": "paired",
+          "url": "https://app.cinlink.ai/c/11db89dc-3a11-4730-a6e1-a8ab26d1f2ef",
+          "original": {
+            "start": 0,
+            "end": 20,
+            "sourceIn": 0,
+            "sourceOut": 20,
+            "rate": 1
+          },
+          "projectId": "project_c63f0b14-a811-4ec9-9ca9-67c30e38559a",
+          "splitAt": null,
+          "dispatched": true,
+          "clipsAfter": {
+            "V": [
+              {
+                "start": 1,
+                "end": 21,
+                "sourceIn": 0,
+                "sourceOut": 20,
+                "rate": 1,
+                "file": "asset_090b78fd-900d-4057-9f6c-b8b321461e9c",
+                "gain": 0
+              }
+            ],
+            "B": [
+              {
+                "start": 1,
+                "end": 21,
+                "sourceIn": 0,
+                "sourceOut": 20,
+                "rate": 1,
+                "file": "asset_373ca164-e188-4645-bb0b-9b5a9098b99a",
+                "gain": 1
+              }
+            ]
+          },
+          "checks": {
+            "edited": true,
+            "target": true,
+            "otherTracks": true,
+            "visibleTargetRanges": true,
+            "uiUnchangedOthers": true,
+            "saved": true,
+            "linkedPair": true,
+            "independent": true,
+            "undo": true,
+            "redo": true,
+            "reopen": true
+          },
+          "restored": true,
+          "status": "Passed"
+        },
+        {
+          "profile": "X1",
+          "tag": "B-paired",
+          "role": "B",
+          "operation": "paired",
+          "url": "https://app.cinlink.ai/c/11db89dc-3a11-4730-a6e1-a8ab26d1f2ef",
+          "original": {
+            "start": 0,
+            "end": 20,
+            "sourceIn": 0,
+            "sourceOut": 20,
+            "rate": 1
+          },
+          "projectId": "project_c63f0b14-a811-4ec9-9ca9-67c30e38559a",
+          "splitAt": null,
+          "dispatched": true,
+          "clipsAfter": {
+            "V": [
+              {
+                "start": 1,
+                "end": 21,
+                "sourceIn": 0,
+                "sourceOut": 20,
+                "rate": 1,
+                "file": "asset_090b78fd-900d-4057-9f6c-b8b321461e9c",
+                "gain": 0
+              }
+            ],
+            "B": [
+              {
+                "start": 1,
+                "end": 21,
+                "sourceIn": 0,
+                "sourceOut": 20,
+                "rate": 1,
+                "file": "asset_373ca164-e188-4645-bb0b-9b5a9098b99a",
+                "gain": 1
+              }
+            ]
+          },
+          "checks": {
+            "edited": true,
+            "target": true,
+            "otherTracks": true,
+            "visibleTargetRanges": true,
+            "uiUnchangedOthers": true,
+            "saved": true,
+            "linkedPair": true,
+            "independent": true,
+            "undo": true,
+            "redo": true,
+            "reopen": true
+          },
+          "restored": true,
+          "status": "Passed"
+        },
+        {
+          "profile": "X2",
+          "tag": "O-move",
+          "role": "O",
+          "operation": "move",
+          "url": "https://app.cinlink.ai/c/f10c1b21-5731-4439-a2f5-958756d22eb4",
+          "original": {
+            "start": 0,
+            "end": 20,
+            "sourceIn": 0,
+            "sourceOut": 20,
+            "rate": 1
+          },
+          "projectId": "project_f96afe8d-cf69-4c92-be04-89d94073cfdd",
+          "splitAt": null,
+          "dispatched": true,
+          "clipsAfter": {
+            "O": [
+              {
+                "start": 1,
+                "end": 21,
+                "sourceIn": 0,
+                "sourceOut": 20,
+                "rate": 1,
+                "file": "asset_5e592e2d-def7-4301-9535-31caf2bbc051",
+                "gain": 0.15
+              }
+            ]
+          },
+          "checks": {
+            "edited": true,
+            "target": true,
+            "otherTracks": true,
+            "visibleTargetRanges": true,
+            "uiUnchangedOthers": true,
+            "saved": true,
+            "linkedPair": true,
+            "independent": true,
+            "undo": true,
+            "redo": true,
+            "reopen": true
+          },
+          "preview": {
+            "status": "recorded",
+            "start": 1.83,
+            "end": 2.7800000000000002
+          },
+          "restored": true,
+          "status": "Passed",
+          "previewMeasurement": {
+            "duration": 2.28,
+            "meanDbFS": -20.4,
+            "audible": true,
+            "file": "reports/erye199-108-production-20261210/X2/preview-followup/O-move-preview.webm",
+            "initialSample": {
+              "duration": 0.12,
+              "meanDbFS": -31.8,
+              "audible": false,
+              "file": "reports/erye199-108-production-20261210/X2/O-move-preview.webm"
+            }
+          },
+          "previewFollowup": {
+            "status": "recorded",
+            "start": 1.83,
+            "end": 4.93
+          }
+        },
+        {
+          "profile": "X2",
+          "tag": "T-move",
+          "role": "T",
+          "operation": "move",
+          "url": "https://app.cinlink.ai/c/f10c1b21-5731-4439-a2f5-958756d22eb4",
+          "observation": {
+            "disablesSnap": true,
+            "zoomSteps": 0
+          },
+          "original": {
+            "start": 0.16,
+            "end": 7.3581666666666665,
+            "sourceIn": 0.16,
+            "sourceOut": 7.3581666666666665,
+            "rate": 1
+          },
+          "projectId": "project_f96afe8d-cf69-4c92-be04-89d94073cfdd",
+          "splitAt": null,
+          "dispatched": true,
+          "clipsAfter": {
+            "T": [
+              {
+                "start": 1.1666666666666667,
+                "end": 8.364833333333333,
+                "sourceIn": 0.16,
+                "sourceOut": 7.3581666666666665,
+                "rate": 1,
+                "file": "asset_7b71a7d6-0f71-4e35-a5fc-0c6bb254d342",
+                "gain": 1
+              },
+              {
+                "start": 8.6,
+                "end": 11.513958333333333,
+                "sourceIn": 8.6,
+                "sourceOut": 11.513958333333333,
+                "rate": 1,
+                "file": "asset_7b71a7d6-0f71-4e35-a5fc-0c6bb254d342",
+                "gain": 1
+              },
+              {
+                "start": 12,
+                "end": 17.078958333333333,
+                "sourceIn": 12,
+                "sourceOut": 17.078958333333333,
+                "rate": 1,
+                "file": "asset_7b71a7d6-0f71-4e35-a5fc-0c6bb254d342",
+                "gain": 1
+              },
+              {
+                "start": 17.96,
+                "end": 18.9906875,
+                "sourceIn": 17.96,
+                "sourceOut": 18.9906875,
+                "rate": 1,
+                "file": "asset_7b71a7d6-0f71-4e35-a5fc-0c6bb254d342",
+                "gain": 1
+              },
+              {
+                "start": 19.38,
+                "end": 19.814604166666665,
+                "sourceIn": 19.38,
+                "sourceOut": 19.814604166666665,
+                "rate": 1,
+                "file": "asset_7b71a7d6-0f71-4e35-a5fc-0c6bb254d342",
+                "gain": 1
+              }
+            ]
+          },
+          "checks": {
+            "edited": true,
+            "target": true,
+            "otherTracks": true,
+            "visibleTargetRanges": true,
+            "uiUnchangedOthers": true,
+            "saved": true,
+            "linkedPair": true,
+            "independent": true,
+            "undo": true,
+            "redo": true,
+            "reopen": true
+          },
+          "preview": {
+            "status": "recorded",
+            "start": 1.996666666666667,
+            "end": 2.946666666666667
+          },
+          "restored": true,
+          "status": "Passed",
+          "observations": {
+            "firstAttempt": {
+              "profile": "X2",
+              "tag": "T-move",
+              "role": "T",
+              "operation": "move",
+              "url": "https://app.cinlink.ai/c/f10c1b21-5731-4439-a2f5-958756d22eb4",
+              "original": {
+                "start": 0.16,
+                "end": 7.3581666666666665,
+                "sourceIn": 0.16,
+                "sourceOut": 7.3581666666666665,
+                "rate": 1
+              },
+              "projectId": "project_f96afe8d-cf69-4c92-be04-89d94073cfdd",
+              "splitAt": null,
+              "dispatched": true,
+              "clipsAfter": {
+                "T": [
+                  {
+                    "start": 1.4018333333333333,
+                    "end": 8.6,
+                    "sourceIn": 0.16,
+                    "sourceOut": 7.3581666666666665,
+                    "rate": 1,
+                    "file": "asset_7b71a7d6-0f71-4e35-a5fc-0c6bb254d342",
+                    "gain": 1
+                  },
+                  {
+                    "start": 8.6,
+                    "end": 11.513958333333333,
+                    "sourceIn": 8.6,
+                    "sourceOut": 11.513958333333333,
+                    "rate": 1,
+                    "file": "asset_7b71a7d6-0f71-4e35-a5fc-0c6bb254d342",
+                    "gain": 1
+                  },
+                  {
+                    "start": 12,
+                    "end": 17.078958333333333,
+                    "sourceIn": 12,
+                    "sourceOut": 17.078958333333333,
+                    "rate": 1,
+                    "file": "asset_7b71a7d6-0f71-4e35-a5fc-0c6bb254d342",
+                    "gain": 1
+                  },
+                  {
+                    "start": 17.96,
+                    "end": 18.9906875,
+                    "sourceIn": 17.96,
+                    "sourceOut": 18.9906875,
+                    "rate": 1,
+                    "file": "asset_7b71a7d6-0f71-4e35-a5fc-0c6bb254d342",
+                    "gain": 1
+                  },
+                  {
+                    "start": 19.38,
+                    "end": 19.814604166666665,
+                    "sourceIn": 19.38,
+                    "sourceOut": 19.814604166666665,
+                    "rate": 1,
+                    "file": "asset_7b71a7d6-0f71-4e35-a5fc-0c6bb254d342",
+                    "gain": 1
+                  }
+                ]
+              },
+              "checks": {
+                "edited": true,
+                "target": false,
+                "otherTracks": true,
+                "visibleTargetRanges": true,
+                "uiUnchangedOthers": true,
+                "saved": true,
+                "linkedPair": true,
+                "independent": true,
+                "undo": true,
+                "redo": true,
+                "reopen": true
+              },
+              "restored": true,
+              "status": "Failed"
+            },
+            "controls": [
+              {
+                "folder": "zoom-control",
+                "result": {
+                  "profile": "X2",
+                  "tag": "T-move",
+                  "role": "T",
+                  "operation": "move",
+                  "url": "https://app.cinlink.ai/c/f10c1b21-5731-4439-a2f5-958756d22eb4",
+                  "observation": {
+                    "disablesSnap": false,
+                    "zoomSteps": 2
+                  },
+                  "original": {
+                    "start": 0.16,
+                    "end": 7.3581666666666665,
+                    "sourceIn": 0.16,
+                    "sourceOut": 7.3581666666666665,
+                    "rate": 1
+                  },
+                  "projectId": "project_f96afe8d-cf69-4c92-be04-89d94073cfdd",
+                  "splitAt": null,
+                  "dispatched": true,
+                  "clipsAfter": {
+                    "T": [
+                      {
+                        "start": 1.4018333333333333,
+                        "end": 8.6,
+                        "sourceIn": 0.16,
+                        "sourceOut": 7.3581666666666665,
+                        "rate": 1,
+                        "file": "asset_7b71a7d6-0f71-4e35-a5fc-0c6bb254d342",
+                        "gain": 1
+                      },
+                      {
+                        "start": 8.6,
+                        "end": 11.513958333333333,
+                        "sourceIn": 8.6,
+                        "sourceOut": 11.513958333333333,
+                        "rate": 1,
+                        "file": "asset_7b71a7d6-0f71-4e35-a5fc-0c6bb254d342",
+                        "gain": 1
+                      },
+                      {
+                        "start": 12,
+                        "end": 17.078958333333333,
+                        "sourceIn": 12,
+                        "sourceOut": 17.078958333333333,
+                        "rate": 1,
+                        "file": "asset_7b71a7d6-0f71-4e35-a5fc-0c6bb254d342",
+                        "gain": 1
+                      },
+                      {
+                        "start": 17.96,
+                        "end": 18.9906875,
+                        "sourceIn": 17.96,
+                        "sourceOut": 18.9906875,
+                        "rate": 1,
+                        "file": "asset_7b71a7d6-0f71-4e35-a5fc-0c6bb254d342",
+                        "gain": 1
+                      },
+                      {
+                        "start": 19.38,
+                        "end": 19.814604166666665,
+                        "sourceIn": 19.38,
+                        "sourceOut": 19.814604166666665,
+                        "rate": 1,
+                        "file": "asset_7b71a7d6-0f71-4e35-a5fc-0c6bb254d342",
+                        "gain": 1
+                      }
+                    ]
+                  },
+                  "checks": {
+                    "edited": true,
+                    "target": false,
+                    "otherTracks": true,
+                    "visibleTargetRanges": true,
+                    "uiUnchangedOthers": true,
+                    "saved": true,
+                    "linkedPair": true,
+                    "independent": true,
+                    "undo": true,
+                    "redo": true,
+                    "reopen": true
+                  },
+                  "restored": true,
+                  "status": "Failed"
+                }
+              },
+              {
+                "folder": "alt-control",
+                "result": {
+                  "profile": "X2",
+                  "tag": "T-move",
+                  "role": "T",
+                  "operation": "move",
+                  "url": "https://app.cinlink.ai/c/f10c1b21-5731-4439-a2f5-958756d22eb4",
+                  "observation": {
+                    "disablesSnap": true,
+                    "zoomSteps": 0
+                  },
+                  "original": {
+                    "start": 0.16,
+                    "end": 7.3581666666666665,
+                    "sourceIn": 0.16,
+                    "sourceOut": 7.3581666666666665,
+                    "rate": 1
+                  },
+                  "projectId": "project_f96afe8d-cf69-4c92-be04-89d94073cfdd",
+                  "splitAt": null,
+                  "dispatched": true,
+                  "clipsAfter": {
+                    "T": [
+                      {
+                        "start": 1.1666666666666667,
+                        "end": 8.364833333333333,
+                        "sourceIn": 0.16,
+                        "sourceOut": 7.3581666666666665,
+                        "rate": 1,
+                        "file": "asset_7b71a7d6-0f71-4e35-a5fc-0c6bb254d342",
+                        "gain": 1
+                      },
+                      {
+                        "start": 8.6,
+                        "end": 11.513958333333333,
+                        "sourceIn": 8.6,
+                        "sourceOut": 11.513958333333333,
+                        "rate": 1,
+                        "file": "asset_7b71a7d6-0f71-4e35-a5fc-0c6bb254d342",
+                        "gain": 1
+                      },
+                      {
+                        "start": 12,
+                        "end": 17.078958333333333,
+                        "sourceIn": 12,
+                        "sourceOut": 17.078958333333333,
+                        "rate": 1,
+                        "file": "asset_7b71a7d6-0f71-4e35-a5fc-0c6bb254d342",
+                        "gain": 1
+                      },
+                      {
+                        "start": 17.96,
+                        "end": 18.9906875,
+                        "sourceIn": 17.96,
+                        "sourceOut": 18.9906875,
+                        "rate": 1,
+                        "file": "asset_7b71a7d6-0f71-4e35-a5fc-0c6bb254d342",
+                        "gain": 1
+                      },
+                      {
+                        "start": 19.38,
+                        "end": 19.814604166666665,
+                        "sourceIn": 19.38,
+                        "sourceOut": 19.814604166666665,
+                        "rate": 1,
+                        "file": "asset_7b71a7d6-0f71-4e35-a5fc-0c6bb254d342",
+                        "gain": 1
+                      }
+                    ]
+                  },
+                  "checks": {
+                    "edited": true,
+                    "target": true,
+                    "otherTracks": true,
+                    "visibleTargetRanges": true,
+                    "uiUnchangedOthers": true,
+                    "saved": true,
+                    "linkedPair": true,
+                    "independent": true,
+                    "undo": true,
+                    "redo": true,
+                    "reopen": true
+                  },
+                  "preview": {
+                    "status": "recorded",
+                    "start": 1.996666666666667,
+                    "end": 2.946666666666667
+                  },
+                  "restored": true,
+                  "status": "Passed"
+                }
+              }
+            ],
+            "firstDelta": 1.2418333333333333,
+            "firstEnd": 8.6,
+            "nextStart": 8.6,
+            "acceptedControl": "alt-control"
+          },
+          "previewMeasurement": {
+            "duration": 2.28,
+            "meanDbFS": -20.7,
+            "audible": true,
+            "file": "reports/erye199-108-production-20261210/X2/preview-followup/T-move-preview.webm",
+            "initialSample": {
+              "duration": 0.12,
+              "meanDbFS": -19.9,
+              "audible": false,
+              "file": "reports/erye199-108-production-20261210/X2/alt-control/T-move-preview.webm"
+            }
+          },
+          "previewFollowup": {
+            "status": "recorded",
+            "start": 1.996666666666667,
+            "end": 5.096666666666668
+          }
+        },
+        {
+          "profile": "X2",
+          "tag": "A-move",
+          "role": "A",
+          "operation": "move",
+          "url": "https://app.cinlink.ai/c/f10c1b21-5731-4439-a2f5-958756d22eb4",
+          "original": {
+            "start": 6,
+            "end": 18,
+            "sourceIn": 0,
+            "sourceOut": 12,
+            "rate": 1
+          },
+          "projectId": "project_f96afe8d-cf69-4c92-be04-89d94073cfdd",
+          "splitAt": null,
+          "dispatched": true,
+          "clipsAfter": {
+            "A": [
+              {
+                "start": 7,
+                "end": 19,
+                "sourceIn": 0,
+                "sourceOut": 12,
+                "rate": 1,
+                "file": "asset_a6076cdb-0e26-415a-abcf-d863e4f31e59",
+                "gain": 1
+              }
+            ]
+          },
+          "checks": {
+            "edited": true,
+            "target": true,
+            "otherTracks": true,
+            "visibleTargetRanges": true,
+            "uiUnchangedOthers": true,
+            "saved": true,
+            "linkedPair": true,
+            "independent": true,
+            "undo": true,
+            "redo": true,
+            "reopen": true
+          },
+          "preview": {
+            "status": "recorded",
+            "start": 7.83,
+            "end": 8.78
+          },
+          "restored": true,
+          "status": "Passed",
+          "previewMeasurement": {
+            "duration": 2.46,
+            "meanDbFS": -20.1,
+            "audible": true,
+            "file": "reports/erye199-108-production-20261210/X2/preview-followup/A-move-preview.webm",
+            "initialSample": {
+              "duration": 0.36,
+              "meanDbFS": -19.7,
+              "audible": false,
+              "file": "reports/erye199-108-production-20261210/X2/A-move-preview.webm"
+            }
+          },
+          "previewFollowup": {
+            "status": "recorded",
+            "start": 7.83,
+            "end": 10.93
+          }
+        },
+        {
+          "profile": "X2",
+          "tag": "O-split",
+          "role": "O",
+          "operation": "split",
+          "url": "https://app.cinlink.ai/c/f10c1b21-5731-4439-a2f5-958756d22eb4",
+          "original": {
+            "start": 0,
+            "end": 20,
+            "sourceIn": 0,
+            "sourceOut": 20,
+            "rate": 1
+          },
+          "projectId": "project_f96afe8d-cf69-4c92-be04-89d94073cfdd",
+          "splitAt": 10,
+          "dispatched": true,
+          "clipsAfter": {
+            "O": [
+              {
+                "start": 0,
+                "end": 10,
+                "sourceIn": 0,
+                "sourceOut": 10,
+                "rate": 1,
+                "file": "asset_5e592e2d-def7-4301-9535-31caf2bbc051",
+                "gain": 0.15
+              },
+              {
+                "start": 10,
+                "end": 20,
+                "sourceIn": 10,
+                "sourceOut": 20,
+                "rate": 1,
+                "file": "asset_5e592e2d-def7-4301-9535-31caf2bbc051",
+                "gain": 0.15
+              }
+            ]
+          },
+          "checks": {
+            "edited": true,
+            "target": true,
+            "otherTracks": true,
+            "visibleTargetRanges": true,
+            "uiUnchangedOthers": true,
+            "saved": true,
+            "linkedPair": true,
+            "independent": true,
+            "undo": true,
+            "redo": true,
+            "reopen": true
+          },
+          "preview": {
+            "status": "recorded",
+            "start": 9,
+            "end": 11
+          },
+          "restored": true,
+          "status": "Passed",
+          "previewMeasurement": {
+            "duration": 1.56,
+            "meanDbFS": -21.5,
+            "audible": true,
+            "file": "reports/erye199-108-production-20261210/X2/O-split-preview.webm"
+          }
+        },
+        {
+          "profile": "X2",
+          "tag": "T-split",
+          "role": "T",
+          "operation": "split",
+          "url": "https://app.cinlink.ai/c/f10c1b21-5731-4439-a2f5-958756d22eb4",
+          "original": {
+            "start": 0.16,
+            "end": 7.3581666666666665,
+            "sourceIn": 0.16,
+            "sourceOut": 7.3581666666666665,
+            "rate": 1
+          },
+          "projectId": "project_f96afe8d-cf69-4c92-be04-89d94073cfdd",
+          "splitAt": 3.7333333333333334,
+          "dispatched": true,
+          "clipsAfter": {
+            "T": [
+              {
+                "start": 0.16,
+                "end": 3.74,
+                "sourceIn": 0.16,
+                "sourceOut": 3.74,
+                "rate": 1,
+                "file": "asset_7b71a7d6-0f71-4e35-a5fc-0c6bb254d342",
+                "gain": 1
+              },
+              {
+                "start": 3.74,
+                "end": 7.3581666666666665,
+                "sourceIn": 3.74,
+                "sourceOut": 7.3581666666666665,
+                "rate": 1,
+                "file": "asset_7b71a7d6-0f71-4e35-a5fc-0c6bb254d342",
+                "gain": 1
+              },
+              {
+                "start": 8.6,
+                "end": 11.513958333333333,
+                "sourceIn": 8.6,
+                "sourceOut": 11.513958333333333,
+                "rate": 1,
+                "file": "asset_7b71a7d6-0f71-4e35-a5fc-0c6bb254d342",
+                "gain": 1
+              },
+              {
+                "start": 12,
+                "end": 17.078958333333333,
+                "sourceIn": 12,
+                "sourceOut": 17.078958333333333,
+                "rate": 1,
+                "file": "asset_7b71a7d6-0f71-4e35-a5fc-0c6bb254d342",
+                "gain": 1
+              },
+              {
+                "start": 17.96,
+                "end": 18.9906875,
+                "sourceIn": 17.96,
+                "sourceOut": 18.9906875,
+                "rate": 1,
+                "file": "asset_7b71a7d6-0f71-4e35-a5fc-0c6bb254d342",
+                "gain": 1
+              },
+              {
+                "start": 19.38,
+                "end": 19.814604166666665,
+                "sourceIn": 19.38,
+                "sourceOut": 19.814604166666665,
+                "rate": 1,
+                "file": "asset_7b71a7d6-0f71-4e35-a5fc-0c6bb254d342",
+                "gain": 1
+              }
+            ]
+          },
+          "checks": {
+            "edited": true,
+            "target": true,
+            "otherTracks": true,
+            "visibleTargetRanges": true,
+            "uiUnchangedOthers": true,
+            "saved": true,
+            "linkedPair": true,
+            "independent": true,
+            "undo": true,
+            "redo": true,
+            "reopen": true
+          },
+          "preview": {
+            "status": "recorded",
+            "start": 2.7333333333333334,
+            "end": 4.733333333333333
+          },
+          "restored": true,
+          "status": "Passed",
+          "previewMeasurement": {
+            "duration": 1.14,
+            "meanDbFS": -19.0,
+            "audible": true,
+            "file": "reports/erye199-108-production-20261210/X2/T-split-preview.webm"
+          }
+        },
+        {
+          "profile": "X2",
+          "tag": "A-split",
+          "role": "A",
+          "operation": "split",
+          "url": "https://app.cinlink.ai/c/f10c1b21-5731-4439-a2f5-958756d22eb4",
+          "original": {
+            "start": 6,
+            "end": 18,
+            "sourceIn": 0,
+            "sourceOut": 12,
+            "rate": 1
+          },
+          "projectId": "project_f96afe8d-cf69-4c92-be04-89d94073cfdd",
+          "splitAt": 12,
+          "dispatched": true,
+          "clipsAfter": {
+            "A": [
+              {
+                "start": 6,
+                "end": 12,
+                "sourceIn": 0,
+                "sourceOut": 6,
+                "rate": 1,
+                "file": "asset_a6076cdb-0e26-415a-abcf-d863e4f31e59",
+                "gain": 1
+              },
+              {
+                "start": 12,
+                "end": 18,
+                "sourceIn": 6,
+                "sourceOut": 12,
+                "rate": 1,
+                "file": "asset_a6076cdb-0e26-415a-abcf-d863e4f31e59",
+                "gain": 1
+              }
+            ]
+          },
+          "checks": {
+            "edited": true,
+            "target": true,
+            "otherTracks": true,
+            "visibleTargetRanges": true,
+            "uiUnchangedOthers": true,
+            "saved": true,
+            "linkedPair": true,
+            "independent": true,
+            "undo": true,
+            "redo": true,
+            "reopen": true
+          },
+          "preview": {
+            "status": "recorded",
+            "start": 11,
+            "end": 13
+          },
+          "restored": true,
+          "status": "Passed",
+          "previewMeasurement": {
+            "duration": 1.68,
+            "meanDbFS": -21.6,
+            "audible": true,
+            "file": "reports/erye199-108-production-20261210/X2/A-split-preview.webm"
+          }
+        },
+        {
+          "profile": "X2",
+          "tag": "V-paired",
+          "role": "V",
+          "operation": "paired",
+          "url": "https://app.cinlink.ai/c/f10c1b21-5731-4439-a2f5-958756d22eb4",
+          "original": {
+            "start": 0,
+            "end": 20,
+            "sourceIn": 0,
+            "sourceOut": 20,
+            "rate": 1
+          },
+          "projectId": "project_f96afe8d-cf69-4c92-be04-89d94073cfdd",
+          "splitAt": null,
+          "dispatched": true,
+          "clipsAfter": {
+            "V": [
+              {
+                "start": 1,
+                "end": 21,
+                "sourceIn": 0,
+                "sourceOut": 20,
+                "rate": 1,
+                "file": "asset_872b30bd-9572-4881-84b3-68c6451fd988",
+                "gain": 0
+              }
+            ],
+            "B": [
+              {
+                "start": 1,
+                "end": 21,
+                "sourceIn": 0,
+                "sourceOut": 20,
+                "rate": 1,
+                "file": "asset_f1265429-3126-482f-82c6-967d33d2cc38",
+                "gain": 1
+              }
+            ]
+          },
+          "checks": {
+            "edited": true,
+            "target": true,
+            "otherTracks": true,
+            "visibleTargetRanges": true,
+            "uiUnchangedOthers": true,
+            "saved": true,
+            "linkedPair": true,
+            "independent": true,
+            "undo": true,
+            "redo": true,
+            "reopen": true
+          },
+          "restored": true,
+          "status": "Passed"
+        },
+        {
+          "profile": "X2",
+          "tag": "B-paired",
+          "role": "B",
+          "operation": "paired",
+          "url": "https://app.cinlink.ai/c/f10c1b21-5731-4439-a2f5-958756d22eb4",
+          "original": {
+            "start": 0,
+            "end": 20,
+            "sourceIn": 0,
+            "sourceOut": 20,
+            "rate": 1
+          },
+          "projectId": "project_f96afe8d-cf69-4c92-be04-89d94073cfdd",
+          "splitAt": null,
+          "dispatched": true,
+          "clipsAfter": {
+            "V": [
+              {
+                "start": 1,
+                "end": 21,
+                "sourceIn": 0,
+                "sourceOut": 20,
+                "rate": 1,
+                "file": "asset_872b30bd-9572-4881-84b3-68c6451fd988",
+                "gain": 0
+              }
+            ],
+            "B": [
+              {
+                "start": 1,
+                "end": 21,
+                "sourceIn": 0,
+                "sourceOut": 20,
+                "rate": 1,
+                "file": "asset_f1265429-3126-482f-82c6-967d33d2cc38",
+                "gain": 1
+              }
+            ]
+          },
+          "checks": {
+            "edited": true,
+            "target": true,
+            "otherTracks": true,
+            "visibleTargetRanges": true,
+            "uiUnchangedOthers": true,
+            "saved": true,
+            "linkedPair": true,
+            "independent": true,
+            "undo": true,
+            "redo": true,
+            "reopen": true
+          },
+          "restored": true,
+          "status": "Passed"
+        }
+      ],
+      "audible_preview_samples": 12
     },
     {
       "id": "ERYE199-109",
@@ -377438,11 +380436,13 @@
     },
     {
       "id": "ERYE199-111",
-      "status": "Failed",
+      "status": "Passed",
       "automation": "PLAN",
       "script": null,
-      "actual": "四步编辑均完成。首次撤销后未恢复到修改字幕前的状态，后续三次撤销、四次重做及重开检查均成功。",
-      "evidence": [],
+      "actual": "四步编辑均保存成功，4 次撤销、4 次重做逐项回到预期阶段。首次撤销恢复了 C1 原译文，视频/BGM 始终按一次关联编辑恢复。重开保留最后重做状态，目标译声只有分割后的两段。",
+      "evidence": [
+        "../../../../reports/erye199-111-repeat-production-20261210/X2/outcome.json"
+      ],
       "legacyId": "ECMT-043",
       "definition": "cases.md#erye199-card-multitrack",
       "caseVersion": "v1-merged-erye199-20261118",
@@ -377641,45 +380641,129 @@
           ],
           "archived_on": "2026-12-10",
           "reason": "复测开始前的执行结果"
+        },
+        {
+          "status": "Failed",
+          "actual": "四步编辑均完成。首次撤销后未恢复到修改字幕前的状态，后续三次撤销、四次重做及重开检查均成功。",
+          "latest_execution_report": "results-plan-failures-production-20261210-110133.md",
+          "latest_retest_attempt": {
+            "id": "ERYE199-111",
+            "status": "Failed",
+            "actual": "四步编辑均完成。首次撤销后未恢复到修改字幕前的状态，后续三次撤销、四次重做及重开检查均成功。",
+            "conversationId": "75facdd8-7171-485c-a160-fff210b24883",
+            "results": {
+              "Passed": 0,
+              "Failed": 1,
+              "Blocked": 0,
+              "Observed": 0
+            },
+            "evidence": [
+              "reports/erye199-plan-failures-production-20261210-110133/111/compound-steps-at-T-split.png"
+            ],
+            "details": [
+              "reports/erye199-plan-failures-production-20261210-110133/111/outcome.json"
+            ],
+            "batch": "erye199-plan-failures-production-20261210-110133",
+            "report": "results-plan-failures-production-20261210-110133.md",
+            "completed": "2026-12-10T12:02:45+08:00"
+          },
+          "evidence": [],
+          "screenshots": [
+            "reports/erye199-plan-failures-production-20261210-110133/111/compound-steps-at-T-split.png"
+          ],
+          "failures": [
+            "四步复合历史校验未通过，先在「move-linked」步骤出现结果偏差。"
+          ],
+          "retest_verification": "../../../../reports/erye199-29-rerun-production-20261201-214354/111/outcome.json",
+          "retest_screenshot": "../../../../reports/erye199-29-rerun-production-20261201-214354/111/compound-steps-at-T-split.png",
+          "completed": "2026-12-10T12:02:45+08:00"
+        },
+        {
+          "status": "Passed",
+          "actual": "四步编辑均保存成功，4 次撤销、4 次重做逐项回到预期阶段。首次撤销恢复了 C1 原译文，视频/BGM 始终按一次关联编辑恢复。重开保留最后重做状态，目标译声只有分割后的两段。",
+          "latest_execution_report": "results-111-production-20261210.md",
+          "latest_retest_attempt": {
+            "id": "ERYE199-111",
+            "status": "Passed",
+            "actual": "四步编辑均保存成功，4 次撤销、4 次重做逐项回到预期阶段。首次撤销恢复了 C1 原译文，视频/BGM 始终按一次关联编辑恢复。重开保留最后重做状态，目标译声只有分割后的两段。",
+            "completed": "2026-12-10T18:59:05+08:00",
+            "report": "results-111-production-20261210.md",
+            "batch": "erye199-111-production-20261210",
+            "operation_checks": {
+              "undo": 4,
+              "redo": 4,
+              "stages": 5
+            }
+          },
+          "evidence": [
+            "../../../../reports/erye199-111-production-20261210/X2/outcome.json"
+          ],
+          "screenshots": [
+            "reports/erye199-111-production-20261210/X2/0-saved-baseline.png",
+            "reports/erye199-111-production-20261210/X2/1-V-B-move.png",
+            "reports/erye199-111-production-20261210/X2/2-D-trim.png",
+            "reports/erye199-111-production-20261210/X2/3-T-split.png",
+            "reports/erye199-111-production-20261210/X2/4-C1-edit.png",
+            "reports/erye199-111-production-20261210/X2/undo-1.png",
+            "reports/erye199-111-production-20261210/X2/undo-2.png",
+            "reports/erye199-111-production-20261210/X2/undo-3.png",
+            "reports/erye199-111-production-20261210/X2/undo-4.png",
+            "reports/erye199-111-production-20261210/X2/redo-1.png",
+            "reports/erye199-111-production-20261210/X2/redo-2.png",
+            "reports/erye199-111-production-20261210/X2/redo-3.png",
+            "reports/erye199-111-production-20261210/X2/redo-4.png",
+            "reports/erye199-111-production-20261210/X2/final-reopened.png"
+          ],
+          "failures": [],
+          "retest_verification": "../../../../reports/erye199-111-production-20261210/X2/outcome.json",
+          "retest_screenshot": "../../../../reports/erye199-111-production-20261210/X2/final-reopened.png",
+          "completed": "2026-12-10T18:59:05+08:00"
         }
       ],
-      "latest_execution_report": "results-plan-failures-production-20261210-110133.md",
-      "latest_execution_batch": "erye199-plan-failures-production-20261210-110133",
-      "workspace": "ERYE199-生产-20261125-1815",
-      "checks": [],
-      "failures": [
-        "四步复合历史校验未通过，先在「move-linked」步骤出现结果偏差。"
+      "latest_execution_report": "results-111-repeat-production-20261210.md",
+      "latest_execution_batch": "erye199-111-repeat-production-20261210",
+      "workspace": "非项目中的独立双语测试会话",
+      "checks": [
+        "四步原生编辑分别保存",
+        "四次撤销及重做逐步核对",
+        "刷新重开及译声唯一性"
       ],
-      "local_directory": "reports/erye199-full-production-20261130-11-27-10/111",
-      "completed": "2026-12-10T12:02:45+08:00",
-      "conversation_id": "75facdd8-7171-485c-a160-fff210b24883",
-      "retest_screenshot": "../../../../reports/erye199-29-rerun-production-20261201-214354/111/compound-steps-at-T-split.png",
-      "retest_verification": "../../../../reports/erye199-29-rerun-production-20261201-214354/111/outcome.json",
+      "failures": [],
+      "local_directory": "reports/erye199-111-repeat-production-20261210",
+      "completed": "2026-12-10T19:04:48+08:00",
+      "conversation_id": "478cea8f-90eb-4bcb-b88c-fa979702d32a",
+      "retest_screenshot": "../../../../reports/erye199-111-repeat-production-20261210/X2/final-reopened.png",
+      "retest_verification": "../../../../reports/erye199-111-repeat-production-20261210/X2/outcome.json",
       "latest_retest_attempt": {
         "id": "ERYE199-111",
-        "status": "Failed",
-        "actual": "四步编辑均完成。首次撤销后未恢复到修改字幕前的状态，后续三次撤销、四次重做及重开检查均成功。",
-        "conversationId": "75facdd8-7171-485c-a160-fff210b24883",
-        "results": {
-          "Passed": 0,
-          "Failed": 1,
-          "Blocked": 0,
-          "Observed": 0
-        },
-        "evidence": [
-          "reports/erye199-plan-failures-production-20261210-110133/111/compound-steps-at-T-split.png"
-        ],
-        "details": [
-          "reports/erye199-plan-failures-production-20261210-110133/111/outcome.json"
-        ],
-        "batch": "erye199-plan-failures-production-20261210-110133",
-        "report": "results-plan-failures-production-20261210-110133.md",
-        "completed": "2026-12-10T12:02:45+08:00"
+        "status": "Passed",
+        "actual": "四步编辑均保存成功，4 次撤销、4 次重做逐项回到预期阶段。首次撤销恢复了 C1 原译文，视频/BGM 始终按一次关联编辑恢复。重开保留最后重做状态，目标译声只有分割后的两段。",
+        "completed": "2026-12-10T19:04:48+08:00",
+        "report": "results-111-repeat-production-20261210.md",
+        "batch": "erye199-111-repeat-production-20261210",
+        "operation_checks": {
+          "undo": 4,
+          "redo": 4,
+          "stages": 5
+        }
       },
-      "workspace_id": "4b405ae3-2a91-4805-a916-f7cf3a7e2df5",
-      "execution_method": "Ego Lite 有头浏览器",
+      "workspace_id": null,
+      "execution_method": "Ego Browser 生产界面实测",
       "screenshots": [
-        "reports/erye199-plan-failures-production-20261210-110133/111/compound-steps-at-T-split.png"
+        "reports/erye199-111-repeat-production-20261210/X2/0-saved-baseline.png",
+        "reports/erye199-111-repeat-production-20261210/X2/1-V-B-move.png",
+        "reports/erye199-111-repeat-production-20261210/X2/2-D-trim.png",
+        "reports/erye199-111-repeat-production-20261210/X2/3-T-split.png",
+        "reports/erye199-111-repeat-production-20261210/X2/4-C1-edit.png",
+        "reports/erye199-111-repeat-production-20261210/X2/undo-1.png",
+        "reports/erye199-111-repeat-production-20261210/X2/undo-2.png",
+        "reports/erye199-111-repeat-production-20261210/X2/undo-3.png",
+        "reports/erye199-111-repeat-production-20261210/X2/undo-4.png",
+        "reports/erye199-111-repeat-production-20261210/X2/redo-1.png",
+        "reports/erye199-111-repeat-production-20261210/X2/redo-2.png",
+        "reports/erye199-111-repeat-production-20261210/X2/redo-3.png",
+        "reports/erye199-111-repeat-production-20261210/X2/redo-4.png",
+        "reports/erye199-111-repeat-production-20261210/X2/final-reopened.png"
       ]
     },
     {
@@ -386177,8 +389261,8 @@
   "latest_case_revision_report": "execution-status-current.md#erye199-057-131-current-functions-20261208",
   "latest_049_v2_execution_report": "results-049-v2-send-stop-production-20261113.md",
   "counts": {
-    "Passed": 119,
-    "Failed": 22,
+    "Passed": 125,
+    "Failed": 16,
     "Blocked": 0,
     "Not Applicable": 0,
     "Not Run": 0

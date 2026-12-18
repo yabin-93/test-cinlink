@@ -1,0 +1,58 @@
+{
+  "updated": "2026-12-16 09:56:11",
+  "environment": "production",
+  "counts": {
+    "Blocked": 1
+  },
+  "cases": [
+    {
+      "id": "MBEAT-041",
+      "title": "对踩点成片做两倍画质增强",
+      "priority": "P1",
+      "status": "Blocked",
+      "score": null,
+      "originalStatus": "Blocked",
+      "url": "https://app.cinlink.ai/c/8bf5de36-73de-4d6d-8c95-46981c0d630e",
+      "run": "run_cd81a2c0-e661-4732-8361-679a476db792",
+      "submittedAt": "2026-12-15 18:28:28",
+      "project": "017-人声首版_画质增强2倍",
+      "prompt": "将这条视频的画质增强 2 倍，保留完整时长、原帧率、全部换镜和原音，交付一个 MP4。",
+      "input": "017-人声首版.mp4",
+      "expected": "3840×2160、30 fps、完整 30 秒，保留全部换镜及原音。",
+      "actual": "复测会话仍在执行，显示过「导出 2 倍画质增强成片」，随后回到「校验原声音轨」。未出现可下载的增强 MP4。",
+      "editor": "原片轨道、内嵌原声和三处定位正常。打开和刷新重进两次均提示「操作无法完成」，两次重新加载媒体后提示均消失。",
+      "tracks": [
+        {
+          "id": "track_45df79c5-fb42-49a1-9221-e345afc43204",
+          "kind": "ed-track-row ed-track-video has-embedded-audio",
+          "name": "视频",
+          "items": [
+            {
+              "id": "clip_31e70ba3-1e3c-4575-a561-79bbade205a8",
+              "text": "视频 视频 00:00.00–00:30.04",
+              "volume": "100"
+            }
+          ]
+        }
+      ],
+      "report": "results-delivery-041-production-20261216.md",
+      "evidence": "../../../reports/mbeat-041-delivery-20261216/",
+      "deliveryStatus": "running",
+      "downloadCount": 0,
+      "previewSource": [
+        {
+          "width": 1920,
+          "height": 1080,
+          "time": 27.521164,
+          "paused": false,
+          "ready": 4,
+          "volume": 1,
+          "muted": false,
+          "audio": 42195
+        }
+      ],
+      "editorErrorOnOpen": true,
+      "editorErrorOnReload": true
+    }
+  ]
+}

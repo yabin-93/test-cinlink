@@ -1,0 +1,23 @@
+{
+  "serialNumber": "FWXC-990",
+  "caseIds": [
+    "APROC-002",
+    "APROC-010"
+  ],
+  "environment": "production",
+  "browser": "Google Chrome",
+  "originalResult": "Failed",
+  "cloudStatus": "❌AI未通过",
+  "cloudReadbackVerified": true,
+  "report": "docs/defects/fixed-monitor-20261211-095242.md",
+  "originalSession": "c5905ea5-5845-4c6f-9059-fa999558064d",
+  "evidence": "reports/fixed-monitor-20261211-095242/execution/990",
+  "expansions": {
+    "E1": "Passed",
+    "E2": "Passed"
+  },
+  "expansionSessions": [
+    "f18b2c6f-521a-401d-8574-96dd11f6e966",
+    "6f2d8d68-80df-45fe-a5cb-8c657d98b444"
+  ]
+}

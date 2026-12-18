@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-11",
+  "scope": "AI 生图与图片编辑主功能冒烟",
+  "aiTestConversation": "https://app.cinlink.ai/c/5128dbe9-1fad-4fb0-917b-aa487dc701d7",
+  "summary": {
+    "cc": {
+      "Passed": 1,
+      "Failed": 1,
+      "Blocked": 0
+    },
+    "ai": {
+      "Passed": 4,
+      "Failed": 2,
+      "Blocked": 0
+    }
+  },
+  "cases": [
+    {
+      "site": "cc",
+      "feature": "单一 PNG 生图",
+      "status": "Passed",
+      "evidence": "reports/cc-ai-image-editor-smoke-20261211/CC-image-only-output.png"
+    },
+    {
+      "site": "cc",
+      "feature": "生图后进入编辑器",
+      "status": "Failed",
+      "evidence": "reports/cc-ai-image-editor-smoke-20261211/CC-after-clarification.png",
+      "cloudDefect": {
+        "number": "OLEF-196",
+        "url": "https://devops.aliyun.com/projex/project/0854f83ced171ed2af0155eeb4/bug#openWorkitemIdentifier=e4de077aa31bcc8b0532836d42",
+        "status": "🤔AI提缺陷",
+        "verifiedAttachments": 8
+      }
+    },
+    {
+      "site": "ai",
+      "feature": "编辑工程与原图下载",
+      "status": "Passed",
+      "evidence": "reports/cc-ai-image-editor-smoke-20261211/AI-base-export.png"
+    },
+    {
+      "site": "ai",
+      "feature": "画笔、撤销重做与合成",
+      "status": "Passed",
+      "evidence": "reports/cc-ai-image-editor-smoke-20261211/AI-paint-result.png"
+    },
+    {
+      "site": "ai",
+      "feature": "标注草稿",
+      "status": "Passed",
+      "evidence": "reports/cc-ai-image-editor-smoke-20261211/AI-annotation-observations.json"
+    },
+    {
+      "site": "ai",
+      "feature": "移除背景",
+      "status": "Passed",
+      "evidence": "reports/cc-ai-image-editor-smoke-20261211/AI-background-result.png"
+    },
+    {
+      "site": "ai",
+      "feature": "16:9 扩图",
+      "status": "Failed",
+      "evidence": "reports/cc-ai-image-editor-smoke-20261211/AI-ratio-observed.png"
+    },
+    {
+      "site": "ai",
+      "feature": "AI 擦除柠檬",
+      "status": "Failed",
+      "evidence": "reports/cc-ai-image-editor-smoke-20261211/AI-erase-result.png"
+    }
+  ]
+}

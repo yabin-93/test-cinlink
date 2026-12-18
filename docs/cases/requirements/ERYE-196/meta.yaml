@@ -4,18 +4,18 @@ source: https://devops.aliyun.com/projex/req/ERYE-196
 status: designing
 automation_tag: "@ERYE-196"
 case_prefix: ERYE196
-updated: "2026-12-03"
+updated: "2026-12-16"
 comment_id: "23563211"
 acceptance_basis: "page_business_or_observed_api"
-designed_case_count: 34
-active_case_range: "001-034"
+designed_case_count: 52
+active_case_range: "001-052"
 case_set: "ERYE196-TP-20261127"
 case_id_map: "case-id-map-20261127.md"
 retired_case_range: "001-165"
-execution_status: "23 Passed; 8 Failed; 1 Blocked; 1 Not Applicable; 1 Not Run"
-latest_execution_report: "results-033-034-chrome-prod-20261203.md"
-latest_case_addition: "2026-12-03-tp-33-34"
+execution_status: "32 Passed; 15 Failed; 2 Blocked; 2 Not Applicable; 1 Not Run"
+latest_execution_report: "results-047-052-chrome-prod-20261216.md"
+latest_case_addition: "2026-12-16-tp-47-52"
 latest_case_addition_document: "functional-test-points.md"
-latest_case_addition_status: "033 Failed / 034 Passed; PLAN"
+latest_case_addition_status: "047-052 已登记 6/6，PLAN"
 retired_cases_archive: "retired-cases-001-165-20261127.md"
 retired_execution_archive: "retired-case-history-001-165-20261127.json"

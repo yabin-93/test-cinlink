@@ -1,0 +1,1347 @@
+{
+  "id": "ERYE199-140",
+  "date": "2026-12-11",
+  "environment": "production",
+  "status": "Failed",
+  "verifiedAt": "2026-12-11T18:36:41+08:00",
+  "counts": {
+    "Passed": 2,
+    "Failed": 2
+  },
+  "cloudCase": {
+    "id": "WLAX-1104",
+    "url": "https://devops.aliyun.com/testhub/plan/6ff4a9994fb67dedd3477f4f2c/case#selectedTreeIdentifier=6a6948d8fb948d5e2815239c59&openWorkitemIdentifier=7fbaf660e968caf279978ba134"
+  },
+  "variants": [
+    {
+      "kind": "Audio",
+      "mode": "adjacent",
+      "url": "https://app.cinlink.ai/c/b32f0a47-6c7c-43d8-838c-89b04aa98a48",
+      "checks": {
+        "droppedInExpectedInterval": true,
+        "exactEdge": true,
+        "fixedOnItsTrack": true,
+        "expectedTrack": true,
+        "unchangedSources": true,
+        "othersUntouched": true,
+        "saved": true,
+        "undo": true,
+        "redo": true,
+        "reopened": true
+      },
+      "before": {
+        "revision": 127,
+        "trackIds": [
+          "source-audio:track_1737c026-8b70-4486-a0b4-efc446e25539",
+          "track_84d7ca67-4131-472d-bab5-d49848a3cadc",
+          "track_47eedf16-f7d1-4e56-9d35-42ce050fe270",
+          "1670f99c-4623-4b7b-a089-9ada47be90d7",
+          "468cb75b-642c-499b-adbf-60775f71abe1",
+          "bc863a58-18ef-4019-9885-7600c9a5cd6f"
+        ],
+        "fixed": [
+          {
+            "track": "bc863a58-18ef-4019-9885-7600c9a5cd6f",
+            "type": "audio",
+            "role": "background",
+            "linked": null,
+            "muted": false,
+            "range": [
+              2,
+              6.000078582763671
+            ],
+            "file": "asset_a6076cdb-0e26-415a-abcf-d863e4f31e59",
+            "source": [
+              0,
+              4.000078582763671
+            ],
+            "volume": 1,
+            "rate": 1
+          }
+        ],
+        "moving": [
+          {
+            "track": "468cb75b-642c-499b-adbf-60775f71abe1",
+            "type": "audio",
+            "role": "background",
+            "linked": null,
+            "muted": false,
+            "range": [
+              14,
+              18.000076293945312
+            ],
+            "file": "asset_a6076cdb-0e26-415a-abcf-d863e4f31e59",
+            "source": [
+              7.9999237060546875,
+              12
+            ],
+            "volume": 1,
+            "rate": 1
+          }
+        ],
+        "visible": [
+          [
+            "468cb75b-642c-499b-adbf-60775f71abe1",
+            [
+              [
+                "a3ac5f10-b815-4581-b07b-c528d4d4a251",
+                [
+                  14,
+                  18
+                ]
+              ]
+            ]
+          ],
+          [
+            "bc863a58-18ef-4019-9885-7600c9a5cd6f",
+            [
+              [
+                "79b89d4a-f296-4add-8672-5d8283dd2a12",
+                [
+                  2,
+                  6
+                ]
+              ],
+              [
+                "d3653c46-9356-4f9b-90cc-5fc54ab8002d",
+                [
+                  12,
+                  16
+                ]
+              ]
+            ]
+          ]
+        ]
+      },
+      "after": {
+        "revision": 128,
+        "trackIds": [
+          "source-audio:track_1737c026-8b70-4486-a0b4-efc446e25539",
+          "track_84d7ca67-4131-472d-bab5-d49848a3cadc",
+          "track_47eedf16-f7d1-4e56-9d35-42ce050fe270",
+          "1670f99c-4623-4b7b-a089-9ada47be90d7",
+          "bc863a58-18ef-4019-9885-7600c9a5cd6f"
+        ],
+        "fixed": [
+          {
+            "track": "bc863a58-18ef-4019-9885-7600c9a5cd6f",
+            "type": "audio",
+            "role": "background",
+            "linked": null,
+            "muted": false,
+            "range": [
+              2,
+              6.000078582763671
+            ],
+            "file": "asset_a6076cdb-0e26-415a-abcf-d863e4f31e59",
+            "source": [
+              0,
+              4.000078582763671
+            ],
+            "volume": 1,
+            "rate": 1
+          }
+        ],
+        "moving": [
+          {
+            "track": "bc863a58-18ef-4019-9885-7600c9a5cd6f",
+            "type": "audio",
+            "role": "background",
+            "linked": null,
+            "muted": false,
+            "range": [
+              6.000078582763671,
+              10.000154876708983
+            ],
+            "file": "asset_a6076cdb-0e26-415a-abcf-d863e4f31e59",
+            "source": [
+              7.9999237060546875,
+              12
+            ],
+            "volume": 1,
+            "rate": 1
+          }
+        ],
+        "visible": [
+          [
+            "bc863a58-18ef-4019-9885-7600c9a5cd6f",
+            [
+              [
+                "79b89d4a-f296-4add-8672-5d8283dd2a12",
+                [
+                  2,
+                  6
+                ]
+              ],
+              [
+                "d3653c46-9356-4f9b-90cc-5fc54ab8002d",
+                [
+                  12,
+                  16
+                ]
+              ],
+              [
+                "a3ac5f10-b815-4581-b07b-c528d4d4a251",
+                [
+                  6,
+                  10
+                ]
+              ]
+            ]
+          ]
+        ]
+      },
+      "edgeDelta": 0,
+      "edgeEndDelta": null,
+      "trackChanges": {
+        "added": [],
+        "removed": [
+          "468cb75b-642c-499b-adbf-60775f71abe1"
+        ]
+      },
+      "redo": {
+        "revision": 130,
+        "trackIds": [
+          "source-audio:track_1737c026-8b70-4486-a0b4-efc446e25539",
+          "track_84d7ca67-4131-472d-bab5-d49848a3cadc",
+          "track_47eedf16-f7d1-4e56-9d35-42ce050fe270",
+          "1670f99c-4623-4b7b-a089-9ada47be90d7",
+          "bc863a58-18ef-4019-9885-7600c9a5cd6f"
+        ],
+        "fixed": [
+          {
+            "track": "bc863a58-18ef-4019-9885-7600c9a5cd6f",
+            "type": "audio",
+            "role": "background",
+            "linked": null,
+            "muted": false,
+            "range": [
+              2,
+              6.000078582763671
+            ],
+            "file": "asset_a6076cdb-0e26-415a-abcf-d863e4f31e59",
+            "source": [
+              0,
+              4.000078582763671
+            ],
+            "volume": 1,
+            "rate": 1
+          }
+        ],
+        "moving": [
+          {
+            "track": "bc863a58-18ef-4019-9885-7600c9a5cd6f",
+            "type": "audio",
+            "role": "background",
+            "linked": null,
+            "muted": false,
+            "range": [
+              6.000078582763671,
+              10.000154876708983
+            ],
+            "file": "asset_a6076cdb-0e26-415a-abcf-d863e4f31e59",
+            "source": [
+              7.9999237060546875,
+              12
+            ],
+            "volume": 1,
+            "rate": 1
+          }
+        ],
+        "visible": [
+          [
+            "bc863a58-18ef-4019-9885-7600c9a5cd6f",
+            [
+              [
+                "79b89d4a-f296-4add-8672-5d8283dd2a12",
+                [
+                  2,
+                  6
+                ]
+              ],
+              [
+                "d3653c46-9356-4f9b-90cc-5fc54ab8002d",
+                [
+                  12,
+                  16
+                ]
+              ],
+              [
+                "a3ac5f10-b815-4581-b07b-c528d4d4a251",
+                [
+                  6,
+                  10
+                ]
+              ]
+            ]
+          ]
+        ]
+      },
+      "reopened": {
+        "revision": 130,
+        "trackIds": [
+          "source-audio:track_1737c026-8b70-4486-a0b4-efc446e25539",
+          "track_84d7ca67-4131-472d-bab5-d49848a3cadc",
+          "track_47eedf16-f7d1-4e56-9d35-42ce050fe270",
+          "1670f99c-4623-4b7b-a089-9ada47be90d7",
+          "bc863a58-18ef-4019-9885-7600c9a5cd6f"
+        ],
+        "fixed": [
+          {
+            "track": "bc863a58-18ef-4019-9885-7600c9a5cd6f",
+            "type": "audio",
+            "role": "background",
+            "linked": null,
+            "muted": false,
+            "range": [
+              2,
+              6.000078582763671
+            ],
+            "file": "asset_a6076cdb-0e26-415a-abcf-d863e4f31e59",
+            "source": [
+              0,
+              4.000078582763671
+            ],
+            "volume": 1,
+            "rate": 1
+          }
+        ],
+        "moving": [
+          {
+            "track": "bc863a58-18ef-4019-9885-7600c9a5cd6f",
+            "type": "audio",
+            "role": "background",
+            "linked": null,
+            "muted": false,
+            "range": [
+              6.000078582763671,
+              10.000154876708983
+            ],
+            "file": "asset_a6076cdb-0e26-415a-abcf-d863e4f31e59",
+            "source": [
+              7.9999237060546875,
+              12
+            ],
+            "volume": 1,
+            "rate": 1
+          }
+        ],
+        "visible": [
+          [
+            "bc863a58-18ef-4019-9885-7600c9a5cd6f",
+            [
+              [
+                "79b89d4a-f296-4add-8672-5d8283dd2a12",
+                [
+                  2,
+                  6
+                ]
+              ],
+              [
+                "d3653c46-9356-4f9b-90cc-5fc54ab8002d",
+                [
+                  12,
+                  16
+                ]
+              ],
+              [
+                "a3ac5f10-b815-4581-b07b-c528d4d4a251",
+                [
+                  6,
+                  10
+                ]
+              ]
+            ]
+          ]
+        ]
+      },
+      "reset": true,
+      "status": "Passed"
+    },
+    {
+      "kind": "Audio",
+      "mode": "full",
+      "url": "https://app.cinlink.ai/c/b32f0a47-6c7c-43d8-838c-89b04aa98a48",
+      "checks": {
+        "droppedInExpectedInterval": true,
+        "exactEdge": true,
+        "fixedOnItsTrack": false,
+        "expectedTrack": false,
+        "unchangedSources": true,
+        "othersUntouched": true,
+        "saved": true,
+        "undo": true,
+        "redo": true,
+        "reopened": true
+      },
+      "before": {
+        "revision": 131,
+        "trackIds": [
+          "source-audio:track_1737c026-8b70-4486-a0b4-efc446e25539",
+          "track_84d7ca67-4131-472d-bab5-d49848a3cadc",
+          "track_47eedf16-f7d1-4e56-9d35-42ce050fe270",
+          "1670f99c-4623-4b7b-a089-9ada47be90d7",
+          "468cb75b-642c-499b-adbf-60775f71abe1",
+          "bc863a58-18ef-4019-9885-7600c9a5cd6f"
+        ],
+        "fixed": [
+          {
+            "track": "bc863a58-18ef-4019-9885-7600c9a5cd6f",
+            "type": "audio",
+            "role": "background",
+            "linked": null,
+            "muted": false,
+            "range": [
+              2,
+              6.000078582763671
+            ],
+            "file": "asset_a6076cdb-0e26-415a-abcf-d863e4f31e59",
+            "source": [
+              0,
+              4.000078582763671
+            ],
+            "volume": 1,
+            "rate": 1
+          }
+        ],
+        "moving": [
+          {
+            "track": "468cb75b-642c-499b-adbf-60775f71abe1",
+            "type": "audio",
+            "role": "background",
+            "linked": null,
+            "muted": false,
+            "range": [
+              14,
+              18.000076293945312
+            ],
+            "file": "asset_a6076cdb-0e26-415a-abcf-d863e4f31e59",
+            "source": [
+              7.9999237060546875,
+              12
+            ],
+            "volume": 1,
+            "rate": 1
+          }
+        ],
+        "visible": [
+          [
+            "468cb75b-642c-499b-adbf-60775f71abe1",
+            [
+              [
+                "a3ac5f10-b815-4581-b07b-c528d4d4a251",
+                [
+                  14,
+                  18
+                ]
+              ]
+            ]
+          ],
+          [
+            "bc863a58-18ef-4019-9885-7600c9a5cd6f",
+            [
+              [
+                "79b89d4a-f296-4add-8672-5d8283dd2a12",
+                [
+                  2,
+                  6
+                ]
+              ],
+              [
+                "d3653c46-9356-4f9b-90cc-5fc54ab8002d",
+                [
+                  12,
+                  16
+                ]
+              ]
+            ]
+          ]
+        ]
+      },
+      "after": {
+        "revision": 132,
+        "trackIds": [
+          "source-audio:track_1737c026-8b70-4486-a0b4-efc446e25539",
+          "track_84d7ca67-4131-472d-bab5-d49848a3cadc",
+          "track_47eedf16-f7d1-4e56-9d35-42ce050fe270",
+          "1670f99c-4623-4b7b-a089-9ada47be90d7",
+          "bc863a58-18ef-4019-9885-7600c9a5cd6f",
+          "7459b727-93f8-4f67-b8f8-f1505b6f5445"
+        ],
+        "fixed": [
+          {
+            "track": "7459b727-93f8-4f67-b8f8-f1505b6f5445",
+            "type": "audio",
+            "role": "background",
+            "linked": null,
+            "muted": false,
+            "range": [
+              2,
+              6.000078582763671
+            ],
+            "file": "asset_a6076cdb-0e26-415a-abcf-d863e4f31e59",
+            "source": [
+              0,
+              4.000078582763671
+            ],
+            "volume": 1,
+            "rate": 1
+          }
+        ],
+        "moving": [
+          {
+            "track": "bc863a58-18ef-4019-9885-7600c9a5cd6f",
+            "type": "audio",
+            "role": "background",
+            "linked": null,
+            "muted": false,
+            "range": [
+              2,
+              6.0000762939453125
+            ],
+            "file": "asset_a6076cdb-0e26-415a-abcf-d863e4f31e59",
+            "source": [
+              7.9999237060546875,
+              12
+            ],
+            "volume": 1,
+            "rate": 1
+          }
+        ],
+        "visible": [
+          [
+            "bc863a58-18ef-4019-9885-7600c9a5cd6f",
+            [
+              [
+                "d3653c46-9356-4f9b-90cc-5fc54ab8002d",
+                [
+                  12,
+                  16
+                ]
+              ],
+              [
+                "a3ac5f10-b815-4581-b07b-c528d4d4a251",
+                [
+                  2,
+                  6
+                ]
+              ]
+            ]
+          ],
+          [
+            "7459b727-93f8-4f67-b8f8-f1505b6f5445",
+            [
+              [
+                "79b89d4a-f296-4add-8672-5d8283dd2a12",
+                [
+                  2,
+                  6
+                ]
+              ]
+            ]
+          ]
+        ]
+      },
+      "edgeDelta": 0,
+      "edgeEndDelta": -2.288818358842093e-06,
+      "trackChanges": {
+        "added": [
+          "7459b727-93f8-4f67-b8f8-f1505b6f5445"
+        ],
+        "removed": [
+          "468cb75b-642c-499b-adbf-60775f71abe1"
+        ]
+      },
+      "redo": {
+        "revision": 134,
+        "trackIds": [
+          "source-audio:track_1737c026-8b70-4486-a0b4-efc446e25539",
+          "track_84d7ca67-4131-472d-bab5-d49848a3cadc",
+          "track_47eedf16-f7d1-4e56-9d35-42ce050fe270",
+          "1670f99c-4623-4b7b-a089-9ada47be90d7",
+          "bc863a58-18ef-4019-9885-7600c9a5cd6f",
+          "7459b727-93f8-4f67-b8f8-f1505b6f5445"
+        ],
+        "fixed": [
+          {
+            "track": "7459b727-93f8-4f67-b8f8-f1505b6f5445",
+            "type": "audio",
+            "role": "background",
+            "linked": null,
+            "muted": false,
+            "range": [
+              2,
+              6.000078582763671
+            ],
+            "file": "asset_a6076cdb-0e26-415a-abcf-d863e4f31e59",
+            "source": [
+              0,
+              4.000078582763671
+            ],
+            "volume": 1,
+            "rate": 1
+          }
+        ],
+        "moving": [
+          {
+            "track": "bc863a58-18ef-4019-9885-7600c9a5cd6f",
+            "type": "audio",
+            "role": "background",
+            "linked": null,
+            "muted": false,
+            "range": [
+              2,
+              6.0000762939453125
+            ],
+            "file": "asset_a6076cdb-0e26-415a-abcf-d863e4f31e59",
+            "source": [
+              7.9999237060546875,
+              12
+            ],
+            "volume": 1,
+            "rate": 1
+          }
+        ],
+        "visible": [
+          [
+            "bc863a58-18ef-4019-9885-7600c9a5cd6f",
+            [
+              [
+                "d3653c46-9356-4f9b-90cc-5fc54ab8002d",
+                [
+                  12,
+                  16
+                ]
+              ],
+              [
+                "a3ac5f10-b815-4581-b07b-c528d4d4a251",
+                [
+                  2,
+                  6
+                ]
+              ]
+            ]
+          ],
+          [
+            "7459b727-93f8-4f67-b8f8-f1505b6f5445",
+            [
+              [
+                "79b89d4a-f296-4add-8672-5d8283dd2a12",
+                [
+                  2,
+                  6
+                ]
+              ]
+            ]
+          ]
+        ]
+      },
+      "reopened": {
+        "revision": 134,
+        "trackIds": [
+          "source-audio:track_1737c026-8b70-4486-a0b4-efc446e25539",
+          "track_84d7ca67-4131-472d-bab5-d49848a3cadc",
+          "track_47eedf16-f7d1-4e56-9d35-42ce050fe270",
+          "1670f99c-4623-4b7b-a089-9ada47be90d7",
+          "bc863a58-18ef-4019-9885-7600c9a5cd6f",
+          "7459b727-93f8-4f67-b8f8-f1505b6f5445"
+        ],
+        "fixed": [
+          {
+            "track": "7459b727-93f8-4f67-b8f8-f1505b6f5445",
+            "type": "audio",
+            "role": "background",
+            "linked": null,
+            "muted": false,
+            "range": [
+              2,
+              6.000078582763671
+            ],
+            "file": "asset_a6076cdb-0e26-415a-abcf-d863e4f31e59",
+            "source": [
+              0,
+              4.000078582763671
+            ],
+            "volume": 1,
+            "rate": 1
+          }
+        ],
+        "moving": [
+          {
+            "track": "bc863a58-18ef-4019-9885-7600c9a5cd6f",
+            "type": "audio",
+            "role": "background",
+            "linked": null,
+            "muted": false,
+            "range": [
+              2,
+              6.0000762939453125
+            ],
+            "file": "asset_a6076cdb-0e26-415a-abcf-d863e4f31e59",
+            "source": [
+              7.9999237060546875,
+              12
+            ],
+            "volume": 1,
+            "rate": 1
+          }
+        ],
+        "visible": [
+          [
+            "bc863a58-18ef-4019-9885-7600c9a5cd6f",
+            [
+              [
+                "d3653c46-9356-4f9b-90cc-5fc54ab8002d",
+                [
+                  12,
+                  16
+                ]
+              ],
+              [
+                "a3ac5f10-b815-4581-b07b-c528d4d4a251",
+                [
+                  2,
+                  6
+                ]
+              ]
+            ]
+          ],
+          [
+            "7459b727-93f8-4f67-b8f8-f1505b6f5445",
+            [
+              [
+                "79b89d4a-f296-4add-8672-5d8283dd2a12",
+                [
+                  2,
+                  6
+                ]
+              ]
+            ]
+          ]
+        ]
+      },
+      "reset": true,
+      "status": "Failed"
+    },
+    {
+      "kind": "Video",
+      "mode": "adjacent",
+      "url": "https://app.cinlink.ai/c/b32f0a47-6c7c-43d8-838c-89b04aa98a48",
+      "checks": {
+        "droppedInExpectedInterval": true,
+        "exactEdge": true,
+        "fixedOnItsTrack": true,
+        "expectedTrack": true,
+        "unchangedSources": true,
+        "othersUntouched": true,
+        "saved": true,
+        "undo": true,
+        "redo": true,
+        "reopened": true
+      },
+      "before": {
+        "revision": 138,
+        "trackIds": [
+          "track_1737c026-8b70-4486-a0b4-efc446e25539",
+          "ecceae1a-72a4-485e-b00c-57d15839cd00",
+          "5b1831a3-b52d-4a3f-9f3c-e5f8c153fd6f"
+        ],
+        "fixed": [
+          {
+            "track": "ecceae1a-72a4-485e-b00c-57d15839cd00",
+            "type": "video",
+            "muted": false,
+            "range": [
+              8,
+              12
+            ],
+            "file": "asset_ff5a39f6-9581-48d2-a367-e75c1e74ab37",
+            "source": [
+              0,
+              4
+            ],
+            "volume": 1,
+            "rate": 1
+          }
+        ],
+        "moving": [
+          {
+            "track": "5b1831a3-b52d-4a3f-9f3c-e5f8c153fd6f",
+            "type": "video",
+            "muted": false,
+            "range": [
+              14,
+              18
+            ],
+            "file": "asset_ff5a39f6-9581-48d2-a367-e75c1e74ab37",
+            "source": [
+              0,
+              4
+            ],
+            "volume": 1,
+            "rate": 1
+          }
+        ],
+        "visible": [
+          [
+            "ecceae1a-72a4-485e-b00c-57d15839cd00",
+            [
+              [
+                "91b9e750-e842-4ade-9d1c-ae69f3e6afc9",
+                [
+                  8,
+                  12
+                ]
+              ]
+            ]
+          ],
+          [
+            "5b1831a3-b52d-4a3f-9f3c-e5f8c153fd6f",
+            [
+              [
+                "6729b97d-7645-4fcd-b6a1-533aa1a4e901",
+                [
+                  14,
+                  18
+                ]
+              ]
+            ]
+          ]
+        ]
+      },
+      "after": {
+        "revision": 139,
+        "trackIds": [
+          "track_1737c026-8b70-4486-a0b4-efc446e25539",
+          "ecceae1a-72a4-485e-b00c-57d15839cd00"
+        ],
+        "fixed": [
+          {
+            "track": "ecceae1a-72a4-485e-b00c-57d15839cd00",
+            "type": "video",
+            "muted": false,
+            "range": [
+              8,
+              12
+            ],
+            "file": "asset_ff5a39f6-9581-48d2-a367-e75c1e74ab37",
+            "source": [
+              0,
+              4
+            ],
+            "volume": 1,
+            "rate": 1
+          }
+        ],
+        "moving": [
+          {
+            "track": "ecceae1a-72a4-485e-b00c-57d15839cd00",
+            "type": "video",
+            "muted": false,
+            "range": [
+              12,
+              16
+            ],
+            "file": "asset_ff5a39f6-9581-48d2-a367-e75c1e74ab37",
+            "source": [
+              0,
+              4
+            ],
+            "volume": 1,
+            "rate": 1
+          }
+        ],
+        "visible": [
+          [
+            "ecceae1a-72a4-485e-b00c-57d15839cd00",
+            [
+              [
+                "91b9e750-e842-4ade-9d1c-ae69f3e6afc9",
+                [
+                  8,
+                  12
+                ]
+              ],
+              [
+                "6729b97d-7645-4fcd-b6a1-533aa1a4e901",
+                [
+                  12,
+                  16
+                ]
+              ]
+            ]
+          ]
+        ]
+      },
+      "edgeDelta": 0,
+      "edgeEndDelta": null,
+      "trackChanges": {
+        "added": [],
+        "removed": [
+          "5b1831a3-b52d-4a3f-9f3c-e5f8c153fd6f"
+        ]
+      },
+      "redo": {
+        "revision": 141,
+        "trackIds": [
+          "track_1737c026-8b70-4486-a0b4-efc446e25539",
+          "ecceae1a-72a4-485e-b00c-57d15839cd00"
+        ],
+        "fixed": [
+          {
+            "track": "ecceae1a-72a4-485e-b00c-57d15839cd00",
+            "type": "video",
+            "muted": false,
+            "range": [
+              8,
+              12
+            ],
+            "file": "asset_ff5a39f6-9581-48d2-a367-e75c1e74ab37",
+            "source": [
+              0,
+              4
+            ],
+            "volume": 1,
+            "rate": 1
+          }
+        ],
+        "moving": [
+          {
+            "track": "ecceae1a-72a4-485e-b00c-57d15839cd00",
+            "type": "video",
+            "muted": false,
+            "range": [
+              12,
+              16
+            ],
+            "file": "asset_ff5a39f6-9581-48d2-a367-e75c1e74ab37",
+            "source": [
+              0,
+              4
+            ],
+            "volume": 1,
+            "rate": 1
+          }
+        ],
+        "visible": [
+          [
+            "ecceae1a-72a4-485e-b00c-57d15839cd00",
+            [
+              [
+                "91b9e750-e842-4ade-9d1c-ae69f3e6afc9",
+                [
+                  8,
+                  12
+                ]
+              ],
+              [
+                "6729b97d-7645-4fcd-b6a1-533aa1a4e901",
+                [
+                  12,
+                  16
+                ]
+              ]
+            ]
+          ]
+        ]
+      },
+      "reopened": {
+        "revision": 141,
+        "trackIds": [
+          "track_1737c026-8b70-4486-a0b4-efc446e25539",
+          "ecceae1a-72a4-485e-b00c-57d15839cd00"
+        ],
+        "fixed": [
+          {
+            "track": "ecceae1a-72a4-485e-b00c-57d15839cd00",
+            "type": "video",
+            "muted": false,
+            "range": [
+              8,
+              12
+            ],
+            "file": "asset_ff5a39f6-9581-48d2-a367-e75c1e74ab37",
+            "source": [
+              0,
+              4
+            ],
+            "volume": 1,
+            "rate": 1
+          }
+        ],
+        "moving": [
+          {
+            "track": "ecceae1a-72a4-485e-b00c-57d15839cd00",
+            "type": "video",
+            "muted": false,
+            "range": [
+              12,
+              16
+            ],
+            "file": "asset_ff5a39f6-9581-48d2-a367-e75c1e74ab37",
+            "source": [
+              0,
+              4
+            ],
+            "volume": 1,
+            "rate": 1
+          }
+        ],
+        "visible": [
+          [
+            "ecceae1a-72a4-485e-b00c-57d15839cd00",
+            [
+              [
+                "91b9e750-e842-4ade-9d1c-ae69f3e6afc9",
+                [
+                  8,
+                  12
+                ]
+              ],
+              [
+                "6729b97d-7645-4fcd-b6a1-533aa1a4e901",
+                [
+                  12,
+                  16
+                ]
+              ]
+            ]
+          ]
+        ]
+      },
+      "reset": true,
+      "status": "Passed"
+    },
+    {
+      "kind": "Video",
+      "mode": "full",
+      "url": "https://app.cinlink.ai/c/b32f0a47-6c7c-43d8-838c-89b04aa98a48",
+      "checks": {
+        "droppedInExpectedInterval": true,
+        "exactEdge": true,
+        "fixedOnItsTrack": false,
+        "expectedTrack": false,
+        "unchangedSources": true,
+        "othersUntouched": true,
+        "saved": true,
+        "undo": true,
+        "redo": true,
+        "reopened": true
+      },
+      "before": {
+        "revision": 142,
+        "trackIds": [
+          "track_1737c026-8b70-4486-a0b4-efc446e25539",
+          "ecceae1a-72a4-485e-b00c-57d15839cd00",
+          "5b1831a3-b52d-4a3f-9f3c-e5f8c153fd6f"
+        ],
+        "fixed": [
+          {
+            "track": "ecceae1a-72a4-485e-b00c-57d15839cd00",
+            "type": "video",
+            "muted": false,
+            "range": [
+              8,
+              12
+            ],
+            "file": "asset_ff5a39f6-9581-48d2-a367-e75c1e74ab37",
+            "source": [
+              0,
+              4
+            ],
+            "volume": 1,
+            "rate": 1
+          }
+        ],
+        "moving": [
+          {
+            "track": "5b1831a3-b52d-4a3f-9f3c-e5f8c153fd6f",
+            "type": "video",
+            "muted": false,
+            "range": [
+              14,
+              18
+            ],
+            "file": "asset_ff5a39f6-9581-48d2-a367-e75c1e74ab37",
+            "source": [
+              0,
+              4
+            ],
+            "volume": 1,
+            "rate": 1
+          }
+        ],
+        "visible": [
+          [
+            "ecceae1a-72a4-485e-b00c-57d15839cd00",
+            [
+              [
+                "91b9e750-e842-4ade-9d1c-ae69f3e6afc9",
+                [
+                  8,
+                  12
+                ]
+              ]
+            ]
+          ],
+          [
+            "5b1831a3-b52d-4a3f-9f3c-e5f8c153fd6f",
+            [
+              [
+                "6729b97d-7645-4fcd-b6a1-533aa1a4e901",
+                [
+                  14,
+                  18
+                ]
+              ]
+            ]
+          ]
+        ]
+      },
+      "after": {
+        "revision": 143,
+        "trackIds": [
+          "track_1737c026-8b70-4486-a0b4-efc446e25539",
+          "ecceae1a-72a4-485e-b00c-57d15839cd00",
+          "collision-video-track:ecceae1a-72a4-485e-b00c-57d15839cd00:b96d287e-f791-4d3d-8735-2048fce24ecb"
+        ],
+        "fixed": [
+          {
+            "track": "collision-video-track:ecceae1a-72a4-485e-b00c-57d15839cd00:b96d287e-f791-4d3d-8735-2048fce24ecb",
+            "type": "video",
+            "muted": false,
+            "range": [
+              8,
+              12
+            ],
+            "file": "asset_ff5a39f6-9581-48d2-a367-e75c1e74ab37",
+            "source": [
+              0,
+              4
+            ],
+            "volume": 1,
+            "rate": 1
+          }
+        ],
+        "moving": [
+          {
+            "track": "ecceae1a-72a4-485e-b00c-57d15839cd00",
+            "type": "video",
+            "muted": false,
+            "range": [
+              8,
+              12
+            ],
+            "file": "asset_ff5a39f6-9581-48d2-a367-e75c1e74ab37",
+            "source": [
+              0,
+              4
+            ],
+            "volume": 1,
+            "rate": 1
+          }
+        ],
+        "visible": [
+          [
+            "ecceae1a-72a4-485e-b00c-57d15839cd00",
+            [
+              [
+                "6729b97d-7645-4fcd-b6a1-533aa1a4e901",
+                [
+                  8,
+                  12
+                ]
+              ]
+            ]
+          ],
+          [
+            "collision-video-track:ecceae1a-72a4-485e-b00c-57d15839cd00:b96d287e-f791-4d3d-8735-2048fce24ecb",
+            [
+              [
+                "91b9e750-e842-4ade-9d1c-ae69f3e6afc9",
+                [
+                  8,
+                  12
+                ]
+              ]
+            ]
+          ]
+        ]
+      },
+      "edgeDelta": 0,
+      "edgeEndDelta": 0,
+      "trackChanges": {
+        "added": [
+          "collision-video-track:ecceae1a-72a4-485e-b00c-57d15839cd00:b96d287e-f791-4d3d-8735-2048fce24ecb"
+        ],
+        "removed": [
+          "5b1831a3-b52d-4a3f-9f3c-e5f8c153fd6f"
+        ]
+      },
+      "redo": {
+        "revision": 145,
+        "trackIds": [
+          "track_1737c026-8b70-4486-a0b4-efc446e25539",
+          "ecceae1a-72a4-485e-b00c-57d15839cd00",
+          "collision-video-track:ecceae1a-72a4-485e-b00c-57d15839cd00:b96d287e-f791-4d3d-8735-2048fce24ecb"
+        ],
+        "fixed": [
+          {
+            "track": "collision-video-track:ecceae1a-72a4-485e-b00c-57d15839cd00:b96d287e-f791-4d3d-8735-2048fce24ecb",
+            "type": "video",
+            "muted": false,
+            "range": [
+              8,
+              12
+            ],
+            "file": "asset_ff5a39f6-9581-48d2-a367-e75c1e74ab37",
+            "source": [
+              0,
+              4
+            ],
+            "volume": 1,
+            "rate": 1
+          }
+        ],
+        "moving": [
+          {
+            "track": "ecceae1a-72a4-485e-b00c-57d15839cd00",
+            "type": "video",
+            "muted": false,
+            "range": [
+              8,
+              12
+            ],
+            "file": "asset_ff5a39f6-9581-48d2-a367-e75c1e74ab37",
+            "source": [
+              0,
+              4
+            ],
+            "volume": 1,
+            "rate": 1
+          }
+        ],
+        "visible": [
+          [
+            "ecceae1a-72a4-485e-b00c-57d15839cd00",
+            [
+              [
+                "6729b97d-7645-4fcd-b6a1-533aa1a4e901",
+                [
+                  8,
+                  12
+                ]
+              ]
+            ]
+          ],
+          [
+            "collision-video-track:ecceae1a-72a4-485e-b00c-57d15839cd00:b96d287e-f791-4d3d-8735-2048fce24ecb",
+            [
+              [
+                "91b9e750-e842-4ade-9d1c-ae69f3e6afc9",
+                [
+                  8,
+                  12
+                ]
+              ]
+            ]
+          ]
+        ]
+      },
+      "reopened": {
+        "revision": 145,
+        "trackIds": [
+          "track_1737c026-8b70-4486-a0b4-efc446e25539",
+          "ecceae1a-72a4-485e-b00c-57d15839cd00",
+          "collision-video-track:ecceae1a-72a4-485e-b00c-57d15839cd00:b96d287e-f791-4d3d-8735-2048fce24ecb"
+        ],
+        "fixed": [
+          {
+            "track": "collision-video-track:ecceae1a-72a4-485e-b00c-57d15839cd00:b96d287e-f791-4d3d-8735-2048fce24ecb",
+            "type": "video",
+            "muted": false,
+            "range": [
+              8,
+              12
+            ],
+            "file": "asset_ff5a39f6-9581-48d2-a367-e75c1e74ab37",
+            "source": [
+              0,
+              4
+            ],
+            "volume": 1,
+            "rate": 1
+          }
+        ],
+        "moving": [
+          {
+            "track": "ecceae1a-72a4-485e-b00c-57d15839cd00",
+            "type": "video",
+            "muted": false,
+            "range": [
+              8,
+              12
+            ],
+            "file": "asset_ff5a39f6-9581-48d2-a367-e75c1e74ab37",
+            "source": [
+              0,
+              4
+            ],
+            "volume": 1,
+            "rate": 1
+          }
+        ],
+        "visible": [
+          [
+            "ecceae1a-72a4-485e-b00c-57d15839cd00",
+            [
+              [
+                "6729b97d-7645-4fcd-b6a1-533aa1a4e901",
+                [
+                  8,
+                  12
+                ]
+              ]
+            ]
+          ],
+          [
+            "collision-video-track:ecceae1a-72a4-485e-b00c-57d15839cd00:b96d287e-f791-4d3d-8735-2048fce24ecb",
+            [
+              [
+                "91b9e750-e842-4ade-9d1c-ae69f3e6afc9",
+                [
+                  8,
+                  12
+                ]
+              ]
+            ]
+          ]
+        ]
+      },
+      "reset": true,
+      "status": "Failed"
+    }
+  ],
+  "fixtureRestoration": {
+    "Audio": {
+      "kind": "Audio",
+      "restored": true,
+      "n2": {
+        "initial": [
+          7.999961853027344,
+          12.000038146972656
+        ],
+        "prepared": [
+          12,
+          16.000076293945312
+        ],
+        "track": "bc863a58-18ef-4019-9885-7600c9a5cd6f"
+      }
+    },
+    "Video": {
+      "ready": true,
+      "restored": true
+    }
+  },
+  "evidenceRoot": "reports/erye199-140-rerun-production-20261211"
+}

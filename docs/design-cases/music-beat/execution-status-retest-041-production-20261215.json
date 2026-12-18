@@ -1,0 +1,42 @@
+{
+  "updated": "2026-12-15 18:58:31",
+  "environment": "production",
+  "counts": {
+    "Blocked": 1
+  },
+  "cases": [
+    {
+      "id": "MBEAT-041",
+      "title": "对踩点成片做两倍画质增强",
+      "priority": "P1",
+      "status": "Blocked",
+      "score": null,
+      "originalStatus": "Blocked",
+      "url": "https://app.cinlink.ai/c/8bf5de36-73de-4d6d-8c95-46981c0d630e",
+      "run": "run_cd81a2c0-e661-4732-8361-679a476db792",
+      "submittedAt": "2026-12-15 18:28:28",
+      "project": "017-人声首版_画质增强2倍",
+      "prompt": "将这条视频的画质增强 2 倍，保留完整时长、原帧率、全部换镜和原音，交付一个 MP4。",
+      "input": "017-人声首版.mp4",
+      "expected": "3840×2160、30 fps、完整 30 秒，保留全部换镜及原音。",
+      "actual": "任务仍在执行，最后显示「校验原声音轨」，未交付可下载的增强 MP4。",
+      "editor": "处理中的工程显示原片单轨，2、12、27 秒预览及刷新重入正常。成片卡入口待验。",
+      "tracks": [
+        {
+          "id": "track_45df79c5-fb42-49a1-9221-e345afc43204",
+          "kind": "ed-track-row ed-track-video has-embedded-audio",
+          "name": "视频",
+          "items": [
+            {
+              "id": "clip_31e70ba3-1e3c-4575-a561-79bbade205a8",
+              "text": "视频 视频 00:00.00–00:30.04",
+              "volume": "100"
+            }
+          ]
+        }
+      ],
+      "report": "results-retest-041-production-20261215.md",
+      "evidence": "../../../reports/mbeat-retest-041-20261215/"
+    }
+  ]
+}

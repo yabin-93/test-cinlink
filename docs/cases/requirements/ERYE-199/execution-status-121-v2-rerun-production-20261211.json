@@ -1,0 +1,601 @@
+{
+  "case": "ERYE199-121",
+  "definitionVersion": "v2-drag-button-undo-redo-20261130",
+  "environment": "production",
+  "date": "2026-12-11",
+  "automationStatus": "PLAN",
+  "variants": [
+    {
+      "variant": "X1",
+      "conversation": "https://app.cinlink.ai/c/e2df067b-90b2-43b0-b194-2d502f652f52",
+      "fixtureRestored": true,
+      "directions": [
+        {
+          "driver": "V",
+          "steps": {
+            "move": {
+              "passed": true,
+              "ranges": {
+                "视频": [
+                  1,
+                  21.0
+                ],
+                "原生BGM": [
+                  1,
+                  21.0
+                ]
+              },
+              "bgmInternalIdChanged": true,
+              "controlDifferences": []
+            },
+            "undo": {
+              "passed": true,
+              "ranges": {
+                "视频": [
+                  0,
+                  20.0
+                ],
+                "原生BGM": [
+                  0,
+                  20.0
+                ]
+              },
+              "bgmInternalIdChanged": false,
+              "controlDifferences": []
+            },
+            "redo": {
+              "passed": true,
+              "ranges": {
+                "视频": [
+                  1,
+                  21.0
+                ],
+                "原生BGM": [
+                  1,
+                  21.0
+                ]
+              },
+              "bgmInternalIdChanged": true,
+              "controlDifferences": []
+            },
+            "reopen": {
+              "passed": true,
+              "ranges": {
+                "视频": [
+                  1,
+                  21.0
+                ],
+                "原生BGM": [
+                  1,
+                  21.0
+                ]
+              },
+              "bgmInternalIdChanged": true,
+              "controlDifferences": []
+            },
+            "reset": {
+              "passed": true,
+              "ranges": {
+                "视频": [
+                  0,
+                  20.0
+                ],
+                "原生BGM": [
+                  0,
+                  20.0
+                ]
+              },
+              "bgmInternalIdChanged": false,
+              "controlDifferences": []
+            }
+          },
+          "status": "Passed",
+          "evidence": [
+            "reports/erye199-121-v2-production-20261211-1445/X1/V-moved.png",
+            "reports/erye199-121-v2-production-20261211-1445/X1/V-undo.png",
+            "reports/erye199-121-v2-production-20261211-1445/X1/V-redo.png",
+            "reports/erye199-121-v2-production-20261211-1445/X1/V-reopened.png",
+            "reports/erye199-121-v2-production-20261211-1445/X1/V-reset.png"
+          ]
+        },
+        {
+          "driver": "B",
+          "steps": {
+            "move": {
+              "passed": true,
+              "ranges": {
+                "视频": [
+                  1,
+                  21.0
+                ],
+                "原生BGM": [
+                  1,
+                  21.0
+                ]
+              },
+              "bgmInternalIdChanged": true,
+              "controlDifferences": []
+            },
+            "undo": {
+              "passed": true,
+              "ranges": {
+                "视频": [
+                  0,
+                  20.0
+                ],
+                "原生BGM": [
+                  0,
+                  20.0
+                ]
+              },
+              "bgmInternalIdChanged": false,
+              "controlDifferences": []
+            },
+            "redo": {
+              "passed": true,
+              "ranges": {
+                "视频": [
+                  1,
+                  21.0
+                ],
+                "原生BGM": [
+                  1,
+                  21.0
+                ]
+              },
+              "bgmInternalIdChanged": true,
+              "controlDifferences": []
+            },
+            "reopen": {
+              "passed": true,
+              "ranges": {
+                "视频": [
+                  1,
+                  21.0
+                ],
+                "原生BGM": [
+                  1,
+                  21.0
+                ]
+              },
+              "bgmInternalIdChanged": true,
+              "controlDifferences": []
+            },
+            "reset": {
+              "passed": true,
+              "ranges": {
+                "视频": [
+                  0,
+                  20.0
+                ],
+                "原生BGM": [
+                  0,
+                  20.0
+                ]
+              },
+              "bgmInternalIdChanged": false,
+              "controlDifferences": []
+            }
+          },
+          "status": "Passed",
+          "evidence": [
+            "reports/erye199-121-v2-production-20261211-1445/X1/B-moved.png",
+            "reports/erye199-121-v2-production-20261211-1445/X1/B-undo.png",
+            "reports/erye199-121-v2-production-20261211-1445/X1/B-redo.png",
+            "reports/erye199-121-v2-production-20261211-1445/X1/B-reopened.png",
+            "reports/erye199-121-v2-production-20261211-1445/X1/B-reset.png"
+          ]
+        },
+        {
+          "driver": "D",
+          "steps": {
+            "move": {
+              "passed": true,
+              "ranges": {
+                "独立音频D": [
+                  7,
+                  19.0
+                ]
+              },
+              "bgmInternalIdChanged": false,
+              "controlDifferences": []
+            },
+            "undo": {
+              "passed": true,
+              "ranges": {
+                "独立音频D": [
+                  6,
+                  18.0
+                ]
+              },
+              "bgmInternalIdChanged": false,
+              "controlDifferences": []
+            },
+            "redo": {
+              "passed": true,
+              "ranges": {
+                "独立音频D": [
+                  7,
+                  19.0
+                ]
+              },
+              "bgmInternalIdChanged": false,
+              "controlDifferences": []
+            },
+            "reopen": {
+              "passed": true,
+              "ranges": {
+                "独立音频D": [
+                  7,
+                  19.0
+                ]
+              },
+              "bgmInternalIdChanged": false,
+              "controlDifferences": []
+            },
+            "reset": {
+              "passed": true,
+              "ranges": {
+                "独立音频D": [
+                  6,
+                  18.0
+                ]
+              },
+              "bgmInternalIdChanged": false,
+              "controlDifferences": []
+            }
+          },
+          "status": "Passed",
+          "evidence": [
+            "reports/erye199-121-v2-production-20261211-1445/X1/D-moved.png",
+            "reports/erye199-121-v2-production-20261211-1445/X1/D-undo.png",
+            "reports/erye199-121-v2-production-20261211-1445/X1/D-redo.png",
+            "reports/erye199-121-v2-production-20261211-1445/X1/D-reopened.png",
+            "reports/erye199-121-v2-production-20261211-1445/X1/D-reset.png"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "X2",
+      "conversation": "https://app.cinlink.ai/c/bc320e50-e45b-45a2-a581-75b87d85fe84",
+      "fixtureRestored": true,
+      "directions": [
+        {
+          "driver": "V",
+          "steps": {
+            "move": {
+              "passed": true,
+              "ranges": {
+                "视频": [
+                  1,
+                  21.0
+                ],
+                "原生BGM": [
+                  1,
+                  21.0
+                ]
+              },
+              "bgmInternalIdChanged": true,
+              "controlDifferences": []
+            },
+            "undo": {
+              "passed": true,
+              "ranges": {
+                "视频": [
+                  0,
+                  20.0
+                ],
+                "原生BGM": [
+                  0,
+                  20.0
+                ]
+              },
+              "bgmInternalIdChanged": false,
+              "controlDifferences": []
+            },
+            "redo": {
+              "passed": true,
+              "ranges": {
+                "视频": [
+                  1,
+                  21.0
+                ],
+                "原生BGM": [
+                  1,
+                  21.0
+                ]
+              },
+              "bgmInternalIdChanged": true,
+              "controlDifferences": []
+            },
+            "reopen": {
+              "passed": true,
+              "ranges": {
+                "视频": [
+                  1,
+                  21.0
+                ],
+                "原生BGM": [
+                  1,
+                  21.0
+                ]
+              },
+              "bgmInternalIdChanged": true,
+              "controlDifferences": [
+                {
+                  "track": "视频",
+                  "before": [
+                    [
+                      "隐藏视频",
+                      null
+                    ],
+                    [
+                      "视频原声静音",
+                      "false"
+                    ]
+                  ],
+                  "after": [
+                    [
+                      "隐藏视频",
+                      null
+                    ]
+                  ]
+                }
+              ]
+            },
+            "reset": {
+              "passed": true,
+              "ranges": {
+                "视频": [
+                  0,
+                  20.0
+                ],
+                "原生BGM": [
+                  0,
+                  20.0
+                ]
+              },
+              "bgmInternalIdChanged": false,
+              "controlDifferences": []
+            }
+          },
+          "status": "Passed",
+          "evidence": [
+            "reports/erye199-121-v2-production-20261211-1445/X2/V-moved.png",
+            "reports/erye199-121-v2-production-20261211-1445/X2/V-undo.png",
+            "reports/erye199-121-v2-production-20261211-1445/X2/V-redo.png",
+            "reports/erye199-121-v2-production-20261211-1445/X2/V-reopened.png",
+            "reports/erye199-121-v2-production-20261211-1445/X2/V-reset.png"
+          ]
+        },
+        {
+          "driver": "B",
+          "steps": {
+            "move": {
+              "passed": true,
+              "ranges": {
+                "视频": [
+                  1,
+                  21.0
+                ],
+                "原生BGM": [
+                  1,
+                  21.0
+                ]
+              },
+              "bgmInternalIdChanged": true,
+              "controlDifferences": []
+            },
+            "undo": {
+              "passed": true,
+              "ranges": {
+                "视频": [
+                  0,
+                  20.0
+                ],
+                "原生BGM": [
+                  0,
+                  20.0
+                ]
+              },
+              "bgmInternalIdChanged": false,
+              "controlDifferences": []
+            },
+            "redo": {
+              "passed": true,
+              "ranges": {
+                "视频": [
+                  1,
+                  21.0
+                ],
+                "原生BGM": [
+                  1,
+                  21.0
+                ]
+              },
+              "bgmInternalIdChanged": true,
+              "controlDifferences": []
+            },
+            "reopen": {
+              "passed": true,
+              "ranges": {
+                "视频": [
+                  1,
+                  21.0
+                ],
+                "原生BGM": [
+                  1,
+                  21.0
+                ]
+              },
+              "bgmInternalIdChanged": true,
+              "controlDifferences": [
+                {
+                  "track": "视频",
+                  "before": [
+                    [
+                      "隐藏视频",
+                      null
+                    ],
+                    [
+                      "视频原声静音",
+                      "false"
+                    ]
+                  ],
+                  "after": [
+                    [
+                      "隐藏视频",
+                      null
+                    ]
+                  ]
+                }
+              ]
+            },
+            "reset": {
+              "passed": true,
+              "ranges": {
+                "视频": [
+                  0,
+                  20.0
+                ],
+                "原生BGM": [
+                  0,
+                  20.0
+                ]
+              },
+              "bgmInternalIdChanged": false,
+              "controlDifferences": []
+            }
+          },
+          "status": "Passed",
+          "evidence": [
+            "reports/erye199-121-v2-production-20261211-1445/X2/B-moved.png",
+            "reports/erye199-121-v2-production-20261211-1445/X2/B-undo.png",
+            "reports/erye199-121-v2-production-20261211-1445/X2/B-redo.png",
+            "reports/erye199-121-v2-production-20261211-1445/X2/B-reopened.png",
+            "reports/erye199-121-v2-production-20261211-1445/X2/B-reset.png"
+          ]
+        },
+        {
+          "driver": "D",
+          "steps": {
+            "move": {
+              "passed": true,
+              "ranges": {
+                "独立音频D": [
+                  7,
+                  19.0
+                ]
+              },
+              "bgmInternalIdChanged": false,
+              "controlDifferences": []
+            },
+            "undo": {
+              "passed": true,
+              "ranges": {
+                "独立音频D": [
+                  6,
+                  18.0
+                ]
+              },
+              "bgmInternalIdChanged": false,
+              "controlDifferences": []
+            },
+            "redo": {
+              "passed": true,
+              "ranges": {
+                "独立音频D": [
+                  7,
+                  19.0
+                ]
+              },
+              "bgmInternalIdChanged": false,
+              "controlDifferences": []
+            },
+            "reopen": {
+              "passed": true,
+              "ranges": {
+                "独立音频D": [
+                  7,
+                  19.0
+                ]
+              },
+              "bgmInternalIdChanged": false,
+              "controlDifferences": [
+                {
+                  "track": "视频",
+                  "before": [
+                    [
+                      "隐藏视频",
+                      null
+                    ],
+                    [
+                      "视频原声静音",
+                      "false"
+                    ]
+                  ],
+                  "after": [
+                    [
+                      "隐藏视频",
+                      null
+                    ]
+                  ]
+                }
+              ]
+            },
+            "reset": {
+              "passed": true,
+              "ranges": {
+                "独立音频D": [
+                  6,
+                  18.0
+                ]
+              },
+              "bgmInternalIdChanged": false,
+              "controlDifferences": []
+            }
+          },
+          "status": "Passed",
+          "evidence": [
+            "reports/erye199-121-v2-production-20261211-1445/X2/D-moved.png",
+            "reports/erye199-121-v2-production-20261211-1445/X2/D-undo.png",
+            "reports/erye199-121-v2-production-20261211-1445/X2/D-redo.png",
+            "reports/erye199-121-v2-production-20261211-1445/X2/D-reopened.png",
+            "reports/erye199-121-v2-production-20261211-1445/X2/D-reset.png"
+          ]
+        }
+      ]
+    }
+  ],
+  "x2RefreshControlProbe": {
+    "before": true,
+    "initial": [
+      [
+        "隐藏视频",
+        null
+      ]
+    ],
+    "settled": [
+      [
+        "隐藏视频",
+        null
+      ],
+      [
+        "视频原声静音",
+        "false"
+      ]
+    ],
+    "appeared": true,
+    "saved": true,
+    "restored": true
+  },
+  "status": "Passed",
+  "summary": {
+    "Passed": 6,
+    "Failed": 0,
+    "Blocked": 0
+  },
+  "yunxiaoStatusWritten": false,
+  "preparation": "既有 121 专项会话只展示空白工程，改用已核对的两套六轨测试工程；临时定位音频已恢复。"
+}

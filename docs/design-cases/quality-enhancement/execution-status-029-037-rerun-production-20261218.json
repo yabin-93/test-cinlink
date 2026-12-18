@@ -1,0 +1,440 @@
+{
+  "time": "2026-12-18 11:39",
+  "counts": {
+    "Blocked": 2
+  },
+  "environment": "production",
+  "evidenceRoot": "reports/qenh-029-037-rerun-20261218-1122",
+  "cases": {
+    "QENH-029": {
+      "id": "QENH-029",
+      "caseTitle": "空槽拖入单条视频",
+      "priority": "P0",
+      "session": "https://app.cinlink.ai/c/50e9dc43-3141-4b2b-8a2e-399264a9d4bc",
+      "submitted": "2026-12-18T03:24:28.309Z",
+      "runIds": [
+        "run_a37c7c9a-a76f-4d43-b0f9-3a0964571c46"
+      ],
+      "lastObserved": "2026-12-18T03:38:52.038Z",
+      "taskState": "running",
+      "steps": "从空视频槽拖入 F20。文件大小 2,197,394 字节，弹窗只绑定该文件，首页无新增附件。按 1080p 提交。",
+      "timeline": "原片 1280×720，单轨 0～20 秒，音量 100%，内嵌波形及缩略图正常。首播和 5 秒、15 秒定位正常。重开后片段标识不变。",
+      "editor": [
+        {
+          "stage": "initial",
+          "time": "2026-12-18T03:30:37.179Z",
+          "project": "F20-English-source-with-BGM（1080p 增强版）",
+          "saved": "已同步",
+          "items": [
+            {
+              "id": "clip_64aac10d-6eac-491e-b4ce-2b672e77a8ad",
+              "label": "视频 视频 00:00.00–00:20.00",
+              "images": 9,
+              "loaded": 9,
+              "wave": [
+                [
+                  "ed-video-audio-waveform",
+                  1
+                ]
+              ],
+              "x": 0,
+              "width": 533,
+              "vol": "100"
+            }
+          ],
+          "tracks": [
+            {
+              "id": "track_43165f05-f332-45c5-96c4-580efdbf4559",
+              "kind": "ed-track-row ed-track-video has-embedded-audio",
+              "items": [
+                {
+                  "id": "clip_64aac10d-6eac-491e-b4ce-2b672e77a8ad",
+                  "text": "视频 视频 00:00.00–00:20.00",
+                  "volume": "100"
+                }
+              ]
+            }
+          ],
+          "preview": [
+            {
+              "id": "v:track_43165f05-f332-45c5-96c4-580efdbf4559:clip_64aac10d-6eac-491e-b4ce-2b672e77a8ad",
+              "at": 0,
+              "source": "0",
+              "start": "0",
+              "end": "20",
+              "width": 1280,
+              "height": 720,
+              "ready": 4,
+              "paused": true,
+              "duration": 20,
+              "volume": 1,
+              "muted": false,
+              "visible": "visible",
+              "box": [
+                "",
+                380,
+                213.75,
+                "auto"
+              ]
+            }
+          ],
+          "alerts": [],
+          "start": {
+            "moving": true,
+            "preview": [
+              [
+                0.170667,
+                1,
+                false
+              ]
+            ],
+            "length": "00:00:04 / 00:20:00"
+          },
+          "at5": {
+            "moving": true,
+            "preview": [
+              [
+                5.010618,
+                1,
+                false
+              ]
+            ],
+            "length": "00:04:29 / 00:20:00"
+          },
+          "at15": {
+            "moving": true,
+            "preview": [
+              [
+                15.013273,
+                1,
+                false
+              ]
+            ],
+            "length": "00:14:29 / 00:20:00"
+          }
+        },
+        {
+          "stage": "history",
+          "time": "2026-12-18T03:31:13.862Z",
+          "project": "F20-English-source-with-BGM（1080p 增强版）",
+          "saved": "已同步",
+          "items": [
+            {
+              "id": "clip_64aac10d-6eac-491e-b4ce-2b672e77a8ad",
+              "label": "视频 视频 00:00.00–00:20.00",
+              "images": 9,
+              "loaded": 9,
+              "wave": [
+                [
+                  "ed-video-audio-waveform",
+                  1
+                ]
+              ],
+              "x": 0,
+              "width": 533,
+              "vol": "100"
+            }
+          ],
+          "tracks": [
+            {
+              "id": "track_43165f05-f332-45c5-96c4-580efdbf4559",
+              "kind": "ed-track-row ed-track-video has-embedded-audio",
+              "items": [
+                {
+                  "id": "clip_64aac10d-6eac-491e-b4ce-2b672e77a8ad",
+                  "text": "视频 视频 00:00.00–00:20.00",
+                  "volume": "100"
+                }
+              ]
+            }
+          ],
+          "preview": [
+            {
+              "id": "v:track_43165f05-f332-45c5-96c4-580efdbf4559:clip_64aac10d-6eac-491e-b4ce-2b672e77a8ad",
+              "at": 0,
+              "source": "0",
+              "start": "0",
+              "end": "20",
+              "width": 1280,
+              "height": 720,
+              "ready": 4,
+              "paused": true,
+              "duration": 20,
+              "volume": 1,
+              "muted": false,
+              "visible": "visible",
+              "box": [
+                "",
+                380,
+                213.75,
+                "auto"
+              ]
+            }
+          ],
+          "alerts": [],
+          "start": {
+            "moving": true,
+            "preview": [
+              [
+                0.229333,
+                1,
+                false
+              ]
+            ],
+            "length": "00:00:05 / 00:20:00"
+          },
+          "at5": {
+            "moving": true,
+            "preview": [
+              [
+                5.058618,
+                1,
+                false
+              ]
+            ],
+            "length": "00:05:01 / 00:20:00"
+          },
+          "at15": {
+            "moving": true,
+            "preview": [
+              [
+                15.067416,
+                1,
+                false
+              ]
+            ],
+            "length": "00:15:01 / 00:20:00"
+          }
+        }
+      ],
+      "media": null,
+      "evidence": [
+        "029-proof.json",
+        "029-ready.png",
+        "029-initial-timeline.png",
+        "029-history-timeline.png",
+        "029-final.png"
+      ],
+      "status": "Blocked",
+      "score": null,
+      "actual": "仍显示「合成画面并编码」，无结果卡及下载入口。未验收最终分辨率、画质和声画同步。"
+    },
+    "QENH-037": {
+      "id": "QENH-037",
+      "caseTitle": "截断视频失败后换件恢复",
+      "priority": "P0",
+      "session": "https://app.cinlink.ai/c/22bb90ca-2611-429c-be47-8489dd617d13",
+      "submitted": "2026-12-18T03:24:48.767Z",
+      "runIds": [
+        "run_38f8e281-a975-4f29-854a-b24915ac197b",
+        "run_87078450-cc27-4d79-aa5e-46b3415781f1"
+      ],
+      "lastObserved": "2026-12-18T03:38:51.625Z",
+      "taskState": "running",
+      "steps": "先提交 2,048 字节的截断文件。系统识别缺少 moov 索引，要求补传，未交付占位成片，空白工程零片段。在新会话内仅补传 F20，收到第二个任务编号。",
+      "timeline": "原片 1280×720，单轨 0～20 秒，音量 100%，内嵌波形及缩略图正常。首播和 5 秒、15 秒定位正常。重开后片段标识不变。",
+      "editor": [
+        {
+          "stage": "initial",
+          "time": "2026-12-18T03:30:36.646Z",
+          "project": "F20 1080p 增强版",
+          "saved": "已同步",
+          "items": [
+            {
+              "id": "clip_b358e26f-8198-41df-80cb-0d49f388b749",
+              "label": "视频 视频 00:00.00–00:20.00",
+              "images": 9,
+              "loaded": 9,
+              "wave": [
+                [
+                  "ed-video-audio-waveform",
+                  1
+                ]
+              ],
+              "x": 0,
+              "width": 533,
+              "vol": "100"
+            }
+          ],
+          "tracks": [
+            {
+              "id": "track_6b9ec900-88cd-413c-9f45-1ab1bc1b2470",
+              "kind": "ed-track-row ed-track-video has-embedded-audio",
+              "items": [
+                {
+                  "id": "clip_b358e26f-8198-41df-80cb-0d49f388b749",
+                  "text": "视频 视频 00:00.00–00:20.00",
+                  "volume": "100"
+                }
+              ]
+            }
+          ],
+          "preview": [
+            {
+              "id": "v:track_6b9ec900-88cd-413c-9f45-1ab1bc1b2470:clip_b358e26f-8198-41df-80cb-0d49f388b749",
+              "at": 0,
+              "source": "0",
+              "start": "0",
+              "end": "20",
+              "width": 1280,
+              "height": 720,
+              "ready": 4,
+              "paused": true,
+              "duration": 20,
+              "volume": 1,
+              "muted": false,
+              "visible": "visible",
+              "box": [
+                "",
+                392,
+                220.5,
+                "auto"
+              ]
+            }
+          ],
+          "alerts": [],
+          "start": {
+            "moving": true,
+            "preview": [
+              [
+                0.185996,
+                1,
+                false
+              ]
+            ],
+            "length": "00:00:05 / 00:20:00"
+          },
+          "at5": {
+            "moving": true,
+            "preview": [
+              [
+                5.013543,
+                1,
+                false
+              ]
+            ],
+            "length": "00:04:29 / 00:20:00"
+          },
+          "at15": {
+            "moving": true,
+            "preview": [
+              [
+                15.01052,
+                1,
+                false
+              ]
+            ],
+            "length": "00:14:29 / 00:20:00"
+          }
+        },
+        {
+          "stage": "history",
+          "time": "2026-12-18T03:31:37.003Z",
+          "project": "F20 1080p 增强版",
+          "saved": "已同步",
+          "items": [
+            {
+              "id": "clip_b358e26f-8198-41df-80cb-0d49f388b749",
+              "label": "视频 视频 00:00.00–00:20.00",
+              "images": 9,
+              "loaded": 9,
+              "wave": [
+                [
+                  "ed-video-audio-waveform",
+                  1
+                ]
+              ],
+              "x": 0,
+              "width": 533,
+              "vol": "100"
+            }
+          ],
+          "tracks": [
+            {
+              "id": "track_6b9ec900-88cd-413c-9f45-1ab1bc1b2470",
+              "kind": "ed-track-row ed-track-video has-embedded-audio",
+              "items": [
+                {
+                  "id": "clip_b358e26f-8198-41df-80cb-0d49f388b749",
+                  "text": "视频 视频 00:00.00–00:20.00",
+                  "volume": "100"
+                }
+              ]
+            }
+          ],
+          "preview": [
+            {
+              "id": "v:track_6b9ec900-88cd-413c-9f45-1ab1bc1b2470:clip_b358e26f-8198-41df-80cb-0d49f388b749",
+              "at": 0,
+              "source": "0",
+              "start": "0",
+              "end": "20",
+              "width": 1280,
+              "height": 720,
+              "ready": 4,
+              "paused": true,
+              "duration": 20,
+              "volume": 1,
+              "muted": false,
+              "visible": "visible",
+              "box": [
+                "",
+                380,
+                213.75,
+                "auto"
+              ]
+            }
+          ],
+          "alerts": [],
+          "start": {
+            "moving": true,
+            "preview": [
+              [
+                0.285878,
+                1,
+                false
+              ]
+            ],
+            "length": "00:00:08 / 00:20:00"
+          },
+          "at5": {
+            "moving": true,
+            "preview": [
+              [
+                5.040122,
+                1,
+                false
+              ]
+            ],
+            "length": "00:05:00 / 00:20:00"
+          },
+          "at15": {
+            "moving": true,
+            "preview": [
+              [
+                15.053186,
+                1,
+                false
+              ]
+            ],
+            "length": "00:15:00 / 00:20:00"
+          }
+        }
+      ],
+      "media": null,
+      "evidence": [
+        "037-ready.png",
+        "037-response.png",
+        "037-stop-timeline.png",
+        "037r-draft.png",
+        "037r-bytes.json",
+        "037r-initial-timeline.png",
+        "037r-history-timeline.png",
+        "037r-final.png"
+      ],
+      "status": "Blocked",
+      "score": null,
+      "actual": "仍显示「合成画面并编码」，无结果卡及下载入口。未验收最终分辨率、画质和声画同步。"
+    }
+  }
+}

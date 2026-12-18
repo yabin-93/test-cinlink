@@ -1,0 +1,153 @@
+{
+  "caseId": "ERYE199-094",
+  "status": "Passed",
+  "phase": "completed",
+  "completedAt": "2026-12-10T17:28:30+08:00",
+  "automation": "tools/editor/erye199/native-audio-operations.mjs#094",
+  "executionMethod": "生产 Ego Browser 界面实测",
+  "timelineVariantsExecuted": 4,
+  "timelineVariantsPlanned": 4,
+  "variantCounts": {
+    "Passed": 4,
+    "Failed": 0,
+    "Blocked": 0
+  },
+  "caseLedgerCounts": {
+    "Passed": 120,
+    "Failed": 21,
+    "Blocked": 0,
+    "Not Applicable": 0,
+    "Not Run": 0
+  },
+  "variants": [
+    {
+      "variant": "T1",
+      "status": "Passed",
+      "conversation": "https://app.cinlink.ai/c/2cd5d49b-cdd8-4510-97aa-f7ff3a517b3f",
+      "folder": "094-T1-cross-bgm/attempt-4",
+      "tag": "t1-linked",
+      "reopenSuffix": "-reopen-settled",
+      "videoAndBgmAfterCross": "00:00.00–00:20.00",
+      "videoAndBgmAfterMove": "00:01.00–00:21.00",
+      "bgmChangedTrack": true,
+      "videoStayedInVisibleVideoRow": true,
+      "videoTrackIdRebuilt": true,
+      "otherTracksUnchanged": true,
+      "independentAudioRange": false,
+      "reverseAfterReopenChecked": false,
+      "undoRedoAndReopen": true
+    },
+    {
+      "variant": "T2",
+      "status": "Passed",
+      "conversation": "https://app.cinlink.ai/c/e97d3e4d-4bc1-4caf-a743-e364e0c0614a",
+      "folder": "094-T2-cross-bgm",
+      "tag": "t2-linked",
+      "reopenSuffix": "-reopen",
+      "videoAndBgmAfterCross": "00:00.00–00:20.00",
+      "videoAndBgmAfterMove": "00:01.00–00:21.00",
+      "bgmChangedTrack": true,
+      "videoStayedInVisibleVideoRow": true,
+      "videoTrackIdRebuilt": true,
+      "otherTracksUnchanged": true,
+      "independentAudioRange": false,
+      "reverseAfterReopenChecked": false,
+      "undoRedoAndReopen": true
+    },
+    {
+      "variant": "X1",
+      "status": "Passed",
+      "conversation": "https://app.cinlink.ai/c/2cd5d49b-cdd8-4510-97aa-f7ff3a517b3f",
+      "folder": "094-X1-cross-bgm",
+      "tag": "x1-linked",
+      "reopenSuffix": "-reopen",
+      "videoAndBgmAfterCross": "00:00.00–00:20.00",
+      "videoAndBgmAfterMove": "00:01.00–00:21.00",
+      "bgmChangedTrack": true,
+      "videoStayedInVisibleVideoRow": true,
+      "videoTrackIdRebuilt": true,
+      "otherTracksUnchanged": true,
+      "independentAudioRange": "00:06.00–00:18.00",
+      "reverseAfterReopenChecked": true,
+      "undoRedoAndReopen": true
+    },
+    {
+      "variant": "X2",
+      "status": "Passed",
+      "conversation": "https://app.cinlink.ai/c/e97d3e4d-4bc1-4caf-a743-e364e0c0614a",
+      "folder": "094-X2-cross-bgm",
+      "tag": "x2-linked",
+      "reopenSuffix": "-reopen",
+      "videoAndBgmAfterCross": "00:00.00–00:20.00",
+      "videoAndBgmAfterMove": "00:01.00–00:21.00",
+      "bgmChangedTrack": true,
+      "videoStayedInVisibleVideoRow": true,
+      "videoTrackIdRebuilt": true,
+      "otherTracksUnchanged": true,
+      "independentAudioRange": "00:06.00–00:18.00",
+      "reverseAfterReopenChecked": true,
+      "undoRedoAndReopen": true
+    }
+  ],
+  "audioPreviewSamples": {
+    "X1": {
+      "file": "preview-mix-7-to-9s.webm",
+      "meanDb": -21.4
+    },
+    "X2": {
+      "file": "preview-mix-7-to-9s.webm",
+      "meanDb": -22.6
+    }
+  },
+  "evidence": "reports/erye199-094-production-20261210",
+  "report": "results-094-production-20261210.md",
+  "setupHistory": {
+    "firstAttempt": {
+      "conversation": "https://app.cinlink.ai/c/879679ea-b820-4c01-a910-cf5181f56801",
+      "attachmentPreflight": "Passed",
+      "screenError": "Failed to write blobs (IOError)",
+      "editableResult": false
+    },
+    "currentAttempt": {
+      "attachmentPreflight": "Passed",
+      "attachmentBytes": 2197394,
+      "acceptanceConfirmed": false,
+      "stage": "Submitting",
+      "control": "user",
+      "action": "用户明确同意接回后，先回读第三次提交的会话和任务状态"
+    },
+    "previousAttempt": {
+      "attachmentPreflight": "Passed",
+      "acceptanceConfirmed": false,
+      "screen": "https://app.cinlink.ai/login",
+      "action": "等待用户登录后核对是否受理",
+      "signedInReadback": "登录后查看会话列表，只观察到首轮会话，没有第二次提交对应的新会话。"
+    }
+  },
+  "cloudSync": {
+    "defect": {
+      "workitemId": "556390519ca90daa318f72da8e",
+      "case": "ERYE199-094",
+      "status": "测试完成",
+      "serialNumber": "FWXC-718",
+      "verifiedAt": "2026-12-10T17:33:01.5964300+08:00",
+      "verified": true,
+      "commentId": "24951602",
+      "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=556390519ca90daa318f72da8e",
+      "receipt": "reports/erye199-094-production-20261210/yunxiao/defect-verified.json"
+    },
+    "testPlan": {
+      "caseCode": "WLAX-1060",
+      "caseUrl": "https://devops.aliyun.com/testhub/repo/0a8658b2290bed01d2f651da0d/case/674b2cf9f5d5204c56a7b66874",
+      "plan": "重构-2:112-1",
+      "planId": "6ff4a9994fb67dedd3477f4f2c",
+      "planUrl": "https://devops.aliyun.com/testhub/plan/6ff4a9994fb67dedd3477f4f2c/case#selectedTreeIdentifier=6a6948d8fb948d5e2815239c59",
+      "directory": "6a6948d8fb948d5e2815239c59",
+      "beforeStatus": "FAILURE",
+      "status": "PASS",
+      "verified": true,
+      "verifiedAt": "2026-12-10T17:33:12+08:00",
+      "receipt": "reports/erye199-094-production-20261210/yunxiao/plan-verified.json"
+    }
+  }
+}

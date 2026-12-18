@@ -1,0 +1,456 @@
+{
+  "updated": "2026-12-16 20:50:25",
+  "environment": "production",
+  "baseline": "execution-status-101-140-production-20261216.json",
+  "counts": {
+    "Failed": 2,
+    "Passed": 1
+  },
+  "combinedCounts": {
+    "Passed": 30,
+    "Blocked": 8,
+    "Failed": 2
+  },
+  "cases": [
+    {
+      "id": "SFIND-107",
+      "title": "Custom 未给数量时如何处理",
+      "priority": "P0",
+      "original": "https://app.cinlink.ai/c/5447ae82-b5b1-434f-bf6a-c1c29aabf682",
+      "previousResult": "Custom 没有输入框或填写提示，消息直接带 Custom，未澄清即列出 12 个编号。每秒采样，末尾写到各段第 2 秒并明确为抽样边界。检索清单可用，自定义数量要求未满足。",
+      "previousScore": 7.0,
+      "url": "https://app.cinlink.ai/c/fd17c08a-9233-42dc-a7f6-f44870c80b2f",
+      "form": {
+        "settings": [
+          {
+            "label": "Number of Clips",
+            "selected": "Custom",
+            "options": [
+              "All Matches",
+              "3",
+              "5",
+              "10",
+              "Custom"
+            ],
+            "visible": true
+          },
+          {
+            "label": "Aspect Ratio",
+            "selected": "Original",
+            "options": [
+              "Original",
+              "16:9",
+              "9:16",
+              "1:1"
+            ],
+            "visible": true
+          }
+        ],
+        "prompt": "列出编号圆牌的原片位置，按编号升序。",
+        "other": [],
+        "files": [
+          "G8-十二个编号圆牌.mp4"
+        ],
+        "submitEnabled": true,
+        "labels": [
+          "视频素材",
+          "选择视频素材",
+          "G8-十二个编号圆牌.mp4",
+          "More Settings",
+          "Number of Clips",
+          "All Matches",
+          "3",
+          "5",
+          "10",
+          "Custom",
+          "Aspect Ratio",
+          "Original",
+          "16:9",
+          "9:16",
+          "1:1",
+          "剪辑要求",
+          "Create AI 素材搜索"
+        ]
+      },
+      "submittedAt": "2026-12-16T12:39:21.147Z",
+      "automation": "PLAN",
+      "evidence": [
+        "107-bytes.json",
+        "107-end.json",
+        "107-end.png",
+        "107-form.json",
+        "107-form.png",
+        "107-inputs-check.json"
+      ],
+      "outputs": [],
+      "status": "Failed",
+      "score": 7.0,
+      "actual": "问题复现。Custom 下没有独立数字框、填写指引或数量澄清，消息只附加 Custom，38 秒后直接列出 01～12。每项起点正确，末次可见采样比实际出点早 1 秒，回复说明为按秒采样。未要求生成视频，也未额外创建成片。未触发追问，未补发数量。",
+      "at": "2026-12-16 20:40:50",
+      "defect": {
+        "code": "FWXC-1080",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=f5ecbe11907be237b6f4caced9",
+        "status": "🤔AI提缺陷",
+        "assignee": "陈圣融",
+        "sprint": "12/16-11：40",
+        "labels": [
+          "生产环境",
+          "首页模板类-生产"
+        ],
+        "verifiedAt": "2026-12-16T20:52:59.5581890+08:00",
+        "attachments": [
+          "SFIND-107-form.png",
+          "SFIND-107-end.png",
+          "G8-十二个编号圆牌.mp4",
+          "SFIND-107-sessions.json"
+        ]
+      }
+    },
+    {
+      "id": "SFIND-121",
+      "title": "保留横屏原比例",
+      "priority": "P0",
+      "original": "https://app.cinlink.ai/c/6782fa71-8cb7-4aba-9428-4bb2182c7e4f",
+      "previousResult": "首轮未通过。表单为 Original，提交消息未带画幅，系统明确表示未收到比例，要求再选。补选沿用原片后才交付，续轮成片评 10 分。1280×720、13 秒、325 帧，完整保留人脸与原声，单轨取源 72～85 秒，音量 100%，重开一致。",
+      "previousScore": 10.0,
+      "url": "https://app.cinlink.ai/c/63e14c5c-816f-4339-9044-20b4e8ed7d95",
+      "form": {
+        "settings": [
+          {
+            "label": "Number of Clips",
+            "selected": "All Matches",
+            "options": [
+              "All Matches",
+              "3",
+              "5",
+              "10",
+              "Custom"
+            ],
+            "visible": true
+          },
+          {
+            "label": "Aspect Ratio",
+            "selected": "Original",
+            "options": [
+              "Original",
+              "16:9",
+              "9:16",
+              "1:1"
+            ],
+            "visible": true
+          }
+        ],
+        "prompt": "只取 01:12 到 01:25 主持人读稿的画面，完整保留面部和原声，按所选画幅生成一个可编辑 MP4，原速，不加字幕。",
+        "other": [],
+        "files": [
+          "US President Donald Trump ‘strongly considering’ large-scale sanctions on Russia _ BBC News.mp4"
+        ],
+        "submitEnabled": true,
+        "labels": [
+          "视频素材",
+          "选择视频素材",
+          "US President Donald Trump ‘strongly considering’ large-scale sanctions on Russia _ BBC News.mp4",
+          "More Settings",
+          "Number of Clips",
+          "All Matches",
+          "3",
+          "5",
+          "10",
+          "Custom",
+          "Aspect Ratio",
+          "Original",
+          "16:9",
+          "9:16",
+          "1:1",
+          "剪辑要求",
+          "Create AI 素材搜索"
+        ]
+      },
+      "submittedAt": "2026-12-16T12:39:27.982Z",
+      "automation": "PLAN",
+      "evidence": [
+        "121-bytes.json",
+        "121-end.json",
+        "121-end.png",
+        "121-form.json",
+        "121-form.png",
+        "121-inputs-check.json",
+        "121r-boundaries.png",
+        "121r-check.json",
+        "121r-download.json",
+        "121r-end.json",
+        "121r-history-check.json",
+        "121r-media.json",
+        "121r-play.json",
+        "121r-playing-timeline.json",
+        "121r-proof.png",
+        "121r-reference-check.json",
+        "121r-refresh-check.json",
+        "121r-reload-timeline.json",
+        "121r-reopened-play.json",
+        "121r-reopened-playing-timeline.json",
+        "121r-timeline.json",
+        "121r-timeline.png",
+        "121r.mp4"
+      ],
+      "outputs": [
+        {
+          "name": "121r.mp4",
+          "media": {
+            "file": "121r.mp4",
+            "sha256": "2cbae885879d757a88174fbd54ee1bc9248043ba6653fade3712d6a6551310fc",
+            "streams": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1280x720, 2148 kb/s, 25 fps, 25 tbr, 25 tbn (default)\n  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 114 kb/s (default)",
+            "width": 1280,
+            "height": 720,
+            "ratio": 1.77778,
+            "frames": 325,
+            "fps": 25.0,
+            "duration": 13.0,
+            "blackFrames": 0,
+            "audio": {
+              "stream": true,
+              "rms": 0.168443,
+              "duration": 13.0334,
+              "F8": [
+                [
+                  0,
+                  72.0,
+                  0.9998
+                ],
+                [
+                  6.05,
+                  78.05,
+                  0.9998
+                ],
+                [
+                  12.0,
+                  84.0,
+                  0.9998
+                ]
+              ]
+            },
+            "proofFrames": [
+              0,
+              54,
+              108,
+              162,
+              216,
+              270,
+              324
+            ]
+          },
+          "editor": {
+            "sources": [
+              [
+                0.0,
+                13.0,
+                72.0
+              ]
+            ],
+            "canvas": [
+              1.778,
+              1.778
+            ],
+            "rows": [
+              1
+            ],
+            "reloadTracks": true,
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  72.212991,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:00:04 / 00:13:00"
+            },
+            "alerts": [],
+            "clips": [
+              "视频 视频 00:00.00–00:13.00"
+            ]
+          }
+        }
+      ],
+      "status": "Failed",
+      "score": 10.0,
+      "actual": "首轮问题复现。表单选中 Original，会话只显示 All Matches，41 秒后系统明确表示未收到比例。按追问回复“沿用原片画幅（16:9）。”后才完成导出，10 分只计续轮。逐帧对照 325 帧，主持人面部和眼镜完整，新闻栏来自原片。三个位置的原声相关系数均为 0.9998。单视频轨内嵌音量 100%，刷新后复播正常。",
+      "at": "2026-12-16 20:46:44",
+      "defect": {
+        "code": "FWXC-1081",
+        "url": "https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=9d2cfc558dd6cc48933e0dacbf",
+        "status": "🤔AI提缺陷",
+        "assignee": "陈圣融",
+        "sprint": "12/16-11：40",
+        "labels": [
+          "生产环境",
+          "首页模板类-生产"
+        ],
+        "verifiedAt": "2026-12-16T20:53:10.6696950+08:00",
+        "attachments": [
+          "SFIND-121-form.png",
+          "SFIND-121-end.png",
+          "F8-news-16x9.mp4",
+          "SFIND-121-sessions.json"
+        ]
+      }
+    },
+    {
+      "id": "SFIND-128",
+      "title": "小画幅保护边缘运动目标",
+      "priority": "P1",
+      "original": "https://app.cinlink.ai/c/4a902a06-67a5-40cb-8a83-6e085ace0c66",
+      "previousResult": "要求 2～5 秒、90 帧，成片只有 2 秒、60 帧，首末屏显为 040、099。编辑器单轨取源 1.333～3.333 秒，刷新后仍错，漏掉约第 4 秒的右侧折返。480×854 等比留边，音轨与原片同为静音。按内容 1、画幅 2、声音 1、编辑器 2 评分。",
+      "previousScore": 6.0,
+      "url": "https://app.cinlink.ai/c/8e77349a-244c-4649-9dd2-c05122e907ce",
+      "form": {
+        "settings": [
+          {
+            "label": "Number of Clips",
+            "selected": "All Matches",
+            "options": [
+              "All Matches",
+              "3",
+              "5",
+              "10",
+              "Custom"
+            ],
+            "visible": true
+          },
+          {
+            "label": "Aspect Ratio",
+            "selected": "9:16",
+            "options": [
+              "Original",
+              "16:9",
+              "9:16",
+              "1:1"
+            ],
+            "visible": true
+          }
+        ],
+        "prompt": "截取 2～5 秒，始终看清底部移动的红点及折返过程。允许等比缩小和留边，不要放大裁掉目标。保留原声并导出可编辑 MP4。",
+        "other": [],
+        "files": [
+          "854x480_超分细节运动测试.mp4"
+        ],
+        "submitEnabled": true,
+        "labels": [
+          "视频素材",
+          "选择视频素材",
+          "854x480_超分细节运动测试.mp4",
+          "More Settings",
+          "Number of Clips",
+          "All Matches",
+          "3",
+          "5",
+          "10",
+          "Custom",
+          "Aspect Ratio",
+          "Original",
+          "16:9",
+          "9:16",
+          "1:1",
+          "剪辑要求",
+          "Create AI 素材搜索"
+        ]
+      },
+      "submittedAt": "2026-12-16T12:39:37.652Z",
+      "automation": "PLAN",
+      "evidence": [
+        "128-bytes.json",
+        "128-choice.png",
+        "128-end.json",
+        "128-end.png",
+        "128-form.json",
+        "128-history-check.json",
+        "128-inputs-check.json",
+        "128-occlusion-boundaries.png",
+        "128-original-boundaries.png",
+        "128r-boundaries.png",
+        "128r-check.json",
+        "128r-download.json",
+        "128r-end.json",
+        "128r-media.json",
+        "128r-play.json",
+        "128r-playing-timeline.json",
+        "128r-proof.png",
+        "128r-reference-check.json",
+        "128r-reload-timeline.json",
+        "128r-timeline.json",
+        "128r-timeline.png",
+        "128r-turn-timeline.json",
+        "128r-turn-timeline.png",
+        "128r.mp4"
+      ],
+      "outputs": [
+        {
+          "name": "128r.mp4",
+          "media": {
+            "file": "128r.mp4",
+            "sha256": "b633dba9374cf2c1eea65dcd2d51bbe364810a276c7117b2531fdb5fe5e231b2",
+            "streams": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/bt709/iec61966-2-1, progressive), 1080x1920, 20140 kb/s, 30 fps, 30 tbr, 30 tbn (default)\n  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 2 kb/s (default)",
+            "width": 1080,
+            "height": 1920,
+            "ratio": 0.5625,
+            "frames": 90,
+            "fps": 30.0,
+            "duration": 3.0,
+            "blackFrames": 0,
+            "audio": {
+              "stream": true,
+              "rms": 0.0,
+              "duration": 3.028
+            },
+            "proofFrames": [
+              0,
+              15,
+              30,
+              45,
+              60,
+              75,
+              89
+            ]
+          },
+          "editor": {
+            "sources": [
+              [
+                0.0,
+                3.0,
+                2.0
+              ]
+            ],
+            "canvas": [
+              0.562,
+              0.562
+            ],
+            "rows": [
+              1
+            ],
+            "reloadTracks": true,
+            "play": {
+              "moving": true,
+              "preview": [
+                [
+                  2.217307,
+                  1,
+                  false
+                ]
+              ],
+              "length": "00:00:05 / 00:03:00"
+            },
+            "alerts": [],
+            "clips": [
+              "视频 视频 00:00.00–00:03.00"
+            ]
+          }
+        }
+      ],
+      "status": "Passed",
+      "score": 10.0,
+      "actual": "复测通过，未复现首测错截。首轮提示原片第 3.4 和 4.6 秒绿色方块短暂遮住红点。查验属实，选择“仍按 2～5 秒原样导出，接受短暂遮挡”，未改变截取要求。原片帧 060～149 共 90 帧完整，逐帧红点轨迹吻合，未因裁切新增遮挡。时间轴第 2 秒定位至源片第 4 秒，右侧折返正确。单轨音量 100%，原片对应区间与成片均有音轨且静音。",
+      "at": "2026-12-16 20:50:25"
+    }
+  ]
+}

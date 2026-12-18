@@ -1,3 +1,414 @@
+<!-- QENH-20-DEFECTS-20261218 -->
+2026-12-18 13:50　[画质增强 20 条未通过用例缺陷关联](design-cases/quality-enhancement/testhub-defects-followup-20-20261218.md)。复用 FWXC-994、1116，新建 FWXC-1128、1129。已核对用例库和测试计划中的 21 组关联。
+<!-- /QENH-20-DEFECTS-20261218 -->
+
+<!-- VTD-046-LINK-1218 -->
+2026-12-18 13:45 [VTD-046](design-cases/video-translation-dubbing/testhub-sync-001-048-20261218.md) 的两项额外发现已关联至云效用例及计划执行记录。已回读确认关联数为 2，仍为已通过。[回执](../reports/vtd-046-new-20261218/yunxiao/links/verified.json)
+<!-- /VTD-046-LINK-1218 -->
+
+<!-- VTD-046-SYNC-1218 -->
+2026-12-18 13:36 VTD-046 已同步为通过，共 40 条通过、8 条未通过、0 条暂缓。工程命名新建 [FWXC-1122](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=ee285dae2ca65d3395922619a2)，下载异常在 [FWXC-1116](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=4b861a8a8195286f8769559be0) 补充复测。已核对正文、评论及附件。[同步记录](defects/VTD-046-production-20261218.md)
+<!-- /VTD-046-SYNC-1218 -->
+
+<!-- QENH-35-REVIEW-20261218 -->
+2026-12-18 11:56　[画质增强暂缓 35 条回查](design-cases/quality-enhancement/results-035-followup-production-20261218.md)。1 通过、20 未通过、14 暂缓。4 份播放源 9/10，下载均保存为 HTML。已回读云效全部 35 条。
+<!-- /QENH-35-REVIEW-20261218 -->
+
+<!-- VTD-046-NEW-1218 -->
+2026-12-18 11:50 [VTD-046 新会话英语切韩语复测](design-cases/video-translation-dubbing/results-046-new-production-20261218.md)通过，韩语成片 9/10。重开后轨道及再导出内容一致，工程名称仍含英语版，下载按钮返回 HTML。本地 40 通过、8 未通过、0 阻塞，云效未改。
+<!-- /VTD-046-NEW-1218 -->
+
+<!-- QENH-4-LINKS-20261218 -->
+2026-12-18 11:46　[画质增强 4 条未通过用例关联明细](design-cases/quality-enhancement/testhub-defects-019-030-031-051-20261218.md)。019 关联 FWXC-1104，031 关联 FWXC-1117，030、051 共用 FWXC-1116。用例库、计划均已回读，无新建。
+<!-- /QENH-4-LINKS-20261218 -->
+
+<!-- RCUT-095-NEW-1218 -->
+2026-12-18 11:45　[AI 粗剪 RCUT-095 新会话复测](design-cases/smart-rough-cut/results-095-new-session-20261218.md)通过，成片 10/10。三轮 18 次定位正确，5.25、9.75 秒预览正常，FWXC-1111 本次未复现。11:46 云效计划已同步通过，缺陷已关闭，回读确认 AI 粗剪 100/100 通过。
+<!-- /RCUT-095-NEW-1218 -->
+
+<!-- QENH-019-066-SYNC-20261218 -->
+2026-12-18 11:43　[画质增强 QENH-019～066](design-cases/quality-enhancement/testhub-sync-019-066-20261218.md) 已加入云效[重构-2:112-1](https://devops.aliyun.com/testhub/plan/6ff4a9994fb67dedd3477f4f2c/case#selectedTreeIdentifier=684c6e7e3eeed7a19590cba16d)并核验。新增 48 条，9 条通过、4 条未通过、35 条暂缓。原有 18 条保持不变。
+<!-- /QENH-019-066-SYNC-20261218 -->
+
+<!-- QENH-029-037-RERUN-20261218-1122 -->
+2026-12-18 11:39　[首页画质增强 QENH-029、037 新会话复测](design-cases/quality-enhancement/results-029-037-rerun-production-20261218.md)，2 条阻塞。
+<!-- /QENH-029-037-RERUN-20261218-1122 -->
+
+<!-- VTD-SCOPE-1218 -->
+2026-12-18 11:35 视频翻译与配音不再验收积分扣费，按原证据将 VTD-025、047 改判通过。云效已回读 39 条通过、8 条未通过、1 条暂缓（VTD-046），8 项关联保留。[最新明细](design-cases/video-translation-dubbing/testhub-sync-001-048-20261218.md)
+<!-- /VTD-SCOPE-1218 -->
+
+<!-- VTD-TESTHUB-1218 -->
+2026-12-18 11:30 首页视频翻译与配音 VTD-001～048 已加入[重构-2:112-1](https://devops.aliyun.com/testhub/plan/6ff4a9994fb67dedd3477f4f2c/case#selectedTreeIdentifier=94a012a350993e5310695f719c)并回读，37 条通过、8 条未通过、3 条暂缓，8 项关联已核验。[云效编号及同步记录](design-cases/video-translation-dubbing/testhub-sync-001-048-20261218.md)
+<!-- /VTD-TESTHUB-1218 -->
+
+<!-- MBEAT-1102-1218 -->
+2026-12-18 11:28　[音乐踩点 FWXC-1102 复测](design-cases/music-beat/results-retest-055-060-061-production-20261218.md)，055 通过 9.5/10，060 通过，061 双曲拖放违反单选规则，未通过。三条均未复现拖放穿透，未写云效。
+<!-- /MBEAT-1102-1218 -->
+
+<!-- VTD-YX-1218 -->
+2026-12-18 11:25 首页视频翻译与配音复测未通过 8 条，云效新建 FWXC-1117、1118，6 条沿用已有单并追加复测证据，回读完成。[缺陷及截图清单](defects/VTD-retest-production-20261218.md)
+<!-- /VTD-YX-1218 -->
+
+<!-- QENH-9-RETEST-20261218 -->
+2026-12-18 11:21　[画质增强 9 条未通过用例复测](design-cases/quality-enhancement/results-retest-9-production-20261218.md)，4 条未通过、3 条通过、2 条阻塞。
+<!-- /QENH-9-RETEST-20261218 -->
+
+<!-- RCUT-SIX-SYNC-1218 -->
+2026-12-18 11:17　[AI 粗剪 6 条复测同步](design-cases/smart-rough-cut/results-retest-six-production-20261218.md)，云效计划已核对 99 条通过、1 条未通过。FWXC-1034、975、1102 已关闭，RCUT-095 未通过，FWXC-1111 保持未解决。
+<!-- /RCUT-SIX-SYNC-1218 -->
+
+<!-- VTD-RETEST-1218 -->
+2026-12-18 10:58 首页视频翻译与配音复测上轮未通过的 23 条，通过 14，未通过 8，阻塞 1。全部 48 条当前通过 37，未通过 8，阻塞 3。[本次实测](design-cases/video-translation-dubbing/results-retest-production-20261218.md)
+<!-- /VTD-RETEST-1218 -->
+
+<!-- RCUT-SIX-1218 -->
+2026-12-18 10:49　[AI 粗剪 6 条复测](design-cases/smart-rough-cut/results-retest-six-production-20261218.md)，5 条通过，1 条未通过。006 使用独立会话验证，项目素材库隔离未覆盖。未写云效。
+<!-- /RCUT-SIX-1218 -->
+
+<!-- RCUT-055-100-SYNC-1218 -->
+2026-12-18　[AI 粗剪 RCUT-055～100 云效计划同步](design-cases/smart-rough-cut/testhub-sync-055-100-latest-20261218.md)。本批新增 46 条，42 条通过、4 条未通过，4 条用例已关联 2 张缺陷。RCUT-089 已确认不属于缺陷，计划按复核结论记为通过，保留原始实测数据。 RCUT-062、063、064 共用 [FWXC-1102](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=019693a1078ff9648e990cc0b9)，RCUT-095 保留 [FWXC-1111](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=e4d63596bd2e63fc6b163fd4f9)。已核对用例库和计划执行记录中的关联。
+<!-- /RCUT-055-100-SYNC-1218 -->
+
+<!-- RCUT-095-20261218 -->
+2026-12-18　AI 粗剪 RCUT-095 已提交 [FWXC-1111](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=e4d63596bd2e63fc6b163fd4f9)，回读核对内嵌报错截图 1 张及两轮定位记录 1 份。062～064 已有缺陷，089 确认非缺陷。[缺陷记录与证据清单](defects/RCUT-095-production-20261218.md)
+<!-- /RCUT-095-20261218 -->
+
+<!-- VTD-EXEC-1217 -->
+2026-12-17 21:57 首页视频翻译与配音 VTD-001～048 分批执行，通过 23，未通过 23，阻塞 2。[逐条结果与证据](design-cases/video-translation-dubbing/results-production-20261217.md)
+<!-- /VTD-EXEC-1217 -->
+
+<!-- RCUT-055-100-20261217 -->
+2026-12-17 21:50　[AI 粗剪 RCUT-055～100 生产实测](design-cases/smart-rough-cut/results-055-100-production-20261217.md)，P0 共 28 条，24 条通过、4 条未通过。P1 共 18 条，17 条通过、1 条未通过。[执行数据](design-cases/smart-rough-cut/execution-status-055-100-production-20261217.json)
+<!-- /RCUT-055-100-20261217 -->
+
+<!-- QENH-019-066-PROD-20261217 -->
+2026-12-17 19:26　[画质增强 QENH-019～066 生产实测](design-cases/quality-enhancement/results-019-066-production-20261217.md)，P0 共 34 条，4 条通过、6 条未通过、24 条阻塞。P1 共 14 条，2 条通过、3 条未通过、9 条阻塞。[逐条状态](design-cases/quality-enhancement/execution-status-019-066-production-20261217.json)
+<!-- /QENH-019-066-PROD-20261217 -->
+
+<!-- VTD-HOME-DEFECTS-20261217 -->
+2026-12-17 首页「视频翻译与配音」已在云效登记 FWXC-1103、FWXC-1104、FWXC-1105，分别跟踪仅配音时可切换字幕样式、中文文案混用、默认提示词要求配音与开关冲突。已回读核验 5 处嵌图和 2 份表单状态附件。仅检查表单，未生成视频。[缺陷与截图清单](defects/VTD-home-production-20261217.md)
+<!-- /VTD-HOME-DEFECTS-20261217 -->
+
+<!-- MBEAT-041-NEW-20261217 -->
+2026-12-17 14:57:14 音乐踩点 MBEAT-041 已在新会话提交 4K 增强。新会话已提交 21 分 1 秒，仍显示「合成画面并编码」，尚无可下载的增强 MP4。 原片轨道及 2、12、27 秒预览核验一致，暂缓评分。[复测记录](design-cases/music-beat/results-041-production-20261217.md)
+<!-- /MBEAT-041-NEW-20261217 -->
+
+<!-- MBEAT-047-100-TESTHUB-20261217 -->
+2026-12-17 14:31　[重构-2:112-1 · 音乐踩点](https://devops.aliyun.com/testhub/plan/6ff4a9994fb67dedd3477f4f2c/case#selectedTreeIdentifier=6c8da53fa7f5dbe8c189a2021b) 已新增 MBEAT-047～100 共 54 条，47 条通过、7 条未通过。7 条未通过用例已在用例库和计划中关联 5 个缺陷。原 46 条计划记录保持不变。[逐条核验](design-cases/music-beat/testhub-sync-047-100-latest-plan-20261217.md)
+<!-- /MBEAT-047-100-TESTHUB-20261217 -->
+
+<!-- SFIND-MORE-PLAN-RECHECK-20261217 -->
+2026-12-17 11:19　[重构-2:112-1 · 智能找片](https://devops.aliyun.com/testhub/plan/6ff4a9994fb67dedd3477f4f2c/case#selectedTreeIdentifier=50c26fb25a2b23bc5111d995ab) 已核对 SFIND-101～140 共 40 条，35 条通过、5 条未通过，无暂缓或待测试。5 条未通过用例均已在用例库和计划执行记录中关联缺陷，共 4 个独立缺陷。 [明细](design-cases/smart-find/testhub-sync-101-140-20261217.md)
+
+<!-- SFIND-116-117-MERGE-20261217 -->
+2026-12-17 10:35　SFIND-116 和 SFIND-117 的交付校验报错已合并至 [FWXC-1086](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=0807d469800e05c3fcc4cc147f)。两条均为未通过，用例库和[测试计划](https://devops.aliyun.com/testhub/plan/6ff4a9994fb67dedd3477f4f2c/case#selectedTreeIdentifier=50c26fb25a2b23bc5111d995ab)均已核验。More Settings 共 5 条未通过，关联 4 个不同缺陷。 [合并回执](../reports/sfind-116-117-merge-20261217/verified.json)
+<!-- /SFIND-116-117-MERGE-20261217 -->
+
+<!-- SFIND-FIVE-CHECK-20261217 -->
+2026-12-17 10:29　[重构-2:112-1 · 智能找片](https://devops.aliyun.com/testhub/plan/6ff4a9994fb67dedd3477f4f2c/case#selectedTreeIdentifier=50c26fb25a2b23bc5111d995ab) 已回读核验。原暂缓 5 条中，4 条已通过、1 条未通过。More Settings 共 40 条，35 条已通过、5 条未通过。 [本次验收明细](design-cases/smart-find/results-ms-five-production-20261217.md)
+<!-- /SFIND-FIVE-CHECK-20261217 -->
+
+<!-- SFIND-MS-PLAN-20261217 -->
+2026-12-17 10:00 已核验[重构-2:112-1](https://devops.aliyun.com/testhub/plan/6ff4a9994fb67dedd3477f4f2c/case#selectedTreeIdentifier=50c26fb25a2b23bc5111d995ab)新增的 SFIND-101～140。31 条已通过、4 条未通过、5 条暂缓。4 条未通过用例已关联 4 个缺陷。[同步明细](design-cases/smart-find/testhub-sync-101-140-20261217.md)
+<!-- /SFIND-MS-PLAN-20261217 -->
+
+<!-- SFIND-MS-BLOCKED-BUGS-20261217 -->
+2026-12-17　AI 素材搜索新会话复测后已提交 SFIND-117 [FWXC-1086](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=0807d469800e05c3fcc4cc147f)、SFIND-119 [FWXC-1087](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=d883ee1cac14d39344c044aa57)。已核验 4 张嵌图、5 份复现素材、2 份成片和 2 份复测核验记录。[缺陷与附件清单](defects/SFIND-more-settings-blocked-retest-20261217.md)
+<!-- /SFIND-MS-BLOCKED-BUGS-20261217 -->
+
+<!-- SFIND-MS-BLOCKED-RETEST-20261216 -->
+2026-12-16 22:01:58 首页 AI 素材搜索 More Settings，8 条阻塞用例新会话复测，1 条通过，2 条未通过，5 条阻塞。SFIND-101～140 合计31 条通过，4 条未通过，5 条阻塞。[复测报告](design-cases/smart-find/results-ms-blocked-retest-production-20261216.md) · [复测状态](design-cases/smart-find/execution-status-ms-blocked-retest-production-20261216.json)
+<!-- /SFIND-MS-BLOCKED-RETEST-20261216 -->
+
+<!-- SFIND-MS-BUGS-20261216 -->
+2026-12-16　AI 素材搜索新会话复测后已提交 SFIND-107 [FWXC-1080](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=f5ecbe11907be237b6f4caced9)、SFIND-121 [FWXC-1081](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=9d2cfc558dd6cc48933e0dacbf)。每条缺陷已核验两张嵌图、复现视频和会话记录。[缺陷与附件清单](defects/SFIND-more-settings-production-20261216.md)
+<!-- /SFIND-MS-BUGS-20261216 -->
+
+<!-- SFIND-MS-RETEST-20261216 -->
+2026-12-16 20:50:25 首页 AI 素材搜索 More Settings，SFIND-107、121、128 独立新会话复测，2 条未通过，1 条通过。合并首测其余 37 条后共8 条阻塞，2 条未通过，30 条通过。[复测报告](design-cases/smart-find/results-ms-retest-107-121-128-production-20261216.md) · [复测状态](design-cases/smart-find/execution-status-ms-retest-107-121-128-production-20261216.json)
+<!-- /SFIND-MS-RETEST-20261216 -->
+
+<!-- SFIND-MS-20261216 -->
+2026-12-16 20:36:51 首页 AI 素材搜索 More Settings · SFIND-101～140，通过 29 条，未通过 3 条，阻塞 8 条。[执行报告](design-cases/smart-find/results-101-140-production-20261216.md) · [结构化状态](design-cases/smart-find/execution-status-101-140-production-20261216.json)
+<!-- /SFIND-MS-20261216 -->
+
+<!-- SFIND-001-100-20261216 -->
+2026-12-16 19:25:13 AI 素材搜索 SFIND-001～100 分批执行，通过 87 条，未通过 8 条，阻塞 5 条，进行中 0 条，待执行 0 条。[执行记录](design-cases/smart-find/results-001-100-production-20261216.md) · [用例状态](design-cases/smart-find/execution-status-001-100-production-20261216.json)
+SFIND-025 复测仍未通过，已提交 [FWXC-1058](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=7869f1c7640c504cd96b500439)。已核验 [两张嵌图及三份音频](defects/SFIND-025-production-20261216.md)。
+[SFIND-049 复测](https://app.cinlink.ai/c/81c7c6b3-2860-444e-9de7-2b0c1eaec7bf)通过。首轮排除蓝色圆形，未误报。追问指出橙黄色三角形在 3.0～8.5 秒采样帧可见，9.0 秒消失，与原片和返回卡片实播一致。两轮均完成，刷新后未再出现交付登记错误。
+[第二批 14 条](design-cases/smart-find/results-batch-02-production-20261216.md)中 13 条通过、1 条未通过。SFIND-062 首轮提示素材无法访问，补传后成功。
+[第三批 13 条 P0](design-cases/smart-find/results-batch-03-production-20261216.md)中 12 条通过、1 条未通过。SFIND-083 从结果卡只能下载工程包，编辑器内可切换工程。
+[40 条 P1 专项执行记录](design-cases/smart-find/results-p1-production-20261216.md)中 33 条通过、5 条未通过、2 条阻塞。包含格式兼容性、会话及实播证据。
+8 条未通过用例对应 7 条云效缺陷。新增 FWXC-1068～1073，沿用 FWXC-1058。已回读核验 [缺陷映射及截图清单](defects/SFIND-failed-production-20261216.md)。
+[最后三条 P0](design-cases/smart-find/results-pending-091-092-097-20261216.md)中 091 通过，092、097 阻塞。[云效计划核验明细](design-cases/smart-find/testhub-sync-001-100-20261216.md)。
+<!-- /SFIND-001-100-20261216 -->
+
+<!-- MBEAT-041-DELIVERY-20261216 -->
+2026-12-16 09:56:11 音乐踩点 MBEAT-041 两次任务均未交付。当前原片轨道正常，编辑器两次加载报错均可通过重新加载媒体恢复。仍阻塞，成片未评分。[复查记录](design-cases/music-beat/results-delivery-041-production-20261216.md)
+<!-- /MBEAT-041-DELIVERY-20261216 -->
+
+<!-- MBEAT-041-RETEST-20261215 -->
+2026-12-15 18:58:31 音乐踩点 MBEAT-041 复测仍在「校验原声音轨」，当前工程单轨与刷新预览正常。增强 MP4 未交付，阻塞，暂不评分。[复测报告](design-cases/music-beat/results-retest-041-production-20261215.md)
+<!-- /MBEAT-041-RETEST-20261215 -->
+
+<!-- MBEAT-RETEST-022-024-027-042-20261215 -->
+2026-12-15 18:02 音乐踩点未通过用例复测，3 条通过，1 条未通过。[本轮报告](design-cases/music-beat/results-retest-022-024-027-042-production-20261215.md)
+
+2026-12-15 18:23 已同步至[云效「重构-2:112-1」音乐踩点](https://devops.aliyun.com/testhub/plan/6ff4a9994fb67dedd3477f4f2c/case#selectedTreeIdentifier=6c8da53fa7f5dbe8c189a2021b)，MBEAT-022、024、042 改为已通过，027 仍未通过，041 保留暂缓。回读共 44 条已通过、1 条未通过、1 条暂缓。未修改缺陷状态。[同步记录](design-cases/music-beat/results-retest-022-024-027-042-production-20261215.md#云效测试计划同步)
+
+2026-12-15 18:26 云效缺陷 FWXC-1044、1046、1045 已关闭，FWXC-1047 仍为待确认，未解决。[缺陷记录](defects/MBEAT-018-046-production-20261215.md#复测后缺陷状态)
+<!-- /MBEAT-RETEST-022-024-027-042-20261215 -->
+
+<!-- MBEAT-018-046-PROD-20261215 -->
+2026-12-15 17:12 音乐踩点二次编辑 MBEAT-018～046 已分批执行，24 条通过，4 条未通过，1 条阻塞。28 份目标成片平均 9.43/10。[逐例报告](design-cases/music-beat/results-018-046-production-20261215.md)
+
+4 条未通过用例已提交云效，FWXC-1044、FWXC-1045、FWXC-1046、FWXC-1047 的正文、11 张截图和 5 份补充附件均已回读核验。[缺陷及截图清单](defects/MBEAT-018-046-production-20261215.md)
+
+2026-12-15 17:20 已将 MBEAT-018～046 加入云效「重构-2:112-1」，逐条回读 24 条已通过、4 条未通过、1 条暂缓，原 17 条保持不变。[计划同步记录](design-cases/music-beat/testhub-sync-018-046-latest-plan-20261215.md)
+<!-- /MBEAT-018-046-PROD-20261215 -->
+
+<!-- RCUT-006-033-RERUN-20261215 -->
+2026-12-15，智能粗剪 RCUT-006、033 新会话复测，2 条未通过。[复测报告](design-cases/smart-rough-cut/results-006-033-rerun-20261215.md) · [结构化结果](design-cases/smart-rough-cut/execution-status-006-033-rerun-20261215.json)
+<!-- /RCUT-006-033-RERUN-20261215 -->
+
+<!-- RCUT-035-PROD-20261215 -->
+2026-12-15，智能粗剪 RCUT-035 手动修剪后重开并导出通过。云效 WLAX-1323 已回读通过，智能粗剪 54 条均已执行，52 条通过、2 条未通过。[实测报告](design-cases/smart-rough-cut/results-035-production-20261215.md) · [结构化结果](design-cases/smart-rough-cut/execution-status-035-production-20261215.json)
+<!-- /RCUT-035-PROD-20261215 -->
+
+<!-- RCUT-053-054-TESTHUB-20261215 -->
+2026-12-15，智能粗剪 RCUT-053、054 已加入云效测试计划「重构-2:112-1」，对应 WLAX-1341、1342，逐条回读均为已通过。原有 52 条状态保持不变。[同步记录](design-cases/smart-rough-cut/testhub-sync-053-054-latest-20261215.md)
+<!-- /RCUT-053-054-TESTHUB-20261215 -->
+
+<!-- RCUT-053-054-PROD-20261215 -->
+2026-12-15，智能粗剪 RCUT-053～054 生产实测，2 条通过。[实测报告](design-cases/smart-rough-cut/results-053-054-production-20261215.md) · [结构化结果](design-cases/smart-rough-cut/execution-status-053-054-production-20261215.json)
+<!-- /RCUT-053-054-PROD-20261215 -->
+
+<!-- RCUT-035-052-TESTHUB-20261215 -->
+2026-12-15，智能粗剪 RCUT-035～052 已加入云效测试计划「重构-2:112-1」，新增 18 条，目录共 52 条。随后同步 RCUT-036～052 共 17 条通过，RCUT-035 无实测记录，保留未执行。已逐条回读，原有 34 条状态未变。[云效编号和核对记录](design-cases/smart-rough-cut/testhub-sync-035-052-latest-20261215.md)
+<!-- /RCUT-035-052-TESTHUB-20261215 -->
+
+<!-- RCUT-050-052-PROD-20261215 -->
+2026-12-15，智能粗剪 RCUT-050～052 生产实测，3 条通过。 [实测报告](design-cases/smart-rough-cut/results-050-052-production-20261215.md) · [结构化结果](design-cases/smart-rough-cut/execution-status-050-052-production-20261215.json)
+<!-- /RCUT-050-052-PROD-20261215 -->
+
+<!-- RCUT-045-049-PROD-20261215 -->
+2026-12-15，智能粗剪 RCUT-045～049 生产实测，5 条通过。 [实测报告](design-cases/smart-rough-cut/results-045-049-production-20261215.md) · [结构化结果](design-cases/smart-rough-cut/execution-status-045-049-production-20261215.json)
+<!-- /RCUT-045-049-PROD-20261215 -->
+
+<!-- RCUT-041-044-PROD-20261215 -->
+2026-12-15，智能粗剪 RCUT-041～044 生产实测，4 条通过。 [实测报告](design-cases/smart-rough-cut/results-041-044-production-20261215.md) · [结构化结果](design-cases/smart-rough-cut/execution-status-041-044-production-20261215.json)
+<!-- /RCUT-041-044-PROD-20261215 -->
+
+<!-- RCUT-036-040-PROD-20261215 -->
+2026-12-15，智能粗剪 RCUT-036～040 生产实测，5 条通过。 [实测报告](design-cases/smart-rough-cut/results-036-040-production-20261215.md) · [结构化结果](design-cases/smart-rough-cut/execution-status-036-040-production-20261215.json)
+<!-- /RCUT-036-040-PROD-20261215 -->
+
+2026-12-14，官方回读确认 FWXC-575 和 FWXC-998 已由「✅AI通过」流转为「测试完成」。两项历史原场景均为通过，本轮为状态复查。 [云效回读记录](defects/fixed-monitor-20261214-180004.md)
+
+<!-- QENH-001-018-PROD-20261214 -->
+2026-12-14，画质增强 QENH-001～018 生产执行，11 条通过，QENH-009 首页快捷项未通过，6 条视频任务因生产会话持续执行且未交付成片而阻塞验收。 [画质增强生产测试报告](design-cases/quality-enhancement/results-001-018-production-20261214.md)
+<!-- /QENH-001-018-PROD-20261214 -->
+
+<!-- RCUT-006-TESTHUB-STATUS-20261214 -->
+2026-12-14，RCUT-006 的 WLAX-1134 已在云效测试计划「重构-2:112-1」从「已通过」更新为「未通过」并回读。 [复测和同步记录](design-cases/smart-rough-cut/results-006-033-new-conversations-20261214.md)
+<!-- /RCUT-006-TESTHUB-STATUS-20261214 -->
+
+<!-- RCUT-024-030-CLOUD-STATUS-20261214 -->
+2026-12-14，智能粗剪 RCUT-024 和 RCUT-030 对应的 FWXC-967、FWXC-977 均已回读为「✅AI通过」。计划「重构-2:112-1」中的 WLAX-1184、WLAX-1194 均已回读为「已通过」。 [同步记录](design-cases/smart-rough-cut/testhub-status-024-030-regression-20261214.md)
+<!-- /RCUT-024-030-CLOUD-STATUS-20261214 -->
+
+<!-- RCUT-006-033-YUNXIAO-20261214 -->
+2026-12-14，智能粗剪 RCUT-006 新建 [FWXC-1034](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=4120805d7b5076dc81337d0e39)，RCUT-033 的复测结果已补充到 [FWXC-975](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=1a5f6cc512e9adbc8911355bcf)。两条记录各有 2 张截图，已回读云效正文或评论及嵌图。 [缺陷提交记录](defects/RCUT-006-033-feedback-production-20261214.md)
+<!-- /RCUT-006-033-YUNXIAO-20261214 -->
+
+<!-- RCUT-006-033-NEW-CONVERSATIONS-20261214 -->
+2026-12-14，智能粗剪两条失败用例在全新生产会话中复测。RCUT-006 未通过、RCUT-033 未通过。 [复测报告](design-cases/smart-rough-cut/results-006-033-new-conversations-20261214.md) · [结构化结果](design-cases/smart-rough-cut/execution-status-006-033-new-conversations-20261214.json)
+<!-- /RCUT-006-033-NEW-CONVERSATIONS-20261214 -->
+
+<!-- RCUT-001-034-PROD-20261214 -->
+2026-12-14，智能粗剪 RCUT-001～034 生产回归，32 条通过、2 条未通过。RCUT-024、030 的无效 MP4 补传提示均通过。未通过项为 RCUT-006、RCUT-033。 [回归报告](design-cases/smart-rough-cut/results-001-034-regression-20261214.md) · [结构化结果](design-cases/smart-rough-cut/execution-status-001-034-regression-20261214.json)
+<!-- /RCUT-001-034-PROD-20261214 -->
+
+<!-- SFIND-001-027-PROD-20261214 -->
+2026-12-14，智能找片 SFIND-001～027 生产复测。27 条通过、0 条未通过、0 条阻塞。 [复测报告](design-cases/smart-find/results-001-027-production-20261214.md) · [结构化结果](design-cases/smart-find/execution-status-001-027-production-20261214.json)
+<!-- /SFIND-001-027-PROD-20261214 -->
+
+<!-- MBEAT-001-017-PROD-20261214 -->
+2026-12-14，音乐踩点 MBEAT-001～017 生产复测。17 条通过。已核对成片与编辑器时间轴，MBEAT-010 两轮换歌后独立计算切点，重开及文件指纹校验通过。 [复测报告](design-cases/music-beat/results-001-017-production-retest-20261214.md)
+<!-- /MBEAT-001-017-PROD-20261214 -->
+
+2026-12-12，FWXC-998 原四组通过，快捷入口夜景扩散通过。双图扩散分别交付成品，夜景图有矩形提亮边缘，扩散未通过，原场景云效「✅AI通过」保持。 [逐项实测](defects/fixed-monitor-20261211-095242.md#fwxc-998--有效素材组合提交)
+
+2026-12-12，FWXC-998 四组原场景完成。单图、双视频、视频加图片、夜景均交付可读成品，云效回读「✅AI通过」。双视频回读人工批次原会话，没有重复提交。 [回归结果](defects/fixed-monitor-20261211-095242.md#fwxc-998--有效素材组合提交)
+
+2026-12-12，FWXC-1016 坏图已点名拒绝，仍缺少重传或替换指引。有效换件成品已下载解码，云效回读「❌AI未通过」。坏视频续轮的 F20 基线已受理。 [回归记录](defects/fixed-monitor-20261211-095242.md#fwxc-1016--损坏附件的明确换件反馈)
+
+2026-12-12，FWXC-575 在生产 Chrome 原场景通过。单次编辑后 18 秒视频、45 条保留字幕、六段配音、固定 BGM 50% 均已核验，重开保持，单次撤销恢复完整基线。云效已回读「✅AI通过」。 [回归记录](defects/fixed-monitor-20261211-095242.md#fwxc-575--裁头改文和降低-bgm-的同组编辑)
+
+2026-12-12，已归档 FWXC-1015 整轮生产回归。原场景、快捷入口扩散、静音 G2 换源扩散均通过，云效已回读「✅AI通过」。 [完整结果](defects/fixed-monitor-20261211-095242.md#fwxc-1015--换源扩散通过)
+
+2026-12-11，FWXC-1015 生产快捷入口扩散通过。独立生成的 F20 1440p MP4 完整解码，20 秒、30 fps及原音核对通过。另一个人工批次已完成 FWXC-969、979、977，官方回读状态后移出定时待办。 [复查报告](defects/fixed-monitor-20261211-215710.md)
+
+<!-- ERYE199-140-PROD-20261211 -->
+2026-12-11，ERYE199-140 生产复测 2 通过、2 未通过。视频和音频首尾相接均同轨且间隙为 0；完全重叠时均由移动片段占用目标原轨、固定片段进入新轨。四组均核对撤销、重做和重开，临时夹具已复位。 [复测报告](cases/requirements/ERYE-199/results-140-rerun-production-20261211.md)
+<!-- /ERYE199-140-PROD-20261211 -->
+
+<!-- ERYE199-139-FWXC-1028-TESTHUB-20261211 -->
+2026-12-11，ERYE199-139 独立音频 K 占用目标原轨、N1 与 N2 一起换轨已提交 [FWXC-1028](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=564dfd4d672b1c0ca876069c2a)，状态「🤔AI提缺陷」。4 张截图已上传、嵌入并回读。已确认测试计划「重构-2:112-1」中的 [WLAX-1103](https://devops.aliyun.com/testhub/plan/6ff4a9994fb67dedd3477f4f2c/case#selectedTreeIdentifier=6a6948d8fb948d5e2815239c59&openWorkitemIdentifier=ac1ec53d2bfb74256ddd17cf3d) 关联缺陷数为 1。 [缺陷记录](defects/fwxc-1028-erye199-139-audio-overlap-production-20261211.md)
+<!-- /ERYE199-139-FWXC-1028-TESTHUB-20261211 -->
+
+<!-- ERYE199-139-PROD-20261211 -->
+2026-12-11，ERYE199-139 生产复测未通过。K 到 4–8 秒并进入 N1 原轨，N1 及 N2 被移到新轨，K 原轨移除，音频轨仍为 6 条。两段录音有信号，撤销、重做和重开已核验，工程已复位。 [复测报告](cases/requirements/ERYE-199/results-139-rerun-production-20261211.md)
+<!-- /ERYE199-139-PROD-20261211 -->
+
+<!-- ERYE199-138-FWXC-833-SUPPLEMENT-20261211 -->
+2026-12-11，已把本轮复测结果作为评论 24986920 补充到 FWXC-833，拖放前、释放后、撤销和保存重开共 4 张截图已嵌入评论并回读确认。测试计划「重构-2:112-1」的 WLAX-1102 已关联该缺陷，云效回读确认关联缺陷数为 1。 [云效缺陷](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=8d028ad54f78bf0030e155a6fd) · [新会话复测报告](cases/requirements/ERYE-199/results-138-repeat-new-conversation-production-20261211.md)
+<!-- /ERYE199-138-FWXC-833-SUPPLEMENT-20261211 -->
+
+<!-- ERYE199-138-NEW-CONVERSATION-REPEAT-20261211 -->
+2026-12-11，ERYE199-138 新会话复测未通过。Q2 到达 10–14 秒并进入 Q 原轨，Q 保留 8–12 秒但移入新轨，Q2 原轨移除，视频轨仍为 3 条。保留轨的相对顺序未变，两个实例均可预览，结果保存重开后一致，测试已复位。 [新会话复测报告](cases/requirements/ERYE-199/results-138-repeat-new-conversation-production-20261211.md)
+<!-- /ERYE199-138-NEW-CONVERSATION-REPEAT-20261211 -->
+
+2026-12-11，FWXC-1015 生产原场景通过。唯一一份 F20 增强 MP4 完整解码且保留原音，项目 9s 原素材可播放到末尾。页面显示用时 48 分 55 秒，云效回读「✅AI通过」。 [回归报告](defects/fixed-monitor-20261211-095242.md#fwxc-1015--原场景通过)
+
+<!-- ERYE199-138-PROD-20261211 -->
+2026-12-11，ERYE199-138 生产复测未通过。Q2 到 10–14 秒并进入 Q 原轨，Q 保持 8–12 秒但被移到新轨，视频轨仍为 3 条。两片段源范围、其他轨及历史回读正常。错误落轨保存重开仍存在，测试工程已复位。 [复测报告](cases/requirements/ERYE-199/results-138-rerun-production-20261211.md)
+<!-- /ERYE199-138-PROD-20261211 -->
+
+<!-- CC-STUDIO-TIMELINE-YUNXIAO-20261211 -->
+2026-12-11，CC Studio 时间轴 6 项未通过合并为 4 条缺陷，已提交为 OLEF-200、OLEF-201、OLEF-202、OLEF-203。已回读指定缺陷视图、7 张正文嵌图及 22 个附件。 [缺陷提交记录](defects/CC-STUDIO-TIMELINE-yunxiao-20261211.md)
+<!-- /CC-STUDIO-TIMELINE-YUNXIAO-20261211 -->
+
+<!-- ERYE199-134-FWXC-1027-TESTHUB-20261211 -->
+2026-12-11，已将 FWXC-1027 关联到测试计划「重构-2:112-1」的 WLAX-1099 执行记录。官方接口回读确认关联缺陷数为 1。 [缺陷记录](defects/fwxc-1027-erye199-134-voice-clip-delete-hides-draft-production-20261211.md)
+<!-- /ERYE199-134-FWXC-1027-TESTHUB-20261211 -->
+
+<!-- CC-STUDIO-TIMELINE-20261211 -->
+2026-12-11，CC Studio 时间轴实跑 14 项，8 项通过、6 项未通过。AI 生视频重复上轨，分割、粘贴和制作副本成功后未即时显示，撤销禁用，首个编辑工程重开后无法继续编辑。右键删除已换独立单片段工程验证通过。 [时间轴报告](design-cases/cc-main-workflows/results-studio-timeline-20261211.md) · [逐项状态](design-cases/cc-main-workflows/execution-status-studio-timeline-20261211.json)
+<!-- /CC-STUDIO-TIMELINE-20261211 -->
+
+<!-- ERYE199-134-FWXC-1027-20261211 -->
+2026-12-11，ERYE199-134 删除首句译声后首句文案从配音面板消失，生产译文与双语工程均可复现。已提交 [云效缺陷 FWXC-1027](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=67a06589ccf399cc44e0ef3add)，当前状态为「🤔AI提缺陷」。6 张对照截图已上传、嵌入并回读验证。 [复现步骤及截图清单](defects/fwxc-1027-erye199-134-voice-clip-delete-hides-draft-production-20261211.md)
+<!-- /ERYE199-134-FWXC-1027-20261211 -->
+
+2026-12-11，CC Studio 预览的全屏、快捷键和音量浮层问题已分别提交为 OLEF-197、OLEF-198、OLEF-199。已回读三条功能入口、5 张正文嵌图和 19 个附件。 [缺陷提交记录](defects/CC-STUDIO-PREVIEW-yunxiao-20261211.md)
+
+<!-- ERYE199-134-PROD-20261211 -->
+2026-12-11，ERYE199-134 生产复测 8 组，6 通过、2 未通过。译文与双语工程删除首句译声后，配音面板同时缺失首句文案，保存重开仍缺失。首条字幕、原声及独立音频删除的六组通过，两套工程已回到基线。 [复测报告](cases/requirements/ERYE-199/results-134-rerun-production-20261211.md)
+<!-- /ERYE199-134-PROD-20261211 -->
+
+2026-12-11，CC Studio 视频预览实跑 10 项，7 项通过、3 项未通过。全屏按钮不生效，J→K→空格显示播放但进度基本不动，音量浮层覆盖播放按钮中心。 [预览测试报告](design-cases/cc-main-workflows/results-ai-video-preview-20261211.md) · [逐项状态](design-cases/cc-main-workflows/execution-status-ai-video-preview-20261211.json)
+
+<!-- ERYE199-127-FWXC-1026-20261211 -->
+2026-12-11 15:46，ERYE199-127 字幕获焦播放头从 10.0 秒回跳至 8.6 秒，已提交云效 [FWXC-1026](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=1c53f83ce6622d0e25e9638008)，状态「🤔AI提缺陷」。译文与双语共 4 张获焦前后截图已上传、嵌入并回读，已核验 [WLAX-1092](https://devops.aliyun.com/testhub/plan/6ff4a9994fb67dedd3477f4f2c/case#selectedTreeIdentifier=6a6948d8fb948d5e2815239c59&openWorkitemIdentifier=2e35272a94d39b5a5fd1f69b59) 执行记录中的缺陷关联。 [复现步骤及截图清单](defects/fwxc-1026-erye199-127-caption-focus-jump-production-20261211.md)
+<!-- /ERYE199-127-FWXC-1026-20261211 -->
+
+<!-- ERYE199-127-REPEAT-20261211-1536 -->
+2026-12-11 15:36 起，ERYE199-127 第二轮生产复测 2 通过、2 未通过。两种字幕获焦时仍从 10.0 秒跳到 8.6 秒，两组配音文案保持 10.0 秒并在刷新后保留。四项已复位，云效未写入。 [本轮报告](cases/requirements/ERYE-199/results-127-repeat-production-20261211-1536.md) · [结构化状态](cases/requirements/ERYE-199/execution-status-127-repeat-production-20261211-1536.json)
+<!-- /ERYE199-127-REPEAT-20261211-1536 -->
+
+<!-- ERYE199-127-RERUN-20261211 -->
+2026-12-11，ERYE199-127 生产复测未通过（2 通过、2 未通过）。译文和双语工程的字幕编辑获焦时均从 10 秒跳至 8.6 秒；两组配音文案均在 10 秒保持暂停，按键及刷新保留通过。四组文字和轨道已复位，云效未写入。 [复测报告](cases/requirements/ERYE-199/results-127-rerun-production-20261211.md) · [结构化状态](cases/requirements/ERYE-199/execution-status-127-rerun-production-20261211.json)
+<!-- /ERYE199-127-RERUN-20261211 -->
+
+2026-12-11，CC AI 生图请求可编辑工程时计划失败或超时已提交 OLEF-196，指定项目视图、正文和 8 个附件均已回读。证据包含首次失败、水印澄清、超时截图及 1024×1024 纯生图对照产物。 [提交记录](defects/CC-SMOKE-IMG-EDIT-yunxiao-20261211.md)
+
+2026-12-11，AI 生图和图片编辑主功能冒烟。CC 纯生图通过，生成后进入编辑器未通过。原版 4 项通过、2 项未通过、0 项阻塞。 [实跑报告](design-cases/cc-main-workflows/results-ai-image-editor-smoke-20261211.md) · [逐项状态](design-cases/cc-main-workflows/execution-status-ai-image-editor-smoke-20261211.json)
+
+<!-- ERYE199-121-V2-RERUN-20261211 -->
+2026-12-11，ERYE199-121 v2 生产复测，译文和双语的 V、原生 BGM、独立 D 三个方向均通过（6/6）。按钮撤销、重做、刷新持久化和非目标轨道保持均核验；定位音频复位。云效未写入。 [复测报告](cases/requirements/ERYE-199/results-121-v2-rerun-production-20261211.md) · [结构化状态](cases/requirements/ERYE-199/execution-status-121-v2-rerun-production-20261211.json)
+<!-- /ERYE199-121-V2-RERUN-20261211 -->
+
+2026-12-11，CC 去口水词缺陷 OLEF-194、OLEF-195 已在指定项目提交并回读。两条共 6 张正文嵌图、15 个附件。对应 `CC-SMOKE-CUT` 的步骤已随缺陷上传，正式 Testhub 关联等待令牌权限，API 回读为 HTTP 403。 [云效提交记录](defects/CC-SMOKE-CUT-yunxiao-20261211.md)
+
+2026-12-11 14:36，FWXC-1015 在生产有头 Chrome 专用项目的新会话中已受理原场景，F20 仍在导出，原验收待定。FWXC-575、FWXC-969、FWXC-977、FWXC-979 等待串行执行。 [当前执行记录](defects/fixed-monitor-20261211-095242.md#fwxc-1015--项目内单附件画质增强)
+
+2026-12-11，CinLink CC 去口水词复验未通过。原会话成片卡片仍在等待渲染，Studio 已取回 11.95 秒 MP4。三句有效对白完整保留，6 处口水词各残留约 33～70 毫秒的开头声音。 [复验报告](design-cases/cc-main-workflows/results-cut-rerun-20261211.md) · [结构化状态](design-cases/cc-main-workflows/execution-status-cut-rerun-20261211.json)
+
+2026-12-11，CinLink CC 首页 7 项主流程实跑，6 项交付通过，去口水词已确认剪切 6 处、导出等待超过 10 分钟仍阻塞。生视频首跑失败后原生重试通过，图片增强、独立 SRT 和长变短原片时长误判另有异常证据。 [本轮报告](design-cases/cc-main-workflows/results-smoke-20261211.md) · [结构化状态](design-cases/cc-main-workflows/execution-status-smoke-20261211.json)
+
+2026-12-11，FWXC-1010 生产快捷入口扩散已通过。两个增强 MP4 均下载且完整解码，原声和短时画面事件核验通过。页面显示用时 54 分 22 秒。 [续跑报告](defects/fixed-monitor-20261211-095242.md#fwxc-1010--快捷入口扩散续跑结论)
+
+2026-12-11 12:17，云效分页核验 836 项缺陷。新增待回归 FWXC-969、FWXC-977、FWXC-979，已登记到待办收件箱。原生产批次的快捷入口扩散中，G2 导出步骤完成，F20 仍在执行。 [监控记录](defects/fixed-monitor-20261211-121743.md)
+
+2026-12-11 12:14，生产定时缺陷回归已有 5 项原场景通过、3 项未通过并完成云效回读。FWXC-989 待听审，FWXC-965 缺原始复现资料。FWXC-1010 快捷入口扩散的两个导出仍在执行，保留原会话，FWXC-1015 和 FWXC-575 排队。 [本轮断点](defects/fixed-monitor-20261211-095242.md#当前回归断点)
+
+<!-- ERYE199-120-NEW-CONVERSATION-20261211 -->
+2026-12-11，ERYE199-120 在新建生产会话完成 X1 译文工程，确认六类片段选中且播放头为 30 秒。Ctrl 与 Command 粘贴均生成 0 个副本，刷新重开原工程保持，本轮未通过。云效未写入。 [新会话复测报告](cases/requirements/ERYE-199/results-120-new-conversation-production-20261211.md) · [结构化状态](cases/requirements/ERYE-199/execution-status-120-new-conversation-production-20261211.json)
+<!-- /ERYE199-120-NEW-CONVERSATION-20261211 -->
+
+2026-12-11，FWXC-1010 生产批量将有声 F20 和无音轨 G2 各交付一份 1440p MP4，两份完整解码且时长、帧率和原音均满足要求，云效回读「✅AI通过」。 [回归报告](defects/fixed-monitor-20261211-095242.md#fwxc-1010--双视频批量画质增强)
+
+<!-- ERYE199-120-RERUN-20261211 -->
+2026-12-11，ERYE199-120 生产复测未通过。译文和双语工程均在六类片段选中、播放头定位 30 秒后执行一次粘贴，未生成媒体或字幕副本；Command 快捷键复核同样未新增，原内容和重开结果保持。云效未写入。 [复测报告](cases/requirements/ERYE-199/results-120-rerun-production-20261211.md) · [结构化状态](cases/requirements/ERYE-199/execution-status-120-rerun-production-20261211.json)
+<!-- /ERYE199-120-RERUN-20261211 -->
+
+2026-12-11，FWXC-1011 生产已交付 14 秒两倍放大 MP4，三处同尺寸对照仍未见压缩色块或主体轮廓改善，原画质验收未通过。云效回读「❌AI未通过」。 [回归报告](defects/fixed-monitor-20261211-095242.md#fwxc-1011--低码率动作素材的压缩色块)
+
+2026-12-11，FWXC-1012 在生产首页快捷入口成功交付 20 秒、1440p、30 fps MP4，完整解码，音频 PCM 与源一致。云效已回读「✅AI通过」。 [回归报告](defects/fixed-monitor-20261211-095242.md#fwxc-1012--首页画质增强快捷项的-mp4-导出)
+
+2026-12-11，FWXC-990 生产原场景仍复现约 12 毫秒原声短尾。重开时间轴仍能看到末尾原素材，首次与重导 WAV 内容一致，云效回读「❌AI未通过」。 [回归报告](defects/fixed-monitor-20261211-095242.md#fwxc-990--纯音频降噪末尾原声短尾)
+
+2026-12-11，FWXC-991 的换源扩散未保留配乐，两个配乐窗口比源片低约 66 dB。原单静音回归通过，云效已读回「✅AI通过」。 [扩散报告](defects/fixed-monitor-20261211-095242.md#fwxc-991--视频降噪后首次导出和编辑器重导)
+
+2026-12-11，FWXC-991 在生产下载首次降噪成片和刷新重开后的编辑器重导成片。两份 MP4 完整解码均有声音，云效已回读「✅AI通过」。 [回归报告](defects/fixed-monitor-20261211-095242.md#fwxc-991--视频降噪后首次导出和编辑器重导)
+
+2026-12-11，FWXC-992 的单项分离和四项联合处理已在生产交付 MP4 和 WAV，两条原场景通过。云效回读「✅AI通过」。 [回归报告](defects/fixed-monitor-20261211-095242.md#fwxc-992--单项人声分离和四项联合处理)
+
+<!-- ERYE199-FAILED-PLAN-RERUN-20261211 -->
+2026-12-11，云效「重构-2:112-1」ERYE-199 目录的 17 条未通过用例已完成本轮生产复测。8 条通过、9 条仍未通过。部分变体的页面阻塞及证据见逐例报告。 [复测报告](cases/requirements/ERYE-199/results-plan-failures-production-20261211.md) · [结构化状态](cases/requirements/ERYE-199/execution-status-plan-failures-production-20261211.json)
+<!-- /ERYE199-FAILED-PLAN-RERUN-20261211 -->
+
+2026-12-11，FWXC-989 生产原场景及两条扩散均交付可完整读取的 WAV。原先仅提供音量替代的情况未复现。清晰度及音色待等音量听审，云效保持「已修复」。 [回归报告](defects/fixed-monitor-20261211-095242.md#fwxc-989--人声清晰度增强)
+
+2026-12-11，FWXC-967 原场景及两条扩散在生产回归。智能粗剪已点名并拒绝无效文件，失败卡仍缺少替换或重传提示，原场景未通过。云效已回读「❌AI未通过」。 [回归报告](defects/fixed-monitor-20261211-095242.md#fwxc-967--智能粗剪零字节必需素材)
+
+2026-12-11，FWXC-988 原场景生产回归通过。音频处理点名并拒绝损坏 MP4，重开卡片可选入正常视频，云效回读「✅AI通过」。 [回归报告](defects/fixed-monitor-20261211-095242.md#fwxc-988--损坏-mp4-校验和恢复)
+
+<!-- RESTRUCTURE-PLAN-FAILURES-PROD-20261210 -->
+2026-12-11，「重构-2:112-1」复测持续进行。启动时共 102 条未通过。本轮已有 9 条通过、11 条未通过、10 条阻塞、6 条待完成、66 条待复测。云效写入 0 条。 [复测报告](results-plan-failures-production-20261210.md)
+<!-- /RESTRUCTURE-PLAN-FAILURES-PROD-20261210 -->
+
+<!-- ERYE199-111-PROD-20261210-REPEAT -->
+2026-12-10，ERYE199-111 生产复测通过。四步编辑均保存成功，4 次撤销、4 次重做逐项回到预期阶段。首次撤销恢复了 C1 原译文，视频/BGM 始终按一次关联编辑恢复。重开保留最后重做状态，目标译声只有分割后的两段。 [复测报告](cases/requirements/ERYE-199/results-111-repeat-production-20261210.md)
+<!-- /ERYE199-111-PROD-20261210-REPEAT -->
+
+<!-- ERYE199-111-PROD-20261210 -->
+2026-12-10，ERYE199-111 生产复测通过。四步编辑均保存成功，4 次撤销、4 次重做逐项回到预期阶段。首次撤销恢复了 C1 原译文，视频/BGM 始终按一次关联编辑恢复。重开保留最后重做状态，目标译声只有分割后的两段。 [复测报告](cases/requirements/ERYE-199/results-111-production-20261210.md)
+<!-- /ERYE199-111-PROD-20261210 -->
+
+<!-- ERYE199-108-PROD-20261210 -->
+2026-12-10，ERYE199-108 生产复测通过。两种配音工程中，原声、译声和独立音频 D 的平移、分割共 12 组均通过。视频、BGM、字幕及非目标音轨保持。视频/BGM 双向联动对照 4 组通过，最终均恢复原六轨基线。 [复测报告](cases/requirements/ERYE-199/results-108-production-20261210.md)
+<!-- /ERYE199-108-PROD-20261210 -->
+
+2026-12-10 18:36，18 点生产回归完成。FWXC-1014、FWXC-846 原场景和各两条扩散通过，云效回读「✅AI通过」。FWXC-604 的文字说明已移出现行验收，未开启新业务，回读「已修复」。 [回归总结](defects/fixed-monitor-20261210-175908.md#本轮总结)
+
+2026-12-10 18 点，FWXC-846 原残余 AVI 480P 问题生产回归通过，重开后 MKV 也完整解码。云效已回读「✅AI通过」。旧多格式批次未覆盖。 [回归报告](defects/fixed-monitor-20261210-175908.md#fwxc-846--译配工程的-mkvavi-导出)
+
+<!-- ERYE199-107-PROD-20261210 -->
+2026-12-10，ERYE199-107 生产复测通过。两种配音工程各完成视频及 BGM 的裁头、裁尾。八组均同步裁减 0.5 秒，字幕、独立原声、译声及 D 保持，撤销、重做和重开一致。 [复测报告](cases/requirements/ERYE-199/results-107-production-20261210.md)
+<!-- /ERYE199-107-PROD-20261210 -->
+
+2026-12-10 18 点，FWXC-1014 原画质增强卡片的文件选择器拦截 TXT，按当前 QENH-013 验收通过。云效已回读「✅AI通过」。 [回归报告](defects/fixed-monitor-20261210-175908.md#fwxc-1014--画质增强仅选-txt-备注)
+
+<!-- ERYE199-099-PROD-20261210 -->
+2026-12-10，ERYE199-099 生产复测四组均通过。目标译声分为连续两段，邻句及字幕、视频、独立音频保持。当前 141 条为 122 通过、19 未通过。 [复测报告](cases/requirements/ERYE-199/results-099-production-20261210.md)
+云效「重构-2:112-1」计划中的 WLAX-1065 已从未通过更新为通过，并完成回读。 [云效测试计划](https://devops.aliyun.com/testhub/plan/6ff4a9994fb67dedd3477f4f2c/case#selectedTreeIdentifier=6a6948d8fb948d5e2815239c59)
+<!-- /ERYE199-099-PROD-20261210 -->
+
+<!-- ERYE199-096-PROD-20261210 -->
+2026-12-10，ERYE199-096 生产复测四组均通过，原声单独右移 1 秒。片尾位置补测从 19.380 移至 20.370 秒，偏差 0.010 秒，在一帧内。当前 141 条为 121 通过、20 未通过。 [复测报告](cases/requirements/ERYE-199/results-096-production-20261210.md)
+同日，云效计划「重构-2:112-1」中的 WLAX-1062 已更新并回读为通过。 [云效测试计划](https://devops.aliyun.com/testhub/plan/6ff4a9994fb67dedd3477f4f2c/case#selectedTreeIdentifier=6a6948d8fb948d5e2815239c59)
+<!-- /ERYE199-096-PROD-20261210 -->
+
+<!-- ERYE199-094-PROD-20261210 -->
+2026-12-10，ERYE199-094 在生产环境完成译文、双语及各自含独立音频四种场景，4 通过。BGM 与视频在换轨后继续联动，D 保持 6～18 秒，撤销、重做和重开一致。当前 141 条为 120 通过、21 未通过。 [复测报告](cases/requirements/ERYE-199/results-094-production-20261210.md)
+同日，四项复测结论已写入 FWXC-718 评论 24951602。云效「重构-2:112-1」的 WLAX-1060 已更新并回读为通过。 [云效缺陷](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=556390519ca90daa318f72da8e) · [云效测试计划](https://devops.aliyun.com/testhub/plan/6ff4a9994fb67dedd3477f4f2c/case#selectedTreeIdentifier=6a6948d8fb948d5e2815239c59)
+<!-- /ERYE199-094-PROD-20261210 -->
+
+2026-12-10 16:18，FWXC-994 生产原场景和快捷项／项目内两条扩散均通过，三份 MP4 规格和原音核对通过；FWXC-996 原场景及两条扩散均未通过。云效已复核 994「✅AI通过」、996「❌AI未通过」。 [回归总结](defects/fixed-monitor-20261210-135933.md#本轮结果)
+
 <a id="erye199-085-new-conversation-production-20261210-145747"></a>
 
 2026-12-10，在生产环境为 ERYE199-085 的 8 个场景分别新建会话。共 16 项裁剪验证，10 通过、6 未通过、0 阻塞。整条用例本轮未通过。 本地 141 条用例为 119 通过、22 失败、0 阻塞。 [报告与证据](cases/requirements/ERYE-199/results-085-new-conversation-production-20261210-145747.md)
@@ -4850,3 +5261,58 @@ FWXC-674扩散一Passed：独立会话050048b0-79e5-4cbe-b692-dede252bad03，500
 2026-12-08T17:57:27.251Z SSO20261209 窗口阻塞未变，27例/129轮未执行，0提交，原片完整解码退出0。报告 docs/design-cases/multi-workflow/sso-nightly-prod-results-20261209.md。
 
 2026-12-09T18:04:42.072Z SSO20261210 窗口阻塞未变，27例/129轮未执行，0提交，原片完整解码退出0。报告 docs/design-cases/multi-workflow/sso-nightly-prod-results-20261210.md。
+
+
+2026-12-11T01:50:01.152Z SSO20261211 窗口阻塞未变，27例/129轮未执行，0提交，原片完整解码退出0。报告 docs/design-cases/multi-workflow/sso-nightly-prod-results-20261211.md。
+
+
+2026-12-11 生产点名 SSO-006/010/012/014 已启动，原片登记完成，006 R1 已受理且最后观察执行中。20轮中已受理1轮，完成0轮。详见 docs/design-cases/multi-workflow/sso-targeted-prod-results-20261211.md。
+
+
+2026-12-11 SSO-006 第1轮原任务回读仍执行中，尚无最终MP4。ego-browser报告窗口已由用户控制，剩余19轮待串行执行。报告 docs/design-cases/multi-workflow/sso-targeted-prod-results-20261211.md。
+
+
+2026-12-11T02:33:13.997Z SSO-006 R1 接回窗口后再次刷新，仍执行中，字幕落轨未完成，超出既有单工作流等待预算。其余19轮待原任务终态。报告 docs/design-cases/multi-workflow/sso-targeted-prod-results-20261211.md。
+
+
+2026-12-11 手动已修复回归批次184155：原/E1/E2全部完成FWXC-969，口播角色保留和缺参考提示均通过；云效状态/评论回执详见docs/defects/fixed-regression-20261211-184155-FWXC-969.md。当前继续979，无重复旧已受理业务，统一入口/用例正文只读。
+
+
+2026-12-11 手动回归184155 FWXC-969：Passed；仅选口播时沿用角色并明确补参考，原/E1/E2通过。。官方评论24988605及6原图回读，状态✅AI通过。报告docs/defects/fixed-regression-20261211-184155-FWXC-969.md，总进度reports/fixed-regression-20261211-184155/progress.json。
+
+
+2026-12-11 手动回归184155 FWXC-979：Passed；移除参考后保留口播角色，只要求补参考；选取顺序与反向移除两扩散通过。。官方评论24988406及9原图回读，状态✅AI通过。报告docs/defects/fixed-regression-20261211-184155-FWXC-979.md，总进度reports/fixed-regression-20261211-184155/progress.json。
+
+
+2026-12-11 手动回归184155 FWXC-977：Failed；已明确拒绝并点名截断文件，发送待确认未复现；仅英文解码错误+重试，缺少原要求的重新上传/替换指引，三组均同。。官方评论24988995及7原图回读，状态❌AI未通过。报告docs/defects/fixed-regression-20261211-184155-FWXC-977.md，总进度reports/fixed-regression-20261211-184155/progress.json。
+
+
+2026-12-11 手动回归184155 FWXC-604：Not Applicable；12月2日用户已取消补盖分支的单独推断说明要求，本缺陷验收点不再适用；无新业务提交，保持已修复。。官方评论24989098及0原图回读，状态已修复。报告docs/defects/fixed-regression-20261211-184155-FWXC-604.md，总进度reports/fixed-regression-20261211-184155/progress.json。
+
+
+2026-12-14 regression continuation: current exact-fixed 6; 575/998 AI passed and 1016 AI failed verified from completed continuation evidence. No task in flight. User authorized equivalent materials for missing sources; 965/950 substitutes staged. CUA transport closed after initial read; 0 new business submissions / 0 cloud writes today. See docs/defects/fixed-regression-resume-20261214.md.
+
+
+2026-12-16，ERYE196-035、037、040、041 已分别新建 FWXC-1064、FWXC-1065、FWXC-1066、FWXC-1067，046 补充至 FWXC-848。5 条均已回读，执行结果和自动化状态保持。[去重依据和截图](defects/ERYE196-035-046-production-sync-20261216.md)
+
+2026-12-16 Chrome 生产环境新会话复测，ERYE196-036 通过，042 英文大写生效但加粗未生效，044 保留参数关闭水印仍阻塞。三条均为 PLAN，未写云效。[复测证据](cases/requirements/ERYE-196/results-036-042-044-chrome-prod-retest-20261216.md)
+
+2026-12-16 ERYE196-042 去重后新建 [FWXC-1075](https://devops.aliyun.com/projex/project/1e401ac99539c3999e00e40006/bug#openWorkitemIdentifier=36cc9a2802bae0112d6ddd8aea)，已回读[5 秒、11 秒、样式面板和撤销截图及逐词对照](defects/ERYE196-042-production-sync-20261216.md)。044 保留水印参数的对话开关按本版不适用处理。当前 46 条中 28 通过、14 失败、1 阻塞、2 不适用、1 待执行。[执行状态](cases/requirements/ERYE-196/execution-status.md)
+
+2026-12-16，ERYE196-035～046 共 12 条已加入[云效「重构-2:112-1」的 ERYE-196 编辑器自然语言目录](https://devops.aliyun.com/testhub/plan/6ff4a9994fb67dedd3477f4f2c/case#selectedTreeIdentifier=a5d59a2f5bc60dde1bfe65150c)。新增 5 条已通过、6 条未通过、1 条暂缓。044 在当前版本不适用。原 34 条的执行人和状态均未改变。[云效编号及回读明细](cases/requirements/ERYE-196/testhub-sync-035-046-20261216.md)
+
+2026-12-16，ERYE-196 的 14 条未通过用例已关联 13 个已有缺陷，其中 13 条的本次执行记录也已关联。028 仅关联历史缺陷 FWXC-819。46 条用例的执行状态和执行人均保持不变。[云效关联明细](cases/requirements/ERYE-196/testhub-defect-links-20261216.md)
+
+2026-12-16，ERYE-196 本地新增 [047～052](cases/requirements/ERYE-196/cases.md#erye196-047)，6 条待执行，脚本均为 PLAN。现有 52 条，原 46 条的执行与缺陷记录保留。新增条目尚未同步到云效。
+
+2026-12-16，Chrome 生产环境 [ERYE196-047](cases/requirements/ERYE-196/results-047-052-chrome-prod-20261216.md#erye196-047) Passed，固定脚本 PLAN。提出修改方案后，页面显示“批准执行”和“继续完善方案”，未批准，直接发送取消。
+
+2026-12-16，Chrome 生产环境 [ERYE196-048](cases/requirements/ERYE-196/results-047-052-chrome-prod-20261216.md#erye196-048) Failed，固定脚本 PLAN。首次发送“把 4～6 秒原文 Goodbye 改为 Ready，保留时间。
+
+2026-12-16，Chrome 生产环境 [ERYE196-052](cases/requirements/ERYE-196/results-047-052-chrome-prod-20261216.md#erye196-052) Passed，固定脚本 PLAN。按本例只读咨询的预期判定通过，另有状态展示异常。
+
+2026-12-16，Chrome 生产环境 [ERYE196-051](cases/requirements/ERYE-196/results-047-052-chrome-prod-20261216.md#erye196-051) Passed，固定脚本 PLAN。系统明确指出无独立背景音乐，列出原声 60%、配音 90% 并请求确认。
+
+2026-12-16，Chrome 生产环境 [ERYE196-050](cases/requirements/ERYE-196/results-047-052-chrome-prod-20261216.md#erye196-050) Passed，固定脚本 PLAN。修改前原文 Welcome、Thanks，中文显示和配音分别为“欢迎”“谢谢”。
+
+2026-12-16，Chrome 生产环境 [ERYE196-049](cases/requirements/ERYE-196/results-047-052-chrome-prod-20261216.md#erye196-049) Blocked，固定脚本 PLAN。逐条绑定的前置受阻，删除、衔接与撤销已实测。

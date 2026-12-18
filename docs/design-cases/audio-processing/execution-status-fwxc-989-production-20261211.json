@@ -1,0 +1,26 @@
+{
+  "serialNumber": "FWXC-989",
+  "caseId": "APROC-004",
+  "environment": "production",
+  "browser": "Google Chrome",
+  "originalSessionId": "45911f7c-006b-4a0b-afa0-5f89fe1a0f55",
+  "result": "Pending human listening",
+  "originalRefusalReproduced": false,
+  "cloudStatus": "已修复",
+  "report": "docs/defects/fixed-monitor-20261211-095242.md",
+  "output": "reports/fixed-monitor-20261211-095242/execution/989/AP-Quiet-enhanced.wav",
+  "sameLevelListeningPair": "reports/fixed-monitor-20261211-095242/execution/989/listening-pair-original-then-enhanced.wav",
+  "audit": "reports/fixed-monitor-20261211-095242/execution/989/original-signal-audit.json",
+  "E1": {
+    "sessionId": "a3f414f2-abeb-4b73-8fb5-d029e2a82266",
+    "result": "Pending human listening",
+    "output": "reports/fixed-monitor-20261211-095242/execution/989/e1-enhanced.wav",
+    "audioAudit": "reports/fixed-monitor-20261211-095242/execution/989/e1-audio-audit.json"
+  },
+  "E2": {
+    "sessionId": "5d32e314-1fed-4969-83da-fa4cc016c6c8",
+    "result": "Pending human listening",
+    "output": "reports/fixed-monitor-20261211-095242/execution/989/e2-enhanced.wav",
+    "audioAudit": "reports/fixed-monitor-20261211-095242/execution/989/e2-audio-audit.json"
+  }
+}

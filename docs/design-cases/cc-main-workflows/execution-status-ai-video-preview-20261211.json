@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-11",
+  "site": "https://app.cinlink.cc/",
+  "scope": "Studio 视频预览",
+  "summary": {
+    "Passed": 7,
+    "Failed": 3,
+    "Blocked": 0
+  },
+  "cases": [
+    {
+      "id": "P01",
+      "name": "播放和暂停",
+      "status": "Passed",
+      "evidence": "reports/cc-ai-video-preview-20261211/P01-play-pause.json"
+    },
+    {
+      "id": "P02",
+      "name": "进度条点击与拖动",
+      "status": "Passed",
+      "evidence": "reports/cc-ai-video-preview-20261211/P02-scrub.json"
+    },
+    {
+      "id": "P03",
+      "name": "跳到指定帧",
+      "status": "Passed",
+      "evidence": "reports/cc-ai-video-preview-20261211/P03-frame-jump.json"
+    },
+    {
+      "id": "P04",
+      "name": "倍速",
+      "status": "Passed",
+      "evidence": "reports/cc-ai-video-preview-20261211/P04-speed.json"
+    },
+    {
+      "id": "P05",
+      "name": "循环播放",
+      "status": "Passed",
+      "evidence": "reports/cc-ai-video-preview-20261211/P05-loop.json"
+    },
+    {
+      "id": "P06",
+      "name": "全屏",
+      "status": "Failed",
+      "evidence": "reports/cc-ai-video-preview-20261211/P06-fullscreen.json",
+      "cloudDefect": {
+        "serialNumber": "OLEF-197",
+        "url": "https://devops.aliyun.com/projex/project/0854f83ced171ed2af0155eeb4/bug#openWorkitemIdentifier=baa16f80165a891802714af9b7",
+        "status": "🤔AI提缺陷",
+        "attachmentCount": 6,
+        "functionalEntryVerified": true
+      }
+    },
+    {
+      "id": "P07",
+      "name": "当前帧下载",
+      "status": "Passed",
+      "evidence": "reports/cc-ai-video-preview-20261211/P07-capture-audit.json"
+    },
+    {
+      "id": "P08",
+      "name": "静音和音量控件",
+      "status": "Passed",
+      "evidence": "reports/cc-ai-video-preview-20261211/P08-mute.json"
+    },
+    {
+      "id": "P09",
+      "name": "播放快捷键",
+      "status": "Failed",
+      "evidence": "reports/cc-ai-video-preview-20261211/P09-keyboard-recheck.json",
+      "cloudDefect": {
+        "serialNumber": "OLEF-198",
+        "url": "https://devops.aliyun.com/projex/project/0854f83ced171ed2af0155eeb4/bug#openWorkitemIdentifier=75ba2d88148c0cc1133fc1ba58",
+        "status": "🤔AI提缺陷",
+        "attachmentCount": 8,
+        "functionalEntryVerified": true
+      }
+    },
+    {
+      "id": "P10",
+      "name": "音量浮层遮挡",
+      "status": "Failed",
+      "evidence": "reports/cc-ai-video-preview-20261211/P10-volume-overlap.json",
+      "cloudDefect": {
+        "serialNumber": "OLEF-199",
+        "url": "https://devops.aliyun.com/projex/project/0854f83ced171ed2af0155eeb4/bug#openWorkitemIdentifier=d8012fad6b56bceb243935cff4",
+        "status": "🤔AI提缺陷",
+        "attachmentCount": 5,
+        "functionalEntryVerified": true
+      }
+    }
+  ]
+}

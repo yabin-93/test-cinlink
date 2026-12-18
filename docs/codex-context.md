@@ -1,3 +1,13 @@
+<!-- CC-STUDIO-TIMELINE-YUNXIAO-20261211 -->
+2026-12-11，CC Studio 时间轴 6 项未通过合并为 4 条缺陷，已提交为 OLEF-200、OLEF-201、OLEF-202、OLEF-203。已回读指定缺陷视图、7 张正文嵌图及 22 个附件。 [缺陷提交记录](defects/CC-STUDIO-TIMELINE-yunxiao-20261211.md)
+<!-- /CC-STUDIO-TIMELINE-YUNXIAO-20261211 -->
+
+2026-12-11，CC Studio 预览的全屏、快捷键和音量浮层问题已分别提交为 OLEF-197、OLEF-198、OLEF-199。已回读三条功能入口、5 张正文嵌图和 19 个附件。 [缺陷提交记录](defects/CC-STUDIO-PREVIEW-yunxiao-20261211.md)
+
+2026-12-11，CC AI 生图请求可编辑工程时计划失败或超时已提交 OLEF-196，指定项目视图、正文和 8 个附件均已回读。证据包含首次失败、水印澄清、超时截图及 1024×1024 纯生图对照产物。 [提交记录](defects/CC-SMOKE-IMG-EDIT-yunxiao-20261211.md)
+
+2026-12-11，CC 去口水词缺陷 OLEF-194、OLEF-195 已在指定项目提交并回读。两条共 6 张正文嵌图、15 个附件。对应 `CC-SMOKE-CUT` 的步骤已随缺陷上传，正式 Testhub 关联等待令牌权限，API 回读为 HTTP 403。 [云效提交记录](defects/CC-SMOKE-CUT-yunxiao-20261211.md)
+
 <!-- ERYE210-056-RERUN-20261201 -->
 2026-12-01 在生产环境 Chrome 单独重跑 056，报错后导航通过。ERYE-210 当前 56 条，55 通过、0 失败、1 阻塞。 确认一次 MP4 480P 导出后，页面报「找不到素材 003-subtitle.srt，请重新关联文件」。随后可正常切换素材、字幕和水印，导出停止后面板控件可用，原轨道和两类水印设置保持。报错后导航通过，导出未交付视频。 [本轮报告](cases/requirements/ERYE-210/results-056-rerun-production-20261201-02.md)。
 <!-- /ERYE210-056-RERUN-20261201 -->
@@ -3329,3 +3339,24 @@ FWXC-674扩散一Passed：独立会话050048b0-79e5-4cbe-b692-dede252bad03，500
 2026-12-08T17:57:27.251Z SSO20261209 窗口阻塞未变，27例/129轮未执行，0提交，原片完整解码退出0。报告 docs/design-cases/multi-workflow/sso-nightly-prod-results-20261209.md。
 
 2026-12-09T18:04:42.072Z SSO20261210 窗口阻塞未变，27例/129轮未执行，0提交，原片完整解码退出0。报告 docs/design-cases/multi-workflow/sso-nightly-prod-results-20261210.md。
+
+
+2026-12-11T01:50:01.152Z SSO20261211 窗口阻塞未变，27例/129轮未执行，0提交，原片完整解码退出0。报告 docs/design-cases/multi-workflow/sso-nightly-prod-results-20261211.md。
+
+
+2026-12-11 手动已修复回归批次184155：原/E1/E2全部完成FWXC-969，口播角色保留和缺参考提示均通过；云效状态/评论回执详见docs/defects/fixed-regression-20261211-184155-FWXC-969.md。当前继续979，无重复旧已受理业务，统一入口/用例正文只读。
+
+
+2026-12-11 手动回归184155 FWXC-969：Passed；仅选口播时沿用角色并明确补参考，原/E1/E2通过。。官方评论24988605及6原图回读，状态✅AI通过。报告docs/defects/fixed-regression-20261211-184155-FWXC-969.md，总进度reports/fixed-regression-20261211-184155/progress.json。
+
+
+2026-12-11 手动回归184155 FWXC-979：Passed；移除参考后保留口播角色，只要求补参考；选取顺序与反向移除两扩散通过。。官方评论24988406及9原图回读，状态✅AI通过。报告docs/defects/fixed-regression-20261211-184155-FWXC-979.md，总进度reports/fixed-regression-20261211-184155/progress.json。
+
+
+2026-12-11 手动回归184155 FWXC-977：Failed；已明确拒绝并点名截断文件，发送待确认未复现；仅英文解码错误+重试，缺少原要求的重新上传/替换指引，三组均同。。官方评论24988995及7原图回读，状态❌AI未通过。报告docs/defects/fixed-regression-20261211-184155-FWXC-977.md，总进度reports/fixed-regression-20261211-184155/progress.json。
+
+
+2026-12-11 手动回归184155 FWXC-604：Not Applicable；12月2日用户已取消补盖分支的单独推断说明要求，本缺陷验收点不再适用；无新业务提交，保持已修复。。官方评论24989098及0原图回读，状态已修复。报告docs/defects/fixed-regression-20261211-184155-FWXC-604.md，总进度reports/fixed-regression-20261211-184155/progress.json。
+
+
+2026-12-14 regression continuation: current exact-fixed 6; 575/998 AI passed and 1016 AI failed verified from completed continuation evidence. No task in flight. User authorized equivalent materials for missing sources; 965/950 substitutes staged. CUA transport closed after initial read; 0 new business submissions / 0 cloud writes today. See docs/defects/fixed-regression-resume-20261214.md.

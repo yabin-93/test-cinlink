@@ -1,0 +1,16 @@
+{
+  "caseId": "APROC-015",
+  "serialNumber": "FWXC-988",
+  "environment": "production",
+  "browser": "Google Chrome",
+  "result": "Passed",
+  "sessionId": "61388575-243a-48a5-b3a8-150b873fd1a5",
+  "cloudStatus": "✅AI通过",
+  "cloudReadbackVerified": true,
+  "report": "docs/defects/fixed-monitor-20261211-095242.md",
+  "evidence": "reports/fixed-monitor-20261211-095242/execution/988",
+  "expansions": {
+    "E1": "Passed",
+    "E2": "Passed"
+  }
+}

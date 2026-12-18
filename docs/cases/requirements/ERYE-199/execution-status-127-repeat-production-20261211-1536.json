@@ -1,0 +1,397 @@
+{
+  "case": "ERYE199-127",
+  "yunxiaoCase": "WLAX-1092",
+  "date": "2026-12-11",
+  "environment": "production",
+  "automationStatus": "PLAN",
+  "status": "Failed",
+  "summary": {
+    "passed": 2,
+    "failed": 2,
+    "blocked": 0
+  },
+  "yunxiaoWrites": 0,
+  "variants": [
+    {
+      "id": "ERYE199-127",
+      "variant": "X1",
+      "environment": "production",
+      "url": "https://app.cinlink.ai/c/e2df067b-90b2-43b0-b194-2d502f652f52",
+      "cases": [
+        {
+          "kind": "caption",
+          "status": "Failed",
+          "preparation": {
+            "initialTime": 10,
+            "afterFocus": 8.6,
+            "focusShift": true,
+            "target": "平价医疗法案",
+            "alternateAttempts": [
+              {
+                "method": "时间尺",
+                "preview": {
+                  "time": 10,
+                  "paused": true,
+                  "active": "DIV",
+                  "loop": "20秒简体中文逐句配音字幕_独立工程"
+                },
+                "field": null
+              },
+              {
+                "method": "预览进度条后重新聚焦",
+                "time": 8.6,
+                "focused": true
+              }
+            ],
+            "atRequiredTiming": false
+          },
+          "observations": {
+            "start": {
+              "value": "无论人们如何看待《平价医疗法案》，",
+              "from": 3,
+              "to": 3,
+              "focused": true,
+              "time": 8.6,
+              "paused": true
+            },
+            "space": {
+              "value": "无论人 们如何看待《平价医疗法案》，",
+              "from": 4,
+              "to": 4,
+              "focused": true,
+              "time": 8.6,
+              "paused": true
+            },
+            "left": {
+              "value": "无论人 们如何看待《平价医疗法案》，",
+              "from": 3,
+              "to": 3,
+              "focused": true,
+              "time": 8.6,
+              "paused": true
+            },
+            "right": {
+              "value": "无论人 们如何看待《平价医疗法案》，",
+              "from": 4,
+              "to": 4,
+              "focused": true,
+              "time": 8.6,
+              "paused": true
+            },
+            "home": {
+              "value": "无论人 们如何看待《平价医疗法案》，",
+              "from": 0,
+              "to": 0,
+              "focused": true,
+              "time": 8.6,
+              "paused": true
+            },
+            "expected": "无论人 们如何看待《平价医疗法案》，",
+            "savedText": "原文字幕 无论人 们如何看待《平价医疗法案》， 00:08.60–00:10.81",
+            "reopenedText": "无论人 们如何看待《平价医疗法案》，"
+          },
+          "checks": {
+            "space": true,
+            "arrows": true,
+            "home": true,
+            "requiredPlayback": false,
+            "actualPlaybackStable": true,
+            "otherMedia": true,
+            "otherCaptions": true,
+            "noGeneration": true,
+            "textKept": true,
+            "reopenedMedia": true,
+            "reopenedNoGeneration": true
+          },
+          "restored": {
+            "text": true,
+            "media": true,
+            "captions": true
+          },
+          "evidence": [
+            "reports/erye199-127-repeat-production-20261211-1536/X1/127-caption-before.png",
+            "reports/erye199-127-repeat-production-20261211-1536/X1/127-caption-keyboard-result.png",
+            "reports/erye199-127-repeat-production-20261211-1536/X1/127-caption-saved.png",
+            "reports/erye199-127-repeat-production-20261211-1536/X1/127-caption-reopened-text.png",
+            "reports/erye199-127-repeat-production-20261211-1536/X1/127-caption-baseline-restored.png"
+          ]
+        },
+        {
+          "kind": "voice",
+          "status": "Passed",
+          "preparation": {
+            "initialTime": 10,
+            "afterFocus": 10,
+            "focusShift": false,
+            "target": "平价医疗法案",
+            "alternateAttempts": [],
+            "atRequiredTiming": true
+          },
+          "observations": {
+            "start": {
+              "value": "无论人们如何看待《平价医疗法案》，",
+              "from": 3,
+              "to": 3,
+              "focused": true,
+              "time": 10,
+              "paused": true
+            },
+            "space": {
+              "value": "无论人 们如何看待《平价医疗法案》，",
+              "from": 4,
+              "to": 4,
+              "focused": true,
+              "time": 10,
+              "paused": true
+            },
+            "left": {
+              "value": "无论人 们如何看待《平价医疗法案》，",
+              "from": 3,
+              "to": 3,
+              "focused": true,
+              "time": 10,
+              "paused": true
+            },
+            "right": {
+              "value": "无论人 们如何看待《平价医疗法案》，",
+              "from": 4,
+              "to": 4,
+              "focused": true,
+              "time": 10,
+              "paused": true
+            },
+            "home": {
+              "value": "无论人 们如何看待《平价医疗法案》，",
+              "from": 0,
+              "to": 0,
+              "focused": true,
+              "time": 10,
+              "paused": true
+            },
+            "expected": "无论人 们如何看待《平价医疗法案》，",
+            "savedText": "无论人 们如何看待《平价医疗法案》，",
+            "reopenedText": "无论人 们如何看待《平价医疗法案》，"
+          },
+          "checks": {
+            "space": true,
+            "arrows": true,
+            "home": true,
+            "requiredPlayback": true,
+            "actualPlaybackStable": true,
+            "otherMedia": true,
+            "otherCaptions": true,
+            "noGeneration": true,
+            "textKept": true,
+            "reopenedMedia": true,
+            "reopenedNoGeneration": true
+          },
+          "restored": {
+            "text": true,
+            "media": true,
+            "captions": true
+          },
+          "evidence": [
+            "reports/erye199-127-repeat-production-20261211-1536/X1/127-voice-before.png",
+            "reports/erye199-127-repeat-production-20261211-1536/X1/127-voice-keyboard-result.png",
+            "reports/erye199-127-repeat-production-20261211-1536/X1/127-voice-saved.png",
+            "reports/erye199-127-repeat-production-20261211-1536/X1/127-voice-reopened-text.png",
+            "reports/erye199-127-repeat-production-20261211-1536/X1/127-voice-baseline-restored.png"
+          ]
+        }
+      ],
+      "status": "Failed"
+    },
+    {
+      "id": "ERYE199-127",
+      "variant": "X2",
+      "environment": "production",
+      "url": "https://app.cinlink.ai/c/bc320e50-e45b-45a2-a581-75b87d85fe84",
+      "cases": [
+        {
+          "kind": "caption",
+          "status": "Failed",
+          "preparation": {
+            "initialTime": 10,
+            "afterFocus": 8.6,
+            "focusShift": true,
+            "target": "平价医疗法案",
+            "alternateAttempts": [
+              {
+                "method": "时间尺",
+                "preview": {
+                  "time": 10,
+                  "paused": true,
+                  "active": "DIV",
+                  "loop": "20秒逐句中文配音与中英字幕"
+                },
+                "field": {
+                  "focused": false,
+                  "time": 10
+                }
+              },
+              {
+                "method": "预览进度条后重新聚焦",
+                "time": 8.6,
+                "focused": true
+              }
+            ],
+            "atRequiredTiming": false
+          },
+          "observations": {
+            "start": {
+              "value": "不论人们对《平价医疗法案》有何看法，",
+              "from": 3,
+              "to": 3,
+              "focused": true,
+              "time": 8.6,
+              "paused": true
+            },
+            "space": {
+              "value": "不论人 们对《平价医疗法案》有何看法，",
+              "from": 4,
+              "to": 4,
+              "focused": true,
+              "time": 8.6,
+              "paused": true
+            },
+            "left": {
+              "value": "不论人 们对《平价医疗法案》有何看法，",
+              "from": 3,
+              "to": 3,
+              "focused": true,
+              "time": 8.6,
+              "paused": true
+            },
+            "right": {
+              "value": "不论人 们对《平价医疗法案》有何看法，",
+              "from": 4,
+              "to": 4,
+              "focused": true,
+              "time": 8.6,
+              "paused": true
+            },
+            "home": {
+              "value": "不论人 们对《平价医疗法案》有何看法，",
+              "from": 0,
+              "to": 0,
+              "focused": true,
+              "time": 8.6,
+              "paused": true
+            },
+            "expected": "不论人 们对《平价医疗法案》有何看法，",
+            "savedText": "译文字幕 不论人 们对《平价医疗法案》有何看法，\nRegardless of people's opinions of the Affordable Care Act, 00:08.60–00:11.51",
+            "reopenedText": "不论人 们对《平价医疗法案》有何看法，"
+          },
+          "checks": {
+            "space": true,
+            "arrows": true,
+            "home": true,
+            "requiredPlayback": false,
+            "actualPlaybackStable": true,
+            "otherMedia": true,
+            "otherCaptions": true,
+            "noGeneration": true,
+            "textKept": true,
+            "reopenedMedia": true,
+            "reopenedNoGeneration": true
+          },
+          "restored": {
+            "text": true,
+            "media": true,
+            "captions": true
+          },
+          "evidence": [
+            "reports/erye199-127-repeat-production-20261211-1536/X2/127-caption-before.png",
+            "reports/erye199-127-repeat-production-20261211-1536/X2/127-caption-keyboard-result.png",
+            "reports/erye199-127-repeat-production-20261211-1536/X2/127-caption-saved.png",
+            "reports/erye199-127-repeat-production-20261211-1536/X2/127-caption-reopened-text.png",
+            "reports/erye199-127-repeat-production-20261211-1536/X2/127-caption-baseline-restored.png"
+          ]
+        },
+        {
+          "kind": "voice",
+          "status": "Passed",
+          "preparation": {
+            "initialTime": 10,
+            "afterFocus": 10,
+            "focusShift": false,
+            "target": "平价医疗法案",
+            "alternateAttempts": [],
+            "atRequiredTiming": true
+          },
+          "observations": {
+            "start": {
+              "value": "不论人们对《平价医疗法案》有何看法，",
+              "from": 3,
+              "to": 3,
+              "focused": true,
+              "time": 10,
+              "paused": true
+            },
+            "space": {
+              "value": "不论人 们对《平价医疗法案》有何看法，",
+              "from": 4,
+              "to": 4,
+              "focused": true,
+              "time": 10,
+              "paused": true
+            },
+            "left": {
+              "value": "不论人 们对《平价医疗法案》有何看法，",
+              "from": 3,
+              "to": 3,
+              "focused": true,
+              "time": 10,
+              "paused": true
+            },
+            "right": {
+              "value": "不论人 们对《平价医疗法案》有何看法，",
+              "from": 4,
+              "to": 4,
+              "focused": true,
+              "time": 10,
+              "paused": true
+            },
+            "home": {
+              "value": "不论人 们对《平价医疗法案》有何看法，",
+              "from": 0,
+              "to": 0,
+              "focused": true,
+              "time": 10,
+              "paused": true
+            },
+            "expected": "不论人 们对《平价医疗法案》有何看法，",
+            "savedText": "不论人 们对《平价医疗法案》有何看法，",
+            "reopenedText": "不论人 们对《平价医疗法案》有何看法，"
+          },
+          "checks": {
+            "space": true,
+            "arrows": true,
+            "home": true,
+            "requiredPlayback": true,
+            "actualPlaybackStable": true,
+            "otherMedia": true,
+            "otherCaptions": true,
+            "noGeneration": true,
+            "textKept": true,
+            "reopenedMedia": true,
+            "reopenedNoGeneration": true
+          },
+          "restored": {
+            "text": true,
+            "media": true,
+            "captions": true
+          },
+          "evidence": [
+            "reports/erye199-127-repeat-production-20261211-1536/X2/127-voice-before.png",
+            "reports/erye199-127-repeat-production-20261211-1536/X2/127-voice-keyboard-result.png",
+            "reports/erye199-127-repeat-production-20261211-1536/X2/127-voice-saved.png",
+            "reports/erye199-127-repeat-production-20261211-1536/X2/127-voice-reopened-text.png",
+            "reports/erye199-127-repeat-production-20261211-1536/X2/127-voice-baseline-restored.png"
+          ]
+        }
+      ],
+      "status": "Failed"
+    }
+  ]
+}

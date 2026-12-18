@@ -1,0 +1,55 @@
+{
+  "serialNumber": "FWXC-1015",
+  "originalResult": "Passed",
+  "verifiedBusiness": true,
+  "sessionId": "feea138d-6bfb-4ff3-a0a1-f072112cd263",
+  "evidence": [
+    "reports/fixed-monitor-20261211-095242/execution/1015/original-form.jpg",
+    "reports/fixed-monitor-20261211-095242/execution/1015/project-uploaded.jpg",
+    "reports/fixed-monitor-20261211-095242/execution/1015/original-terminal.png",
+    "reports/fixed-monitor-20261211-095242/execution/1015/original-output.mp4",
+    "reports/fixed-monitor-20261211-095242/execution/1015/original-video-audit.json",
+    "reports/fixed-monitor-20261211-095242/execution/1015/original-output-sha256.txt",
+    "reports/fixed-monitor-20261211-095242/execution/1015/original-output-frames/frame-2.png",
+    "reports/fixed-monitor-20261211-095242/execution/1015/original-output-frames/frame-10.png",
+    "reports/fixed-monitor-20261211-095242/execution/1015/original-output-frames/frame-18.png",
+    "reports/fixed-monitor-20261211-095242/execution/1015/project-v4-playback-ui.txt",
+    "reports/fixed-monitor-20261211-095242/execution/1015/project-v4-playback.png"
+  ],
+  "outcome": "生产专用项目中仅提交 F20，独立下载唯一 2560×1440、20 秒、30 fps MP4，完整解码 600 帧，PCM 与源原音一致。三帧为旗帜前女士，未混入 9s。项目的 9s 原素材播放到 9.45 秒末尾。历史终止超时未复现。本轮页面用时 48 分 55 秒。",
+  "caseId": "QENH-016",
+  "browser": "Google Chrome",
+  "environment": "production",
+  "cloudStatus": "✅AI通过",
+  "cloudReadbackVerified": true,
+  "atBeijing": "2026-12-11T18:06:10+08:00",
+  "expansions": {
+    "E1": {
+      "result": "Passed",
+      "sessionId": "ac6b55cb-37ce-43dd-9595-9046d5bdf89b",
+      "durationDisplayedSeconds": 1676,
+      "evidence": [
+        "reports/fixed-monitor-20261211-095242/execution/1015/e1-terminal.jpg",
+        "reports/fixed-monitor-20261211-095242/execution/1015/e1-download-ui.txt",
+        "reports/fixed-monitor-20261211-095242/execution/1015/e1-output.mp4",
+        "reports/fixed-monitor-20261211-095242/execution/1015/e1-video-audit.json",
+        "reports/fixed-monitor-20261211-095242/execution/1015/e1-sha256.txt",
+        "reports/fixed-monitor-20261211-095242/execution/1015/e1-output-frames/frame-10.png"
+      ]
+    },
+    "E2": {
+      "result": "Passed",
+      "sessionId": "1c2ca993-be95-4d25-b707-c2d8d908713c",
+      "durationDisplayedSeconds": 239,
+      "verifiedAtBeijing": "2026-12-12T10:53:29+08:00",
+      "evidence": [
+        "reports/fixed-monitor-20261211-095242/execution/1015/e2-terminal.jpg",
+        "reports/fixed-monitor-20261211-095242/execution/1015/e2-download-ui.txt",
+        "reports/fixed-monitor-20261211-095242/execution/1015/e2-output.mp4",
+        "reports/fixed-monitor-20261211-095242/execution/1015/e2-video-audit.json",
+        "reports/fixed-monitor-20261211-095242/execution/1015/e2-output-frames/frame-11.75.png",
+        "reports/fixed-monitor-20261211-095242/execution/1015/e2-output-frames/frame-13.00.png"
+      ]
+    }
+  }
+}

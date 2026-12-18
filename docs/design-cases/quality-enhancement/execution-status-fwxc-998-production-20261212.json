@@ -1,0 +1,72 @@
+{
+  "serialNumber": "FWXC-998",
+  "originalResult": "Passed",
+  "verifiedBusiness": true,
+  "sessionId": "b935fd83-3a3b-4d2c-b08f-47b1b972f53e",
+  "outcome": "同一修复版本的四组原场景均实际交付。O1人工批次工厂单图核验通过，O2只读回读同一旧会话和两份实际已交付视频并完整解码。O3独立输出有原音F20与工厂图，O4夜景提亮暗处、保留火光和构图。发送待确认未复现。",
+  "evidence": [
+    "execution/998/o1-external-output.png",
+    "execution/998/o1-external-audit.json",
+    "execution/998/o2-external-terminal.png",
+    "execution/998/o2-f20-audit.json",
+    "execution/998/o2-g2-audit.json",
+    "execution/998/o3-terminal.png",
+    "execution/998/o3-f20-audit.json",
+    "execution/998/o3-factory-audit.txt",
+    "execution/998/o4-terminal.png",
+    "execution/998/o4-night-output.png",
+    "execution/998/o4-image-audit.txt"
+  ],
+  "environment": "production",
+  "browser": "Google Chrome",
+  "caseIds": [
+    "QENH-003",
+    "QENH-004",
+    "QENH-005",
+    "QENH-007"
+  ],
+  "cloudStatus": "✅AI通过",
+  "cloudReadbackVerified": true,
+  "scenarios": {
+    "O1": {
+      "result": "Passed",
+      "source": "external original evidence"
+    },
+    "O2": {
+      "result": "Passed",
+      "source": "external original conversation, actual output readback"
+    },
+    "O3": {
+      "result": "Passed",
+      "sessionId": "b935fd83-3a3b-4d2c-b08f-47b1b972f53e"
+    },
+    "O4": {
+      "result": "Passed",
+      "sessionId": "2cb162fe-4e98-46f3-989b-4db4c8d0cd79"
+    }
+  },
+  "expansions": {
+    "E1": {
+      "result": "Passed",
+      "sessionId": "1fffb66e-de93-4b93-9d5f-f9ff9b3cd12e",
+      "evidence": [
+        "reports/fixed-monitor-20261211-095242/execution/998/e1-terminal.png",
+        "reports/fixed-monitor-20261211-095242/execution/998/e1-night-output.png",
+        "reports/fixed-monitor-20261211-095242/execution/998/e1-image-audit.txt",
+        "reports/fixed-monitor-20261211-095242/execution/998/e1-image-luma.txt"
+      ]
+    },
+    "E2": {
+      "result": "Failed",
+      "sessionId": "cbecd8ee-9821-40be-a916-06cc0302c606",
+      "actual": "Two independent PNGs decoded. Visible rectangular brightness boundaries around the person and lower ground in the night image. Original scenarios retain Passed.",
+      "evidence": [
+        "reports/fixed-monitor-20261211-095242/execution/998/e2-terminal.png",
+        "reports/fixed-monitor-20261211-095242/execution/998/e2-image-audit.txt",
+        "reports/fixed-monitor-20261211-095242/execution/998/e2-factory.png",
+        "reports/fixed-monitor-20261211-095242/execution/998/e2-night.png"
+      ]
+    }
+  },
+  "completedAtBeijing": "2026-12-12T12:14:21+08:00"
+}
